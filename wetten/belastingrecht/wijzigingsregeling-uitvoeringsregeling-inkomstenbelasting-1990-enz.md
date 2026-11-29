@@ -8,7 +8,7 @@ laatste_update: 1996-02-04
 status: geldig
 toestand: 1996-02-04
 bron: "https://wetten.overheid.nl/BWBR0007786"
-opgehaald: 2026-09-29
+opgehaald: 2026-11-29
 ---
 
 # Wijzigingsregeling Uitvoeringsregeling inkomstenbelasting 1990, enz.

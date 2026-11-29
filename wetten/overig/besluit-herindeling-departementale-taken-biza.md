@@ -9,7 +9,7 @@ laatste_update: 1997-01-01
 status: geldig
 toestand: 1997-01-01
 bron: "https://wetten.overheid.nl/BWBR0008430"
-opgehaald: 2026-09-29
+opgehaald: 2026-11-29
 ---
 
 # Besluit van 14 december 1996, houdende herindeling van departementale taken

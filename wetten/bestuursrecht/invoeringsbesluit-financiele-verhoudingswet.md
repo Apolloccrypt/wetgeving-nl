@@ -9,7 +9,7 @@ laatste_update: 1997-01-01
 status: geldig
 toestand: 1997-01-01
 bron: "https://wetten.overheid.nl/BWBR0008418"
-opgehaald: 2026-09-29
+opgehaald: 2026-11-29
 ---
 
 # Besluit van 12 december 1996, houdende wijzigingen van een aantal algemene maatregelen van bestuur in verband met de invoering van de Financiële-verhoudingswet (Invoeringsbesluit Financiële-verhoudingswet)

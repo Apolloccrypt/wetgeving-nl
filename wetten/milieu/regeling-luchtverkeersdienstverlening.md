@@ -9,7 +9,7 @@ laatste_update: 2026-11-26
 status: geldig
 toestand: 2026-11-26
 bron: "https://wetten.overheid.nl/BWBR0009899"
-opgehaald: 2026-11-28
+opgehaald: 2026-11-29
 ---
 
 # Regeling tot vaststelling van nieuwe regelen inzake de luchtverkeersdienstverlening

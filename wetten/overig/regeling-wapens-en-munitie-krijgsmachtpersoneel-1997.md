@@ -8,7 +8,7 @@ laatste_update: 2025-01-23
 status: geldig
 toestand: 2025-01-23
 bron: "https://wetten.overheid.nl/BWBR0008473"
-opgehaald: 2026-09-29
+opgehaald: 2026-11-29
 ---
 
 # Regeling wapens en munitie krijgsmachtpersoneel 1997

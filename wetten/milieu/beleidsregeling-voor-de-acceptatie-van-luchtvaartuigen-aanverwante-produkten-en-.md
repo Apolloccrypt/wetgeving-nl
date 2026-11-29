@@ -8,7 +8,7 @@ laatste_update: 1996-01-01
 status: geldig
 toestand: 1996-01-01
 bron: "https://wetten.overheid.nl/BWBR0007691"
-opgehaald: 2026-09-29
+opgehaald: 2026-11-29
 ---
 
 # Beleidsregeling voor de acceptatie van luchtvaartuigen, aanverwante produkten en onderdelen

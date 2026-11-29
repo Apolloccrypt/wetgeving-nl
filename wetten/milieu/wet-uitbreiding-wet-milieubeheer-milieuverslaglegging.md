@@ -9,7 +9,7 @@ laatste_update: 2004-01-01
 status: geldig
 toestand: 2004-01-01
 bron: "https://wetten.overheid.nl/BWBR0008635"
-opgehaald: 2026-09-30
+opgehaald: 2026-11-29
 ---
 
 # Wet van 10 april 1997 tot uitbreiding van de Wet milieubeheer (milieuverslaglegging)

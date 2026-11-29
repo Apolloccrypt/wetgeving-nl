@@ -8,7 +8,7 @@ laatste_update: 1997-04-16
 status: geldig
 toestand: 1997-04-16
 bron: "https://wetten.overheid.nl/BWBR0008441"
-opgehaald: 2026-09-29
+opgehaald: 2026-11-29
 ---
 
 # Circulaire uitvoering en handhaving van het Asbest-verwijderingsbesluit

@@ -1,14 +1,14 @@
 {
- "gegenereerd": "2026-11-28",
+ "gegenereerd": "2026-11-29",
  "geverifieerd": true,
- "bwb_regelingen": 46414,
+ "bwb_regelingen": 46254,
  "bwb_geldend": 22356,
  "site_totaal": 22638,
  "site_geldend": 22355,
  "dekkingsgraad": 1.0,
  "aantal_ontbrekend": 1,
- "aantal_ten_onrechte_geldig": 281,
- "aantal_onbekend": 2,
+ "aantal_ten_onrechte_geldig": 276,
+ "aantal_onbekend": 7,
  "ontbrekend": [
   {
    "id": "BWBV0001764",
@@ -24,10 +24,6 @@
   {
    "id": "BWBR0004687",
    "titel": "Personeelsleden van ESTEC"
-  },
-  {
-   "id": "BWBR0006174",
-   "titel": "Regeling storing radioverbinding tijdens een gecontroleerde vlucht"
   },
   {
    "id": "BWBR0006938",
@@ -50,6 +46,10 @@
    "titel": "Bekendmaking aan de scheepvaart; Instellen maximum vaarsnelheid op de Waddenzee"
   },
   {
+   "id": "BWBR0011531",
+   "titel": "Besluit van 22 juli 2000, houdende regels voor de aanpassing van de arbeidsduur van militairen (Besluit aanpassing arbeidsduur militairen)"
+  },
+  {
    "id": "BWBR0013868",
    "titel": "Aanvullend (vrijwillig) pensioen voor leden van het Europees Parlement"
   },
@@ -64,10 +64,6 @@
   {
    "id": "BWBR0015483",
    "titel": "Besluit van 16 augustus 2003, houdende wijziging van het Aanduidingenbesluit tabaksproducten"
-  },
-  {
-   "id": "BWBR0018592",
-   "titel": "Regeling subsidiëring medische haalbaarheidsonderzoeken in letselschadezaken"
   },
   {
    "id": "BWBR0019826",
@@ -168,10 +164,6 @@
   {
    "id": "BWBR0035308",
    "titel": "Wet van 25 juni 2014 tot wijziging van de Wet op het financieel toezicht en enige andere wetten ter implementatie van richtlijn 2013/36/EU van het Europees Parlement en de Raad van 26 juni 2013 betreffende toegang tot het bedrijf van kredietinstellingen en het prudentieel toezicht op kredietinstellingen en beleggingsondernemingen, tot wijziging van Richtlijn 2002/87/EG en tot intrekking van de Richtlijnen 2006/48/EG en 2006/49/EG (PbEU 2013, L 176) en ter implementatie van verordening (EU) nr. 575/2013 van het Europees Parlement en de Raad van 26 juni 2013 betreffende prudentiële vereisten voor kredietinstellingen en beleggingsondernemingen en tot wijziging van Verordening (EU) nr. 648/2012 (PbEU 2013, L 176) (Implementatiewet richtlijn en verordening kapitaalvereisten)"
-  },
-  {
-   "id": "BWBR0035729",
-   "titel": "Aanvraagprocedure diploma-erkenning derde leerweg voor bekostigde en niet-bekostigde instellingen"
   },
   {
    "id": "BWBR0036576",
@@ -502,14 +494,6 @@
    "titel": "Besluit van de Minister voor Rechtsbescherming van 18 juni 2021 nr. BOACAT2021/029, strekkende tot aanwijzing van buitengewoon opsporingsambtenaren bij gemeente Zaanstad"
   },
   {
-   "id": "BWBR0045391",
-   "titel": "Besluit van de Minister voor Rechtsbescherming van 7 juli 2021 nr. BOACAT2021/032, strekkende tot aanwijzing van buitengewoon opsporingsambtenaren bij Ministerie van Financiën/Douane"
-  },
-  {
-   "id": "BWBR0045402",
-   "titel": "Besluit van de Minister voor Rechtsbescherming van 18 juni 2021 nr. BOACAT2021/027, strekkende tot aanwijzing van buitengewoon opsporingsambtenaren bij de Rijksdienst voor het Wegverkeer"
-  },
-  {
    "id": "BWBR0045421",
    "titel": "Besluit van de Minister voor Basis- en Voortgezet Onderwijs en Media van 7 juli 2021, nr. 1161666, houdende instelling van de Wetenschappelijke Expertgroep Nationaal Programma Onderwijs (Instellingsbesluit Wetenschappelijke Expertgroep Nationaal Programma Onderwijs)"
   },
@@ -702,6 +686,10 @@
    "titel": "Beleidsregel Vaststelling aandoeningen Neonatale hielprikscreening en Prenatale screening Infectieziekten en Erytrocytenimmunisatie 2023"
   },
   {
+   "id": "BWBR0048320",
+   "titel": "Besluit toepassing voorschriften internationaal belastingrecht in de winstsfeer"
+  },
+  {
    "id": "BWBR0048376",
    "titel": "Regeling van de Minister van Justitie en Veiligheid en de Minister voor Rechtsbescherming van 4 juli 2023, nr. 4605733, houdende regels met betrekking tot het verstrekken van een eenmalige specifieke uitkering ter voorkoming van jeugdcriminaliteit (Regeling specifieke uitkering ter voorkoming van jeugdcriminaliteit 2023)"
   },
@@ -824,10 +812,6 @@
   {
    "id": "BWBR0050285",
    "titel": "Regeling aanlevering declaratiegegevens door ziektekostenverzekeraars"
-  },
-  {
-   "id": "BWBR0050322",
-   "titel": "Besluit van het Stimuleringsfonds voor de Journalistiek van 17 juli 2024, nr. OT2426, tot vaststelling van een subsidieregeling Onderzoek naar de journalistieke praktijk: thematische oproep 2024–2026"
   },
   {
    "id": "BWBR0050368",
@@ -968,10 +952,6 @@
   {
    "id": "BWBR0051839",
    "titel": "Regeling erkenning leerbedrijven SBB"
-  },
-  {
-   "id": "BWBR0051902",
-   "titel": "Besluit van de Minister van Onderwijs, Cultuur en Wetenschap van 2 oktober 2025, nr. 54103422, houdende wijziging van de Gemeenschappelijke regeling Zeeuws Archief"
   },
   {
    "id": "BWBR0051965",
@@ -1144,12 +1124,32 @@
  ],
  "onbekend": [
   {
-   "id": "BWBR0011531",
-   "titel": "Besluit van 22 juli 2000, houdende regels voor de aanpassing van de arbeidsduur van militairen (Besluit aanpassing arbeidsduur militairen)"
+   "id": "BWBR0006174",
+   "titel": "Regeling storing radioverbinding tijdens een gecontroleerde vlucht"
   },
   {
-   "id": "BWBR0048320",
-   "titel": "Besluit toepassing voorschriften internationaal belastingrecht in de winstsfeer"
+   "id": "BWBR0018592",
+   "titel": "Regeling subsidiëring medische haalbaarheidsonderzoeken in letselschadezaken"
+  },
+  {
+   "id": "BWBR0035729",
+   "titel": "Aanvraagprocedure diploma-erkenning derde leerweg voor bekostigde en niet-bekostigde instellingen"
+  },
+  {
+   "id": "BWBR0045391",
+   "titel": "Besluit van de Minister voor Rechtsbescherming van 7 juli 2021 nr. BOACAT2021/032, strekkende tot aanwijzing van buitengewoon opsporingsambtenaren bij Ministerie van Financiën/Douane"
+  },
+  {
+   "id": "BWBR0045402",
+   "titel": "Besluit van de Minister voor Rechtsbescherming van 18 juni 2021 nr. BOACAT2021/027, strekkende tot aanwijzing van buitengewoon opsporingsambtenaren bij de Rijksdienst voor het Wegverkeer"
+  },
+  {
+   "id": "BWBR0050322",
+   "titel": "Besluit van het Stimuleringsfonds voor de Journalistiek van 17 juli 2024, nr. OT2426, tot vaststelling van een subsidieregeling Onderzoek naar de journalistieke praktijk: thematische oproep 2024–2026"
+  },
+  {
+   "id": "BWBR0051902",
+   "titel": "Besluit van de Minister van Onderwijs, Cultuur en Wetenschap van 2 oktober 2025, nr. 54103422, houdende wijziging van de Gemeenschappelijke regeling Zeeuws Archief"
   }
  ]
 }

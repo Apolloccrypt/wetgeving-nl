@@ -8,7 +8,7 @@ laatste_update: 1997-04-13
 status: geldig
 toestand: 1997-04-13
 bron: "https://wetten.overheid.nl/BWBR0008622"
-opgehaald: 2026-09-30
+opgehaald: 2026-11-29
 ---
 
 # Vaststelling selectielijst voor neerslag handelingen Rijksdienst Wegverkeer

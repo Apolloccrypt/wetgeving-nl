@@ -8,7 +8,7 @@ laatste_update: 1996-01-01
 status: geldig
 toestand: 1996-01-01
 bron: "https://wetten.overheid.nl/BWBR0007695"
-opgehaald: 2026-09-29
+opgehaald: 2026-11-29
 ---
 
 # Bijstellingsregeling accijns van motorbrandstoffen 1996
