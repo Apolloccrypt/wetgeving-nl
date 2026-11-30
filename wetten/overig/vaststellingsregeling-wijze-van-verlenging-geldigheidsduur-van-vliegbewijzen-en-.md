@@ -8,7 +8,7 @@ laatste_update: 2006-07-09
 status: geldig
 toestand: 2006-07-09
 bron: "https://wetten.overheid.nl/BWBR0009488"
-opgehaald: 2026-09-30
+opgehaald: 2026-11-30
 ---
 
 # Vaststellingsregeling wijze van verlenging geldigheidsduur van vliegbewijzen en bewijzen van bevoegdheid

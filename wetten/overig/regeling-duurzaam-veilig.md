@@ -8,7 +8,7 @@ laatste_update: 2002-01-01
 status: geldig
 toestand: 2002-01-01
 bron: "https://wetten.overheid.nl/BWBR0009505"
-opgehaald: 2026-09-30
+opgehaald: 2026-11-30
 ---
 
 # Regeling duurzaam veilig

@@ -9,7 +9,7 @@ laatste_update: 2026-11-20
 status: geldig
 toestand: 2026-11-20
 bron: "https://wetten.overheid.nl/BWBR0043022"
-opgehaald: 2026-11-29
+opgehaald: 2026-11-30
 ---
 
 # Regeling van de Minister van Financiën van 18 december 2019, tot vaststelling van het mandaatbesluit Ministerie van Financiën 2020

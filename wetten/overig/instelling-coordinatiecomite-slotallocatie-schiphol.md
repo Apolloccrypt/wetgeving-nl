@@ -9,7 +9,7 @@ laatste_update: 1998-01-25
 status: geldig
 toestand: 1998-01-25
 bron: "https://wetten.overheid.nl/BWBR0009325"
-opgehaald: 2026-09-30
+opgehaald: 2026-11-30
 ---
 
 # Besluit op grond van artikel 4 Besluit slotallocatie

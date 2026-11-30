@@ -8,7 +8,7 @@ laatste_update: 2001-04-29
 status: geldig
 toestand: 2001-04-29
 bron: "https://wetten.overheid.nl/BWBR0009361"
-opgehaald: 2026-09-30
+opgehaald: 2026-11-30
 ---
 
 # Vaststelling selectielijsten Openbare en Bijzondere Universiteiten

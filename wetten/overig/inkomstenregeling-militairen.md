@@ -8,7 +8,7 @@ laatste_update: 2026-11-21
 status: geldig
 toestand: 2026-11-21
 bron: "https://wetten.overheid.nl/BWBR0039974"
-opgehaald: 2026-11-29
+opgehaald: 2026-11-30
 ---
 
 # Inkomstenregeling militairen

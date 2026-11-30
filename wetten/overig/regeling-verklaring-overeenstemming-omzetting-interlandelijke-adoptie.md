@@ -9,7 +9,7 @@ laatste_update: 1998-10-01
 status: geldig
 toestand: 1998-10-01
 bron: "https://wetten.overheid.nl/BWBR0009831"
-opgehaald: 2026-10-01
+opgehaald: 2026-11-30
 ---
 
 # Regeling betreffende de verklaring inzake overeenstemming van interlandelijke adoptie en de verklaring inzake overeenstemming van omzetting van interlandelijke adoptie

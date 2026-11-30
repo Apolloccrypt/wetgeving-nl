@@ -9,7 +9,7 @@ laatste_update: 1998-04-01
 status: geldig
 toestand: 1998-04-01
 bron: "https://wetten.overheid.nl/BWBR0009269"
-opgehaald: 2026-09-30
+opgehaald: 2026-11-30
 ---
 
 # Wet van 24 december 1997 tot herziening van het afstammingsrecht alsmede van de regeling van adoptie

@@ -8,7 +8,7 @@ laatste_update: 1998-02-18
 status: geldig
 toestand: 1998-02-18
 bron: "https://wetten.overheid.nl/BWBR0009065"
-opgehaald: 2026-09-30
+opgehaald: 2026-11-30
 ---
 
 # Vaststelling selectielijst overzeese pensioenen

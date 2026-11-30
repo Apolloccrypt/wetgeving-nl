@@ -9,7 +9,7 @@ laatste_update: 2026-07-01
 status: geldig
 toestand: 2026-07-01
 bron: "https://wetten.overheid.nl/BWBR0008776"
-opgehaald: 2026-09-30
+opgehaald: 2026-11-30
 ---
 
 # Besluit van 30 juni 1997, houdende vaststelling van het Hersendoodprotocol

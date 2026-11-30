@@ -8,7 +8,7 @@ laatste_update: 1999-02-04
 status: geldig
 toestand: 1999-02-04
 bron: "https://wetten.overheid.nl/BWBR0009664"
-opgehaald: 2026-09-30
+opgehaald: 2026-11-30
 ---
 
 # Vaststelling selectielijsten Wetenschappelijke Raad voor het Regeringsbeleid
