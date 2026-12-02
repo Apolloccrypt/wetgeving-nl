@@ -8,7 +8,7 @@ laatste_update: 2009-03-01
 status: geldig
 toestand: 2009-03-01
 bron: "https://wetten.overheid.nl/BWBR0011090"
-opgehaald: 2026-10-01
+opgehaald: 2026-12-02
 ---
 
 # Instelling Coördinatiepunt Assessment en Monitoring nieuwe drugs

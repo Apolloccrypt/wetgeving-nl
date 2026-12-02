@@ -8,7 +8,7 @@ laatste_update: 1999-10-01
 status: geldig
 toestand: 1999-10-01
 bron: "https://wetten.overheid.nl/BWBR0010659"
-opgehaald: 2026-10-01
+opgehaald: 2026-12-02
 ---
 
 # Vervanging archiefbescheiden Centraal Archief Belastingdienst Apeldoorn 1999

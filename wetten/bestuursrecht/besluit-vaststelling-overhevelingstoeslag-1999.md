@@ -9,7 +9,7 @@ laatste_update: 1999-01-01
 status: geldig
 toestand: 1999-01-01
 bron: "https://wetten.overheid.nl/BWBR0010119"
-opgehaald: 2026-10-01
+opgehaald: 2026-12-02
 ---
 
 # Besluit van 16 december 1998 tot vaststelling van de overhevelingstoeslag 1999

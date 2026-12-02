@@ -8,7 +8,7 @@ laatste_update: 2000-01-27
 status: geldig
 toestand: 2000-01-27
 bron: "https://wetten.overheid.nl/BWBR0011109"
-opgehaald: 2026-10-01
+opgehaald: 2026-12-02
 ---
 
 # Regeling toepassing mechanische middelen verpleegden

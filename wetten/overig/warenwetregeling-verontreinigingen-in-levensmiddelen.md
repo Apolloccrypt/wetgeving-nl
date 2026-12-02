@@ -8,7 +8,7 @@ laatste_update: 2024-02-07
 status: geldig
 toestand: 2024-02-07
 bron: "https://wetten.overheid.nl/BWBR0010269"
-opgehaald: 2026-10-01
+opgehaald: 2026-12-02
 ---
 
 # Warenwetregeling Verontreinigingen in levensmiddelen

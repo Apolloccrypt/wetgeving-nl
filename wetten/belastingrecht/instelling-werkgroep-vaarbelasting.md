@@ -8,7 +8,7 @@ laatste_update: 1999-04-01
 status: geldig
 toestand: 1999-04-01
 bron: "https://wetten.overheid.nl/BWBR0010186"
-opgehaald: 2026-10-01
+opgehaald: 2026-12-02
 ---
 
 # Instelling Werkgroep Vaarbelasting

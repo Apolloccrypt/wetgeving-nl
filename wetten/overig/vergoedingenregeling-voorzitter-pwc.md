@@ -8,7 +8,7 @@ laatste_update: 1999-11-28
 status: geldig
 toestand: 1999-11-28
 bron: "https://wetten.overheid.nl/BWBR0010887"
-opgehaald: 2026-10-01
+opgehaald: 2026-12-02
 ---
 
 # Vergoedingenregeling voorzitter PWC

@@ -8,7 +8,7 @@ laatste_update: 2010-10-10
 status: geldig
 toestand: 2010-10-10
 bron: "https://wetten.overheid.nl/BWBR0010884"
-opgehaald: 2026-10-01
+opgehaald: 2026-12-02
 ---
 
 # Uitvoeringsregeling artikel 13 Rijkswet administratieve bijstand douane (Nederland)

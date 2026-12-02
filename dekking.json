@@ -1,13 +1,13 @@
 {
- "gegenereerd": "2026-11-30",
+ "gegenereerd": "2026-12-02",
  "geverifieerd": true,
- "bwb_regelingen": 47106,
- "bwb_geldend": 22356,
- "site_totaal": 22638,
- "site_geldend": 22355,
+ "bwb_regelingen": 47123,
+ "bwb_geldend": 22367,
+ "site_totaal": 22655,
+ "site_geldend": 22366,
  "dekkingsgraad": 1.0,
  "aantal_ontbrekend": 1,
- "aantal_ten_onrechte_geldig": 283,
+ "aantal_ten_onrechte_geldig": 289,
  "aantal_onbekend": 0,
  "ontbrekend": [
   {
@@ -100,6 +100,10 @@
   {
    "id": "BWBR0024524",
    "titel": "Inkomstenbelasting, terugwerkende kracht bij ruisende inbreng in een besloten vennootschap"
+  },
+  {
+   "id": "BWBR0025800",
+   "titel": "Besluit van de Staatssecretaris van Economische Zaken van 24 april 2009, nr. AT-EZ/6279718.JZ, houdende vaststelling van een beleidsregel met betrekking tot het voorkomen van ontoelaatbare belemmeringen door het gewenste signaal (Beleidsregel storing door het gewenste signaal van radiozendapparaten)"
   },
   {
    "id": "BWBR0026109",
@@ -582,6 +586,10 @@
    "titel": "Besluit van de Minister voor Rechtsbescherming van 8 oktober 2021 nr. BOACAT2021/044, strekkende tot aanwijzing van buitengewoon opsporingsambtenaren bij de gemeente Papendrecht in het domein I Openbare Ruimte"
   },
   {
+   "id": "BWBR0045758",
+   "titel": "Regeling van de Minister van Volksgezondheid, Welzijn en Sport van 26 oktober 2021, kenmerk 3275465-1017787-DMO, houdende het verstrekken van een specifieke uitkering voor het lokaal versterken van de functie van cliëntondersteuning (Regeling specifieke uitkering versterking cliëntondersteuning)"
+  },
+  {
    "id": "BWBR0045762",
    "titel": "Besluit van de Minister voor Rechtsbescherming van 25 oktober 2021 nr. BOACAT2021/048, strekkende tot aanwijzing van buitengewoon opsporingsambtenaren bij de gemeente Amsterdam, afdeling Amsterdamse Bos"
   },
@@ -604,6 +612,14 @@
   {
    "id": "BWBR0045905",
    "titel": "Besluit van de Minister voor Rechtsbescherming van 25 november 2021 nr. BOACAT2021/065, strekkende tot aanwijzing van buitengewoon opsporingsambtenaren bij het Functioneel Parket"
+  },
+  {
+   "id": "BWBR0045939",
+   "titel": "Besluit van de Minister voor Rechtsbescherming van 23 november 2021, nr. BOACAT2021/034, strekkende tot aanwijzing van buitengewoon opsporingsambtenaren bij de gemeente Hardenberg"
+  },
+  {
+   "id": "BWBR0045966",
+   "titel": "Regeling van de Minister van Economische Zaken en Klimaat van 29 november 2021, nr. WJZ/ 21294511, houdende de vaststelling van subsidie-instrumenten ter stimulering van de deelname van ondernemingen aan acties in het kader van het Europees Defensiefonds (Regeling stimulering deelname Europees Defensiefonds)"
   },
   {
    "id": "BWBR0045977",
@@ -714,6 +730,10 @@
    "titel": "Regeling van de Minister van Justitie en Veiligheid en de Minister voor Rechtsbescherming van 4 juli 2023, nr. 4605733, houdende regels met betrekking tot het verstrekken van een eenmalige specifieke uitkering ter voorkoming van jeugdcriminaliteit (Regeling specifieke uitkering ter voorkoming van jeugdcriminaliteit 2023)"
   },
   {
+   "id": "BWBR0048436",
+   "titel": "Besluit van de Minister voor Klimaat en Energie en de Minister van Binnenlandse Zaken en Koninkrijksrelaties van 18 juli 2023, nr. 2023-0000029558, houdende instelling van het Burgerforum klimaat- en energiebeleid (Instellingsbesluit Burgerforum klimaat- en energiebeleid)"
+  },
+  {
    "id": "BWBR0048485",
    "titel": "Besluit van het College voor toetsen en examens van 26 juni 2023, met nummer CvTE-23 23.00859, houdende het vaststellen van het tijdstip van de toetsen van de centrale examens voor 2025 (Rooster voor de centrale examens voortgezet onderwijs in 2025)"
   },
@@ -740,6 +760,10 @@
   {
    "id": "BWBR0049246",
    "titel": "Besluit van de inspecteur-generaal van de Nederlandse Voedsel- en Warenautoriteit namens de Minister van Landbouw, Natuur en Voedselkwaliteit van 19 december 2023 tot vaststelling van het Specifiek interventiebeleid NVWA visketen zeevisserij (IB03-SPEC 48, versie 03)"
+  },
+  {
+   "id": "BWBR0049255",
+   "titel": "Besluit van de inspecteur-generaal van de Nederlandse Voedsel- en Warenautoriteit namens de Minister van Volksgezondheid, Welzijn en Sport van 19 december 2023 tot vaststelling van het Specifiek interventiebeleid NVWA voedselcontact-materialen (IB03-SPEC 61, versie 02)"
   },
   {
    "id": "BWBR0049274",

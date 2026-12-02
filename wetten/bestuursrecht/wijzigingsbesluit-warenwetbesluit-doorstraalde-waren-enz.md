@@ -9,7 +9,7 @@ laatste_update: 2000-09-20
 status: geldig
 toestand: 2000-09-20
 bron: "https://wetten.overheid.nl/BWBR0010811"
-opgehaald: 2026-10-01
+opgehaald: 2026-12-02
 ---
 
 # Besluit van 29 oktober 1999, houdende wijziging van het Warenwetbesluit Doorstraalde waren en van het Warenwetbesluit Etikettering van levensmiddelen

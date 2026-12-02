@@ -5,11 +5,11 @@ identifier: "BWBR0045076"
 categorie: "Belastingrecht"
 soort: "ministeriele-regeling"
 publicatiedatum: 2021-04-30
-laatste_update: 2026-04-03
+laatste_update: 2026-11-25
 status: geldig
-toestand: 2026-04-03
+toestand: 2026-11-25
 bron: "https://wetten.overheid.nl/BWBR0045076"
-opgehaald: 2026-10-30
+opgehaald: 2026-12-02
 ---
 
 # Besluit van de secretaris-generaal van 7 april 2021, (nr. 2021-63950) houdende vaststelling van het Organisatiebesluit van de Directoraten-Generaal Belastingdienst, Toeslagen en Douane 2021
@@ -40,7 +40,7 @@ In deze regeling en de daarop berustende bepalingen wordt verstaan onder:
 
 - j. *pDGBD:* de plaatsvervangend directeur-generaal Belastingdienst van het cluster Dienstverlening & Operaties (D&O) en de plaatsvervangend directeur-generaal Belastingdienst van het cluster Fiscaliteit, Rechtsstatelijkheid en Strategie (FR&S);
 
-- k. *directeuren van de topstructuur DGBD:* algemeen directeuren van de doelgroepdirecties en van de clusters als bedoeld in [artikel 4, aanhef en onder b, e en f](https://wetten.overheid.nl/jci1.3:c:BWBR0045076&hoofdstuk=3&artikel=4&z=2026-04-03&g=2026-04-03);
+- k. *directeuren van de topstructuur DGBD:* algemeen directeuren van de doelgroepdirecties en van de clusters als bedoeld in [artikel 4, aanhef en onder b, e en f](https://wetten.overheid.nl/jci1.3:c:BWBR0045076&hoofdstuk=3&artikel=4&z=2026-11-25&g=2026-11-25);
 
 - l. *bedrijfsvoering:* onderwerpen op de terreinen van personeel en organisatie, informatievoorziening en ict, inkoop, huisvesting, facilitaire zaken en beveiliging.
 
@@ -284,11 +284,9 @@ Het Directoraat-Generaal Toeslagen bestaat uit de volgende organisatieonderdelen
 
 3. De directie Strategie, Recht & Beleid bestaat uit de volgende afdelingen:
 
-- a. de afdeling Strategie, Toekomst & Herstel, dat onder leiding staat van een afdelingshoofd;
+- a. de afdeling Juridische Zaken en Vaktechniek, dat onder leiding staat van een afdelingshoofd;
 
-- b. de afdeling Juridische Zaken en Vaktechniek, dat onder leiding staat van een afdelingshoofd;
-
-- c. de afdeling Uitvoeringsbeleid, dat onder leiding staat van een afdelingshoofd.
+- b. de afdeling Uitvoeringsbeleid & Opdrachtnemerschap, dat onder leiding staat van een afdelingshoofd.
 
 4. Een van de afdelingshoofden, bedoeld in het derde lid, vervult tevens de rol van plaatsvervangend directeur.
 

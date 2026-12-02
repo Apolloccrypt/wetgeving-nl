@@ -8,7 +8,7 @@ laatste_update: 1999-10-27
 status: geldig
 toestand: 1999-10-27
 bron: "https://wetten.overheid.nl/BWBR0010771"
-opgehaald: 2026-10-01
+opgehaald: 2026-12-02
 ---
 
 # Instellingsbesluit LOCOV

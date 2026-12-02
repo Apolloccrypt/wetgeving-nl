@@ -8,7 +8,7 @@ laatste_update: 1999-04-22
 status: geldig
 toestand: 1999-04-22
 bron: "https://wetten.overheid.nl/BWBR0010412"
-opgehaald: 2026-10-01
+opgehaald: 2026-12-02
 ---
 
 # Regeling rechten tijdens afzondering en separatie

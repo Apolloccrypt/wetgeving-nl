@@ -8,7 +8,7 @@ laatste_update: 2013-08-20
 status: geldig
 toestand: 2013-08-20
 bron: "https://wetten.overheid.nl/BWBR0010024"
-opgehaald: 2026-10-01
+opgehaald: 2026-12-02
 ---
 
 # Regeling werkrooster en werklijst zeevarenden

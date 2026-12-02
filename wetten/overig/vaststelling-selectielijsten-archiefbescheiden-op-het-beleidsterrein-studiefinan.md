@@ -8,7 +8,7 @@ laatste_update: 1999-04-09
 status: geldig
 toestand: 1999-04-09
 bron: "https://wetten.overheid.nl/BWBR0010498"
-opgehaald: 2026-10-01
+opgehaald: 2026-12-02
 ---
 
 # Vaststelling selectielijsten archiefbescheiden op het beleidsterrein Studiefinanciering vanaf 1945

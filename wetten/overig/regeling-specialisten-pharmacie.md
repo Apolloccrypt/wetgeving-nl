@@ -8,7 +8,7 @@ laatste_update: 1998-12-24
 status: geldig
 toestand: 1998-12-24
 bron: "https://wetten.overheid.nl/BWBR0010159"
-opgehaald: 2026-10-01
+opgehaald: 2026-12-02
 ---
 
 # Regeling specialisten Pharmacie

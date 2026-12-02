@@ -5,11 +5,11 @@ identifier: "BWBR0045078"
 categorie: "Belastingrecht"
 soort: "ministeriele-regeling"
 publicatiedatum: 2021-04-30
-laatste_update: 2026-04-03
+laatste_update: 2026-11-25
 status: geldig
-toestand: 2026-04-03
+toestand: 2026-11-25
 bron: "https://wetten.overheid.nl/BWBR0045078"
-opgehaald: 2026-10-30
+opgehaald: 2026-12-02
 ---
 
 # Besluit van de secretaris-generaal van het Ministerie van Financiën van 7 april 2021, (nr. 2021-63951), houdende vaststelling van het Mandaatbesluit Directoraten-Generaal Belastingdienst, Toeslagen en Douane 2021
@@ -118,7 +118,7 @@ De directeuren DGTSL en DGD hebben binnen het kader van de jaarcontracten en bin
 
 3. De directeuren DGD en DGTSL worden gemandateerd door de DGD respectievelijk de DGTSL om financiële verplichtingen aan te gaan. In een ondermandaat wordt de omvang ervan aangegeven.
 
-4. De leidinggevende functionarissen, zoals genoemd in [bijlage 1](https://wetten.overheid.nl/jci1.3:c:BWBR0045078&bijlage=1&z=2026-04-03&g=2026-04-03), worden gemandateerd, voor zover het binnen het eigen werkterrein betreft, financiële verplichtingen aan te gaan. Deze verplichtingen zijn beperkt tot de maximumbedragen als genoemd in bijlage 1. Daarnaast geldt de restrictie dat een budgethouder niet meer mag verplichten dan het beschikbare budget.
+4. De leidinggevende functionarissen, zoals genoemd in [bijlage 1](https://wetten.overheid.nl/jci1.3:c:BWBR0045078&bijlage=1&z=2026-11-25&g=2026-11-25), worden gemandateerd, voor zover het binnen het eigen werkterrein betreft, financiële verplichtingen aan te gaan. Deze verplichtingen zijn beperkt tot de maximumbedragen als genoemd in bijlage 1. Daarnaast geldt de restrictie dat een budgethouder niet meer mag verplichten dan het beschikbare budget.
 
 5. Verplichtingen van of boven het in artikel 4, aanhef en onder b, van Richtlijn 2014/24/EU genoemde bedrag exclusief btw worden alleen aangegaan mits er goedkeuring is van de (concern)controller van het DG of, ten aanzien van de DGBD, de (concern)directie Control & Financiën.
 
@@ -146,7 +146,7 @@ Aan de DG is voorbehouden te beslissen over het afwijken van de procedures als b
 
 ##### Artikel 12. Personeelsbeslissingen
 
-1. Bij het maken van afspraken, afdoen van stukken en ondertekenen van uitgaande brieven door de verantwoordelijk leidinggevende met betrekking tot de in [Bijlage 2](https://wetten.overheid.nl/jci1.3:c:BWBR0045078&bijlage=2&z=2026-04-03&g=2026-04-03) opgenomen personeelsaangelegenheden is voorafgaand advies van de directeur Organisatie & Personeel (O&P), of een door de directeur O&P aan te wijzen afdelingshoofd, vereist voor het DGBD, of is voorafgaand advies van de directeur Mensen & Middelen of een door de directeur Mensen & Middelen aan te wijzen afdelingshoofd vereist indien het het DGD betreft, of is voorafgaand advies van de directeur FIOD vereist indien het de FIOD betreft, of is voorafgaand advies van de directeur Mensen, Middelen & Communicatie of een door de directeur Mensen, Middelen & Communicatie aan te wijzen afdelingshoofd vereist indien het het DGTSL betreft.
+1. Bij het maken van afspraken, afdoen van stukken en ondertekenen van uitgaande brieven door de verantwoordelijk leidinggevende met betrekking tot de in [Bijlage 2](https://wetten.overheid.nl/jci1.3:c:BWBR0045078&bijlage=2&z=2026-11-25&g=2026-11-25) opgenomen personeelsaangelegenheden is voorafgaand advies van de directeur Organisatie & Personeel (O&P), of een door de directeur O&P aan te wijzen afdelingshoofd, vereist voor het DGBD, of is voorafgaand advies van de directeur Mensen & Middelen of een door de directeur Mensen & Middelen aan te wijzen afdelingshoofd vereist indien het het DGD betreft, of is voorafgaand advies van de directeur FIOD vereist indien het de FIOD betreft, of is voorafgaand advies van de directeur Mensen, Middelen & Communicatie of een door de directeur Mensen, Middelen & Communicatie aan te wijzen afdelingshoofd vereist indien het het DGTSL betreft.
 
 2. Bij het beslissen over verzoeken ten aanzien van het starten van een gerechtelijke procedure met betrekking tot personeelsaangelegenheden is voorafgaande goedkeuring door de directeur O&P voor het DGBD en FIOD vereist, of is voorafgaande goedkeuring door de directeur-generaal Toeslagen vereist indien het het DGTSL betreft, of is voorafgaande goedkeuring door de directeur-generaal Douane vereist indien het het DGD betreft
 
@@ -158,7 +158,7 @@ Aan de DG is voorbehouden te beslissen over het afwijken van de procedures als b
 
 ##### Artikel 14. Mandaatregister
 
-1. Onderdeel van deze regeling vormt een mandaatregister dat wordt gepubliceerd. Het mandaatregister bevat de functienamen van de gemandateerde, ondergemandateerde en gevolmachtigde functionarissen zoals bedoeld in de [hoofdstukken 2](https://wetten.overheid.nl/jci1.3:c:BWBR0045078&hoofdstuk=2&z=2026-04-03&g=2026-04-03) en [3](https://wetten.overheid.nl/jci1.3:c:BWBR0045078&hoofdstuk=3&z=2026-04-03&g=2026-04-03) van deze regeling.
+1. Onderdeel van deze regeling vormt een mandaatregister dat wordt gepubliceerd. Het mandaatregister bevat de functienamen van de gemandateerde, ondergemandateerde en gevolmachtigde functionarissen zoals bedoeld in de [hoofdstukken 2](https://wetten.overheid.nl/jci1.3:c:BWBR0045078&hoofdstuk=2&z=2026-11-25&g=2026-11-25) en [3](https://wetten.overheid.nl/jci1.3:c:BWBR0045078&hoofdstuk=3&z=2026-11-25&g=2026-11-25) van deze regeling.
 
 2. Het mandaatregister is in beheer bij de SSO Financieel en Managementinformatie.
 
@@ -210,7 +210,7 @@ Aan de DG is voorbehouden te beslissen over het afwijken van de procedures als b
 
 1. De afdelingshoofden van de in het Organisatiebesluit Directoraten-Generaal Belastingdienst, Toeslagen en Douane 2021 genoemde afdelingen en hun plaatsvervangers kunnen het aan hen door de overige directeur verleende ondermandaat, doormandateren aan onder hen ressorterende teamleiders of daarmee gelijk te stellen leidinggevende functies, die daartoe worden doorgemandateerd in het mandaatregister.
 
-2. Aan de in het eerste lid ondergemandateerde functionarissen is, na afstemming met de overige directeur, voorbehouden het afdoen en ondertekenen van beslissingen met betrekking tot het aangaan (waaronder mede wordt verstaan het maken van afspraken over beloning), wijzigen en met inachtneming van de [artikelen 13](https://wetten.overheid.nl/jci1.3:c:BWBR0043022&artikel=13) en [15 tot en met 15c van het Mandaatbesluit Ministerie van Financiën 2020](https://wetten.overheid.nl/jci1.3:c:BWBR0043022&artikel=15) en [artikel 19, derde lid, aanhef en onder a](https://wetten.overheid.nl/jci1.3:c:BWBR0045078&hoofdstuk=3&artikel=19&z=2026-04-03&g=2026-04-03), beëindigen van de arbeidsovereenkomst van medewerkers in de functie van teamleider of daarmee gelijk te stellen leidinggevende functies.
+2. Aan de in het eerste lid ondergemandateerde functionarissen is, na afstemming met de overige directeur, voorbehouden het afdoen en ondertekenen van beslissingen met betrekking tot het aangaan (waaronder mede wordt verstaan het maken van afspraken over beloning), wijzigen en met inachtneming van de [artikelen 13](https://wetten.overheid.nl/jci1.3:c:BWBR0043022&artikel=13) en [15 tot en met 15c van het Mandaatbesluit Ministerie van Financiën 2020](https://wetten.overheid.nl/jci1.3:c:BWBR0043022&artikel=15) en [artikel 19, derde lid, aanhef en onder a](https://wetten.overheid.nl/jci1.3:c:BWBR0045078&hoofdstuk=3&artikel=19&z=2026-11-25&g=2026-11-25), beëindigen van de arbeidsovereenkomst van medewerkers in de functie van teamleider of daarmee gelijk te stellen leidinggevende functies.
 
 ##### Artikel 21. Voorbehouden aan de teamleiders of vergelijkbare leidinggevende functionarissen
 

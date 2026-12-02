@@ -9,7 +9,7 @@ laatste_update: 1999-12-10
 status: geldig
 toestand: 1999-12-10
 bron: "https://wetten.overheid.nl/BWBR0010933"
-opgehaald: 2026-10-01
+opgehaald: 2026-12-02
 ---
 
 # Instelling adviescommissie TENDEM

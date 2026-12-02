@@ -8,7 +8,7 @@ laatste_update: 2019-07-16
 status: geldig
 toestand: 2019-07-16
 bron: "https://wetten.overheid.nl/BWBR0010963"
-opgehaald: 2026-10-01
+opgehaald: 2026-12-02
 ---
 
 # Regeling melding bijzondere voorvallen verpleegden

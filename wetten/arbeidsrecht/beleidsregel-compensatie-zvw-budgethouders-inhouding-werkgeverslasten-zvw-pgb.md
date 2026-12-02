@@ -5,11 +5,11 @@ identifier: "BWBR0052846"
 categorie: "Arbeidsrecht"
 soort: "beleidsregel"
 publicatiedatum: 2026-07-16
-laatste_update: 2026-07-16
+laatste_update: 2026-11-25
 status: geldig
-toestand: 2026-07-16
+toestand: 2026-11-25
 bron: "https://wetten.overheid.nl/BWBR0052846"
-opgehaald: 2026-11-10
+opgehaald: 2026-12-02
 ---
 
 # Beleidsregel van de Minister van Langdurige Zorg, Jeugd en Sport, van 7 juli 2026, kenmerk 4473372-1100592, houdende regels voor het compenseren van Zvw-budgethouders in verband met de inhouding van werkgeverslasten op het Zvw-pgb (Beleidsregel compensatie Zvw-budgethouders)
@@ -32,19 +32,7 @@ In deze beleidsregel wordt verstaan onder:
 
 ##### Artikel 2. Compensatie van in 2025 bekende budgethouders
 
-1. De minister stelt voor de jaren 2026 en 2027 aan een Zvw-budgethouder een bedrag ter beschikking ten behoeve van de werkgeverslasten indien:
-
-- a. de Zvw-budgethouder met een zorgverlener een arbeidsovereenkomst heeft gesloten die vóór 1 januari 2026 is ingegaan en na die datum is voortgezet;
-
-- b. de Zvw-budgethouder op 31 december 2025 gebruik maakte van de ondersteuning door de Sociale verzekeringsbank, bedoeld in [artikel 13a, achtste lid, van de Zorgverzekeringswet](https://wetten.overheid.nl/jci1.3:c:BWBR0018450&artikel=13a);
-
-- c. de arbeidsverhouding tussen de Zvw-budgethouder en de zorgverlener op 31 december 2025 ingevolge [artikel 6, eerste lid, onderdeel c, van de Werkloosheidswet](https://wetten.overheid.nl/jci1.3:c:BWBR0004045&artikel=6), [artikel 6, eerste lid, onderdeel c, van de Wet op de arbeidsongeschiktheidsverzekering](https://wetten.overheid.nl/jci1.3:c:BWBR0002524&artikel=6), [artikel 6, eerste lid, onderdeel c, van de Ziektewet](https://wetten.overheid.nl/jci1.3:c:BWBR0001888&artikel=6), [artikel 5, eerste lid, van de Wet op de loonbelasting 1964](https://wetten.overheid.nl/jci1.3:c:BWBR0002471&artikel=5) niet als dienstbetrekking werd beschouwd; en
-
-- d. de Sociale verzekeringsbank na 31 december 2025 werkgeverslasten heeft ingehouden alsof die arbeidsverhouding wel als dienstbetrekking wordt beschouwd.
-
-2. Bij het bepalen van de hoogte van het bedrag neemt de minister als uitgangspunt de over het voorgaande jaar ingediende declaraties.
-
-3. Het aan een Zvw-budgethouder ter beschikking gestelde bedrag, bedoeld in het eerste lid, wordt beheerd door de zorgverzekeraar van de Zvw-budgethouder.
+*Vervallen*
 
 ##### Artikel 3. Compensatie van in 2026 bekend geworden budgethouders
 

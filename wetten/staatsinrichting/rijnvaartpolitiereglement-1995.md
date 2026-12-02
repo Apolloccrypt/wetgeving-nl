@@ -5,11 +5,11 @@ identifier: "BWBR0006923"
 categorie: "Overig"
 soort: "KB"
 publicatiedatum: 2023-09-19
-laatste_update: 2026-06-17
+laatste_update: 2026-12-01
 status: geldig
-toestand: 2026-06-17
+toestand: 2026-12-01
 bron: "https://wetten.overheid.nl/BWBR0006923"
-opgehaald: 2026-11-28
+opgehaald: 2026-12-02
 ---
 
 # Besluit van 15 september 1994, houdende het van kracht zijn voor de Rijn in Nederland van het Reglement van politie voor de Rijnvaart
@@ -126,7 +126,7 @@ De schipper van een samenstel is verantwoordelijk voor de naleving van dit regle
 
 De schipper van een schip dat gesleept wordt moet de bevelen van de schipper van de sleep opvolgen. Hij moet evenwel, ook wanneer zulke bevelen niet worden gegeven, alle maatregelen nemen die voor het op juiste wijze voeren van zijn schip door de omstandigheden worden geboden. Dezelfde voorschriften gelden voor de schipper van een schip van een gekoppeld samenstel, voor zover hij geen schipper van het samenstel is.
 
-6. Indien voor een stilliggend schip of drijvend voorwerp een persoon op grond van [artikel 7.08](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=7&artikel=7.08&z=2026-06-17&g=2026-06-17) met de bewaking of het toezicht is belast, treedt deze persoon op als schipper.
+6. Indien voor een stilliggend schip of drijvend voorwerp een persoon op grond van [artikel 7.08](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=7&artikel=7.08&z=2026-12-01&g=2026-12-01) met de bewaking of het toezicht is belast, treedt deze persoon op als schipper.
 
 7. De schipper mag in zijn functioneren niet worden belemmerd door oververmoeidheid of de gevolgen van het gebruik van alcohol, van medicijnen of van drugs, dan wel door enige andere oorzaak.
 
@@ -164,7 +164,7 @@ De schipper moet bij dreigend gevaar alle maatregelen nemen die de omstandighede
 
 ##### Artikel 1.06. Gebruik van de vaarweg
 
-Onverminderd de [artikelen 8.08](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=8&artikel=8.08&z=2026-06-17&g=2026-06-17), [9.02, tiende lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=II&hoofdstuk=9&artikel=9.02&z=2026-06-17&g=2026-06-17), [10.01](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=II&hoofdstuk=10&artikel=10.01&z=2026-06-17&g=2026-06-17), [10.02](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=II&hoofdstuk=10&artikel=10.02&z=2026-06-17&g=2026-06-17), [11.01](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=II&hoofdstuk=11&artikel=11.01&z=2026-06-17&g=2026-06-17) en [11.02](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=II&hoofdstuk=11&artikel=11.02&z=2026-06-17&g=2026-06-17) moeten de lengte, de breedte, de hoogte boven water, de diepgang en de snelheid van een schip of een samenstel verenigbaar zijn met de karakteristiek en de afmetingen van de vaarweg en van de kunstwerken.
+Onverminderd de [artikelen 8.08](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=8&artikel=8.08&z=2026-12-01&g=2026-12-01), [9.02, tiende lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=II&hoofdstuk=9&artikel=9.02&z=2026-12-01&g=2026-12-01), [10.01](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=II&hoofdstuk=10&artikel=10.01&z=2026-12-01&g=2026-12-01), [10.02](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=II&hoofdstuk=10&artikel=10.02&z=2026-12-01&g=2026-12-01), [11.01](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=II&hoofdstuk=11&artikel=11.01&z=2026-12-01&g=2026-12-01) en [11.02](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=II&hoofdstuk=11&artikel=11.02&z=2026-12-01&g=2026-12-01) moeten de lengte, de breedte, de hoogte boven water, de diepgang en de snelheid van een schip of een samenstel verenigbaar zijn met de karakteristiek en de afmetingen van de vaarweg en van de kunstwerken.
 
 ##### Artikel 1.07. Eisen met betrekking tot de belading, het uitzicht en het ten hoogste toegelaten aantal passagiers
 
@@ -180,7 +180,7 @@ Indien bij het doorvaren van een brug of een sluis als gevolg van de lading geen
 
 - a. door bedoelde hulpmiddelen het uitzicht van 350 meter tot 500 meter vóór de boeg wordt gewaarborgd,
 
-- b. aan de eisen van [artikel 6.32, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=VI&artikel=6.32&z=2026-06-17&g=2026-06-17), wordt voldaan,
+- b. aan de eisen van [artikel 6.32, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=VI&artikel=6.32&z=2026-12-01&g=2026-12-01), wordt voldaan,
 
 - c. de radarantennes en de camera’s aan de boeg van het schip zijn geïnstalleerd,
 
@@ -256,13 +256,13 @@ Een tweede persoon die eveneens houder is van een kwalificatiecertificaat schipp
 
 ##### Artikel 1.10. Scheepsbescheiden en andere documenten aan boord
 
-1. Aan boord van een schip moeten de in [bijlage 13](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=13&z=2026-06-17&g=2026-06-17) bij dit reglement bedoelde scheepsbescheiden en andere documenten, voor zover deze door de daartoe gestelde bijzondere bepalingen voorgeschreven worden, aanwezig zijn. Zij moeten op verzoek aan de ambtenaren van de bevoegde autoriteit worden overhandigd.
+1. Aan boord van een schip moeten de in [bijlage 13](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=13&z=2026-12-01&g=2026-12-01) bij dit reglement bedoelde scheepsbescheiden en andere documenten, voor zover deze door de daartoe gestelde bijzondere bepalingen voorgeschreven worden, aanwezig zijn. Zij moeten op verzoek aan de ambtenaren van de bevoegde autoriteit worden overhandigd.
 
-2. Sommige van de in [bijlage 13](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=13&z=2026-06-17&g=2026-06-17) bij dit reglement bedoelde scheepsbescheiden en andere documenten kunnen, overeenkomstig de in bijlage 13 bij dit reglement vastgestelde voorwaarden, ter beschikking worden gesteld in de vorm van een exemplaar dat in elektronisch formaat op ieder moment geraadpleegd kan worden.
+2. Sommige van de in [bijlage 13](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=13&z=2026-12-01&g=2026-12-01) bij dit reglement bedoelde scheepsbescheiden en andere documenten kunnen, overeenkomstig de in bijlage 13 bij dit reglement vastgestelde voorwaarden, ter beschikking worden gesteld in de vorm van een exemplaar dat in elektronisch formaat op ieder moment geraadpleegd kan worden.
 
 ##### Artikel 1.10a. Uitzonderingen voor bepaalde vaartuigen met betrekking tot scheepsbescheiden en andere documenten aan boord
 
-1. In afwijking van [artikel 1.10](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=1&artikel=1.10&z=2026-06-17&g=2026-06-17) hoeven de scheepsbescheiden conform [Bijlage 13](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=13&z=2026-06-17&g=2026-06-17), nummers 1.1, 1.2 en 1.3 van dit reglement niet aanwezig te zijn aan boord van duwbakken waarop een metalen plaat overeenkomstig het volgende model is aangebracht:
+1. In afwijking van [artikel 1.10](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=1&artikel=1.10&z=2026-12-01&g=2026-12-01) hoeven de scheepsbescheiden conform [Bijlage 13](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=13&z=2026-12-01&g=2026-12-01), nummers 1.1, 1.2 en 1.3 van dit reglement niet aanwezig te zijn aan boord van duwbakken waarop een metalen plaat overeenkomstig het volgende model is aangebracht:
 
 UNIEK EUROPEES SCHEEPSIDENTIFICATIENUMMER: ....................... – R
 
@@ -282,19 +282,19 @@ De metalen plaat moet een hoogte van ten minste 60 mm en een lengte van ten mins
 
 De overeenstemming tussen de gegevens op de plaat, met uitzondering van de letter R, met die in het Certificaat van Onderzoek of het overeenkomstig het Reglement Onderzoek schepen op de Rijn als gelijkwaardig erkende certificaat van de duwbak moet worden bevestigd door een Commissie van Deskundigen door middel van het aanbrengen op de plaat van een stempel.
 
-De in [bijlage 13](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=13&z=2026-06-17&g=2026-06-17), lid 1.1, 1.2 en 1.3 van dit reglement genoemde bescheiden moeten dan worden bewaard door de eigenaar van de duwbak.
+De in [bijlage 13](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=13&z=2026-12-01&g=2026-12-01), lid 1.1, 1.2 en 1.3 van dit reglement genoemde bescheiden moeten dan worden bewaard door de eigenaar van de duwbak.
 
-De aanwezigheid van de in [bijlage 13](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=13&z=2026-06-17&g=2026-06-17), lid 5.4 van dit reglement bedoelde bescheiden is evenwel niet vereist, wanneer op de metalen plaat tevens het nummer van de typegoedkeuring van de motoren wordt vermeld.
+De aanwezigheid van de in [bijlage 13](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=13&z=2026-12-01&g=2026-12-01), lid 5.4 van dit reglement bedoelde bescheiden is evenwel niet vereist, wanneer op de metalen plaat tevens het nummer van de typegoedkeuring van de motoren wordt vermeld.
 
-2. Op schepen bestemd voor bouwwerkzaamheden, bedoeld in [artikel 1.01, lid 1.24 van ES-TRIN](https://wetten.overheid.nl/jci1.3:c:BWBR0041395&artikel=1.01), waar een stuurhut of een woning ontbreekt, is de aanwezigheid van de in [bijlage 13](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=13&z=2026-06-17&g=2026-06-17), lid 1.1, 1.2 en 1.3 van dit reglement bedoelde bescheiden niet vereist. Deze bescheiden moeten echter in ieder geval steeds in de nabijheid van de bouwwerkzaamheden voorhanden zijn. Op schepen bestemd voor bouwwerkzaamheden moet een door de bevoegde autoriteit afgegeven verklaring betreffende de duur en de geografische begrenzing van de bouwwerkzaamheden, waar het schip mag worden gebruikt, aanwezig zijn.
+2. Op schepen bestemd voor bouwwerkzaamheden, bedoeld in [artikel 1.01, lid 1.24 van ES-TRIN](https://wetten.overheid.nl/jci1.3:c:BWBR0041395&artikel=1.01), waar een stuurhut of een woning ontbreekt, is de aanwezigheid van de in [bijlage 13](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=13&z=2026-12-01&g=2026-12-01), lid 1.1, 1.2 en 1.3 van dit reglement bedoelde bescheiden niet vereist. Deze bescheiden moeten echter in ieder geval steeds in de nabijheid van de bouwwerkzaamheden voorhanden zijn. Op schepen bestemd voor bouwwerkzaamheden moet een door de bevoegde autoriteit afgegeven verklaring betreffende de duur en de geografische begrenzing van de bouwwerkzaamheden, waar het schip mag worden gebruikt, aanwezig zijn.
 
-3. De verplichting een vaartijdenboek aan boord te hebben zoals bedoeld in [bijlage 13](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=13&z=2026-06-17&g=2026-06-17), lid 2.2 van dit reglement, geldt niet voor sleep- en duwboten die uitsluitend in havens verkeren, noch voor duwbakken, overheidsvaartuigen en pleziervaartuigen zonder bemanning.
+3. De verplichting een vaartijdenboek aan boord te hebben zoals bedoeld in [bijlage 13](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=13&z=2026-12-01&g=2026-12-01), lid 2.2 van dit reglement, geldt niet voor sleep- en duwboten die uitsluitend in havens verkeren, noch voor duwbakken, overheidsvaartuigen en pleziervaartuigen zonder bemanning.
 
 ##### Artikel 1.11. Rijnvaartpolitiereglement 1995 en het Handboek voor de radiocommunicatie in de binnenvaart aan boord
 
-1. Aan boord van een schip, met uitzondering van een klein schip en een duwbak, moet een bijgewerkt exemplaar van dit reglement, met inbegrip van de op grond van [artikel 1.22a](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=1&artikel=1.22a&z=2026-06-17&g=2026-06-17) uitgevaardigde voorschriften, aanwezig zijn. Een exemplaar dat via een elektronisch middel op ieder moment geraadpleegd kan worden, is eveneens toegestaan.
+1. Aan boord van een schip, met uitzondering van een klein schip en een duwbak, moet een bijgewerkt exemplaar van dit reglement, met inbegrip van de op grond van [artikel 1.22a](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=1&artikel=1.22a&z=2026-12-01&g=2026-12-01) uitgevaardigde voorschriften, aanwezig zijn. Een exemplaar dat via een elektronisch middel op ieder moment geraadpleegd kan worden, is eveneens toegestaan.
 
-2. Aan boord van een schip dat overeenkomstig [artikel 4.05](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=4&paragraaf=II&artikel=4.05&z=2026-06-17&g=2026-06-17) is uitgerust met een scheepsstation, moet een exemplaar van het Handboek voor de radiocommunicatie in de binnenvaart, Algemeen deel en Regionaal deel Rijn/Moezel, aanwezig zijn. Een exemplaar dat via een elektronisch middel op ieder moment geraadpleegd kan worden, is eveneens toegestaan.
+2. Aan boord van een schip dat overeenkomstig [artikel 4.05](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=4&paragraaf=II&artikel=4.05&z=2026-12-01&g=2026-12-01) is uitgerust met een scheepsstation, moet een exemplaar van het Handboek voor de radiocommunicatie in de binnenvaart, Algemeen deel en Regionaal deel Rijn/Moezel, aanwezig zijn. Een exemplaar dat via een elektronisch middel op ieder moment geraadpleegd kan worden, is eveneens toegestaan.
 
 ##### Artikel 1.12. Gevaren verbonden aan het zich aan boord bevinden van voorwerpen; verlies van voorwerpen; hindernissen
 
@@ -334,7 +334,7 @@ Indien een schip of een drijvend voorwerp een kunstwerk (sluis, brug, krib, enz.
 
 1. De schipper van een schip of een drijvend voorwerp dat is vastgevaren of gezonken moet zo spoedig mogelijk daarvan kennis geven aan de dichtstbijzijnde bevoegde autoriteit. De schipper of een ander lid der bemanning moet aan boord of in de nabijheid van de plaats van het ongeval blijven zolang de bevoegde autoriteit hem niet heeft toegestaan zich te verwijderen.
 
-2. Tenzij dit klaarblijkelijk niet nodig is, moet de schipper, onverminderd [artikel 3.25](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II_.B&artikel=3.25&z=2026-06-17&g=2026-06-17), zo spoedig mogelijk naderende schepen of drijvende voorwerpen laten waarschuwen op daarvoor geschikte plaatsen en op zodanige afstand van de plaats van het ongeval, dat deze schepen of drijvende voorwerpen tijdig de nodige maatregelen kunnen nemen.
+2. Tenzij dit klaarblijkelijk niet nodig is, moet de schipper, onverminderd [artikel 3.25](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II_.B&artikel=3.25&z=2026-12-01&g=2026-12-01), zo spoedig mogelijk naderende schepen of drijvende voorwerpen laten waarschuwen op daarvoor geschikte plaatsen en op zodanige afstand van de plaats van het ongeval, dat deze schepen of drijvende voorwerpen tijdig de nodige maatregelen kunnen nemen.
 
 3. Indien op de wachtplaats van een sluis of in een sluis een ongeval is geschied moet de schipper onmiddellijk de dienstdoende sluismeester daarvan in kennis stellen.
 
@@ -360,13 +360,13 @@ De schipper moet de ambtenaren van de bevoegde autoriteit de nodige medewerking 
 
 1. Als een bijzonder transport wordt beschouwd het verplaatsen op de vaarweg:
 
-- a. van een schip of een samenstel dat niet voldoet aan de [artikelen 1.06](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=1&artikel=1.06&z=2026-06-17&g=2026-06-17) en [1.08, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=1&artikel=1.08&z=2026-06-17&g=2026-06-17);
+- a. van een schip of een samenstel dat niet voldoet aan de [artikelen 1.06](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=1&artikel=1.06&z=2026-12-01&g=2026-12-01) en [1.08, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=1&artikel=1.08&z=2026-12-01&g=2026-12-01);
 
 - b. van een drijvende inrichting;
 
 - c. van een drijvend voorwerp, tenzij het verplaatsen daarvan klaarblijkelijk geen hinder of gevaar voor de scheepvaart en geen schade aan de kunstwerken kan veroorzaken.
 
-Een dergelijk transport is slechts toegestaan met een bijzondere vergunning die is afgegeven door de bevoegde autoriteit van het gedeelte van de vaarweg waarop zal worden gevaren. Deze autoriteit zal voor ieder bijzonder transport de voorwaarden vaststellen waaraan dit transport moet voldoen. Voor ieder bijzonder transport moet een schipper worden aangewezen, waarbij met [artikel 1.02](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=1&artikel=1.02&z=2026-06-17&g=2026-06-17) rekening dient te worden gehouden.
+Een dergelijk transport is slechts toegestaan met een bijzondere vergunning die is afgegeven door de bevoegde autoriteit van het gedeelte van de vaarweg waarop zal worden gevaren. Deze autoriteit zal voor ieder bijzonder transport de voorwaarden vaststellen waaraan dit transport moet voldoen. Voor ieder bijzonder transport moet een schipper worden aangewezen, waarbij met [artikel 1.02](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=1&artikel=1.02&z=2026-12-01&g=2026-12-01) rekening dient te worden gehouden.
 
 2. Een amfibievoertuig wordt voor de toepassing van dit reglement beschouwd als een klein schip.
 
@@ -374,7 +374,7 @@ Een dergelijk transport is slechts toegestaan met een bijzondere vergunning die 
 
 1. De schipper moet de voorschriften van tijdelijke aard naleven die in bijzondere gevallen met het oog op de veiligheid en de goede orde van de scheepvaart door de bevoegde autoriteit worden vastgesteld en die door middel van een bekendmaking zijn afgekondigd.
 
-2. Deze voorschriften kunnen met name verband houden met werken die in de vaarweg worden uitgevoerd, met militaire oefeningen, met openbare evenementen in de zin van [artikel 1.23](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=1&artikel=1.23&z=2026-06-17&g=2026-06-17) of met de gesteldheid van de vaarweg. Krachtens deze voorschriften kan op bepaalde gedeelten, waar bijzondere voorzorgsmaatregelen worden vereist en die door tonnen, bakens of andere tekens of door het opstellen van waarschuwingsposten zijn aangeduid, het varen des nachts of het varen met schepen met te grote diepgang worden verboden.
+2. Deze voorschriften kunnen met name verband houden met werken die in de vaarweg worden uitgevoerd, met militaire oefeningen, met openbare evenementen in de zin van [artikel 1.23](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=1&artikel=1.23&z=2026-12-01&g=2026-12-01) of met de gesteldheid van de vaarweg. Krachtens deze voorschriften kan op bepaalde gedeelten, waar bijzondere voorzorgsmaatregelen worden vereist en die door tonnen, bakens of andere tekens of door het opstellen van waarschuwingsposten zijn aangeduid, het varen des nachts of het varen met schepen met te grote diepgang worden verboden.
 
 ##### Artikel 1.22a. Voorschriften van tijdelijke aard van de Centrale Commissie voor de Rijnvaart
 
@@ -416,7 +416,7 @@ De bevoegde autoriteit kan aanvullende eisen stellen in de ontheffing.
 
 1. Bij een schip, met uitzondering van een klein schip en een zeeschip, moeten op de romp of op duurzaam bevestigde borden of platen de volgende kentekens worden aangebracht:
 
-- a. de naam die ook een kenspreuk kan zijn. De naam moet aan beide zijden van het schip en tevens, met uitzondering van een duwbak, van achteren zichtbaar worden aangebracht. Indien bij een gekoppeld samenstel of bij een duwstel één van de naamsaanduidingen van het schip dat voor de voortbeweging dient geheel of gedeeltelijk aan het zicht wordt onttrokken, moet zij worden herhaald op borden die zodanig zijn geplaatst, dat zij goed zichtbaar zijn in de richtingen waarin deze naamsaanduiding aan het gezicht is onttrokken. Bij ontbreken van de naam van het schip moet worden aangegeven hetzij de naam van de instelling waaraan het schip toebehoort (of de gebruikelijke afkorting daarvan), al dan niet gevolgd door een nummer, hetzij het nummer van teboekstelling dat, ter aanduiding van het land waarin de thuishaven of de plaats van teboekstelling is gelegen, wordt gevolgd door de letter of lettercombinatie vermeld in de [bijlage 1](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=1&z=2026-06-17&g=2026-06-17);
+- a. de naam die ook een kenspreuk kan zijn. De naam moet aan beide zijden van het schip en tevens, met uitzondering van een duwbak, van achteren zichtbaar worden aangebracht. Indien bij een gekoppeld samenstel of bij een duwstel één van de naamsaanduidingen van het schip dat voor de voortbeweging dient geheel of gedeeltelijk aan het zicht wordt onttrokken, moet zij worden herhaald op borden die zodanig zijn geplaatst, dat zij goed zichtbaar zijn in de richtingen waarin deze naamsaanduiding aan het gezicht is onttrokken. Bij ontbreken van de naam van het schip moet worden aangegeven hetzij de naam van de instelling waaraan het schip toebehoort (of de gebruikelijke afkorting daarvan), al dan niet gevolgd door een nummer, hetzij het nummer van teboekstelling dat, ter aanduiding van het land waarin de thuishaven of de plaats van teboekstelling is gelegen, wordt gevolgd door de letter of lettercombinatie vermeld in de [bijlage 1](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=1&z=2026-12-01&g=2026-12-01);
 
 - b. de thuishaven of de plaats van teboekstelling. De naam van de thuishaven of de plaats van teboekstelling moet worden aangebracht hetzij aan beide zijden van het schip hetzij aan de achterzijde en moet worden gevolgd door de letter of lettercombinatie die het land aanduidt, waarin deze thuishaven of deze plaats van teboekstelling is gelegen;
 
@@ -502,7 +502,7 @@ De letters moeten een hoogte van ten minste 20 centimeter hebben. De breedte van
 
 - b. een gekoppeld samenstel, waarvan de grootste lengte meer dan 140 m bedraagt, beschouwd als een duwstel van dezelfde lengte.
 
-4. Een schetsmatige weergave van de bij dit hoofdstuk voorgeschreven tekens is opgenomen in [bijlage 3](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=3&z=2026-06-17&g=2026-06-17) van dit reglement.
+4. Een schetsmatige weergave van de bij dit hoofdstuk voorgeschreven tekens is opgenomen in [bijlage 3](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=3&z=2026-12-01&g=2026-12-01) van dit reglement.
 
 ##### Artikel 3.02. Lichten
 
@@ -570,7 +570,7 @@ De letters moeten een hoogte van ten minste 20 centimeter hebben. De breedte van
 
 - a. een toplicht, dat moet worden gevoerd op het voorschip op een hoogte van ten minste 5 m boven het vlak door de inzinkingsmerken. Deze hoogte mag worden verminderd tot 4 m indien de lengte van het schip niet meer dan 40 m bedraagt;
 
-- b. boordlichten, die zich op gelijke hoogte en in één lijn loodrecht op de lengte-as van het schip moeten bevinden. Zij moeten ten minste 1 m lager dan het toplicht en ten minste 1 m daarachter worden gevoerd en moeten naar de binnenzijde van het schip zodanig zijn afgeschermd, dat het groene licht niet van bakboordszijde en het rode licht niet van stuurboordszijde kan worden gezien;
+- b. boordlichten, die zich op gelijke hoogte en in één lijn loodrecht op de lengte-as van het schip bevinden. Zij worden ten minste 1 m lager dan het toplicht en op het achterschip gevoerd. Deze boordlichten zijn naar de binnenzijde van het schip zodanig afgeschermd, dat het groene licht niet van bakboordzijde en het rode licht niet van stuurboordzijde kan worden gezien;
 
 - c. een heklicht op het achterschip.
 
@@ -578,7 +578,17 @@ De letters moeten een hoogte van ten minste 20 centimeter hebben. De breedte van
 
 3. Een snel schip moet tijdens de vaart, zowel des nachts als des daags, behalve de overige tekens voorgeschreven bij dit reglement, voeren: twee gele krachtige snelle flikkerlichten. Deze flikkerlichten moeten in een verticale lijn met een onderlinge afstand van ongeveer 1 m, op een geschikte plaats en zo hoog worden gevoerd dat zij van alle zijden zichtbaar zijn.
 
-4. Dit artikel is niet van toepassing op kleine schepen en op veerponten. Voor kleine schepen geldt [artikel 3.13](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.13&z=2026-06-17&g=2026-06-17) en voor veerponten [artikel 3.16](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.16&z=2026-06-17&g=2026-06-17).
+4. Dit artikel is niet van toepassing op kleine schepen en op veerponten. Voor kleine schepen geldt [artikel 3.13](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.13&z=2026-12-01&g=2026-12-01) en voor veerponten [artikel 3.16](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.16&z=2026-12-01&g=2026-12-01).
+
+5. Het voorschrift in het eerste lid, onderdeel b, onder ii, is niet van toepassing op:
+
+- a. schepen die zijn bestemd voor het vervoer van passagiers en waarvoor een Certificaat van Onderzoek of een als gelijkwaardig erkend certificaat voor de eerste maal vóór 1 december 2026 is afgegeven;
+
+- b. pleziervaartuigen als bedoeld in artikel 1.01, onderdeel 1.24, van ES-TRIN waarvoor een Certificaat van Onderzoek of een als gelijkwaardig erkend certificaat voor de eerste maal vóór 1 december 2026 is afgegeven;
+
+- c. traditionele vaartuigen als bedoeld in artikel 1.01, onderdeel 1.28, van ES-TRIN;
+
+- d. replica’s van traditionele vaartuigen als bedoeld in artikel 1.01, onderdeel 1.29, van ES-TRIN.
 
 ##### Artikel 3.09. Tekens van varende slepen ( Bijlage 3: schetsen 4, 5, 6, 7, 8, 9 en 10)
 
@@ -586,9 +596,9 @@ De letters moeten een hoogte van ten minste 20 centimeter hebben. De breedte van
 
 - - des nachts:
 
-   - a. behalve het toplicht en de boordlichten, voorgeschreven bij [artikel 3.08, eerste lid onder a en b](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.08&z=2026-06-17&g=2026-06-17), een tweede toplicht, ongeveer 1 m onder het eerste toplicht en voor zover mogelijk ten minste 1 m hoger dan de boordlichten;
+   - a. behalve het toplicht en de boordlichten, voorgeschreven bij [artikel 3.08, eerste lid onder a en b](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.08&z=2026-12-01&g=2026-12-01), een tweede toplicht, ongeveer 1 m onder het eerste toplicht en voor zover mogelijk ten minste 1 m hoger dan de boordlichten;
 
-   - b. in plaats van het heklicht, bedoeld in [artikel 3.08, eerste lid onder c](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.08&z=2026-06-17&g=2026-06-17), een geel heklicht aangebracht op een geschikte plaats en op een zodanige hoogte dat het goed zichtbaar is voor de gesleepte lengte achter het schip.
+   - b. in plaats van het heklicht, bedoeld in [artikel 3.08, eerste lid onder c](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.08&z=2026-12-01&g=2026-12-01), een geel heklicht aangebracht op een geschikte plaats en op een zodanige hoogte dat het goed zichtbaar is voor de gesleepte lengte achter het schip.
 
 - - des daags: een gele cylinder, die aan de bovenzijde en aan de benedenzijde is voorzien van twee banden, zwart en wit, de witte banden aan de uiteinden van de cylinder, en die is aangebracht in verticale stand op het voorschip op een zodanige hoogte dat hij van alle zijden zichtbaar is.
 
@@ -614,13 +624,13 @@ De lichten en de bollen van de gesleepte schepen moeten, voor zover mogelijk, op
 
 4. Het schip of de schepen die de laatste lengte van een varende sleep vormen moeten des nachts voeren:
 
-- a. het licht, voorgeschreven bij het derde lid, of het toplicht voorgeschreven bij [artikel 3.08, eerste lid onder a](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.08&z=2026-06-17&g=2026-06-17);
+- a. het licht, voorgeschreven bij het derde lid, of het toplicht voorgeschreven bij [artikel 3.08, eerste lid onder a](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.08&z=2026-12-01&g=2026-12-01);
 
-- b. het heklicht, voorgeschreven bij [artikel 3.08, eerste lid onder c](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.08&z=2026-06-17&g=2026-06-17). Indien echter de laatste lengte van een sleep is samengesteld uit meer dan twee langszijde van elkaar vastgemaakte schepen, moeten alleen de schepen aan de buitenzijden dit heklicht voeren.
+- b. het heklicht, voorgeschreven bij [artikel 3.08, eerste lid onder c](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.08&z=2026-12-01&g=2026-12-01). Indien echter de laatste lengte van een sleep is samengesteld uit meer dan twee langszijde van elkaar vastgemaakte schepen, moeten alleen de schepen aan de buitenzijden dit heklicht voeren.
 
 5. Op de reden behoeven slepen, die slechts uit een motorschip en één gesleepte lengte bestaan, de bij dit artikel voorgeschreven dagtekens niet te voeren.
 
-6. Dit artikel geldt noch voor kleine schepen die uitsluitend kleine schepen slepen, noch voor gesleepte kleine schepen; voor deze kleine schepen geldt [artikel 3.13, tweede en derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.13&z=2026-06-17&g=2026-06-17).
+6. Dit artikel geldt noch voor kleine schepen die uitsluitend kleine schepen slepen, noch voor gesleepte kleine schepen; voor deze kleine schepen geldt [artikel 3.13, tweede en derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.13&z=2026-12-01&g=2026-12-01).
 
 ##### Artikel 3.10. Tekens van varende duwstellen ( Bijlage 3: schetsen 11, 12, 13 en 14)
 
@@ -652,23 +662,23 @@ een gele bol, op een geschikte plaats en op een zodanige hoogte dat hij van alle
 
 1. Een varend gekoppeld samenstel moet des nachts voeren:
 
-- a. een toplicht op elk schip zoals voorgeschreven bij [artikel 3.08, eerste lid onder a](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.08&z=2026-06-17&g=2026-06-17). Echter op een schip dat geen motorschip is mag in plaats van het toplicht worden gevoerd een licht zoals voorgeschreven bij [artikel 3.09, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.09&z=2026-06-17&g=2026-06-17), op een geschikte plaats en niet hoger dan het toplicht van het motorschip of de motorschepen;
+- a. een toplicht op elk schip zoals voorgeschreven bij [artikel 3.08, eerste lid onder a](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.08&z=2026-12-01&g=2026-12-01). Echter op een schip dat geen motorschip is mag in plaats van het toplicht worden gevoerd een licht zoals voorgeschreven bij [artikel 3.09, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.09&z=2026-12-01&g=2026-12-01), op een geschikte plaats en niet hoger dan het toplicht van het motorschip of de motorschepen;
 
-- b. boordlichten aan de buitenzijden van het samenstel en voor zover mogelijk op onderling dezelfde hoogte en ten minste 1 m lager dan het laagste licht bedoeld onder *a*. Deze lichten moeten voor het overige voldoen aan [artikel 3.08, eerste lid onder b](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.08&z=2026-06-17&g=2026-06-17);
+- b. boordlichten aan de buitenzijden van het samenstel en voor zover mogelijk op onderling dezelfde hoogte en ten minste 1 m lager dan het laagste licht bedoeld onder *a*. Deze lichten moeten voor het overige voldoen aan [artikel 3.08, eerste lid onder b](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.08&z=2026-12-01&g=2026-12-01);
 
 - c. een heklicht op het achterschip van elk schip.
 
-2. Dit artikel is niet van toepassing op kleine schepen die slechts langszijde daarvan vastgemaakte kleine schepen voortbewegen of langszijde van een ander schip vastgemaakt worden voortbewogen. De voorschriften van toepassing op deze kleine schepen zijn vermeld in [artikel 3.13, tweede en derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.13&z=2026-06-17&g=2026-06-17).
+2. Dit artikel is niet van toepassing op kleine schepen die slechts langszijde daarvan vastgemaakte kleine schepen voortbewegen of langszijde van een ander schip vastgemaakt worden voortbewogen. De voorschriften van toepassing op deze kleine schepen zijn vermeld in [artikel 3.13, tweede en derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.13&z=2026-12-01&g=2026-12-01).
 
 ##### Artikel 3.12. Tekens van varende zeilschepen ( Bijlage 3: schets 17)
 
 1. Een varend zeilschip moet des nachts voeren:
 
-- a. boordlichten zoals voorgeschreven bij [artikel 3.08, eerste lid onder b](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.08&z=2026-06-17&g=2026-06-17). Dit mogen echter gewone lichten zijn.
+- a. boordlichten zoals voorgeschreven bij [artikel 3.08, eerste lid onder b](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.08&z=2026-12-01&g=2026-12-01). Dit mogen echter gewone lichten zijn.
 
 - b. een heklicht op het achterschip.
 
-2. Dit artikel is niet van toepassing op kleine schepen. De voorschriften van toepassing op kleine schepen zijn vermeld in [artikel 3.13, eerste, vierde en zesde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.13&z=2026-06-17&g=2026-06-17).
+2. Dit artikel is niet van toepassing op kleine schepen. De voorschriften van toepassing op kleine schepen zijn vermeld in [artikel 3.13, eerste, vierde en zesde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.13&z=2026-12-01&g=2026-12-01).
 
 ##### Artikel 3.13. Tekens van varende kleine schepen ( Bijlage 3: schetsen 18, 19, 20, 21, 22, 23, 24, 25, 26)
 
@@ -762,7 +772,7 @@ een gele ruit, op een geschikte plaats en op een zodanige hoogte dat hij van all
 
 - a. de bij het eerste lid van dit artikel voorgeschreven lichten;
 
-- b. de bij [artikel 3.08, eerste lid onder b en c](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.08&z=2026-06-17&g=2026-06-17), voorgeschreven lichten.
+- b. de bij [artikel 3.08, eerste lid onder b en c](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.08&z=2026-12-01&g=2026-12-01), voorgeschreven lichten.
 
 ##### Artikel 3.17. Bijkomend teken van varende schepen die recht van voorrang hebben ( Bijlage 3: schets 37)
 
@@ -782,7 +792,7 @@ De vlag mag worden vervangen door een bord van dezelfde kleur.
 
 ##### Artikel 3.19. Tekens van varende drijvende voorwerpen en drijvende inrichtingen ( Bijlage 3: schets 39)
 
-Onverminderd de bijzondere voorwaarden die ingevolge [artikel 1.21](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=1&artikel=1.21&z=2026-06-17&g=2026-06-17) kunnen worden gesteld, moeten varende drijvende voorwerpen en drijvende inrichtingen des nachts voeren:
+Onverminderd de bijzondere voorwaarden die ingevolge [artikel 1.21](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=1&artikel=1.21&z=2026-12-01&g=2026-12-01) kunnen worden gesteld, moeten varende drijvende voorwerpen en drijvende inrichtingen des nachts voeren:
 
 witte heldere rondom schijnende lichten, in voldoend aantal om hun omtrek aan te duiden.
 
@@ -790,7 +800,7 @@ witte heldere rondom schijnende lichten, in voldoend aantal om hun omtrek aan te
 
 ##### Artikel 3.20. Tekens van stilliggende schepen ( Bijlage 3: schetsen 40, 41)
 
-1. Een schip dat stilligt, met uitzondering van een klein schip of een schip vermeld in de [artikelen 3.22](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II_.B&artikel=3.22&z=2026-06-17&g=2026-06-17) en [3.25](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II_.B&artikel=3.25&z=2026-06-17&g=2026-06-17), moet des nachts voeren:
+1. Een schip dat stilligt, met uitzondering van een klein schip of een schip vermeld in de [artikelen 3.22](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II_.B&artikel=3.22&z=2026-12-01&g=2026-12-01) en [3.25](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II_.B&artikel=3.25&z=2026-12-01&g=2026-12-01), moet des nachts voeren:
 
 een wit gewoon rondom schijnend licht aan de zijde van het vaarwater op een hoogte van ten minste 3 m boven het vlak door de inzinkingsmerken.
 
@@ -812,29 +822,29 @@ een wit gewoon rondom schijnend licht aan de zijde van het vaarwater.
 
 ##### Artikel 3.21. Bijkomende tekens van stilliggende schepen die bepaalde gevaarlijke stoffen vervoeren ( Bijlage 3: schetsen 42, 43, 44)
 
-[Artikel 3.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17) is eveneens van toepassing op het in dat artikel bedoelde schip, duwstel en gekoppeld samenstel, wanneer deze stilliggen.
+[Artikel 3.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01) is eveneens van toepassing op het in dat artikel bedoelde schip, duwstel en gekoppeld samenstel, wanneer deze stilliggen.
 
 ##### Artikel 3.22. Tekens van op hun aanlegplaats stilliggende veerponten ( Bijlage 3: schets 45, 46)
 
-1. Een op zijn aanlegplaats stilliggende niet-vrijvarende veerpont moet des nachts de bij [artikel 3.16, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.16&z=2026-06-17&g=2026-06-17), voorgeschreven lichten voeren.
+1. Een op zijn aanlegplaats stilliggende niet-vrijvarende veerpont moet des nachts de bij [artikel 3.16, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.16&z=2026-12-01&g=2026-12-01), voorgeschreven lichten voeren.
 
-Bovendien moet de het meest bovenstrooms gelegen ankerschuit of drijver van een veerpont aan een langskabel des nachts het bij [artikel 3.16, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.16&z=2026-06-17&g=2026-06-17), voorgeschreven licht voeren.
+Bovendien moet de het meest bovenstrooms gelegen ankerschuit of drijver van een veerpont aan een langskabel des nachts het bij [artikel 3.16, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.16&z=2026-12-01&g=2026-12-01), voorgeschreven licht voeren.
 
-2. Een op zijn aanlegplaats stilliggende vrijvarende veerpont, die dienst doet, moet des nachts de bij [artikel 3.16, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.16&z=2026-06-17&g=2026-06-17), voorgeschreven lichten voeren. Hij mag bovendien de bij [artikel 3.08, eerste lid onder b en c](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.08&z=2026-06-17&g=2026-06-17), voorgeschreven lichten blijven voeren.
+2. Een op zijn aanlegplaats stilliggende vrijvarende veerpont, die dienst doet, moet des nachts de bij [artikel 3.16, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.16&z=2026-12-01&g=2026-12-01), voorgeschreven lichten voeren. Hij mag bovendien de bij [artikel 3.08, eerste lid onder b en c](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.08&z=2026-12-01&g=2026-12-01), voorgeschreven lichten blijven voeren.
 
-Hij moet het groene licht bedoeld in [artikel 3.16, eerste lid onder b](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.16&z=2026-06-17&g=2026-06-17), alsmede de lichten bedoeld in [artikel 3.08, eerste lid onder b en c](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.08&z=2026-06-17&g=2026-06-17), doven, zodra hij buiten dienst is.
+Hij moet het groene licht bedoeld in [artikel 3.16, eerste lid onder b](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.16&z=2026-12-01&g=2026-12-01), alsmede de lichten bedoeld in [artikel 3.08, eerste lid onder b en c](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.08&z=2026-12-01&g=2026-12-01), doven, zodra hij buiten dienst is.
 
 ##### Artikel 3.23. Tekens van drijvende voorwerpen en drijvende inrichtingen bij het stilliggen (Bijlage 3: schets 47)
 
-Onverminderd de bijzondere voorwaarden die overeenkomstig [artikel 1.21](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=1&artikel=1.21&z=2026-06-17&g=2026-06-17) kunnen worden opgelegd, moeten drijvende voorwerpen en drijvende inrichtingen bij het stilliggen des nachts van alle zijden zichtbare witte gewone lichten voeren, in voldoende aantal om hun omtrekken van de zijde van het vaarwater herkenbaar te maken.
+Onverminderd de bijzondere voorwaarden die overeenkomstig [artikel 1.21](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=1&artikel=1.21&z=2026-12-01&g=2026-12-01) kunnen worden opgelegd, moeten drijvende voorwerpen en drijvende inrichtingen bij het stilliggen des nachts van alle zijden zichtbare witte gewone lichten voeren, in voldoende aantal om hun omtrekken van de zijde van het vaarwater herkenbaar te maken.
 
-De in de eerste volzin voorgeschreven lichten hoeven niet te worden gevoerd, wanneer aan de voorwaarden van [artikel 3.20, derde lid, onderdeel b of c](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II_.B&artikel=3.20&z=2026-06-17&g=2026-06-17), is voldaan.
+De in de eerste volzin voorgeschreven lichten hoeven niet te worden gevoerd, wanneer aan de voorwaarden van [artikel 3.20, derde lid, onderdeel b of c](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II_.B&artikel=3.20&z=2026-12-01&g=2026-12-01), is voldaan.
 
 ##### Artikel 3.24. Tekens van bepaalde stilliggende vissersschepen en van hun netten of uitleggers ( Bijlage 3: schets 48)
 
 Een vissersschip, met inbegrip van een klein schip, dat een net of een uitlegger in of in de nabijheid van het vaarwater heeft uitstaan en dat stilligt, moet des nachts voeren:
 
-het bij [artikel 3.20, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II_.B&artikel=3.20&z=2026-06-17&g=2026-06-17), voorgeschreven licht.
+het bij [artikel 3.20, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II_.B&artikel=3.20&z=2026-12-01&g=2026-12-01), voorgeschreven licht.
 
 Bovendien moet het net of de uitlegger zijn aangeduid door:
 
@@ -850,13 +860,13 @@ Bovendien moet het net of de uitlegger zijn aangeduid door:
 
    - - des nachts: twee groene heldere of gewone lichten;
 
-   - - des daags: het aanwijzingsbord E.1 ([bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)) of twee groene ruiten, in een verticale lijn met een onderlinge afstand van ongeveer 1 m; en zo nodig:
+   - - des daags: het aanwijzingsbord E.1 ([bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)) of twee groene ruiten, in een verticale lijn met een onderlinge afstand van ongeveer 1 m; en zo nodig:
 
 - b. aan de zijde waar de doorvaart niet vrij is:
 
    - - des nachts: een rood helder of gewoon licht, op dezelfde hoogte als het bovenste van de onder a voorgeschreven groene lichten en van dezelfde lichtsterkte als die lichten;
 
-   - - des daags: het verbodsbord A.1 ([bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)), op dezelfde hoogte als het onder a voorgeschreven bord, of een rode bol, op dezelfde hoogte als de bovenste van de onder a voorgeschreven ruiten; of, in het geval dat deze schepen tevens tegen hinderlijke waterbeweging beschermd moeten worden:
+   - - des daags: het verbodsbord A.1 ([bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)), op dezelfde hoogte als het onder a voorgeschreven bord, of een rode bol, op dezelfde hoogte als de bovenste van de onder a voorgeschreven ruiten; of, in het geval dat deze schepen tevens tegen hinderlijke waterbeweging beschermd moeten worden:
 
 - c. aan de zijde waar de doorvaart vrij is:
 
@@ -880,9 +890,9 @@ Deze tekens moeten zijn aangebracht op een zodanige hoogte, dat zij van alle zij
 
 1. Een stilliggend schip waarvan een anker zodanig is uitgezet, dat het anker, de ankerkabel of ankerketting een gevaar voor de scheepvaart kan vormen, moet des nachts, behalve de overige lichten voorgeschreven bij dit reglement, voeren:
 
-een tweede wit gewoon rondom schijnend licht, ongeveer 1 m onder het bij [artikel 3.20, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II_.B&artikel=3.20&z=2026-06-17&g=2026-06-17), voorgeschreven licht of, indien twee van deze lichten zijn aangebracht, onder het licht dat het meest nabij het uitstaande anker is aangebracht.
+een tweede wit gewoon rondom schijnend licht, ongeveer 1 m onder het bij [artikel 3.20, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II_.B&artikel=3.20&z=2026-12-01&g=2026-12-01), voorgeschreven licht of, indien twee van deze lichten zijn aangebracht, onder het licht dat het meest nabij het uitstaande anker is aangebracht.
 
-2. Indien in de in [artikel 3.23](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II_.B&artikel=3.23&z=2026-06-17&g=2026-06-17) bedoelde gevallen de ankers zodanig zijn uitgezet, dat zij een gevaar voor de scheepvaart kunnen vormen, moet het licht dat zich het meest nabij deze ankers bevindt worden vervangen door:
+2. Indien in de in [artikel 3.23](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II_.B&artikel=3.23&z=2026-12-01&g=2026-12-01) bedoelde gevallen de ankers zodanig zijn uitgezet, dat zij een gevaar voor de scheepvaart kunnen vormen, moet het licht dat zich het meest nabij deze ankers bevindt worden vervangen door:
 
 twee witte gewone rondom schijnende lichten in een verticale lijn met een onderlinge afstand van ongeveer 1 m.
 
@@ -914,7 +924,7 @@ een geel helder of gewoon rondom schijnend flikkerlicht.
 
 - -. des daags: een vlag waarvan de bovenste helft rood en de onderste helft wit is, op een geschikte plaats en op een zodanige hoogte, dat hij van alle zijden zichtbaar is. Deze vlag mag worden vervangen door twee boven elkaar geplaatste vlaggen waarvan de bovenste rood en de onderste wit is. De vlaggen mogen worden vervangen door borden van dezelfde kleur.
 
-2. Onverminderd [artikel 3.25](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II_.B&artikel=3.25&z=2026-06-17&g=2026-06-17) hebben uitsluitend het recht de in het eerste lid bedoelde tekens te tonen:
+2. Onverminderd [artikel 3.25](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II_.B&artikel=3.25&z=2026-12-01&g=2026-12-01) hebben uitsluitend het recht de in het eerste lid bedoelde tekens te tonen:
 
 - a. schepen, drijvende voorwerpen en drijvende inrichtingen die zwaar zijn beschadigd of zijn betrokken bij bergingswerkzaamheden, alsmede schepen die niet in staat zijn te manoeuvreren;
 
@@ -928,7 +938,7 @@ een geel helder of gewoon rondom schijnend flikkerlicht.
 
 - -. des daags: een rode vlag of ieder ander geschikt voorwerp waarmee in het rond wordt gezwaaid.
 
-2. Deze tekens vervangen de in [artikel 4.04](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=4&paragraaf=I&artikel=4.04&z=2026-06-17&g=2026-06-17) vermelde geluidsseinen of vullen deze aan.
+2. Deze tekens vervangen de in [artikel 4.04](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=4&paragraaf=I&artikel=4.04&z=2026-12-01&g=2026-12-01) vermelde geluidsseinen of vullen deze aan.
 
 ##### Artikel 3.31. Teken van het verbod van toegang aan boord ( Bijlage 3: schets 60)
 
@@ -960,7 +970,7 @@ Het bord moet aan beide zijden wit zijn, met een rode rand, een rode diagonale b
 
 2. Des nachts moet dit bord zodanig zijn verlicht, dat het aan beide zijden van het schip duidelijk zichtbaar is.
 
-3. Dit artikel is niet van toepassing op een schip, duwstel of een gekoppeld samenstel bedoeld in [artikel 3.21](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II_.B&artikel=3.21&z=2026-06-17&g=2026-06-17).
+3. Dit artikel is niet van toepassing op een schip, duwstel of een gekoppeld samenstel bedoeld in [artikel 3.21](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II_.B&artikel=3.21&z=2026-12-01&g=2026-12-01).
 
 ##### Artikel 3.34. Bijkomende tekens van schepen die bij het duiken worden gebruikt (Bijlage 3: schets 65)
 
@@ -988,9 +998,9 @@ een ten minste 1 m hoge van niet buigzaam materiaal vervaardigde replica van de 
 
 ##### Artikel 4.02. Geven van geluidsseinen
 
-1. Onverminderd de overige bepalingen van dit reglement moet een schip, niet zijnde een klein schip, zo nodig de geluidsseinen geven, vermeld in de [bijlage 6](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=6&z=2026-06-17&g=2026-06-17).
+1. Onverminderd de overige bepalingen van dit reglement moet een schip, niet zijnde een klein schip, zo nodig de geluidsseinen geven, vermeld in de [bijlage 6](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=6&z=2026-12-01&g=2026-12-01).
 
-2. Kleine schepen mogen zo nodig de algemene geluidsseinen geven, vermeld in [afdeling A van bijlage 6](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=6&z=2026-06-17&g=2026-06-17).
+2. Kleine schepen mogen zo nodig de algemene geluidsseinen geven, vermeld in [afdeling A van bijlage 6](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=6&z=2026-12-01&g=2026-12-01).
 
 ##### Artikel 4.03. Verboden geluidsseinen
 
@@ -1002,7 +1012,7 @@ een ten minste 1 m hoge van niet buigzaam materiaal vervaardigde replica van de 
 
 1. Indien een schip door middel van geluidsseinen hulp wil inroepen (schip in nood, man overboord, enz.) mag het reeksen klokslagen of herhaalde lange stoten laten horen.
 
-2. Deze seinen dienen ter vervanging of ter aanvulling van de in [artikel 3.30](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=III&artikel=3.30&z=2026-06-17&g=2026-06-17) bedoelde optische tekens.
+2. Deze seinen dienen ter vervanging of ter aanvulling van de in [artikel 3.30](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=III&artikel=3.30&z=2026-12-01&g=2026-12-01) bedoelde optische tekens.
 
 #### II. Marifoon
 
@@ -1018,7 +1028,7 @@ een ten minste 1 m hoge van niet buigzaam materiaal vervaardigde replica van de 
 
 5. Een varend motorschip, met uitzondering van een klein schip, moet de marifooninstallatie op ontvangst hebben ingeschakeld op het voor het marifoonverkeer schip-schip toegewezen kanaal, tenzij in geval van bijzondere met redenen omklede omstandigheden op een ander kanaal uitgeluisterd moet worden, en moet op de voor het marifoonverkeer schip-schip en de nautische informatie toegewezen kanalen de voor de veiligheid van de scheepvaart noodzakelijke inlichtingen geven. De marifooninstallatie moet de kanalen voor het marifoonverkeer schip-schip en de nautische informatie gelijktijdig op ontvangst hebben ingeschakeld.
 
-6. Teken B.11 in [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17) wijst op een door de bevoegde autoriteit opgelegde verplichting dat gebruik moet worden gemaakt van de marifoon.
+6. Teken B.11 in [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01) wijst op een door de bevoegde autoriteit opgelegde verplichting dat gebruik moet worden gemaakt van de marifoon.
 
 #### III. Informatie- en navigatieapparatuur
 
@@ -1064,7 +1074,7 @@ een ten minste 1 m hoge van niet buigzaam materiaal vervaardigde replica van de 
 
 2a. Het tweede lid, onderdeel a, is niet van toepassing:
 
-- a. indien de schepen zich in een overnachtingshaven als bedoeld in [artikel 14.11, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=II&hoofdstuk=14&artikel=14.11&z=2026-06-17&g=2026-06-17), bevinden;
+- a. indien de schepen zich in een overnachtingshaven als bedoeld in [artikel 14.11, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=II&hoofdstuk=14&artikel=14.11&z=2026-12-01&g=2026-12-01), bevinden;
 
 - b. indien de bevoegde autoriteit een uitzondering voor vaarwateren die bouwkundig van de vaargeul zijn gescheiden, heeft toegestaan;
 
@@ -1094,23 +1104,23 @@ een ten minste 1 m hoge van niet buigzaam materiaal vervaardigde replica van de 
 
 - j. tijd van de elektronische positiebepaling;
 
-- k. vaarstatus overeenkomstig [bijlage 11](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=11&z=2026-06-17&g=2026-06-17);
+- k. vaarstatus overeenkomstig [bijlage 11](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=11&z=2026-12-01&g=2026-12-01);
 
-- l. referentiepunt voor de positie-informatie op het schip met de nauwkeurigheid van 1 m overeenkomstig [bijlage 11](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=11&z=2026-06-17&g=2026-06-17);
+- l. referentiepunt voor de positie-informatie op het schip met de nauwkeurigheid van 1 m overeenkomstig [bijlage 11](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=11&z=2026-12-01&g=2026-12-01);
 
 - m. oproepcode.
 
 5. De schipper moet de volgende gegevens bij wijzigingen onmiddellijk actualiseren:
 
-- a. lengte over alles met de nauwkeurigheid van 0,1 m overeenkomstig [bijlage 11](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=11&z=2026-06-17&g=2026-06-17);
+- a. lengte over alles met de nauwkeurigheid van 0,1 m overeenkomstig [bijlage 11](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=11&z=2026-12-01&g=2026-12-01);
 
-- b. breedte over alles met de nauwkeurigheid van 0,1 m overeenkomstig [bijlage 11](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=11&z=2026-06-17&g=2026-06-17);
+- b. breedte over alles met de nauwkeurigheid van 0,1 m overeenkomstig [bijlage 11](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=11&z=2026-12-01&g=2026-12-01);
 
 - c. scheeps- of samensteltype overeenkomstig de bepalingen van deel II van ES-RIS;
 
-- d. vaarstatus overeenkomstig [bijlage 11](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=11&z=2026-06-17&g=2026-06-17);
+- d. vaarstatus overeenkomstig [bijlage 11](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=11&z=2026-12-01&g=2026-12-01);
 
-- e. referentiepunt voor de positie-informatie op het schip met de nauwkeurigheid van 1 m overeenkomstig [bijlage 11](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=11&z=2026-06-17&g=2026-06-17).
+- e. referentiepunt voor de positie-informatie op het schip met de nauwkeurigheid van 1 m overeenkomstig [bijlage 11](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=11&z=2026-12-01&g=2026-12-01).
 
 6. Een klein schip dat AIS gebruikt, mag uitsluitend een Inland AIS-apparaat als bedoeld in [artikel 7.06, derde lid, van ES-TRIN](https://wetten.overheid.nl/jci1.3:c:BWBR0041395&artikel=7.06), een krachtens de IMO-voorschriften type-goedgekeurd AIS-apparaat van klasse A of een AIS-apparaat van klasse B gebruiken. AIS-apparatuur van klasse B moet aan de dienovereenkomstige eisen van Aanbeveling ITU-R.M 1371, aan Richtlijn 2014/53/EU van het Europees Parlement en de Raad van 16 april 2014 betreffende de harmonisatie van de wetgevingen van de lidstaten inzake het op de markt aanbieden van radioapparatuur en tot intrekking van Richtlijn 1999/5/EG (PbEU L 153) alsmede aan de internationale norm IEC 62287-1 of 2 (inclusief DSC kanaalmanagement) voldoen. Het AIS-apparaat moet goed functioneren en de in het AIS-apparaat ingevoerde gegevens moeten op ieder moment met de werkelijke gegevens van het schip of samenstel overeenkomen.
 
@@ -1122,15 +1132,15 @@ een ten minste 1 m hoge van niet buigzaam materiaal vervaardigde replica van de 
 
 ##### Artikel 5.01. Verkeerstekens
 
-1. [Bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17) vermeldt welke verkeerstekens door de bevoegde autoriteiten in het belang van de veiligheid en goede orde van de scheepvaart kunnen worden aangebracht. Deze verkeerstekens bevatten een verbod, een gebod, een beperking, dan wel een aanbeveling of een inlichting. [Bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17) vermeldt eveneens de betekenis van die tekens.
+1. [Bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01) vermeldt welke verkeerstekens door de bevoegde autoriteiten in het belang van de veiligheid en goede orde van de scheepvaart kunnen worden aangebracht. Deze verkeerstekens bevatten een verbod, een gebod, een beperking, dan wel een aanbeveling of een inlichting. [Bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01) vermeldt eveneens de betekenis van die tekens.
 
 2. Onverminderd de overige bepalingen van dit reglement moet een schipper gevolg geven aan de voorschriften en rekening houden met de aanbevelingen of inlichtingen, aan hem kenbaar gemaakt door de in het eerste lid bedoelde verkeerstekens, die in de vaarweg of op de oevers daarvan zijn geplaatst.
 
 ##### Artikel 5.02. Verkeerstekens ter markering van de vaarweg
 
-1. [Bijlage 8](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=8&z=2026-06-17&g=2026-06-17) vermeldt de verkeerstekens ter markering van de vaarweg die ten behoeve van de scheepvaart kunnen worden aangebracht. [Bijlage 8](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=8&z=2026-06-17&g=2026-06-17) omschrijft eveneens onder welke omstandigheden de verschillende verkeerstekens ter markering van de vaarweg worden gebruikt.
+1. [Bijlage 8](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=8&z=2026-12-01&g=2026-12-01) vermeldt de verkeerstekens ter markering van de vaarweg die ten behoeve van de scheepvaart kunnen worden aangebracht. [Bijlage 8](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=8&z=2026-12-01&g=2026-12-01) omschrijft eveneens onder welke omstandigheden de verschillende verkeerstekens ter markering van de vaarweg worden gebruikt.
 
-2. [Bijlage 8](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=8&z=2026-06-17&g=2026-06-17) vermeldt eveneens welke verkeerstekens kunnen worden gebruikt ter markering van ondiepten van voorbijgaande aard en van obstakels.
+2. [Bijlage 8](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=8&z=2026-12-01&g=2026-12-01) vermeldt eveneens welke verkeerstekens kunnen worden gebruikt ter markering van ondiepten van voorbijgaande aard en van obstakels.
 
 ### Hoofdstuk 6. Vaarregels
 
@@ -1144,7 +1154,7 @@ Een snel schip moet voor elk ander schip uitwijken.
 
 1. Een alleenvarend klein schip en een sleep of een gekoppeld samenstel dat uitsluitend uit kleine schepen bestaat is verplicht aan een ander schip met inbegrip van een snel schip de ruimte te laten, die dit nodig heeft om zijn koers te volgen en om te manoeuvreren.
 
-2. De [artikelen 6.04](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.04&z=2026-06-17&g=2026-06-17), [6.05](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.05&z=2026-06-17&g=2026-06-17), [6.07](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.07&z=2026-06-17&g=2026-06-17), [6.08, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.08&z=2026-06-17&g=2026-06-17), [6.10](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.10&z=2026-06-17&g=2026-06-17), [6.11](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.11&z=2026-06-17&g=2026-06-17) en [6.12](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=III&artikel=6.12&z=2026-06-17&g=2026-06-17) , met uitzondering van het teken B.1 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)), zijn niet van toepassing op of ten aanzien van de in het eerste lid bedoelde kleine schepen, slepen en gekoppelde samenstellen. Een schip, niet zijnde een klein schip, behoeft de [artikelen 6.09, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.09&z=2026-06-17&g=2026-06-17), [6.13](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=III&artikel=6.13&z=2026-06-17&g=2026-06-17), [6.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=III&artikel=6.14&z=2026-06-17&g=2026-06-17) en [6.16](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=III&artikel=6.16&z=2026-06-17&g=2026-06-17) niet in acht te nemen ten aanzien van de in het eerste lid bedoelde kleine schepen, slepen en gekoppelde samenstellen.
+2. De [artikelen 6.04](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.04&z=2026-12-01&g=2026-12-01), [6.05](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.05&z=2026-12-01&g=2026-12-01), [6.07](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.07&z=2026-12-01&g=2026-12-01), [6.08, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.08&z=2026-12-01&g=2026-12-01), [6.10](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.10&z=2026-12-01&g=2026-12-01), [6.11](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.11&z=2026-12-01&g=2026-12-01) en [6.12](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=III&artikel=6.12&z=2026-12-01&g=2026-12-01) , met uitzondering van het teken B.1 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)), zijn niet van toepassing op of ten aanzien van de in het eerste lid bedoelde kleine schepen, slepen en gekoppelde samenstellen. Een schip, niet zijnde een klein schip, behoeft de [artikelen 6.09, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.09&z=2026-12-01&g=2026-12-01), [6.13](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=III&artikel=6.13&z=2026-12-01&g=2026-12-01), [6.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=III&artikel=6.14&z=2026-12-01&g=2026-12-01) en [6.16](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=III&artikel=6.16&z=2026-12-01&g=2026-12-01) niet in acht te nemen ten aanzien van de in het eerste lid bedoelde kleine schepen, slepen en gekoppelde samenstellen.
 
 ##### Artikel 6.02a. Vaarregels voor kleine schepen onderling
 
@@ -1156,7 +1166,7 @@ Een snel schip moet voor elk ander schip uitwijken.
 
 - a. indien zij recht of vrijwel recht tegen elkaar insturen, ieder van hen uitwijken naar stuurboord, om elkaar bakboord op bakboord voorbij te varen;
 
-- b. indien hun koersen elkaar kruisen, onverminderd de [artikelen 6.13](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=III&artikel=6.13&z=2026-06-17&g=2026-06-17), [6.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=III&artikel=6.14&z=2026-06-17&g=2026-06-17) en [6.16](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=III&artikel=6.16&z=2026-06-17&g=2026-06-17), het kleine schip, dat het andere aan stuurboordszijde van zich heeft, uitwijken.
+- b. indien hun koersen elkaar kruisen, onverminderd de [artikelen 6.13](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=III&artikel=6.13&z=2026-12-01&g=2026-12-01), [6.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=III&artikel=6.14&z=2026-12-01&g=2026-12-01) en [6.16](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=III&artikel=6.16&z=2026-12-01&g=2026-12-01), het kleine schip, dat het andere aan stuurboordszijde van zich heeft, uitwijken.
 
 4. Indien de koersen van twee kleine zeilschepen elkaar kruisen, zó, dat gevaar voor aanvaring bestaat, moet:
 
@@ -1176,7 +1186,7 @@ Een klein zeilschip moet een ander klein zeilschip aan loef voorbijlopen. Loef i
 
 1. Ontmoeten of voorbijlopen is slechts geoorloofd, indien het vaarwater voldoende ruimte biedt voor gelijktijdige doorvaart, de plaatselijke omstandigheden en de bewegingen van andere schepen daarbij in aanmerking genomen.
 
-2. Bij een samenstel mogen de tekens dan wel de seinen, voorgeschreven bij de [artikelen 3.17](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.17&z=2026-06-17&g=2026-06-17), [6.04](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.04&z=2026-06-17&g=2026-06-17) en [6.10](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.10&z=2026-06-17&g=2026-06-17), slechts worden getoond dan wel worden gegeven door het schip aan boord waarvan zich de schipper van het samenstel bevindt, bij een sleep echter in ieder geval door het motorschip aan de kop van de sleep.
+2. Bij een samenstel mogen de tekens dan wel de seinen, voorgeschreven bij de [artikelen 3.17](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.17&z=2026-12-01&g=2026-12-01), [6.04](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.04&z=2026-12-01&g=2026-12-01) en [6.10](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.10&z=2026-12-01&g=2026-12-01), slechts worden getoond dan wel worden gegeven door het schip aan boord waarvan zich de schipper van het samenstel bevindt, bij een sleep echter in ieder geval door het motorschip aan de kop van de sleep.
 
 3. Bij ontmoeten of voorbijlopen mogen de schepen waarvan de koers elk gevaar voor aanvaring uitsluit hun koers noch hun snelheid zodanig wijzigen, dat daaruit gevaar voor aanvaring kan ontstaan.
 
@@ -1202,11 +1212,11 @@ Deze tekens moeten van voren en van achteren zichtbaar zijn en zij moeten worden
 
 - -. "twee korte stoten", indien het voorbijvaren stuurboord op stuurboord dient te geschieden.
 
-5. Onverminderd [artikel 6.05](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.05&z=2026-06-17&g=2026-06-17) moet het afvarende schip de weg volgen die door het opvarende schip overeenkomstig bovenstaande bepalingen wordt aangewezen. Het afvarende schip moet de tekens, bedoeld in het derde lid, en de geluidsseinen, bedoeld in het vierde lid, die het opvarende schip toont, dan wel geeft, herhalen.
+5. Onverminderd [artikel 6.05](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.05&z=2026-12-01&g=2026-12-01) moet het afvarende schip de weg volgen die door het opvarende schip overeenkomstig bovenstaande bepalingen wordt aangewezen. Het afvarende schip moet de tekens, bedoeld in het derde lid, en de geluidsseinen, bedoeld in het vierde lid, die het opvarende schip toont, dan wel geeft, herhalen.
 
 ##### Artikel 6.05. Ontmoeten: Afwijking van de hoofdregels
 
-1. In afwijking van [artikel 6.04](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.04&z=2026-06-17&g=2026-06-17) hebben de volgende schepen het recht te verlangen, dat de weg die een opvarend schip vrijlaat wordt gewijzigd indien de weg volgens [artikel 6.04](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.04&z=2026-06-17&g=2026-06-17) hun niet past:
+1. In afwijking van [artikel 6.04](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.04&z=2026-12-01&g=2026-12-01) hebben de volgende schepen het recht te verlangen, dat de weg die een opvarend schip vrijlaat wordt gewijzigd indien de weg volgens [artikel 6.04](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.04&z=2026-12-01&g=2026-12-01) hun niet past:
 
 - a. een afvarend passagiersschip, dat een geregelde dienst onderhoudt en waarvan het toegelaten maximum aantal passagiers niet minder dan 300 personen bedraagt, indien het wil aanleggen aan een ontschepingsplaats, gelegen aan de door het opvarende schip gehouden oever;
 
@@ -1216,13 +1226,13 @@ Deze tekens moeten van voren en van achteren zichtbaar zijn en zij moeten worden
 
 - -. "één korte stoot", indien het wil, dat het voorbijvaren bakboord op bakboord plaatsvindt, of
 
-- -. "twee korte stoten", indien het wil, dat het voorbijvaren stuurboord op stuurboord plaatsvindt. Het moet dan bovendien de in [artikel 6.04, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.04&z=2026-06-17&g=2026-06-17), bedoelde tekens tonen.
+- -. "twee korte stoten", indien het wil, dat het voorbijvaren stuurboord op stuurboord plaatsvindt. Het moet dan bovendien de in [artikel 6.04, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.04&z=2026-12-01&g=2026-12-01), bedoelde tekens tonen.
 
 3. 3. Het opvarende schip moet aan het verlangen van het afvarende schip voldoen en dit op de volgende wijze bevestigen:
 
-- -. indien het ontmoeten bakboord op bakboord dient te geschieden moet het "één korte stoot" geven en bovendien het tonen van de tekens, bedoeld in [artikel 6.04, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.04&z=2026-06-17&g=2026-06-17), staken, of
+- -. indien het ontmoeten bakboord op bakboord dient te geschieden moet het "één korte stoot" geven en bovendien het tonen van de tekens, bedoeld in [artikel 6.04, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.04&z=2026-12-01&g=2026-12-01), staken, of
 
-- -. indien het ontmoeten stuurboord op stuurboord dient te geschieden, moet het "twee korte stoten" geven en bovendien de tekens, bedoeld in [artikel 6.04, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.04&z=2026-06-17&g=2026-06-17), tonen.
+- -. indien het ontmoeten stuurboord op stuurboord dient te geschieden, moet het "twee korte stoten" geven en bovendien de tekens, bedoeld in [artikel 6.04, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.04&z=2026-12-01&g=2026-12-01), tonen.
 
 4. Zodra te vrezen is, dat de bedoeling van het afvarende schip door het opvarende schip niet is begrepen, moet het afvarende schip de bij het tweede lid voorgeschreven geluidsseinen herhalen.
 
@@ -1246,15 +1256,15 @@ De artikelen 6.04 en 6.05 zijn niet van toepassing op het ontmoeten van een snel
 
 ##### Artikel 6.08. Verbod tot ontmoeten door tekens langs de vaarweg
 
-1. Bij het naderen van door het teken A.4 ([bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)) aangeduide vakken is het ontmoeten en voorbijlopen verboden. Dit verbod kan tot een schip of een samenstel van een bepaalde lengte of breedte worden beperkt. In dat geval worden de lengte of de breedte op een rechthoekig wit teken aangeduid, dat onder het teken A.4 is bevestigd. Voor het overige zijn de voorschriften van [artikel 6.07, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.07&z=2026-06-17&g=2026-06-17), van overeenkomstige toepassing.
+1. Bij het naderen van door het teken A.4 ([bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)) aangeduide vakken is het ontmoeten en voorbijlopen verboden. Dit verbod kan tot een schip of een samenstel van een bepaalde lengte of breedte worden beperkt. In dat geval worden de lengte of de breedte op een rechthoekig wit teken aangeduid, dat onder het teken A.4 is bevestigd. Voor het overige zijn de voorschriften van [artikel 6.07, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.07&z=2026-12-01&g=2026-12-01), van overeenkomstige toepassing.
 
 2. Indien de bevoegde autoriteit op een bepaald vak, teneinde ontmoeten te voorkomen, de scheepvaart afwisselend slechts in één richting toelaat, wordt:
 
-- -. het verbod de vaart te vervolgen aangeduid door een algemeen verbodsteken A.1 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17));
+- -. het verbod de vaart te vervolgen aangeduid door een algemeen verbodsteken A.1 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01));
 
-- -. de toestemming de vaart te vervolgen aangeduid door een algemeen aanwijzingsteken E.1 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)).
+- -. de toestemming de vaart te vervolgen aangeduid door een algemeen aanwijzingsteken E.1 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)).
 
-Al naar gelang van de omstandigheden ter plaatse kan het teken dat het verbod tot doorvaren aanduidt worden aangekondigd door het teken B.8 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)), gebruikt als waarschuwingsteken.
+Al naar gelang van de omstandigheden ter plaatse kan het teken dat het verbod tot doorvaren aanduidt worden aangekondigd door het teken B.8 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)), gebruikt als waarschuwingsteken.
 
 ##### Artikel 6.09. Voorbijlopen: Algemene bepalingen
 
@@ -1292,11 +1302,11 @@ De opgelopene moet dan voldoende ruimte laten aan de zijde waar het voorbijlopen
 
 ##### Artikel 6.11. Verbod tot voorbijlopen door tekens langs de vaarweg
 
-Onverminderd [artikel 6.08, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.08&z=2026-06-17&g=2026-06-17), is voorbijlopen verboden:
+Onverminderd [artikel 6.08, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.08&z=2026-12-01&g=2026-12-01), is voorbijlopen verboden:
 
-- a. in een vak van de vaarweg aangeduid door het teken A.2 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17));
+- a. in een vak van de vaarweg aangeduid door het teken A.2 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01));
 
-- b. tussen samenstellen onderling, in een vak van de vaarweg aangeduid door het teken A.3 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)).
+- b. tussen samenstellen onderling, in een vak van de vaarweg aangeduid door het teken A.3 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)).
 
 Het verbod geldt evenwel niet ingeval het een duwstel betreft, waarvan de grootste lengte en de grootste breedte niet meer dan 110 m respectievelijk 12 m bedragen.
 
@@ -1304,7 +1314,7 @@ Het verbod geldt evenwel niet ingeval het een duwstel betreft, waarvan de groots
 
 ##### Artikel 6.12. Varen in vakken waar de te volgen weg wordt voorgeschreven
 
-In een vak van de vaarweg aangeduid door één der tekens B.1, B.2*a*, B.2*b*, B.3*a*, B.3*b*, B.4*a* of B.4*b* ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)) moet een schip de weg volgen die door dat teken wordt kenbaar gemaakt.
+In een vak van de vaarweg aangeduid door één der tekens B.1, B.2*a*, B.2*b*, B.3*a*, B.3*b*, B.4*a* of B.4*b* ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)) moet een schip de weg volgen die door dat teken wordt kenbaar gemaakt.
 
 ##### Artikel 6.13. Keren
 
@@ -1318,13 +1328,13 @@ In een vak van de vaarweg aangeduid door één der tekens B.1, B.2*a*, B.2*b*, B
 
 3. Het andere schip moet dan, voorzover nodig en mogelijk, zijn koers of zijn snelheid wijzigen om het keren zonder gevaar te kunnen doen geschieden.
 
-4. In een vak van de vaarweg aangeduid door het teken A.8 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)) is keren verboden.
+4. In een vak van de vaarweg aangeduid door het teken A.8 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)) is keren verboden.
 
 Is daarentegen een vak aangeduid door het teken E.8 ( bijlage 7), dan wordt daarmede aan de schipper aanbevolen aldaar te keren, waarbij dit artikel in acht genomen moet worden.
 
 ##### Artikel 6.14. Gedrag bij vertrek
 
-[Artikel 6.13](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=III&artikel=6.13&z=2026-06-17&g=2026-06-17) is eveneens van toepassing op een schip, met uitzondering van een veerpont, dat zijn ankerplaats of zijn ligplaats verlaat zonder te keren. In plaats van de bij het tweede lid van dat artikel vermelde seinen moet dit schip evenwel geven:
+[Artikel 6.13](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=III&artikel=6.13&z=2026-12-01&g=2026-12-01) is eveneens van toepassing op een schip, met uitzondering van een veerpont, dat zijn ankerplaats of zijn ligplaats verlaat zonder te keren. In plaats van de bij het tweede lid van dat artikel vermelde seinen moet dit schip evenwel geven:
 
 - -. "één korte stoot", zo het stuurboord uitgaat, of
 
@@ -1340,7 +1350,7 @@ Een schip mag zich niet in de tussenruimten tussen de lengten van een sleep bege
 
 Een afvarend schip, dat is genoodzaakt op te draaien om een haven of een nevenvaarweg in te varen, moet voorrang verlenen aan een opvarend schip dat eveneens deze haven of deze nevenvaarweg wil invaren.
 
-Nevenvaarwegen kunnen worden aangeduid door één der tekens E.9 of E.10 ([bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)).
+Nevenvaarwegen kunnen worden aangeduid door één der tekens E.9 of E.10 ([bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)).
 
 2. 2. Indien door één der in het eerste lid bedoelde manoeuvres een ander schip zou of kan worden genoodzaakt zijn koers of zijn snelheid te wijzigen, moet het schip, met uitzondering van een veerpont, zijn manoeuvre tijdig aankondigen door het geven van:
 
@@ -1356,17 +1366,17 @@ Nevenvaarwegen kunnen worden aangeduid door één der tekens E.9 of E.10 ([bijla
 
 Het andere schip moet dan zo nodig zijn koers of zijn snelheid wijzigen.
 
-3. Indien bij de uitmonding van een haven of van een nevenvaarweg één der tekens B.9*a* of B.9*b* ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)) is geplaatst, mag een schip, dat de haven of de nevenvaarweg uitvaart, de hoofdvaarweg slechts opvaren of oversteken, indien een ander schip daardoor niet wordt genoodzaakt zijn koers of zijn snelheid te wijzigen.
+3. Indien bij de uitmonding van een haven of van een nevenvaarweg één der tekens B.9*a* of B.9*b* ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)) is geplaatst, mag een schip, dat de haven of de nevenvaarweg uitvaart, de hoofdvaarweg slechts opvaren of oversteken, indien een ander schip daardoor niet wordt genoodzaakt zijn koers of zijn snelheid te wijzigen.
 
-4. Een rood licht, teken A.1 ([bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)), in combinatie met een witte pijl ([bijlage 7, afdeling II, onder 2.*c*](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)), betekent dat het invaren van de haven of de nevenvaarweg, gelegen in de richting die door de punt van de pijl wordt aangeduid, verboden is.
+4. Een rood licht, teken A.1 ([bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)), in combinatie met een witte pijl ([bijlage 7, afdeling II, onder 2.*c*](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)), betekent dat het invaren van de haven of de nevenvaarweg, gelegen in de richting die door de punt van de pijl wordt aangeduid, verboden is.
 
 ##### Artikel 6.17. Op gelijke hoogte varen; verbod een schip te naderen
 
 1. Een schip mag slechts met een ander schip op gelijke hoogte varen, indien de beschikbare ruimte dit zonder hinder of gevaar voor de scheepvaart toelaat.
 
-2. Behalve bij voorbijlopen of ontmoeten, mag een schip niet varen binnen een afstand van 50 m van een schip of samenstel, dat de tekens voorgeschreven bij [artikel 3.14, tweede of derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17), voert.
+2. Behalve bij voorbijlopen of ontmoeten, mag een schip niet varen binnen een afstand van 50 m van een schip of samenstel, dat de tekens voorgeschreven bij [artikel 3.14, tweede of derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01), voert.
 
-3. Onverminderd [artikel 1.20](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=1&artikel=1.20&z=2026-06-17&g=2026-06-17) mag een schip niet langszijde komen van een varend schip of een varend drijvend voorwerp, daaraan vastmaken of zich in het kielzog daarvan laten meevoeren zonder uitdrukkelijke toestemming van de schipper daarvan.
+3. Onverminderd [artikel 1.20](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=1&artikel=1.20&z=2026-12-01&g=2026-12-01) mag een schip niet langszijde komen van een varend schip of een varend drijvend voorwerp, daaraan vastmaken of zich in het kielzog daarvan laten meevoeren zonder uitdrukkelijke toestemming van de schipper daarvan.
 
 4. Een persoon die waterskiet, dan wel die watersport bedrijft zonder gebruik te maken van een schip, moet voldoende afstand houden van een varend schip of drijvend voorwerp dan wel van een drijvend werktuig in bedrijf.
 
@@ -1374,7 +1384,7 @@ Het andere schip moet dan zo nodig zijn koers of zijn snelheid wijzigen.
 
 1. Een schip mag niet een anker, een kabel of een ketting laten slepen.
 
-2. Dit verbod geldt niet voor een schip dat zich laat drijven met toestemming van de bevoegde autoriteit, of zich over een geringe afstand verplaatst op ligplaatsen en op laad- en losplaatsen, alsmede op de reden. Het verbod geldt echter wel voor een schip dat zich verplaatst in een vak van de vaarweg aangeduid overeenkomstig [artikel 7.03, eerste lid onder b](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=7&artikel=7.03&z=2026-06-17&g=2026-06-17), door het teken A.6 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)).
+2. Dit verbod geldt niet voor een schip dat zich laat drijven met toestemming van de bevoegde autoriteit, of zich over een geringe afstand verplaatst op ligplaatsen en op laad- en losplaatsen, alsmede op de reden. Het verbod geldt echter wel voor een schip dat zich verplaatst in een vak van de vaarweg aangeduid overeenkomstig [artikel 7.03, eerste lid onder b](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=7&artikel=7.03&z=2026-12-01&g=2026-12-01), door het teken A.6 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)).
 
 ##### Artikel 6.19. Zich laten drijven
 
@@ -1396,11 +1406,11 @@ Het andere schip moet dan zo nodig zijn koers of zijn snelheid wijzigen.
 
 - d. in de nabijheid van een niet-vrijvarende veerpont;
 
-- e. in een vak van de vaarweg, aangeduid door het teken A.9 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)).
+- e. in een vak van de vaarweg, aangeduid door het teken A.9 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)).
 
-2. Onverminderd [artikel 1.04](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=1&artikel=1.04&z=2026-06-17&g=2026-06-17) geldt het eerste lid, tweede volzin, onder b en c, niet ten opzichte van een klein schip.
+2. Onverminderd [artikel 1.04](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=1&artikel=1.04&z=2026-12-01&g=2026-12-01) geldt het eerste lid, tweede volzin, onder b en c, niet ten opzichte van een klein schip.
 
-3. Een schip moet bij het voorbijvaren van een schip, dat de tekens, voorgeschreven bij [artikel 3.25, eerste lid onder c](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II_.B&artikel=3.25&z=2026-06-17&g=2026-06-17), voert en bij het voorbijvaren van schepen, drijvende voorwerpen of drijvende inrichtingen, die de tekens, voorgeschreven bij [artikel 3.29, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=III&artikel=3.29&z=2026-06-17&g=2026-06-17), voeren, zijn snelheid verminderen, zoals bij het eerste lid is voorgeschreven. Het moet bovendien zo ver mogelijk daarvan verwijderd blijven.
+3. Een schip moet bij het voorbijvaren van een schip, dat de tekens, voorgeschreven bij [artikel 3.25, eerste lid onder c](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II_.B&artikel=3.25&z=2026-12-01&g=2026-12-01), voert en bij het voorbijvaren van schepen, drijvende voorwerpen of drijvende inrichtingen, die de tekens, voorgeschreven bij [artikel 3.29, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=III&artikel=3.29&z=2026-12-01&g=2026-12-01), voeren, zijn snelheid verminderen, zoals bij het eerste lid is voorgeschreven. Het moet bovendien zo ver mogelijk daarvan verwijderd blijven.
 
 ##### Artikel 6.21. Samenstelling van samenstellen
 
@@ -1414,21 +1424,21 @@ Wanneer in een duwstel of een gekoppeld samenstel één of meer schepen worden m
 
 ##### Artikel 6.22. Stremming van de scheepvaart en buiten gebruik gestelde gedeelten
 
-1. Indien de bevoegde autoriteit door een algemeen teken A.1 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)) te kennen geeft dat de scheepvaart is gestremd, moet een schip vóór dit teken stilhouden.
+1. Indien de bevoegde autoriteit door een algemeen teken A.1 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)) te kennen geeft dat de scheepvaart is gestremd, moet een schip vóór dit teken stilhouden.
 
 2. Op gedeelten van de vaarweg waar het teken:
 
-- a. A.1a ([bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)) is geplaatst, mag een schip met uitzondering van een klein schip zonder motor niet varen;
+- a. A.1a ([bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)) is geplaatst, mag een schip met uitzondering van een klein schip zonder motor niet varen;
 
-- b. A.12 ([bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)) is geplaatst, mag een motorschip niet varen.
+- b. A.12 ([bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)) is geplaatst, mag een motorschip niet varen.
 
 ##### Artikel 6.22a. Voorbijvaren van drijvende werktuigen in bedrijf en van vastgevaren of gezonken schepen ( Bijlage 3: schets 50a, 50b, 52)
 
-Het is verboden om een schip bedoeld in [artikel 3.25](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II_.B&artikel=3.25&z=2026-06-17&g=2026-06-17) voorbij te varen aan de zijde waar het toont:
+Het is verboden om een schip bedoeld in [artikel 3.25](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II_.B&artikel=3.25&z=2026-12-01&g=2026-12-01) voorbij te varen aan de zijde waar het toont:
 
-- -. het rode licht of de rode lichten bedoeld in [artikel 3.25, eerste lid onder b en d](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II_.B&artikel=3.25&z=2026-06-17&g=2026-06-17), of
+- -. het rode licht of de rode lichten bedoeld in [artikel 3.25, eerste lid onder b en d](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II_.B&artikel=3.25&z=2026-12-01&g=2026-12-01), of
 
-- -. het teken A.1 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)), de rode bol of de rode vlag bedoeld in [artikel 3.25, eerste lid onder b en d](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II_.B&artikel=3.25&z=2026-06-17&g=2026-06-17).
+- -. het teken A.1 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)), de rode bol of de rode vlag bedoeld in [artikel 3.25, eerste lid onder b en d](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II_.B&artikel=3.25&z=2026-12-01&g=2026-12-01).
 
 #### IV. veerponten
 
@@ -1448,23 +1458,23 @@ Het is verboden om een schip bedoeld in [artikel 3.25](https://wetten.overheid.n
 
 ##### Artikel 6.24. Doorvaren van bruggen en stuwen; algemene bepalingen
 
-1. De doorvaartopening van een brug of van een stuw, waar het vaarwater niet voldoende ruimte biedt voor de gelijktijdige doorvaart van twee schepen, is een engte zoals bedoeld in [artikel 6.07](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.07&z=2026-06-17&g=2026-06-17).
+1. De doorvaartopening van een brug of van een stuw, waar het vaarwater niet voldoende ruimte biedt voor de gelijktijdige doorvaart van twee schepen, is een engte zoals bedoeld in [artikel 6.07](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.07&z=2026-12-01&g=2026-12-01).
 
 2. Indien bij de doorvaartopening van een brug of van een stuw wordt getoond:
 
-- a. het teken A.10 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)), mag een schip in deze doorvaartopening niet varen buiten de begrenzing, aangeduid door de twee borden die dit teken vormen;
+- a. het teken A.10 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)), mag een schip in deze doorvaartopening niet varen buiten de begrenzing, aangeduid door de twee borden die dit teken vormen;
 
-- b. het teken D.2 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)), wordt aanbevolen in deze opening uitsluitend te varen binnen de begrenzing, aangeduid door de twee borden die dit teken vormen.
+- b. het teken D.2 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)), wordt aanbevolen in deze opening uitsluitend te varen binnen de begrenzing, aangeduid door de twee borden die dit teken vormen.
 
 ##### Artikel 6.25. Doorvaren van vaste bruggen
 
-1. Een schip mag niet varen door de doorvaartopening van een vaste brug waarboven een algemeen verbodsteken A.1 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)) wordt getoond.
+1. Een schip mag niet varen door de doorvaartopening van een vaste brug waarboven een algemeen verbodsteken A.1 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)) wordt getoond.
 
 2. Indien boven een doorvaartopening van een vaste brug wordt getoond:
 
-- a. het teken D.1*a* ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)), of
+- a. het teken D.1*a* ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)), of
 
-- b. het teken D.1*b* ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)), wordt aanbevolen bij voorkeur van deze doorvaartopening gebruik te maken.
+- b. het teken D.1*b* ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)), wordt aanbevolen bij voorkeur van deze doorvaartopening gebruik te maken.
 
 Ingeval van het teken onder *a* is de doorvaart vrij uit beide richtingen, ingeval van het teken onder *b* is de doorvaart uit de tegenovergestelde richting verboden.
 
@@ -1472,7 +1482,7 @@ Ingeval van het teken onder *a* is de doorvaart vrij uit beide richtingen, ingev
 
 ##### Artikel 6.26. Doorvaren van schipbruggen
 
-Onverminderd de [artikelen 6.07](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.07&z=2026-06-17&g=2026-06-17), [6.08](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.08&z=2026-06-17&g=2026-06-17) en [6.24](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=V&artikel=6.24&z=2026-06-17&g=2026-06-17) gelden voor het doorvaren van een schipbrug de volgende bepalingen:
+Onverminderd de [artikelen 6.07](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.07&z=2026-12-01&g=2026-12-01), [6.08](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.08&z=2026-12-01&g=2026-12-01) en [6.24](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=V&artikel=6.24&z=2026-12-01&g=2026-12-01) gelden voor het doorvaren van een schipbrug de volgende bepalingen:
 
 - a. een alleenvarend motorschip in afvaart, met uitzondering van een klein schip, mag een alleenvarend motorschip binnen een afstand van 1 km boven de schipbrug niet voorbijlopen. Alle andere schepen mogen elkaar binnen een afstand van 2 km boven de schipbrug niet voorbijlopen;
 
@@ -1484,15 +1494,15 @@ Onverminderd de [artikelen 6.07](https://wetten.overheid.nl/jci1.3:c:BWBR0006923
 
 ##### Artikel 6.27. Doorvaren van stuwen
 
-1. Een schip mag niet door een opening van een stuw varen, waarbij een algemeen teken A.1 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)) wordt getoond.
+1. Een schip mag niet door een opening van een stuw varen, waarbij een algemeen teken A.1 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)) wordt getoond.
 
-2. Een schip mag slechts door een opening van een stuw varen indien aan de rechter- en linkerzijde van deze opening een algemeen aanwijzingsteken E.1 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)) wordt getoond.
+2. Een schip mag slechts door een opening van een stuw varen indien aan de rechter- en linkerzijde van deze opening een algemeen aanwijzingsteken E.1 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)) wordt getoond.
 
 ##### Artikel 6.28. Doorvaren van sluizen
 
 1. Bij het naderen van een wachtplaats van een sluis moet een schip snelheid verminderen.
 
-Het moet ingeval het de sluis niet onmiddellijk mag of wil invaren en op de oever het teken B.5 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)) wordt getoond, vóór dit teken stilhouden.
+Het moet ingeval het de sluis niet onmiddellijk mag of wil invaren en op de oever het teken B.5 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)) wordt getoond, vóór dit teken stilhouden.
 
 2. Op een wachtplaats van een sluis en in een sluis moet een schip, dat uitgerust is met een marifooninstallatie welke voorzien is van de kanalen voor de nautische informatie, uitluisteren op het kanaal van de sluis.
 
@@ -1520,13 +1530,13 @@ Een klein schip kan niet verlangen afzonderlijk te worden geschut. Het mag de sl
 
 - f. moet een klein schip op enige afstand ligplaats nemen van een ander schip.
 
-8. Op de wachtplaats van een sluis en in een sluis moet een schip een zijwaartse afstand van ten minste 10 m in acht nemen ten opzichte van een schip of een samenstel dat het teken, bedoeld in [artikel 3.14, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17), voert. Deze verplichting geldt evenwel niet voor een schip of een samenstel dat eveneens dit teken voert, alsmede voor een schip bedoeld in [artikel 3.14, zevende lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17).
+8. Op de wachtplaats van een sluis en in een sluis moet een schip een zijwaartse afstand van ten minste 10 m in acht nemen ten opzichte van een schip of een samenstel dat het teken, bedoeld in [artikel 3.14, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01), voert. Deze verplichting geldt evenwel niet voor een schip of een samenstel dat eveneens dit teken voert, alsmede voor een schip bedoeld in [artikel 3.14, zevende lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01).
 
-9. Een schip of een samenstel dat de tekens, bedoeld in [artikel 3.14, tweede of derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17), voert, wordt afzonderlijk geschut.
+9. Een schip of een samenstel dat de tekens, bedoeld in [artikel 3.14, tweede of derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01), voert, wordt afzonderlijk geschut.
 
-10. Schepen en samenstellen die het kenteken, bedoeld in [artikel 2.06](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=2&artikel=2.06&z=2026-06-17&g=2026-06-17), voeren mogen de sluis niet binnenvaren indien er vloeibaar aardgas (LNG) vrijkomt buiten de LNG-installatie, of indien verwacht kan worden dat er vloeibaar aardgas (LNG) buiten de LNG-installatie zal vrijkomen tijdens het schutten.
+10. Schepen en samenstellen die het kenteken, bedoeld in [artikel 2.06](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=2&artikel=2.06&z=2026-12-01&g=2026-12-01), voeren mogen de sluis niet binnenvaren indien er vloeibaar aardgas (LNG) vrijkomt buiten de LNG-installatie, of indien verwacht kan worden dat er vloeibaar aardgas (LNG) buiten de LNG-installatie zal vrijkomen tijdens het schutten.
 
-11. Een schip of een samenstel dat het teken, bedoeld in [artikel 3.14, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17), voert, wordt niet tegelijk met een passagiersschip geschut.
+11. Een schip of een samenstel dat het teken, bedoeld in [artikel 3.14, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01), voert, wordt niet tegelijk met een passagiersschip geschut.
 
 12. Bij het naderen van een wachtplaats van een sluis, tijdens het schutten en bij het verlaten van de sluis moet een snel schip zijn snelheid zodanig verminderen, dat elke schade aan de sluis, aan andere schepen of drijvende werktuigen, alsmede elk gevaar voor personen aan boord van andere schepen of drijvende werktuigen dan wel aan de wal, ten gevolge van hinderlijke waterbeweging wordt vermeden.
 
@@ -1552,15 +1562,15 @@ Een schip in de sluis en op de wachtplaats daarvan is verplicht aan deze verkeer
 
 - b. één groen licht of twee groene lichten: het uitvaren is toegestaan.
 
-3. Het rode licht of de rode lichten, bedoeld in het eerste en tweede lid, kunnen worden vervangen door het bord van teken A.1 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)).
+3. Het rode licht of de rode lichten, bedoeld in het eerste en tweede lid, kunnen worden vervangen door het bord van teken A.1 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)).
 
-Het groene licht of de groene lichten, bedoeld in het eerste en tweede lid, kunnen worden vervangen door het bord van teken E.1 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)).
+Het groene licht of de groene lichten, bedoeld in het eerste en tweede lid, kunnen worden vervangen door het bord van teken E.1 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)).
 
 4. Bij het ontbreken van lichten of andere tekens mag een schip een sluis slechts in- en uitvaren na een verkeersaanwijzing door het sluispersoneel.
 
 ##### Artikel 6.29. Schutting bij voorrang
 
-In afwijking van [artikel 6.28, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=V&artikel=6.28&z=2026-06-17&g=2026-06-17), hebben recht op schutting bij voorrang:
+In afwijking van [artikel 6.28, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=V&artikel=6.28&z=2026-12-01&g=2026-12-01), hebben recht op schutting bij voorrang:
 
 - a. schepen van de bevoegde autoriteit, alsmede brandweer-, politie- en douaneboten van de Oeverstaten, die in verband met spoedeisende redenen van dienstvervulling onderweg zijn;
 
@@ -1582,9 +1592,9 @@ In afwijking van [artikel 6.28, derde lid](https://wetten.overheid.nl/jci1.3:c:B
 
 ##### Artikel 6.31. Stilliggende schepen
 
-1. Een schip dat in de vaargeul of in de nabijheid daarvan stilligt moet bij slecht zicht op de marifoon uitluisteren. Zodra het via de marifoon hoort dat andere schepen naderen dan wel zodra en zolang het van een naderend schip het geluidssein, voorgeschreven bij [artikel 6.32, tweede lid, onder d](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=VI&artikel=6.32&z=2026-06-17&g=2026-06-17), of [artikel 6.33, onder b](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=VI&artikel=6.33&z=2026-06-17&g=2026-06-17), hoort, moet het via de marifoon zijn positie opgeven.
+1. Een schip dat in de vaargeul of in de nabijheid daarvan stilligt moet bij slecht zicht op de marifoon uitluisteren. Zodra het via de marifoon hoort dat andere schepen naderen dan wel zodra en zolang het van een naderend schip het geluidssein, voorgeschreven bij [artikel 6.32, tweede lid, onder d](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=VI&artikel=6.32&z=2026-12-01&g=2026-12-01), of [artikel 6.33, onder b](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=VI&artikel=6.33&z=2026-12-01&g=2026-12-01), hoort, moet het via de marifoon zijn positie opgeven.
 
-2. Een schip als bedoeld in het eerste lid, dat geen gebruik van marifoon kan maken moet, zodra en zolang het van een naderend schip het geluidssein, voorgeschreven bij [artikel 6.32, tweede lid, onder d](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=VI&artikel=6.32&z=2026-06-17&g=2026-06-17), of [artikel 6.33, onder b](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=VI&artikel=6.33&z=2026-06-17&g=2026-06-17), hoort, als mistsein «één reeks klokslagen» geven. Het schip moet dit sein herhalen met tussenpozen van ten hoogste één minuut.
+2. Een schip als bedoeld in het eerste lid, dat geen gebruik van marifoon kan maken moet, zodra en zolang het van een naderend schip het geluidssein, voorgeschreven bij [artikel 6.32, tweede lid, onder d](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=VI&artikel=6.32&z=2026-12-01&g=2026-12-01), of [artikel 6.33, onder b](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=VI&artikel=6.33&z=2026-12-01&g=2026-12-01), hoort, als mistsein «één reeks klokslagen» geven. Het schip moet dit sein herhalen met tussenpozen van ten hoogste één minuut.
 
 3. Het eerste en tweede lid zijn niet van toepassing op andere schepen van een duwstel dan de duwboot. Bij een gekoppeld samenstel zijn zij slechts op één schip van het samenstel van toepassing.
 
@@ -1656,11 +1666,11 @@ Indien de bijboot voor het van of aan boord gaan wordt gebruikt, met een hoogtev
 
 - b. in een vak aangewezen door de bevoegde autoriteit;
 
-- c. in een vak aangeduid door het teken A.5 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)), waarbij het verbod van toepassing is aan de zijde van de vaarweg waar het teken is aangebracht;
+- c. in een vak aangeduid door het teken A.5 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)), waarbij het verbod van toepassing is aan de zijde van de vaarweg waar het teken is aangebracht;
 
 - d. onder een brug of onder een hoogspanningslijn;
 
-- e. in een engte zoals bedoeld in [artikel 6.07](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.07&z=2026-06-17&g=2026-06-17) en in de nabijheid daarvan, en in een vak waar als gevolg van het stilliggen een engte zou ontstaan en in de nabijheid daarvan;
+- e. in een engte zoals bedoeld in [artikel 6.07](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.07&z=2026-12-01&g=2026-12-01) en in de nabijheid daarvan, en in een vak waar als gevolg van het stilliggen een engte zou ontstaan en in de nabijheid daarvan;
 
 - f. waar in de vaarweg een andere vaarweg, daaronder begrepen een haven, uitmondt;
 
@@ -1668,13 +1678,13 @@ Indien de bijboot voor het van of aan boord gaan wordt gebruikt, met een hoogtev
 
 - h. in de route van schepen die aan een aanlegplaats willen aanleggen of van daar vertrekken;
 
-- i. op plaatsen om te keren, aangeduid door het teken E.8 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17));
+- i. op plaatsen om te keren, aangeduid door het teken E.8 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01));
 
-- k. evenwijdig aan een schip dat het bord bedoeld in [artikel 3.33](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=III&artikel=3.33&z=2026-06-17&g=2026-06-17) voert, binnen de afstand die op de witte driehoek van dit bord in meters is aangegeven;
+- k. evenwijdig aan een schip dat het bord bedoeld in [artikel 3.33](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=III&artikel=3.33&z=2026-12-01&g=2026-12-01) voert, binnen de afstand die op de witte driehoek van dit bord in meters is aangegeven;
 
-- l. in een door het teken A.5.1 ([bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)) aangeduid vak, waarvan de breedte op het teken in meters is aangegeven. De breedte is vanaf het teken te rekenen.
+- l. in een door het teken A.5.1 ([bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)) aangeduid vak, waarvan de breedte op het teken in meters is aangegeven. De breedte is vanaf het teken te rekenen.
 
-2. Op een gedeelte van de vaarweg waar het ligplaats nemen is verboden ingevolge het eerste lid, onder *a* tot en met *d*, mogen schepen, drijvende voorwerpen en drijvende inrichtingen evenwel ligplaats nemen op de bijzondere ligplaatsen, aangeduid door één der tekens E.5 tot en met E.7 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)), met inachtneming van de [artikelen 7.03 tot en met 7.06](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=7&artikel=7.03&z=2026-06-17&g=2026-06-17).
+2. Op een gedeelte van de vaarweg waar het ligplaats nemen is verboden ingevolge het eerste lid, onder *a* tot en met *d*, mogen schepen, drijvende voorwerpen en drijvende inrichtingen evenwel ligplaats nemen op de bijzondere ligplaatsen, aangeduid door één der tekens E.5 tot en met E.7 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)), met inachtneming van de [artikelen 7.03 tot en met 7.06](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=7&artikel=7.03&z=2026-12-01&g=2026-12-01).
 
 ##### Artikel 7.03. Ankeren en het gebruik van spudpalen
 
@@ -1682,11 +1692,11 @@ Indien de bijboot voor het van of aan boord gaan wordt gebruikt, met een hoogtev
 
 - a. op een gedeelte van de vaarweg waar bij algemene regeling ankeren is verboden;
 
-- b. in een vak aangeduid door het teken A.6 ([bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)), aan de zijde van de vaarweg waar het teken is aangebracht.
+- b. in een vak aangeduid door het teken A.6 ([bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)), aan de zijde van de vaarweg waar het teken is aangebracht.
 
-2. Op een gedeelte van de vaarweg waar ankeren en het gebruik van spudpalen ingevolge het eerste lid, onder a, verboden zijn, mogen een schip, een drijvend voorwerp en een drijvende inrichting evenwel ankeren in een vak aangeduid door het teken E.6 ([bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)), aan de zijde van de vaarweg waar het teken is aangebracht.
+2. Op een gedeelte van de vaarweg waar ankeren en het gebruik van spudpalen ingevolge het eerste lid, onder a, verboden zijn, mogen een schip, een drijvend voorwerp en een drijvende inrichting evenwel ankeren in een vak aangeduid door het teken E.6 ([bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)), aan de zijde van de vaarweg waar het teken is aangebracht.
 
-3. Op een gedeelte van de vaarweg waar ankeren en het gebruik van spudpalen ingevolge het eerste lid, onder a, verboden zijn, mogen een schip, een drijvend voorwerp en een drijvende inrichting evenwel spudpalen gebruiken, in een vak aangeduid door het teken E.6.1 ([bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)), aan de zijde van de vaarweg waar het teken is aangebracht.
+3. Op een gedeelte van de vaarweg waar ankeren en het gebruik van spudpalen ingevolge het eerste lid, onder a, verboden zijn, mogen een schip, een drijvend voorwerp en een drijvende inrichting evenwel spudpalen gebruiken, in een vak aangeduid door het teken E.6.1 ([bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)), aan de zijde van de vaarweg waar het teken is aangebracht.
 
 ##### Artikel 7.04. Meren
 
@@ -1694,29 +1704,29 @@ Indien de bijboot voor het van of aan boord gaan wordt gebruikt, met een hoogtev
 
 - a. op een gedeelte van de vaarweg waar bij algemene regeling meren is verboden;
 
-- b. in een vak aangeduid door het teken A.7 ([bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)), aan de zijde van de vaarweg waar het teken is aangebracht.
+- b. in een vak aangeduid door het teken A.7 ([bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)), aan de zijde van de vaarweg waar het teken is aangebracht.
 
-2. Op een gedeelte van de vaarweg waar het meren aan de oever ingevolge het eerste lid, onder *a*, is verboden, mogen een schip, een drijvend voorwerp en een drijvende inrichting evenwel meren in een vak aangeduid door één der tekens E.7 of E.7.1 ([bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)), aan de zijde van de vaarweg waar het teken is aangebracht.
+2. Op een gedeelte van de vaarweg waar het meren aan de oever ingevolge het eerste lid, onder *a*, is verboden, mogen een schip, een drijvend voorwerp en een drijvende inrichting evenwel meren in een vak aangeduid door één der tekens E.7 of E.7.1 ([bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)), aan de zijde van de vaarweg waar het teken is aangebracht.
 
 3. Het is verboden bij meren of verhalen gebruik te maken van bomen, relingen, palen, perceelsafscheidingen, zuilen, metalen ladders, leuningen enz.
 
 ##### Artikel 7.05. Ligplaatsen
 
-1. Op een ligplaats aangeduid door het teken E.5 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)) mogen een schip en een drijvend voorwerp slechts ligplaats nemen aan de zijde van de vaarweg waar het teken is aangebracht.
+1. Op een ligplaats aangeduid door het teken E.5 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)) mogen een schip en een drijvend voorwerp slechts ligplaats nemen aan de zijde van de vaarweg waar het teken is aangebracht.
 
-2. Op een ligplaats aangeduid door het teken E.5.1 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)) mogen een schip en een drijvend voorwerp slechts ligplaats nemen binnen de afstand te rekenen vanaf het teken die daarop in meters is aangegeven.
+2. Op een ligplaats aangeduid door het teken E.5.1 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)) mogen een schip en een drijvend voorwerp slechts ligplaats nemen binnen de afstand te rekenen vanaf het teken die daarop in meters is aangegeven.
 
-3. Op een ligplaats aangeduid door het teken E.5.2 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)) mogen een schip en een drijvend voorwerp slechts ligplaats nemen tussen de beide afstanden, te rekenen vanaf het teken, die daarop in meters zijn aangegeven.
+3. Op een ligplaats aangeduid door het teken E.5.2 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)) mogen een schip en een drijvend voorwerp slechts ligplaats nemen tussen de beide afstanden, te rekenen vanaf het teken, die daarop in meters zijn aangegeven.
 
-4. Op een ligplaats aangeduid door het teken E.5.3 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)) mogen aan de zijde van de vaarweg waar het teken is aangebracht niet meer schepen en drijvende voorwerpen naast elkaar ligplaats nemen dan op het teken in Romeinse cijfers is aangegeven.
+4. Op een ligplaats aangeduid door het teken E.5.3 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)) mogen aan de zijde van de vaarweg waar het teken is aangebracht niet meer schepen en drijvende voorwerpen naast elkaar ligplaats nemen dan op het teken in Romeinse cijfers is aangegeven.
 
 ##### Artikel 7.06. Gereserveerde ligplaatsen
 
-1. Op een ligplaats aangeduid door één der tekens E.5.4 tot en met E.5.15 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)) mag slechts een schip ligplaats nemen dat behoort tot de categorie, waarop het teken van toepassing is.
+1. Op een ligplaats aangeduid door één der tekens E.5.4 tot en met E.5.15 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)) mag slechts een schip ligplaats nemen dat behoort tot de categorie, waarop het teken van toepassing is.
 
 2. Op de ligplaatsen moeten de schepen, indien geen andere voorschriften zijn vastgesteld, langszijde van elkaar en zo dicht mogelijk bij de oever aan de zijde van de vaarweg, waar het teken is aangebracht, ligplaats nemen.
 
-3. Op ligplaatsen waar het teken B.12 ([bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)) is geplaatst, zijn alle schepen verplicht zich aan een bedrijfsklare walstroomaansluiting aan te sluiten en moet de volledige behoefte aan elektrische energie tijdens het stilliggen daaruit worden gedekt. Uitzonderingen van de in de eerste volzin bedoelde verplichting kunnen op een toegevoegd rechthoekig wit bord, dat onder het teken B.12 is aangebracht, worden aangegeven.
+3. Op ligplaatsen waar het teken B.12 ([bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)) is geplaatst, zijn alle schepen verplicht zich aan een bedrijfsklare walstroomaansluiting aan te sluiten en moet de volledige behoefte aan elektrische energie tijdens het stilliggen daaruit worden gedekt. Uitzonderingen van de in de eerste volzin bedoelde verplichting kunnen op een toegevoegd rechthoekig wit bord, dat onder het teken B.12 is aangebracht, worden aangegeven.
 
 4. Het derde lid is niet van toepassing op schepen die tijdens het stilliggen uitsluitend van een energievoorziening gebruikmaken, die geen geluid alsmede geen schadelijke gassen en luchtverontreinigende deeltjes veroorzaakt.
 
@@ -1724,17 +1734,17 @@ Indien de bijboot voor het van of aan boord gaan wordt gebruikt, met een hoogtev
 
 1. Bij het ligplaats nemen moeten een schip, een duwstel en een gekoppeld samenstel ten opzichte van een ander schip, duwstel of gekoppeld samenstel de volgende minimum afstanden in acht nemen:
 
-- a. 10 m indien één van hen het teken, bedoeld in [artikel 3.14, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17), voert;
+- a. 10 m indien één van hen het teken, bedoeld in [artikel 3.14, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01), voert;
 
-- b. 50 m indien één van hen de tekens, bedoeld in [artikel 3.14, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17) voert;
+- b. 50 m indien één van hen de tekens, bedoeld in [artikel 3.14, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01) voert;
 
-- c. 100 m indien één van hen de tekens, bedoeld in [artikel 3.14, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17), voert.
+- c. 100 m indien één van hen de tekens, bedoeld in [artikel 3.14, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01), voert.
 
 2. De verplichting bedoeld in het eerste lid, onder *a*, geldt niet:
 
 - a. voor een schip, duwstel of gekoppeld samenstel dat eveneens dit teken voert;
 
-- b. voor een schip dat dit teken niet voert, maar dat voorzien is van een certificaat van goedkeuring bedoeld in het ADN, nr. 1.16.1.1.1, en dat voldoet aan de veiligheidsvoorschriften die gelden voor een schip bedoeld in [artikel 3.14, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17).
+- b. voor een schip dat dit teken niet voert, maar dat voorzien is van een certificaat van goedkeuring bedoeld in het ADN, nr. 1.16.1.1.1, en dat voldoet aan de veiligheidsvoorschriften die gelden voor een schip bedoeld in [artikel 3.14, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01).
 
 3. De bevoegde autoriteit kan voor het ligplaats nemen in bijzondere gevallen uitzonderingen toestaan.
 
@@ -1742,9 +1752,9 @@ Indien de bijboot voor het van of aan boord gaan wordt gebruikt, met een hoogtev
 
 1. Een ter zake kundige bewaker moet zich voortdurend bevinden aan boord:
 
-- a. van een stilliggend schip dat het kenteken, bedoeld in [artikel 2.06](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=2&artikel=2.06&z=2026-06-17&g=2026-06-17) voert,
+- a. van een stilliggend schip dat het kenteken, bedoeld in [artikel 2.06](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=2&artikel=2.06&z=2026-12-01&g=2026-12-01) voert,
 
-- b. van een stilliggend schip dat een teken als bedoeld in [artikel 3.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17) voert en
+- b. van een stilliggend schip dat een teken als bedoeld in [artikel 3.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01) voert en
 
 - c. van een stilliggend passagiersschip wanneer er passagiers aan boord zijn.
 
@@ -1754,7 +1764,7 @@ Indien de bijboot voor het van of aan boord gaan wordt gebruikt, met een hoogtev
 
 - b. bij schepen als bedoeld in het eerste lid, onderdeel b, houder is van een verklaring van deskundigen overeenkomstig [artikel 14.01 van het Reglement betreffende het Scheepvaartpersoneel op de Rijn](https://wetten.overheid.nl/jci1.3:c:BWBR0030215&artikel=14.01).
 
-3. Aan boord van een stilliggend schip dat het kenteken, bedoeld in [artikel 2.06](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=2&artikel=2.06&z=2026-06-17&g=2026-06-17) voert is de aanwezigheid van een ter zake kundige bewaker niet vereist indien
+3. Aan boord van een stilliggend schip dat het kenteken, bedoeld in [artikel 2.06](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=2&artikel=2.06&z=2026-12-01&g=2026-12-01) voert is de aanwezigheid van een ter zake kundige bewaker niet vereist indien
 
 - a. vloeibaar aardgas (LNG) aan boord van het schip niet als brandstof wordt verbruikt,
 
@@ -1762,7 +1772,7 @@ Indien de bijboot voor het van of aan boord gaan wordt gebruikt, met een hoogtev
 
 - c. het schip onder toezicht is gesteld van een persoon die, zo nodig, snel kan ingrijpen.
 
-4. Aan boord van een stilliggend schip als bedoeld in [artikel 3.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17) is de aanwezigheid van een ter zake kundige bewaker niet vereist indien
+4. Aan boord van een stilliggend schip als bedoeld in [artikel 3.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01) is de aanwezigheid van een ter zake kundige bewaker niet vereist indien
 
 - a. het schip in een havenbekken stilligt, en indien
 
@@ -1790,7 +1800,7 @@ respectievelijk 12 m,
 
 en wanneer dit bovendien is vermeld in het Certificaat van Onderzoek of het overeenkomstig het [Reglement Onderzoek schepen op de Rijn](https://wetten.overheid.nl/jci1.3:c:BWBR0025973) als gelijkwaardig erkende certificaat van de duwboot.
 
-Het samenstel, gevormd door een duwstel dat sleepdienst verricht, is een sleep zoals bedoeld in [artikel 1.01, onder *d*](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=1&artikel=1.01&z=2026-06-17&g=2026-06-17); het duwstel is in dat geval gelijkgesteld met een motorschip aan de kop van een sleep.
+Het samenstel, gevormd door een duwstel dat sleepdienst verricht, is een sleep zoals bedoeld in [artikel 1.01, onder *d*](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=1&artikel=1.01&z=2026-12-01&g=2026-12-01); het duwstel is in dat geval gelijkgesteld met een motorschip aan de kop van een sleep.
 
 ##### Artikel 8.02. Duwstellen met andere schepen dan duwbakken
 
@@ -1856,9 +1866,9 @@ Personen aan boord van een duwstel moeten zich gemakkelijk en zonder gevaar kunn
 
 1. Bij een gebeurtenis of een ongeval waardoor een vervoerde gevaarlijke stof zou kunnen vrijkomen moet, indien de bemanning niet in staat is de daaruit voor personen of voor de scheepvaart voortvloeiende gevaren op te heffen, het "blijf weg"-sein worden gegeven voor:
 
-- a. tankschepen die de tekens bedoeld in [artikel 3.14, eerste of tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17), moeten voeren, en
+- a. tankschepen die de tekens bedoeld in [artikel 3.14, eerste of tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01), moeten voeren, en
 
-- b. schepen die de tekens bedoeld in [artikel 3.14, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17), moeten voeren.
+- b. schepen die de tekens bedoeld in [artikel 3.14, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01), moeten voeren.
 
 Dit voorschrift geldt niet voor duwbakken en andere schepen niet zijnde motorschepen.
 
@@ -1866,7 +1876,7 @@ Wanneer deze evenwel deel uitmaken van een samenstel, moet het "blijf weg"-sein 
 
 2. Het "blijf weg"-sein bestaat uit een geluids- en een lichtsein.
 
-Het geluidssein bestaat uit een gedurende ten minste 15 achtereenvolgende minuten voortdurend herhalen van "één korte stoot", gevolgd door "één lange stoot". Gelijktijdig met het geluidssein moet het lichtsein bedoeld in [artikel 4.01, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=4&paragraaf=I&artikel=4.01&z=2026-06-17&g=2026-06-17), worden getoond.
+Het geluidssein bestaat uit een gedurende ten minste 15 achtereenvolgende minuten voortdurend herhalen van "één korte stoot", gevolgd door "één lange stoot". Gelijktijdig met het geluidssein moet het lichtsein bedoeld in [artikel 4.01, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=4&paragraaf=I&artikel=4.01&z=2026-12-01&g=2026-12-01), worden getoond.
 
 Het "blijf weg"-sein moet na ingeschakeld te zijn automatisch blijven functioneren. Het bedieningsmechanisme moet zodanig zijn uitgevoerd, dat het sein niet ongewild in werking kan treden.
 
@@ -1940,11 +1950,11 @@ Toegangen en openingen mogen slechts indien noodzakelijk voor korte tijd met toe
 
 1. Dit artikel geldt voor het gehele traject tussen km 173,55 (begin van het omleidingskanaal van het stuwcomplex Kembs) en km 335,70 (einde van het omleidingskanaal van het stuwcomplex Iffezheim), met inbegrip van het zijkanaal tussen km 173,55 en km 226,54 (einde van het omleidingskanaal van het stuwcomplex Vogelgrün) en de omleidingen van de gekanaliseerde Rijn te Marckolsheim, Rheinau, Gerstheim en Straatsburg.
 
-2. De [artikelen 6.04](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.04&z=2026-06-17&g=2026-06-17) en [6.05](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.05&z=2026-06-17&g=2026-06-17) zijn niet van toepassing op de hierboven genoemde trajekten.
+2. De [artikelen 6.04](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.04&z=2026-12-01&g=2026-12-01) en [6.05](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.05&z=2026-12-01&g=2026-12-01) zijn niet van toepassing op de hierboven genoemde trajekten.
 
 3. Een schip moet bij ontmoeten zo nodig zijn stuurboordswal houden om het voorbijvaren zonder gevaar bakboord op bakboord te kunnen doen geschieden.
 
-4. In afwijking van het tweede en derde lid mag een schip, dat zich in de onmiddellijke omgeving van de sluizen bevindt, verzoeken, dat het voorbijvaren overeenkomstig de [artikelen 6.04](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.04&z=2026-06-17&g=2026-06-17) en [6.05](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.05&z=2026-06-17&g=2026-06-17) stuurboord op stuurboord zal plaatsvinden mits het zich er van heeft vergewist, dat daaraan zonder gevaar kan worden voldaan.
+4. In afwijking van het tweede en derde lid mag een schip, dat zich in de onmiddellijke omgeving van de sluizen bevindt, verzoeken, dat het voorbijvaren overeenkomstig de [artikelen 6.04](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.04&z=2026-12-01&g=2026-12-01) en [6.05](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.05&z=2026-12-01&g=2026-12-01) stuurboord op stuurboord zal plaatsvinden mits het zich er van heeft vergewist, dat daaraan zonder gevaar kan worden voldaan.
 
 Hetzelfde geldt bovendien voor kanaalspitsen (lengte: 38,50 m), al dan niet gesleept, in opvaart op de volgende riviergedeelten:
 
@@ -1952,9 +1962,9 @@ Hetzelfde geldt bovendien voor kanaalspitsen (lengte: 38,50 m), al dan niet gesl
 
 - b. stuwpand Marckolsheim tussen km 228,00 en de sluizen te Vogelgrün.
 
-5. Een schip mag op de Rijn boven- en benedenstrooms van een stuw de grenslijn niet overschrijden die op iedere oever is aangeduid door een algemeen verbodsteken A.1 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)).
+5. Een schip mag op de Rijn boven- en benedenstrooms van een stuw de grenslijn niet overschrijden die op iedere oever is aangeduid door een algemeen verbodsteken A.1 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)).
 
-6. Een schip mag niet de toe- en afvoerkanalen van de elektrische centrales binnenvaren. Het begin en het einde van deze kanalen zijn aangeduid door een algemeen verbodsteken A.1 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)).
+6. Een schip mag niet de toe- en afvoerkanalen van de elektrische centrales binnenvaren. Het begin en het einde van deze kanalen zijn aangeduid door een algemeen verbodsteken A.1 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)).
 
 7. Een schip mag slechts keren op de keerplaatsen, welke zijn gelegen stroomopwaarts van de bovenstroomse voorhavens van de sluizen, evenals in de benedenstroomse voorhavens daarvan en in het benedenstroomse toeleidingskanaal van de meest benede nstrooms gelegen sluizen.
 
@@ -1970,11 +1980,11 @@ Deze beperking geldt niet voor kleine schepen.
 
 10. Een schip met een breedte van meer dan 11,45 m mag geen gebruik maken van de kleine sluizen van de sluiscomplexen te Ottmarsheim, Fessenheim, Vogelgrün, Rhinau, Gerstheim en Straatsburg.
 
-11. Op het Grand Canal d’Alsace en de gekanaliseerde Rijn tot km 294,00 mag de ten minste voorgeschreven hoogte van de lichten en dagtekens, bedoeld in de [artikelen 3.08](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.08&z=2026-06-17&g=2026-06-17), [3.09](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.09&z=2026-06-17&g=2026-06-17), [3.10](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.10&z=2026-06-17&g=2026-06-17), [3.13](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.13&z=2026-06-17&g=2026-06-17), [3.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17), [3.15](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.15&z=2026-06-17&g=2026-06-17) en [3.29](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=III&artikel=3.29&z=2026-06-17&g=2026-06-17) zoveel worden verminderd als nodig is om onder kunstwerken te kunnen doorvaren, waarbij alle maatregelen moeten worden genomen om te verzekeren, dat de verschillende lichten en dagtekens zichtbaar blijven.
+11. Op het Grand Canal d’Alsace en de gekanaliseerde Rijn tot km 294,00 mag de ten minste voorgeschreven hoogte van de lichten en dagtekens, bedoeld in de [artikelen 3.08](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.08&z=2026-12-01&g=2026-12-01), [3.09](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.09&z=2026-12-01&g=2026-12-01), [3.10](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.10&z=2026-12-01&g=2026-12-01), [3.13](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.13&z=2026-12-01&g=2026-12-01), [3.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01), [3.15](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.15&z=2026-12-01&g=2026-12-01) en [3.29](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=III&artikel=3.29&z=2026-12-01&g=2026-12-01) zoveel worden verminderd als nodig is om onder kunstwerken te kunnen doorvaren, waarbij alle maatregelen moeten worden genomen om te verzekeren, dat de verschillende lichten en dagtekens zichtbaar blijven.
 
 ##### Artikel 9.03. Voorbijvaren van de veerpont Seltz-Plittersdorf
 
-Voor het voorbijvaren van de veerpont Seltz-Plittersdorf (km 340,35) is [artikel 6.26](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=V&artikel=6.26&z=2026-06-17&g=2026-06-17) van toepassing.
+Voor het voorbijvaren van de veerpont Seltz-Plittersdorf (km 340,35) is [artikel 6.26](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=V&artikel=6.26&z=2026-12-01&g=2026-12-01) van toepassing.
 
 ##### Artikel 9.04. Ontmoeten: Afwijking van de hoofdregels
 
@@ -1984,9 +1994,9 @@ Voor het voorbijvaren van de veerpont Seltz-Plittersdorf (km 340,35) is [artikel
 
 - b. op het riviergedeelte tussen Duisburg (km 769,00) en de Duits-Nederlandse grens (km 857,68).
 
-2. In afwijking van [artikel 6.04](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.04&z=2026-06-17&g=2026-06-17) moeten een opvarend schip en een afvarend schip bij het ontmoeten zo ver stuurboord houden als nodig is om het voorbijvaren zonder gevaar bakboord op bakboord te kunnen doen geschieden.
+2. In afwijking van [artikel 6.04](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.04&z=2026-12-01&g=2026-12-01) moeten een opvarend schip en een afvarend schip bij het ontmoeten zo ver stuurboord houden als nodig is om het voorbijvaren zonder gevaar bakboord op bakboord te kunnen doen geschieden.
 
-3. Een opvarend schip mag verlangen, dat het voorbijvaren overeenkomstig [artikel 6.04](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.04&z=2026-06-17&g=2026-06-17) stuurboord op stuurboord plaatsvindt, wanneer het zich naar een nevenvaarweg, een haven, een laad- of losplaats, een steiger of een ligplaats aan de rechteroever wil begeven, of wanneer het van een aan de rechteroever gelegen laad- of losplaats, steiger of ligplaats wil vertrekken, of wanneer het een nevenvaarweg, of een haven gelegen aan de rechterzijde van de vaarweg wil uitvaren. Het mag dit verlangen evenwel slechts kenbaar maken nadat het zich heeft vergewist, dat daaraan zonder gevaar kan worden voldaan.
+3. Een opvarend schip mag verlangen, dat het voorbijvaren overeenkomstig [artikel 6.04](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.04&z=2026-12-01&g=2026-12-01) stuurboord op stuurboord plaatsvindt, wanneer het zich naar een nevenvaarweg, een haven, een laad- of losplaats, een steiger of een ligplaats aan de rechteroever wil begeven, of wanneer het van een aan de rechteroever gelegen laad- of losplaats, steiger of ligplaats wil vertrekken, of wanneer het een nevenvaarweg, of een haven gelegen aan de rechterzijde van de vaarweg wil uitvaren. Het mag dit verlangen evenwel slechts kenbaar maken nadat het zich heeft vergewist, dat daaraan zonder gevaar kan worden voldaan.
 
 4. In afvaart mag:
 
@@ -1996,13 +2006,13 @@ Voor het voorbijvaren van de veerpont Seltz-Plittersdorf (km 340,35) is [artikel
 
 - c. een duwstel, indien het zich naar een laad- of los- of aanlegplaats of een ligplaats aan de linkeroever wil begeven, van een opvarend schip verlangen, dat het voorbijvaren stuurboord op stuurboord plaatsvindt. Zij mogen dit verlangen evenwel slechts kenbaar maken, indien zij zich er van hebben vergewist, dat daaraan zonder gevaar kan worden voldaan.
 
-5. Een afvarend schip, als bedoeld in het vierde lid, dat het voorbijvaren stuurboord op stuurboord wil doen geschieden, moet tijdig "twee korte stoten" geven en bovendien de in [artikel 6.04, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.04&z=2026-06-17&g=2026-06-17), bedoelde tekens tonen.
+5. Een afvarend schip, als bedoeld in het vierde lid, dat het voorbijvaren stuurboord op stuurboord wil doen geschieden, moet tijdig "twee korte stoten" geven en bovendien de in [artikel 6.04, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.04&z=2026-12-01&g=2026-12-01), bedoelde tekens tonen.
 
-Een opvarend schip moet aan het verlangen van het afvarende schip voldoen en dit bevestigen door het geven van "twee korte stoten" en het tonen van de in [artikel 6.04, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.04&z=2026-06-17&g=2026-06-17), bedoelde tekens.
+Een opvarend schip moet aan het verlangen van het afvarende schip voldoen en dit bevestigen door het geven van "twee korte stoten" en het tonen van de in [artikel 6.04, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.04&z=2026-12-01&g=2026-12-01), bedoelde tekens.
 
 Zodra te vrezen is, dat de bedoeling van het afvarende schip door het opvarende schip niet is begrepen, moet het afvarende schip de in de eerste alinea van dit lid bedoelde geluidsseinen herhalen.
 
-6. [Artikel 6.05](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.05&z=2026-06-17&g=2026-06-17) is niet van toepassing.
+6. [Artikel 6.05](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.05&z=2026-12-01&g=2026-12-01) is niet van toepassing.
 
 ##### Artikel 9.05. Varen op gelijke hoogte door schepen en samenstellen
 
@@ -2044,9 +2054,9 @@ Tussen Geisenheim (km 524,00) en Rhens (km 582,00) is het windsurfen verboden.
 
 - a. Tussen Lorch (km 540,20) en St. Goar (km 556,00) moet een opvarend schip de linkeroever en een afvarend schip de rechteroever houden.
 
-- b. Een opvarend schip of een afvarend schip als bedoeld in [artikel 9.04, vierde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=II&hoofdstuk=9&artikel=9.04&z=2026-06-17&g=2026-06-17), mag onder de in [artikel 9.04, derde of vierde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=II&hoofdstuk=9&artikel=9.04&z=2026-06-17&g=2026-06-17), genoemde voorwaarden verlangen, dat het voorbijvaren stuurboord op stuurboord plaatsvindt. In dat geval moeten geluidsseinen worden gegeven en dagtekens worden getoond overeenkomstig [artikel 9.04, vijfde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=II&hoofdstuk=9&artikel=9.04&z=2026-06-17&g=2026-06-17). [Artikel 6.05](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.05&z=2026-06-17&g=2026-06-17) is niet van toepassing.
+- b. Een opvarend schip of een afvarend schip als bedoeld in [artikel 9.04, vierde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=II&hoofdstuk=9&artikel=9.04&z=2026-12-01&g=2026-12-01), mag onder de in [artikel 9.04, derde of vierde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=II&hoofdstuk=9&artikel=9.04&z=2026-12-01&g=2026-12-01), genoemde voorwaarden verlangen, dat het voorbijvaren stuurboord op stuurboord plaatsvindt. In dat geval moeten geluidsseinen worden gegeven en dagtekens worden getoond overeenkomstig [artikel 9.04, vijfde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=II&hoofdstuk=9&artikel=9.04&z=2026-12-01&g=2026-12-01). [Artikel 6.05](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.05&z=2026-12-01&g=2026-12-01) is niet van toepassing.
 
-- c. De schipper van een schip of een samenstel met een lengte van meer dan 110 m moet zich overeenkomstig [artikel 12.03, tweede lid en zesde lid, onder b](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=II&hoofdstuk=12&artikel=12.03&z=2026-06-17&g=2026-06-17), melden.
+- c. De schipper van een schip of een samenstel met een lengte van meer dan 110 m moet zich overeenkomstig [artikel 12.03, tweede lid en zesde lid, onder b](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=II&hoofdstuk=12&artikel=12.03&z=2026-12-01&g=2026-12-01), melden.
 
 4. Monding van de Moezel
 
@@ -2056,7 +2066,7 @@ Tussen km 592,05 en km 593,55 moet een opvarend schip dat niet de Moezel wil inv
 
 - a. Alvorens de havens van Hochfeld, de buitenhaven van Duisburg, de Parallelhaven van Duisburg, het havenkanaal van Ruhrort en de voorhaven van Ruhrort in te varen, moet een afvarend schip op stroom opdraaien. Het mag eerst invaren, wanneer het recht op stroom ligt en de havenmond kan overzien.
 
-- b. Tussen km 775,50 en km 785,50 is zeilen zonder vergunning overeenkomstig [artikel 1.23](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=1&artikel=1.23&z=2026-06-17&g=2026-06-17) verboden.
+- b. Tussen km 775,50 en km 785,50 is zeilen zonder vergunning overeenkomstig [artikel 1.23](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=1&artikel=1.23&z=2026-12-01&g=2026-12-01) verboden.
 
 6. Wesel
 
@@ -2110,7 +2120,7 @@ moet des nachts de lichten, bedoeld in artikel 3.08, eerste lid, voeren en ongev
 
 ##### Artikel 9.11. Varen bij slecht zicht benedenstrooms van het Spijksche Veer
 
-Een schip dat bij slecht zicht benedenstrooms van het Spijksche Veer (km. 857,40) vaart, moet zoveel mogelijk zijn stuurboordswal houden. De [artikelen 6.04](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.04&z=2026-06-17&g=2026-06-17) en [6.05](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.05&z=2026-06-17&g=2026-06-17) zijn niet van toepassing.
+Een schip dat bij slecht zicht benedenstrooms van het Spijksche Veer (km. 857,40) vaart, moet zoveel mogelijk zijn stuurboordswal houden. De [artikelen 6.04](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.04&z=2026-12-01&g=2026-12-01) en [6.05](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=II&artikel=6.05&z=2026-12-01&g=2026-12-01) zijn niet van toepassing.
 
 ##### Artikel 9.12. Boven-Rijn en Waal
 
@@ -2138,9 +2148,9 @@ Een schip dat bij slecht zicht benedenstrooms van het Spijksche Veer (km. 857,40
 
 - b. daar waar de plaatselijke omstandigheden het noodzakelijk maken dichter bij de oever te varen dan onder *a* is aangegeven moeten de in dat onderdeel bedoelde schepen desalniettemin zo ver mogelijk uit de oevers blijven en hun snelheid verminderen;
 
-- c. [artikel 9.04](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=II&hoofdstuk=9&artikel=9.04&z=2026-06-17&g=2026-06-17) blijft van toepassing. Tussen Lorch (km 540,20) en St. Goar (km 556,00) moet een opvarend schip in het middelste derde gedeelte van de rivier zó dicht de linkeroever aanhouden, dat het ontmoeten met een afvarend schip zonder gevaar bakboord op bakboord kan geschieden;
+- c. [artikel 9.04](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=II&hoofdstuk=9&artikel=9.04&z=2026-12-01&g=2026-12-01) blijft van toepassing. Tussen Lorch (km 540,20) en St. Goar (km 556,00) moet een opvarend schip in het middelste derde gedeelte van de rivier zó dicht de linkeroever aanhouden, dat het ontmoeten met een afvarend schip zonder gevaar bakboord op bakboord kan geschieden;
 
-- d. onverminderd [artikel 6.20](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=III&artikel=6.20&z=2026-06-17&g=2026-06-17) mag een schip ten opzichte van de oever niet sneller varen dan 20 km per uur, met uitzondering van de afvaart in het gebergtegedeelte tussen Bingen (km 528,50) en St. Goar (km 556,00), waar de maximale snelheid van het schip ten opzichte van de oever niet meer mag bedragen dan 24 km per uur;
+- d. onverminderd [artikel 6.20](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=III&artikel=6.20&z=2026-12-01&g=2026-12-01) mag een schip ten opzichte van de oever niet sneller varen dan 20 km per uur, met uitzondering van de afvaart in het gebergtegedeelte tussen Bingen (km 528,50) en St. Goar (km 556,00), waar de maximale snelheid van het schip ten opzichte van de oever niet meer mag bedragen dan 24 km per uur;
 
 - e. na het overschrijden van het hoogwaterpeil I mag een schip slechts op de betreffende riviervakken varen, indien het is uitgerust met een marifooninstallatie. De marifooninstallatie moet voor ontvangst zijn ingeschakeld op de voor de nautische informatie aangewezen kanalen. Dit geldt niet voor kleine schepen die door middel van spierkracht worden voortbewogen.
 
@@ -2219,9 +2229,9 @@ Een schip dat bij slecht zicht benedenstrooms van het Spijksche Veer (km. 857,40
 
 - c. op het riviervak tussen de zuidelijke voorhaven (km 291,30) en de noordelijke voorhaven (km 295,50) van de haven van Straatsburg wordt de scheepvaart, indien de hoogst bevaarbare waterstand wordt bereikt, als volgt gestremd:
 
-   - -. voor de afvaart door middel van een bij km 291,30 aangebracht rood licht (teken A.1, [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17));
+   - -. voor de afvaart door middel van een bij km 291,30 aangebracht rood licht (teken A.1, [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01));
 
-   - -. voor de opvaart door middel van een bij km 294,50 aangebracht rood licht (teken A.1,[bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)).
+   - -. voor de opvaart door middel van een bij km 294,50 aangebracht rood licht (teken A.1,[bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)).
 
 ##### Artikel 10.02. Beperking van de scheepvaart bij laagwater tussen Bingen en St. Goar
 
@@ -2352,15 +2362,15 @@ De door de bevoegde autoriteiten voor het te bevaren riviergedeelte tussen Bazel
 
 - c. schip dat containers vervoert;
 
-- d. schip met een lengte van meer dan 110 m;
+- d. schip met een lengte van meer dan 86 m dat over een of meer laadruimen voor het vervoer van goederen beschikt, met uitzondering van bunkerschepen en bilgeboten zoals gedefinieerd onder 1.2.1 van het reglement dat als bijlage bij het ADN is gevoegd;
 
 - e. hotelschip;
 
 - f. zeeschip;
 
-- g. schip dat een LNG-installatie aan boord heeft;
+- g. schip dat een andere energiebron dan gasolie voor de voortstuwings- of hulpsystemen aan boord heeft;
 
-- h. bijzonder transport als bedoeld in [artikel 1.21](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=1&artikel=1.21&z=2026-06-17&g=2026-06-17).
+- h. bijzonder transport als bedoeld in [artikel 1.21](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=1&artikel=1.21&z=2026-12-01&g=2026-12-01).
 
 2. Bij de in het eerste lid bedoelde aanmelding moeten worden vermeld:
 
@@ -2374,7 +2384,15 @@ De door de bevoegde autoriteiten voor het te bevaren riviergedeelte tussen Bazel
 
 - e. lengte en breedte van het schip, bij samenstellen lengte en breedte van het samenstel en van alle schepen van het samenstel;
 
-- f. aanwezigheid van een LNG-installatie aan boord;
+- f. aanwezigheid aan boord van voortstuwings- of hulpsystemen die bestemd zijn om te worden gebruikt met een van de volgende energiebronnen:
+
+   - aa. vloeibaar aardgas (LNG);
+
+   - bb. methanol;
+
+   - cc. gasvormig waterstof;
+
+   - dd. accumulatoren met een totaal vermogen van meer dan 500 kWh;
 
 - g. voor een schip dat goederen vervoert waarop het ADN van toepassing is:
 
@@ -2414,7 +2432,7 @@ De door de bevoegde autoriteiten voor het te bevaren riviergedeelte tussen Bazel
 
 4. Indien het schip zijn reis in een van de in het derde lid genoemde riviergedeelten gedurende meer dan twee uur onderbreekt, moet de schipper het begin en het einde van deze onderbreking elektronisch melden.
 
-5. De in het tweede lid, onderdeel a en c bedoelde gegevens moeten eveneens per marifoon op het aangegeven kanaal worden verstrekt bij het passeren van de sluizen en van de meldplaatsen die door het teken B.11 zijn aangeduid. In afwijking van het tweede lid, onderdeel c, moet de schipper het type schip of samenstel melden overeenkomstig [bijlage 12](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=12&z=2026-06-17&g=2026-06-17).
+5. De in het tweede lid, onderdeel a en c bedoelde gegevens moeten eveneens per marifoon op het aangegeven kanaal worden verstrekt bij het passeren van de sluizen en van de meldplaatsen die door het teken B.11 zijn aangeduid. In afwijking van het tweede lid, onderdeel c, moet de schipper het type schip of samenstel melden overeenkomstig [bijlage 12](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=12&z=2026-12-01&g=2026-12-01).
 
 6. De in het tweede lid bedoelde gegevens, met uitzondering van die genoemd onder l en m, mogen ook vanaf een andere plaats of door een andere persoon elektronisch aan de bevoegde autoriteit worden medegedeeld.
 
@@ -2428,11 +2446,11 @@ In ieder geval moet de schipper zich per marifoon melden op het daarvoor aangege
 
 - – voor bunkerschepen en bilgeboten zoals gedefinieerd onder 1.2.1 van het reglement dat als bijlage bij het ADN is gevoegd, evenals voor dagtochtschepen een meldplicht vaststellen en wat deze inhoudt;
 
-- – bij afgifte van een bijzondere vergunning voor bijzondere transporten zoals bepaald in [artikel 1.21](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=1&artikel=1.21&z=2026-06-17&g=2026-06-17) een uitzondering op de meldplicht zoals bedoeld in het eerste lid toestaan.
+- – bij afgifte van een bijzondere vergunning voor bijzondere transporten zoals bepaald in [artikel 1.21](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=1&artikel=1.21&z=2026-12-01&g=2026-12-01), of voor dagtochtschepen, een uitzondering op de meldplicht zoals bedoeld in het eerste lid toestaan.
 
 ##### Artikel 12.02. Functie van de waarschuwingsposten op het riviergedeelte Oberwesel – St. Goar
 
-1. Het riviergedeelte dat door de districtscentrale Oberwesel wordt gewaarschuwd (riviergedeelte met waarschuwingsposten), bevindt zich in de sector van km 548,50 tot km 555,43 ([bijlage 9](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=9&z=2026-06-17&g=2026-06-17)).
+1. Het riviergedeelte dat door de districtscentrale Oberwesel wordt gewaarschuwd (riviergedeelte met waarschuwingsposten), bevindt zich in de sector van km 548,50 tot km 555,43 ([bijlage 9](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=9&z=2026-12-01&g=2026-12-01)).
 
 2. In het riviergedeelte Oberwesel–St. Goar zijn de volgende waarschuwingsposten opgesteld:
 
@@ -2493,11 +2511,11 @@ Op de betreffende gedeelten toont elke waarschuwingspost zijn lichttekens aan de
 
 1. Bij de Bankeck (km 555,60 tot km 555,20), bij de Betteck (km 553,61 tot km 553,30) en bij de Jungferngrund (km 551,20 tot km 550,60) is het in bepaalde verkeerssituaties verboden te ontmoeten. Het verbod tot ontmoeten geldt:
 
-- a) voor een opvarend schip of samenstel met een lengte van niet meer dan 110 m, met uitzondering van een klein schip, indien op post A, C of E in het onderste veld een lichtsein overeenkomstig [artikel 12.02, vierde lid, onder a](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=II&hoofdstuk=12&artikel=12.02&z=2026-06-17&g=2026-06-17), aan dit schip of samenstel wordt getoond,
+- a) voor een opvarend schip of samenstel met een lengte van niet meer dan 110 m, met uitzondering van een klein schip, indien op post A, C of E in het onderste veld een lichtsein overeenkomstig [artikel 12.02, vierde lid, onder a](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=II&hoofdstuk=12&artikel=12.02&z=2026-12-01&g=2026-12-01), aan dit schip of samenstel wordt getoond,
 
-- b) voor een opvarend schip met een lengte van meer dan 110 m, indien op post A, C of E in het onderste veld een lichtsein overeenkomstig [artikel 12.02, vierde lid, onder a of b](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=II&hoofdstuk=12&artikel=12.02&z=2026-06-17&g=2026-06-17), aan dit schip wordt getoond,
+- b) voor een opvarend schip met een lengte van meer dan 110 m, indien op post A, C of E in het onderste veld een lichtsein overeenkomstig [artikel 12.02, vierde lid, onder a of b](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=II&hoofdstuk=12&artikel=12.02&z=2026-12-01&g=2026-12-01), aan dit schip wordt getoond,
 
-- c) voor een opvarend samenstel met een lengte van meer dan 110 m, indien op post A, C of E in het onderste veld een lichtsein overeenkomstig [artikel 12.02, vierde lid, onder a, b of c](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=II&hoofdstuk=12&artikel=12.02&z=2026-06-17&g=2026-06-17), aan dit samenstel wordt getoond.
+- c) voor een opvarend samenstel met een lengte van meer dan 110 m, indien op post A, C of E in het onderste veld een lichtsein overeenkomstig [artikel 12.02, vierde lid, onder a, b of c](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=II&hoofdstuk=12&artikel=12.02&z=2026-12-01&g=2026-12-01), aan dit samenstel wordt getoond.
 
 Bij een verbod tot ontmoeten als bedoeld in de eerste volzin moet een opvarend schip beneden de Bankeck, de Betteck dan wel de Tauberwerth stilhouden, tot de afvarende schepen respectievelijk km 555,60, km 553,60 dan wel km 551,20 zijn voorbijgevaren.
 
@@ -2525,13 +2543,13 @@ Bij een verbod tot ontmoeten als bedoeld in de eerste volzin moet een opvarend s
 
 ##### Artikel 13.02. Kentekens van schepen
 
-De bij [artikel 2.01](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=2&artikel=2.01&z=2026-06-17&g=2026-06-17) voorgeschreven kentekens kunnen worden vervangen door die welke zijn voorgeschreven of toegestaan op het Rijn-Rhônekanaal.
+De bij [artikel 2.01](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=2&artikel=2.01&z=2026-12-01&g=2026-12-01) voorgeschreven kentekens kunnen worden vervangen door die welke zijn voorgeschreven of toegestaan op het Rijn-Rhônekanaal.
 
 ##### Artikel 13.03. Inzinkingsmerken
 
-1. De bij [artikel 2.04, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=2&artikel=2.04&z=2026-06-17&g=2026-06-17), voorgeschreven inzinkingsmerken kunnen worden vervangen door ten minste één ijkmerk of ijkplaat aan elke zijde van het schip, aangebracht ingevolge de geldende Internationale overeenkomst betreffende de meting van binnenschepen.
+1. De bij [artikel 2.04, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=2&artikel=2.04&z=2026-12-01&g=2026-12-01), voorgeschreven inzinkingsmerken kunnen worden vervangen door ten minste één ijkmerk of ijkplaat aan elke zijde van het schip, aangebracht ingevolge de geldende Internationale overeenkomst betreffende de meting van binnenschepen.
 
-2. In afwijking van [artikel 1.07, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=1&artikel=1.07&z=2026-06-17&g=2026-06-17), mag de inzinking van een schip niet dieper zijn dan:
+2. In afwijking van [artikel 1.07, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=1&artikel=1.07&z=2026-12-01&g=2026-12-01), mag de inzinking van een schip niet dieper zijn dan:
 
 - a. tot de onderkant van de inzinkingsmerken dan wel van de ijkmerken of de ijkplaten;
 
@@ -2541,31 +2559,31 @@ De bij [artikel 2.01](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoo
 
 ##### Artikel 13.04. Diepgangsschalen
 
-[Artikel 2.04, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=2&artikel=2.04&z=2026-06-17&g=2026-06-17), is niet van toepassing.
+[Artikel 2.04, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=2&artikel=2.04&z=2026-12-01&g=2026-12-01), is niet van toepassing.
 
 ##### Artikel 13.05. Kentekens van ankers
 
-[Artikel 2.05, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=2&artikel=2.05&z=2026-06-17&g=2026-06-17), is niet van toepassing.
+[Artikel 2.05, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=2&artikel=2.05&z=2026-12-01&g=2026-12-01), is niet van toepassing.
 
 ##### Artikel 13.06. Samenstelling van samenstellen
 
-De in [artikel 6.21, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=III&artikel=6.21&z=2026-06-17&g=2026-06-17), bedoelde aantekening in het Certificaat van Onderzoek of het overeenkomstig het [Reglement Onderzoek schepen op de Rijn](https://wetten.overheid.nl/jci1.3:c:BWBR0025973) als gelijkwaardig erkende certificaat kan worden vervangen door een getuigschrift, afgegeven door de bevoegde autoriteit.
+De in [artikel 6.21, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=6&paragraaf=III&artikel=6.21&z=2026-12-01&g=2026-12-01), bedoelde aantekening in het Certificaat van Onderzoek of het overeenkomstig het [Reglement Onderzoek schepen op de Rijn](https://wetten.overheid.nl/jci1.3:c:BWBR0025973) als gelijkwaardig erkende certificaat kan worden vervangen door een getuigschrift, afgegeven door de bevoegde autoriteit.
 
 ### Hoofdstuk 14. Voorschriften betreffende de reden op de Rijn
 
 ##### Artikel 14.01. Algemene bepalingen
 
-1. De begrenzing van de reden wordt op de betreffende oever aangeduid door het teken C.4 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)) voorzien van een rechthoekig onderbord met de letter "R". Eventueel kan het teken worden voorzien van een wit driehoekig bord waarop in zwarte cijfers de lengte van de rede staat aangegeven.
+1. De begrenzing van de reden wordt op de betreffende oever aangeduid door het teken C.4 ( [bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)) voorzien van een rechthoekig onderbord met de letter "R". Eventueel kan het teken worden voorzien van een wit driehoekig bord waarop in zwarte cijfers de lengte van de rede staat aangegeven.
 
 2. Op de reden mag een schip slechts ligplaats nemen:
 
-- a. op de overeenkomstig [artikel 7.06](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=7&artikel=7.06&z=2026-06-17&g=2026-06-17) aangeduide gereserveerde ligplaatsen;
+- a. op de overeenkomstig [artikel 7.06](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=7&artikel=7.06&z=2026-12-01&g=2026-12-01) aangeduide gereserveerde ligplaatsen;
 
 - b. voor laad- of loswerkzaamheden op de daartoe bestemde plaatsen. De toegang naar deze plaatsen moet indien nodig worden vrijgehouden.
 
 3. Een schip, waarvoor niet in een door tekens aangeduide ligplaats is voorzien, mag slechts dan op de rede ligplaats nemen, wanneer hem door de bevoegde autoriteit een plaats is aangewezen.
 
-4. Op de reden mogen de schepen in ten hoogste drie rijen langszijde van elkaar ligplaats nemen, tenzij bij de bijzondere bepalingen voor afzonderlijke reden dit aantal wordt beperkt of op grond van [artikel 7.05, tweede, derde of vierde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=7&artikel=7.05&z=2026-06-17&g=2026-06-17), een afwijkende regeling wordt vastgesteld.
+4. Op de reden mogen de schepen in ten hoogste drie rijen langszijde van elkaar ligplaats nemen, tenzij bij de bijzondere bepalingen voor afzonderlijke reden dit aantal wordt beperkt of op grond van [artikel 7.05, tweede, derde of vierde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=7&artikel=7.05&z=2026-12-01&g=2026-12-01), een afwijkende regeling wordt vastgesteld.
 
 ##### Artikel 14.02. Basel
 
@@ -2589,7 +2607,7 @@ De in [artikel 6.21, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923
 
 1. De rede strekt zich voor Mannheim uit aan de rechteroever van km 412,50 tot km 417,16 en van km 423,50 tot km 431,80 en voor Ludwigshafen aan de linkeroever van km 419,72 tot km 424,83 en van km 425,50 tot km 431,90.
 
-2. Voor schepen, die niet verplicht zijn een teken bedoeld in [artikel 3.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17) te voeren, zijn gereserveerd:
+2. Voor schepen, die niet verplicht zijn een teken bedoeld in [artikel 3.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01) te voeren, zijn gereserveerd:
 
 - a. ligplaatsen aan de rechteroever:
 
@@ -2599,13 +2617,13 @@ De in [artikel 6.21, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923
 
 - b. ligplaats aan de linkeroever voor Ludwigshafen van km 425,50 tot km 426,20.
 
-3. Voor schepen, die verplicht zijn de tekens bedoeld in [artikel 3.14, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17), te voeren, zijn gereserveerd:
+3. Voor schepen, die verplicht zijn de tekens bedoeld in [artikel 3.14, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01), te voeren, zijn gereserveerd:
 
 - a. ligplaatsen aan de rechteroever: van km 413,10 tot km 413,40; van km 430,20 tot km 430,70;
 
 - b. ligplaats aan de linkeroever van km 421,60 tot km 422,00.
 
-4. Voor schepen, die verplicht zijn de tekens bedoeld in [artikel 3.14, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17), te voeren, is gereserveerd:
+4. Voor schepen, die verplicht zijn de tekens bedoeld in [artikel 3.14, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01), te voeren, is gereserveerd:
 
 ligplaats aan de rechteroever van km 430,75 tot km 431,10.
 
@@ -2617,13 +2635,13 @@ ligplaats aan de linkeroever van km 426,20 tot km 431,47.
 
 1. De rede strekt zich voor Mainz uit aan de linkeroever van km 494,60 tot km 497,76 en aan de rechteroever van km 496,90 tot km 497,80.
 
-2. Voor schepen, die niet verplicht zijn een teken bedoeld in [artikel 3.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17) te voeren, zijn gereserveerd:
+2. Voor schepen, die niet verplicht zijn een teken bedoeld in [artikel 3.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01) te voeren, zijn gereserveerd:
 
 - a. ligplaats aan de linkeroever: van km 496,80 tot km 497,76;
 
 - b. ligplaats aan de rechteroever: van km 496,90 tot km 497,33 (voor de Maaraue), uitsluitend voor schepen die de Main willen invaren.
 
-3. Voor schepen, die verplicht zijn de tekens bedoeld in [artikel 3.14, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17), te voeren, zijn gereserveerd:
+3. Voor schepen, die verplicht zijn de tekens bedoeld in [artikel 3.14, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01), te voeren, zijn gereserveerd:
 
 - a. ligplaats aan de linkeroever: van km 494,60 tot km 494,90;
 
@@ -2633,19 +2651,19 @@ ligplaats aan de linkeroever van km 426,20 tot km 431,47.
 
 1. De rede strekt zich voor Bingen uit aan de linkeroever van km 524,20 tot km 528,50.
 
-2. Voor schepen, met uitzondering van duwvaart, die niet verplicht zijn een teken bedoeld in [artikel 3.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17) te voeren, zijn gereserveerd de ligplaatsen:
+2. Voor schepen, met uitzondering van duwvaart, die niet verplicht zijn een teken bedoeld in [artikel 3.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01) te voeren, zijn gereserveerd de ligplaatsen:
 
 van km 527,55 tot km 527,97 en van km 528,20 tot km 528,50.
 
-3. Voor alle schepen, die niet verplicht zijn een teken bedoeld in [artikel 3.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17) te voeren, is gereserveerd de ligplaats:
+3. Voor alle schepen, die niet verplicht zijn een teken bedoeld in [artikel 3.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01) te voeren, is gereserveerd de ligplaats:
 
 van km 526,50 tot km 526,70, langs de havendam in het vaarwater van Kempten. Twee schepen mogen langszijde van elkaar ligplaats nemen.
 
-4. Voor alle schepen, die verplicht zijn de tekens bedoeld in [artikel 3.14, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17), te voeren, is gereserveerd de ligplaats:
+4. Voor alle schepen, die verplicht zijn de tekens bedoeld in [artikel 3.14, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01), te voeren, is gereserveerd de ligplaats:
 
 van km 526,71 tot km 527,30, langs de havendam in het vaarwater van Kempten.
 
-5. Voor alle schepen, die verplicht zijn de tekens bedoeld in [artikel 3.14, tweede of derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17), te voeren, is gereserveerd de ligplaats:
+5. Voor alle schepen, die verplicht zijn de tekens bedoeld in [artikel 3.14, tweede of derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01), te voeren, is gereserveerd de ligplaats:
 
 van km 524,20 tot km 524,70, langs de Ilmenaue.
 
@@ -2653,37 +2671,37 @@ van km 524,20 tot km 524,70, langs de Ilmenaue.
 
 1. De rede strekt zich voor Bad Salzig uit aan de linkeroever van km 564,00 tot km 567,60.
 
-2. Voor schepen, die niet verplicht zijn een teken bedoeld in [artikel 3.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17) te voeren, is gereserveerd de ligplaats:
+2. Voor schepen, die niet verplicht zijn een teken bedoeld in [artikel 3.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01) te voeren, is gereserveerd de ligplaats:
 
 van km 564,00 tot km 565,70.
 
-3. Voor schepen, met uitzondering van duwvaart, die verplicht zijn de tekens bedoeld in [artikel 3.14, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17), te voeren, is gereserveerd de ligplaats:
+3. Voor schepen, met uitzondering van duwvaart, die verplicht zijn de tekens bedoeld in [artikel 3.14, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01), te voeren, is gereserveerd de ligplaats:
 
 van km 566,20 tot km 566,70.
 
-4. Voor de duwvaart, die verplicht is de tekens bedoeld in [artikel 3.14, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17), te voeren, is gereserveerd de ligplaats:
+4. Voor de duwvaart, die verplicht is de tekens bedoeld in [artikel 3.14, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01), te voeren, is gereserveerd de ligplaats:
 
 van km 566,70 tot km 567,00.
 
-5. Voor schepen, die verplicht zijn de tekens bedoeld in [artikel 3.14, tweede of derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17), te voeren, is gereserveerd de ligplaats:
+5. Voor schepen, die verplicht zijn de tekens bedoeld in [artikel 3.14, tweede of derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01), te voeren, is gereserveerd de ligplaats:
 
 van km 567,10 tot km 567,60.
 
-6. In afwijking van [artikel 10.01, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=II&hoofdstuk=10&artikel=10.01&z=2026-06-17&g=2026-06-17), mag een schip varen binnen de begrenzing van de rede zolang het hoogwaterpeil II slechts aan één van de peilschalen te Kaub of te Koblenz wordt overschreden.
+6. In afwijking van [artikel 10.01, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=II&hoofdstuk=10&artikel=10.01&z=2026-12-01&g=2026-12-01), mag een schip varen binnen de begrenzing van de rede zolang het hoogwaterpeil II slechts aan één van de peilschalen te Kaub of te Koblenz wordt overschreden.
 
 ##### Artikel 14.07. Koblenz
 
 1. De rede strekt zich voor Koblenz uit aan de rechteroever van km 592,15 tot km 593,65.
 
-2. Voor schepen, met uitzondering van duwvaart, die niet verplicht zijn een teken bedoeld in [artikel 3.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17) te voeren, is gereserveerd de ligplaats:
+2. Voor schepen, met uitzondering van duwvaart, die niet verplicht zijn een teken bedoeld in [artikel 3.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01) te voeren, is gereserveerd de ligplaats:
 
 van km 592,15 tot km 592,80.
 
-3. Voor de duwvaart, die niet verplicht is een teken bedoeld in [artikel 3.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17) te voeren, is gereserveerd de ligplaats:
+3. Voor de duwvaart, die niet verplicht is een teken bedoeld in [artikel 3.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01) te voeren, is gereserveerd de ligplaats:
 
 van km 592,80 tot km 593,40.
 
-4. Voor schepen, die verplicht zijn de tekens bedoeld in [artikel 3.14, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17), te voeren, is gereserveerd de ligplaats:
+4. Voor schepen, die verplicht zijn de tekens bedoeld in [artikel 3.14, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01), te voeren, is gereserveerd de ligplaats:
 
 van km 593,40 tot km 593,65.
 
@@ -2691,15 +2709,15 @@ van km 593,40 tot km 593,65.
 
 1. De rede strekt zich voor Andernach uit aan de linkeroever van km 611,95 tot km 612,80 en van km 613,80 tot km 614,00.
 
-2. Voor schepen die niet verplicht zijn een teken bedoeld in [artikel 3.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17) te voeren, is gereserveerd de ligplaats:
+2. Voor schepen die niet verplicht zijn een teken bedoeld in [artikel 3.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01) te voeren, is gereserveerd de ligplaats:
 
 van km 611,95 tot km 612,80.
 
-Schepen, die verplicht zijn de tekens bedoeld in [artikel 3.14, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17), te voeren, mogen evenwel lossen aan de overslaginrichting voor motorbrandstoffen van de firma E. Doetsch bij km 612,40.
+Schepen, die verplicht zijn de tekens bedoeld in [artikel 3.14, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01), te voeren, mogen evenwel lossen aan de overslaginrichting voor motorbrandstoffen van de firma E. Doetsch bij km 612,40.
 
 3. Voor de laadinrichting bij km 612,52 (transportband) mogen slechts twee schepen langszijde van elkaar ligplaats nemen.
 
-4. Voor schepen, die verplicht zijn de tekens bedoeld in [artikel 3.14, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17), te voeren, is gereserveerd de ligplaats:
+4. Voor schepen, die verplicht zijn de tekens bedoeld in [artikel 3.14, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01), te voeren, is gereserveerd de ligplaats:
 
 van km 613,80 tot km 614,00.
 
@@ -2707,7 +2725,7 @@ van km 613,80 tot km 614,00.
 
 1. De rede strekt zich voor Wesseling uit aan de linkeroever van km 668,90 tot km 672,80 voor Köln-Godorf.
 
-2. Voor schepen die niet verplicht zijn een teken als bedoeld in [artikel 3.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17) te voeren en die te Wesseling of te Köln-Godorf willen laden of lossen, dan wel die aldaar hebben geladen of gelost, zijn gereserveerd de ligplaatsen:
+2. Voor schepen die niet verplicht zijn een teken als bedoeld in [artikel 3.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01) te voeren en die te Wesseling of te Köln-Godorf willen laden of lossen, dan wel die aldaar hebben geladen of gelost, zijn gereserveerd de ligplaatsen:
 
 van km 669,65 tot km 670,10,
 
@@ -2717,15 +2735,15 @@ van km 670,60 tot km 670,75,
 
 van km 670,85 tot km 671,00.
 
-3. Voor schepen die niet verplicht zijn een teken als bedoeld in [artikel 3.14, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17), te voeren en die te Wesseling of te Köln-Godorf willen laden of lossen, dan wel die aldaar hebben geladen of gelost, is gereserveerd de ligplaats:
+3. Voor schepen die niet verplicht zijn een teken als bedoeld in [artikel 3.14, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01), te voeren en die te Wesseling of te Köln-Godorf willen laden of lossen, dan wel die aldaar hebben geladen of gelost, is gereserveerd de ligplaats:
 
 van km. 671,00 tot km 671,35.
 
-4. Voor schepen die niet verplicht zijn een teken als bedoeld in [artikel 3.14, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17), te voeren en die te Wesseling of te Köln-Godorf willen laden of lossen, dan wel die aldaar hebben geladen of gelost, is gereserveerd de ligplaats:
+4. Voor schepen die niet verplicht zijn een teken als bedoeld in [artikel 3.14, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01), te voeren en die te Wesseling of te Köln-Godorf willen laden of lossen, dan wel die aldaar hebben geladen of gelost, is gereserveerd de ligplaats:
 
 van km 671,65 tot km 671,80.
 
-5. Voor schepen die niet verplicht zijn een teken als bedoeld in [artikel 3.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17) te voeren en voor schepen die verplicht zijn een teken bedoeld in artikel 3.14, eerste lid, te voeren, en die te Wesseling of te Köln-Godorf willen laden of lossen, dan wel die aldaar hebben geladen of gelost, zijn gereserveerd de ligplaatsen:
+5. Voor schepen die niet verplicht zijn een teken als bedoeld in [artikel 3.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01) te voeren en voor schepen die verplicht zijn een teken bedoeld in artikel 3.14, eerste lid, te voeren, en die te Wesseling of te Köln-Godorf willen laden of lossen, dan wel die aldaar hebben geladen of gelost, zijn gereserveerd de ligplaatsen:
 
 Aires de stationnement,
 
@@ -2737,13 +2755,13 @@ van km 672,30 tot km 672,80.
 
 1. De rede strekt zich uit voor Duisburg-Ruhrort van km 769,30 tot km 794,55.
 
-2. Voor schepen, die niet verplicht zijn een teken bedoeld in [artikel 3.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17) te voeren, is gereserveerd:
+2. Voor schepen, die niet verplicht zijn een teken bedoeld in [artikel 3.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01) te voeren, is gereserveerd:
 
 ligplaats "Alsum":
 
 van km 788,70 tot km 789,99, uitsluitend voor schepen die verkeer onderhouden met de havens van Schwelgern, Walsum-Süd en Walsum-Nord.
 
-3. Voor schepen, met uitzondering van duwvaart, die niet verplicht zijn een teken bedoeld in [artikel 3.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17) te voeren, zijn gereserveerd:
+3. Voor schepen, met uitzondering van duwvaart, die niet verplicht zijn een teken bedoeld in [artikel 3.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01) te voeren, zijn gereserveerd:
 
 - a. aan de linkeroever:
 
@@ -2779,13 +2797,13 @@ aan de rechteroever, de ligplaats
 
 van km 774,70 tot km 776,50.
 
-5. Voor schepen, met uitzondering van duwvaart, die verplicht zijn de tekens bedoeld in [artikel 3.14, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17), te voeren, zijn gereserveerd:aan de rechteroever:
+5. Voor schepen, met uitzondering van duwvaart, die verplicht zijn de tekens bedoeld in [artikel 3.14, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01), te voeren, zijn gereserveerd:aan de rechteroever:
 
 - a. ligplaatsen «Rheinlust», van km 771,60 tot km 771,90, uitsluitend voor lege schepen, van km 772,40 tot km 772,90, uitsluitend voor geladen schepen;
 
 - b. ligplaats «Baerler Brücke», van km 785,35 tot km 786,20. Voor het overslaan mogen de schepen slechts gebruik maken van de ligplaats «Baerler Brücke».
 
-6. Voor schepen, die verplicht zijn de tekens bedoeld in [artikel 3.14, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17), te voeren, is gereserveerd:
+6. Voor schepen, die verplicht zijn de tekens bedoeld in [artikel 3.14, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01), te voeren, is gereserveerd:
 
 aan de linkeroever:
 
@@ -2793,7 +2811,7 @@ ligplaats «Friemersheim»,
 
 van km 769,80 tot km 770,00.
 
-7. Voor schepen, die verplicht zijn de tekens bedoeld in [artikel 3.14, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17), te voeren, is gereserveerd:
+7. Voor schepen, die verplicht zijn de tekens bedoeld in [artikel 3.14, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01), te voeren, is gereserveerd:
 
 aan de linkeroever:
 
@@ -2801,7 +2819,7 @@ ligplaats «Friemersheim»,
 
 van km 769,40 tot km 769,70.
 
-8. Voor de duwvaart, die niet verplicht is een teken bedoeld in [artikel 3.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17) te voeren, zijn gereserveerd:
+8. Voor de duwvaart, die niet verplicht is een teken bedoeld in [artikel 3.14](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01) te voeren, zijn gereserveerd:
 
 - a. aan de linkeroever:
 
@@ -2817,7 +2835,7 @@ van km 769,40 tot km 769,70.
 
    - ii. ligplaats «Unterhalb der Baerler Brücke», van km 787,50 tot km 788,00.
 
-9. Voor de duwvaart, die verplicht is de tekens bedoeld in [artikel 3.14, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17), te voeren, zijn gereserveerd:
+9. Voor de duwvaart, die verplicht is de tekens bedoeld in [artikel 3.14, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01), te voeren, zijn gereserveerd:
 
 - a. aan de linkeroever: ligplaats «Friemersheim», van km 772,30 tot km 772,70;
 
@@ -2837,7 +2855,7 @@ van km 769,40 tot km 769,70.
 
 - e. met drijvende voorwerpen of drijvende inrichtingen in te varen;
 
-- f. in te varen met schepen die verplicht zijn de tekens bedoeld in [artikel 3.14, tweede of derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17) te voeren;
+- f. in te varen met schepen die verplicht zijn de tekens bedoeld in [artikel 3.14, tweede of derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01) te voeren;
 
 - g. langer dan 3 x 24 uur aaneengesloten ligplaats te nemen op de openbare ligplaatsen;
 
@@ -2847,7 +2865,7 @@ van km 769,40 tot km 769,70.
 
 - j. met samenstellen langer dan 135 m aan de aanlegsteigers, en in Bergambacht aan de aanlegplaatsen, af te meren.
 
-2. In afwijking van het eerste lid, onderdeel f, is het in de overnachtingshaven te Spijk toegestaan in te varen met schepen die verplicht zijn de tekens bedoeld in [artikel 3.14, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17) te voeren.
+2. In afwijking van het eerste lid, onderdeel f, is het in de overnachtingshaven te Spijk toegestaan in te varen met schepen die verplicht zijn de tekens bedoeld in [artikel 3.14, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01) te voeren.
 
 3. In afwijking van het eerste lid, onderdeel i, is het in de overnachtingshaven te Spijk toegestaan met het achterschip naar de wal ligplaats te nemen aan steiger 10.
 
@@ -2863,7 +2881,7 @@ van km 769,40 tot km 769,70.
 
 - a. met drijvende voorwerpen of drijvende inrichtingen in te varen;
 
-- b. in te varen met schepen die verplicht zijn de tekens bedoeld in [artikel 3.14, eerste, tweede of derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-06-17&g=2026-06-17), te voeren;
+- b. in te varen met schepen die verplicht zijn de tekens bedoeld in [artikel 3.14, eerste, tweede of derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=II&sub-paragraaf=II.A&artikel=3.14&z=2026-12-01&g=2026-12-01), te voeren;
 
 - c. langer dan 3 x 24 uur aaneengesloten ligplaats te nemen;
 
@@ -2901,7 +2919,7 @@ De schipper, de overige bemanning en andere personen aan boord moeten de door de
 
 ##### Artikel 15.04. Inzamelen en behandelen aan boord
 
-1. De schipper moet er voor zorgen dat de in [artikel 15.03, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=III&hoofdstuk=15&artikel=15.03&z=2026-06-17&g=2026-06-17), genoemde afvalstoffen, met uitzondering van delen van de lading, alsmede afval van de lading, aan boord gescheiden in de daarvoor bestemde verzamelreservoirs en het bilgewater in de bilge van de machinekamer wordt verzameld. De verzamelreservoirs moeten aan boord zó opgeslagen worden dat daaruit lekkende stoffen gemakkelijk en tijdig opgemerkt en het lekken gestopt kan worden.
+1. De schipper moet er voor zorgen dat de in [artikel 15.03, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=III&hoofdstuk=15&artikel=15.03&z=2026-12-01&g=2026-12-01), genoemde afvalstoffen, met uitzondering van delen van de lading, alsmede afval van de lading, aan boord gescheiden in de daarvoor bestemde verzamelreservoirs en het bilgewater in de bilge van de machinekamer wordt verzameld. De verzamelreservoirs moeten aan boord zó opgeslagen worden dat daaruit lekkende stoffen gemakkelijk en tijdig opgemerkt en het lekken gestopt kan worden.
 
 2. Het is verboden:
 
@@ -2913,7 +2931,7 @@ De schipper, de overige bemanning en andere personen aan boord moeten de door de
 
 ##### Artikel 15.05. Olie-afgifteboekje, afgifte aan inrichtingen voor het ontvangen van afval
 
-1. Elk gemotoriseerd schip, indien het gasolie gebruikt, moet een geldig olie-afgifteboekje aan boord hebben, dat door de bevoegde autoriteit volgens het model van [bijlage 10](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=10&z=2026-06-17&g=2026-06-17) wordt verstrekt. Dit afgifteboekje moet aan boord worden bewaard. Na het verkrijgen van een nieuw olie-afgifteboekje moet het voorgaande boekje gedurende tenminste zes maanden na de laatste daarin vermelde datum van afgifte aan boord worden bewaard.
+1. Elk gemotoriseerd schip, indien het gasolie gebruikt, moet een geldig olie-afgifteboekje aan boord hebben, dat door de bevoegde autoriteit volgens het model van [bijlage 10](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=10&z=2026-12-01&g=2026-12-01) wordt verstrekt. Dit afgifteboekje moet aan boord worden bewaard. Na het verkrijgen van een nieuw olie-afgifteboekje moet het voorgaande boekje gedurende tenminste zes maanden na de laatste daarin vermelde datum van afgifte aan boord worden bewaard.
 
 2. Olie- en vethoudend scheepsbedrijfsafval, slops en overig klein chemisch afval moeten met regelmatige, van de staat en van het gebruik van het schip afhankelijke, tussenpozen bij de door de bevoegde autoriteiten toegelaten inrichtingen voor het ontvangen van afval tegen ontvangstbewijs worden afgegeven. Het bewijs bestaat uit een aantekening door de ontvangstinrichting in het olie-afgifteboekje.
 
@@ -2947,7 +2965,7 @@ De schipper, de overige bemanning en andere personen aan boord moeten de door de
 
 ##### Artikel 15.07. Plicht tot waakzaamheid bij het bunkeren van vloeibaar aardgas (LNG)
 
-1. De bepalingen van [artikel 15.06, eerste lid, onderdeel a en b, en het tweede lid, onderdeel a en e](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=III&hoofdstuk=15&artikel=15.06&z=2026-06-17&g=2026-06-17), zijn niet van toepassing bij het bunkeren van vloeibaar aardgas (LNG).
+1. De bepalingen van [artikel 15.06, eerste lid, onderdeel a en b, en het tweede lid, onderdeel a en e](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=III&hoofdstuk=15&artikel=15.06&z=2026-12-01&g=2026-12-01), zijn niet van toepassing bij het bunkeren van vloeibaar aardgas (LNG).
 
 2. Het bunkeren van vloeibaar aardgas (LNG) tijdens het varen, de overslag en het aan of van boord gaan van passagiers is niet toegestaan.
 
@@ -2959,7 +2977,7 @@ De schipper, de overige bemanning en andere personen aan boord moeten de door de
 
 - a. het schip dat moet bunkeren zodanig ligt afgemeerd dat de kabels, en met name de elektrische kabels en de aardverbindingen, alsook de slangen, niet door trek vervormd kunnen worden, en dat de schepen bij gevaar snel losgemaakt kunnen worden;
 
-- b. de schipper of een door hem/haar met de verantwoording belaste persoon, en de verantwoordelijke medewerker van het bunkerstation, een controlelijst voor het bunkeren van vloeibaar aardgas (LNG) voor schepen die het kenteken dragen, bedoeld in [artikel 2.06](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=2&artikel=2.06&z=2026-06-17&g=2026-06-17), overeenkomstig de door de CCR vastgelegde standaard, hebben ingevuld en ondertekend, en dat alle vragen van deze lijst met «ja» zijn beantwoord. Niet-relevante vragen kunnen geschrapt worden. Indien niet alle vragen positief kunnen worden beantwoord, is bunkeren slechts met toestemming van de bevoegde autoriteit toegestaan;
+- b. de schipper of een door hem/haar met de verantwoording belaste persoon, en de verantwoordelijke medewerker van het bunkerstation, een controlelijst voor het bunkeren van vloeibaar aardgas (LNG) voor schepen die het kenteken dragen, bedoeld in [artikel 2.06](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&hoofdstuk=2&artikel=2.06&z=2026-12-01&g=2026-12-01), overeenkomstig de door de CCR vastgelegde standaard, hebben ingevuld en ondertekend, en dat alle vragen van deze lijst met «ja» zijn beantwoord. Niet-relevante vragen kunnen geschrapt worden. Indien niet alle vragen positief kunnen worden beantwoord, is bunkeren slechts met toestemming van de bevoegde autoriteit toegestaan;
 
 - c. alle vereiste toestemmingen zijn verkregen.
 
@@ -2983,9 +3001,9 @@ De schipper, de overige bemanning en andere personen aan boord moeten de door de
 
 8. Tijdens het bunkeren van vloeibaar aardgas (LNG),
 
-- a. moet het schip dat moet bunkeren, ter aanvulling van het kenteken voorzien in artikel 2.06, een voor andere schepen goed zichtbaar bord voeren, dat aangeeft dat geen ligplaats genomen mag worden op een afstand van minder dan 10 meter, conform [artikel 3.33](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=III&artikel=3.33&z=2026-06-17&g=2026-06-17). De lengte van de zijde van het vierkante bord moet ten minste 60 cm bedragen;
+- a. moet het schip dat moet bunkeren, ter aanvulling van het kenteken voorzien in artikel 2.06, een voor andere schepen goed zichtbaar bord voeren, dat aangeeft dat geen ligplaats genomen mag worden op een afstand van minder dan 10 meter, conform [artikel 3.33](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&deel=I&paragraaf=III&artikel=3.33&z=2026-12-01&g=2026-12-01). De lengte van de zijde van het vierkante bord moet ten minste 60 cm bedragen;
 
-- b. moet het schip dat moet bunkeren, ter aanvulling van het kenteken voorzien in artikel 2.06, op een plaats die voor andere schepen goed zichtbaar is, het bord A.9 voeren, dat aangeeft dat het verboden is hinderlijke waterbeweging te veroorzaken ([bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-06-17&g=2026-06-17)). De afmeting van de langste zijde moet ten minste 60 centimeter bedragen;
+- b. moet het schip dat moet bunkeren, ter aanvulling van het kenteken voorzien in artikel 2.06, op een plaats die voor andere schepen goed zichtbaar is, het bord A.9 voeren, dat aangeeft dat het verboden is hinderlijke waterbeweging te veroorzaken ([bijlage 7](https://wetten.overheid.nl/jci1.3:c:BWBR0006923&bijlage=7&z=2026-12-01&g=2026-12-01)). De afmeting van de langste zijde moet ten minste 60 centimeter bedragen;
 
 - c. ‘s nachts moeten deze borden zodanig zijn verlicht, dat ze aan beide zijden van het schip duidelijk zichtbaar zijn.
 

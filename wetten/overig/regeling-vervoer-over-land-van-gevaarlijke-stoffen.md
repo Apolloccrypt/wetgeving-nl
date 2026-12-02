@@ -8,7 +8,7 @@ laatste_update: 2026-03-15
 status: geldig
 toestand: 2026-03-15
 bron: "https://wetten.overheid.nl/BWBR0010054"
-opgehaald: 2026-10-01
+opgehaald: 2026-12-02
 ---
 
 # Regeling vervoer over land van gevaarlijke stoffen

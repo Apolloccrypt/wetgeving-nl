@@ -5,11 +5,11 @@ identifier: "BWBR0042578"
 categorie: "Financieel recht"
 soort: "zbo"
 publicatiedatum: 2019-10-01
-laatste_update: 2026-03-06
+laatste_update: 2026-12-01
 status: geldig
-toestand: 2026-03-06
+toestand: 2026-12-01
 bron: "https://wetten.overheid.nl/BWBR0042578"
-opgehaald: 2026-10-27
+opgehaald: 2026-12-02
 ---
 
 # Regeling van De Nederlandsche Bank N.V. van 23 september 2019, houdende regels met betrekking tot de implementatie en invoering van specifieke bepalingen en opties en discreties uit de richtlijn en verordening kapitaalvereisten (Regeling specifieke bepalingen CRD en CRR 2019)
@@ -37,19 +37,19 @@ In deze regeling wordt verstaan onder:
 
 ##### Artikel 1:2. - Toepassingsbereik van deze regeling
 
-1. Voor de toepassing van [Hoofdstuk 2](https://wetten.overheid.nl/jci1.3:c:BWBR0042578&hoofdstuk=2&z=2026-03-06&g=2026-03-06) van deze regeling wordt onder instelling verstaan:
+1. Voor de toepassing van [Hoofdstuk 2](https://wetten.overheid.nl/jci1.3:c:BWBR0042578&hoofdstuk=2&z=2026-12-01&g=2026-12-01) van deze regeling wordt onder instelling verstaan:
 
 - a. een bank, als bedoeld in [artikel 1:1 van de Wft](https://wetten.overheid.nl/jci1.3:c:BWBR0020368&artikel=1:1), met zetel in Nederland;
 
 - b. een beleggingsonderneming onder de verordening kapitaalvereisten als bedoeld in [artikel 1:1 van de Wft](https://wetten.overheid.nl/jci1.3:c:BWBR0020368&artikel=1:1).
 
-2. Voor de toepassing van [Hoofdstuk 3](https://wetten.overheid.nl/jci1.3:c:BWBR0042578&hoofdstuk=3&z=2026-03-06&g=2026-03-06) van deze regeling wordt onder instelling verstaan:
+2. Voor de toepassing van [Hoofdstuk 3](https://wetten.overheid.nl/jci1.3:c:BWBR0042578&hoofdstuk=3&z=2026-12-01&g=2026-12-01) van deze regeling wordt onder instelling verstaan:
 
 - a. een bank, als bedoeld in [artikel 1:1 van de Wft](https://wetten.overheid.nl/jci1.3:c:BWBR0020368&artikel=1:1), met zetel in Nederland die niet is aangemerkt als belangrijke kredietinstelling overeenkomstig artikel 6 lid 4 van de SSM Verordening; of
 
 - b. een beleggingsonderneming onder de verordening kapitaalvereisten als bedoeld in [artikel 1:1 van de Wft](https://wetten.overheid.nl/jci1.3:c:BWBR0020368&artikel=1:1).
 
-3. [Hoofstuk 3](https://wetten.overheid.nl/jci1.3:c:BWBR0042578&hoofdstuk=3&z=2026-03-06&g=2026-03-06) van deze regeling is van overeenkomstige toepassing op clearinginstellingen met zetel in Nederland en op clearinginstellingen met zetel in een niet-aangewezen staat die hun bedrijf uitoefenen vanuit in Nederland gelegen bijkantoren, tenzij de aard van de bepaling of de systematiek van deze regeling deze overeenkomstige toepassing uitsluit.
+3. [Hoofstuk 3](https://wetten.overheid.nl/jci1.3:c:BWBR0042578&hoofdstuk=3&z=2026-12-01&g=2026-12-01) van deze regeling is van overeenkomstige toepassing op clearinginstellingen met zetel in Nederland en op clearinginstellingen met zetel in een niet-aangewezen staat die hun bedrijf uitoefenen vanuit in Nederland gelegen bijkantoren, tenzij de aard van de bepaling of de systematiek van deze regeling deze overeenkomstige toepassing uitsluit.
 
 ##### Artikel 1:3. - Aanwijzing gemeenschappelijke regelingen met openbaar lichaam
 
@@ -65,17 +65,7 @@ Gemeenschappelijke regelingen als bedoeld in de [Wet gemeenschappelijke regeling
 
 ##### Artikel 2:2. – Minimumvloer risicogewichten leningen gedekt met hypotheken op onroerend goed
 
-1. Een bank met zetel in Nederland, die ingevolge artikel 143 van de CRR toestemming heeft om risicogewogen posten voor blootstellingen met betrekking tot natuurlijke personen, als bedoeld in artikel 147(5)(a)(iii) van de CRR, te berekenen aan de hand van de interneratingbenadering, voldoet met betrekking tot het totaal van de blootstellingen op natuurlijke personen gedekt door niet-zakelijk onroerend goed in Nederland ten minste aan de vereiste gemiddelde risicoweging als bedoeld in lid 2 van dit artikel.
-
-2. De minimaal vereiste gemiddelde risicoweging wordt als volgt berekend:
-
-Voor elke individuele blootstelling wordt het risicogewicht berekend door een risicogewicht van 12% te hanteren voor het deel van de lening dat niet hoger is dan 55% van de marktwaarde van het onroerend goed dat dient als dekking van de lening, en een risicogewicht van 45% voor het resterende deel van de lening.
-
-Van de aldus berekende risicogewichten voor de individuele blootstellingen wordt het gemiddelde berekend, gewogen op basis van de omvang van elke individuele blootstelling.
-
-3. Lid 1 van dit artikel is niet van toepassing op leningen voor zover deze geheel of gedeeltelijk gedekt zijn door de Stichting Waarborgfonds Eigen Woningen.
-
-4. Dit artikel vervalt per 1 december 2026.
+*Vervallen*
 
 ##### Artikel 2:3. – Erkenning van buitenlandse macroprudentiële maatregelen
 
@@ -131,7 +121,7 @@ Instellingen passen met betrekking tot de in artikel 178, lid 1, onderdeel b) va
 
 - f) de in artikel 400, lid 2, onderdeel i) van de CRR opgesomde vrijstellingen, tot het maximaal toegestane bedrag.
 
-2. Instellingen beoordelen of is voldaan aan de in artikel 400, lid 3 van de CRR gestelde voorwaarden, alsook aan de [bijlagen I](https://wetten.overheid.nl/jci1.3:c:BWBR0042578&bijlage=I&z=2026-03-06&g=2026-03-06) en [II](https://wetten.overheid.nl/jci1.3:c:BWBR0042578&bijlage=II&z=2026-03-06&g=2026-03-06), voor zover van toepassing op de specifieke blootstelling. DNB kan te allen tijde deze beoordeling verifiëren en daartoe van instellingen verlangen dat zij de in bijlage I of II bedoelde documentatie indienen.
+2. Instellingen beoordelen of is voldaan aan de in artikel 400, lid 3 van de CRR gestelde voorwaarden, alsook aan de [bijlagen I](https://wetten.overheid.nl/jci1.3:c:BWBR0042578&bijlage=I&z=2026-12-01&g=2026-12-01) en [II](https://wetten.overheid.nl/jci1.3:c:BWBR0042578&bijlage=II&z=2026-12-01&g=2026-12-01), voor zover van toepassing op de specifieke blootstelling. DNB kan te allen tijde deze beoordeling verifiëren en daartoe van instellingen verlangen dat zij de in bijlage I of II bedoelde documentatie indienen.
 
 ##### Artikel 3:5. – Identificatie van de belangrijke beursindexen van een lidstaat of een derde land
 

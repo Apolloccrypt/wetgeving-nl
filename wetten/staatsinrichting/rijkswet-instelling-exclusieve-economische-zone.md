@@ -9,7 +9,7 @@ laatste_update: 2023-01-01
 status: geldig
 toestand: 2023-01-01
 bron: "https://wetten.overheid.nl/BWBR0010480"
-opgehaald: 2026-10-01
+opgehaald: 2026-12-02
 ---
 
 # Rijkswet van 27 mei 1999 tot instelling van een exclusieve economische zone van het Koninkrijk (Rijkswet instelling exclusieve economische zone)

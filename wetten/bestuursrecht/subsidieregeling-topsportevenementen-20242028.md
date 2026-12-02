@@ -5,11 +5,11 @@ identifier: "BWBR0049525"
 categorie: "Gezondheidszorg"
 soort: "ministeriele-regeling"
 publicatiedatum: 2024-06-06
-laatste_update: 2025-08-16
+laatste_update: 2026-11-25
 status: geldig
-toestand: 2025-08-16
+toestand: 2026-11-25
 bron: "https://wetten.overheid.nl/BWBR0049525"
-opgehaald: 2026-11-04
+opgehaald: 2026-12-02
 ---
 
 # Regeling van de Minister van Volksgezondheid, Welzijn en Sport van 25 maart 2024, kenmerk 3789648-1063016-S, houdende regels voor de subsidiëring van topsportevenementen 2024–2028 (Subsidieregeling topsportevenementen 2024–2028)
@@ -26,7 +26,7 @@ In deze regeling wordt verstaan onder:
 
 - *minister:* Minister van Volksgezondheid, Welzijn en Sport;
 
-- *nationale sportbond:* organisatie die voldoet aan de voorwaarden van [artikel 2, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0049525&artikel=2&z=2025-08-16&g=2025-08-16);
+- *nationale sportbond:* organisatie die voldoet aan de voorwaarden van [artikel 2, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0049525&artikel=2&z=2026-11-25&g=2026-11-25);
 
 - *Nationale Topsportevenementen Strategie 2021–2030:* gezamenlijke evenementenstrategie, ontwikkeld door de Minister, NOC*NSF en Vereniging Sport en Gemeenten;
 
@@ -134,11 +134,13 @@ Een topsportevenement is een evenement dat:
 
 3. Het subsidieplafond bedraagt:
 
-- a. voor de kalenderjaren 2025 en 2026: jaarlijks € 10,5 miljoen;
+- a. voor het kalenderjaar 2025: € 10,5 miljoen;
 
-- b. voor het kalenderjaar 2027: € 11 miljoen; en
+- b. voor het kalenderjaar 2026: € 10,6 miljoen;
 
-- c. voor het kalenderjaar 2028: € 10,3 miljoen.
+- c. voor het kalenderjaar 2027: € 11,2 miljoen; en
+
+- d. voor het kalenderjaar 2028: € 9,5 miljoen.
 
 4. De Minister verdeelt het ingevolge het subsidieplafond beschikbare bedrag op volgorde van binnenkomst van de aanvragen, met dien verstande dat wanneer de aanvrager krachtens [artikel 4:5 van de Algemene wet bestuursrecht](https://wetten.overheid.nl/jci1.3:c:BWBR0005537&artikel=4:5) de gelegenheid heeft gehad de aanvraag aan te vullen, de dag waarop de aanvraag is aangevuld, met betrekking tot de verdeling, als datum van ontvangst geldt.
 
@@ -202,7 +204,7 @@ De subsidie bedraagt voor de organisatie van een topsportevenement met als categ
 
 - b. de financiële haalbaarheid van het topsportevenement, waarbij wordt vermeld en toegelicht welke acties de aanvrager heeft ondernomen om de kosten voor de organisatie van het topsportevenement te dekken vanuit een eigen bijdrage of een bijdrage van derden;
 
-- c. de maatschappelijke waarde, met een beschrijving van de relatie met de Nationale Topsportevenementen Strategie 2021–2030 en de manier waarop het topsportevenement gebruikt wordt voor maatschappelijke of economische vraagstukken, en een toelichting op de onderdelen, bedoeld in [artikel 3, onder f](https://wetten.overheid.nl/jci1.3:c:BWBR0049525&artikel=3&z=2025-08-16&g=2025-08-16); en
+- c. de maatschappelijke waarde, met een beschrijving van de relatie met de Nationale Topsportevenementen Strategie 2021–2030 en de manier waarop het topsportevenement gebruikt wordt voor maatschappelijke of economische vraagstukken, en een toelichting op de onderdelen, bedoeld in [artikel 3, onder f](https://wetten.overheid.nl/jci1.3:c:BWBR0049525&artikel=3&z=2026-11-25&g=2026-11-25); en
 
 - d. hoe het evenement past in het strategisch kader topsport 2032;
 

@@ -9,7 +9,7 @@ laatste_update: 2025-11-22
 status: geldig
 toestand: 2025-11-22
 bron: "https://wetten.overheid.nl/BWBR0010172"
-opgehaald: 2026-10-01
+opgehaald: 2026-12-02
 ---
 
 # Regeling arbeidsloon gedetineerde

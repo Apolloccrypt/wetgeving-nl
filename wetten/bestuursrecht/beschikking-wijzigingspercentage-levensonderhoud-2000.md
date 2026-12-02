@@ -8,7 +8,7 @@ laatste_update: 2000-01-01
 status: geldig
 toestand: 2000-01-01
 bron: "https://wetten.overheid.nl/BWBR0010817"
-opgehaald: 2026-10-01
+opgehaald: 2026-12-02
 ---
 
 # Beschikking wijzigingspercentage levensonderhoud 2000

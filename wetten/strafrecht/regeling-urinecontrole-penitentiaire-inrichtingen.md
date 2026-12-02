@@ -8,7 +8,7 @@ laatste_update: 2021-12-01
 status: geldig
 toestand: 2021-12-01
 bron: "https://wetten.overheid.nl/BWBR0010496"
-opgehaald: 2026-10-01
+opgehaald: 2026-12-02
 ---
 
 # Regeling Urinecontrole penitentiaire inrichtingen

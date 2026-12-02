@@ -8,7 +8,7 @@ laatste_update: 1999-07-07
 status: geldig
 toestand: 1999-07-07
 bron: "https://wetten.overheid.nl/BWBR0010538"
-opgehaald: 2026-10-01
+opgehaald: 2026-12-02
 ---
 
 # Normering en schaallengte bij de centrale examens vbo, mavo, havo en vwo met ingang van het jaar 2000

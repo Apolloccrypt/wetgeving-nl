@@ -8,7 +8,7 @@ laatste_update: 1999-06-01
 status: geldig
 toestand: 1999-06-01
 bron: "https://wetten.overheid.nl/BWBR0010345"
-opgehaald: 2026-10-01
+opgehaald: 2026-12-02
 ---
 
 # Instellingsbeschikking stuurgroep ’Redesign Gratie’

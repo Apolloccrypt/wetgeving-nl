@@ -8,7 +8,7 @@ laatste_update: 2025-09-04
 status: geldig
 toestand: 2025-09-04
 bron: "https://wetten.overheid.nl/BWBR0010053"
-opgehaald: 2026-10-01
+opgehaald: 2026-12-02
 ---
 
 # Regeling vervoer over de spoorweg van gevaarlijke stoffen

@@ -8,7 +8,7 @@ laatste_update: 2000-04-01
 status: geldig
 toestand: 2000-04-01
 bron: "https://wetten.overheid.nl/BWBR0010561"
-opgehaald: 2026-10-01
+opgehaald: 2026-12-02
 ---
 
 # Regeling maximum aantal provinciale opcenten motorrijtuigenbelasting 2000

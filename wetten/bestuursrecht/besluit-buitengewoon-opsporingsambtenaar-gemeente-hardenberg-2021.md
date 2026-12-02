@@ -6,10 +6,11 @@ categorie: "Bestuursrecht"
 soort: "ministeriele-regeling"
 publicatiedatum: 2021-12-01
 laatste_update: 2024-06-06
-status: geldig
+status: vervallen
+vervallen_op: 2026-11-30
 toestand: 2024-06-06
 bron: "https://wetten.overheid.nl/BWBR0045939"
-opgehaald: 2026-10-31
+opgehaald: 2026-12-02
 ---
 
 # Besluit van de Minister voor Rechtsbescherming van 23 november 2021, nr. BOACAT2021/034, strekkende tot aanwijzing van buitengewoon opsporingsambtenaren bij de gemeente Hardenberg

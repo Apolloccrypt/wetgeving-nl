@@ -8,7 +8,7 @@ laatste_update: 1999-04-09
 status: geldig
 toestand: 1999-04-09
 bron: "https://wetten.overheid.nl/BWBR0010324"
-opgehaald: 2026-10-01
+opgehaald: 2026-12-02
 ---
 
 # Vaststellingsregeling selectielijst neerslag handelingen Minister van Onderwijs, Cultuur en Wetenschappen (deelbeleidsterrein speciaal onderwijs 1950-1996)

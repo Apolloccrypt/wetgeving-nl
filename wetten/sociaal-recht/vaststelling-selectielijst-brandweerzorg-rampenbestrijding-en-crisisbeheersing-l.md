@@ -8,7 +8,7 @@ laatste_update: 1999-11-11
 status: geldig
 toestand: 1999-11-11
 bron: "https://wetten.overheid.nl/BWBR0010635"
-opgehaald: 2026-10-01
+opgehaald: 2026-12-02
 ---
 
 # Vaststelling selectielijst Brandweerzorg, rampenbestrijding en crisisbeheersing (LNV)
