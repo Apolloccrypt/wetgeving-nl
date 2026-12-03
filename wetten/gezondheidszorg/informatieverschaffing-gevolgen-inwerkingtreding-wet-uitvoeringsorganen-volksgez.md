@@ -8,7 +8,7 @@ laatste_update: 2000-07-26
 status: geldig
 toestand: 2000-07-26
 bron: "https://wetten.overheid.nl/BWBR0011438"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Informatieverschaffing gevolgen inwerkingtreding Wet uitvoeringsorganen volksgezondheid

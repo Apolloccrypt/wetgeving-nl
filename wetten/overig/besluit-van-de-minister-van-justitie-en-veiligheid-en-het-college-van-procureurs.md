@@ -9,7 +9,7 @@ laatste_update: 2026-12-01
 status: geldig
 toestand: 2026-12-01
 bron: "https://wetten.overheid.nl/BWBR0053435"
-opgehaald: 2026-12-02
+opgehaald: 2026-12-03
 ---
 
 # Besluit van de Minister van Justitie en Veiligheid en het College van procureurs-generaal van 13 november 2026, nr. 7790986, tot instelling van de Reviewboard ICT openbaar ministerie (Instellingsbesluit Reviewboard ICT openbaar ministerie)

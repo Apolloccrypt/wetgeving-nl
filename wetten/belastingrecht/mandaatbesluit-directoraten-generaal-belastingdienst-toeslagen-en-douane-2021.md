@@ -9,7 +9,7 @@ laatste_update: 2026-11-25
 status: geldig
 toestand: 2026-11-25
 bron: "https://wetten.overheid.nl/BWBR0045078"
-opgehaald: 2026-12-02
+opgehaald: 2026-12-03
 ---
 
 # Besluit van de secretaris-generaal van het Ministerie van Financiën van 7 april 2021, (nr. 2021-63951), houdende vaststelling van het Mandaatbesluit Directoraten-Generaal Belastingdienst, Toeslagen en Douane 2021

@@ -9,7 +9,7 @@ laatste_update: 2026-11-24
 status: geldig
 toestand: 2026-11-24
 bron: "https://wetten.overheid.nl/BWBR0053398"
-opgehaald: 2026-12-02
+opgehaald: 2026-12-03
 ---
 
 # Besluit van de Minister van Infrastructuur en Waterstaat van 20 november 2026, nr. IENW/BSK-2026/215503, houdende verlening van mandaat tot de ondertekening van beleidsregels met betrekking tot betalingsregelingen als onderdeel van de Centrale Rijksincasso (Ondertekeningsmandaat IenW-DGSenB/JenV beleidsregels betalingsregelingen CJIB)

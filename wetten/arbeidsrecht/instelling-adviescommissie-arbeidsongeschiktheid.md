@@ -8,7 +8,7 @@ laatste_update: 2000-07-05
 status: geldig
 toestand: 2000-07-05
 bron: "https://wetten.overheid.nl/BWBR0011450"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Instelling Adviescommissie Arbeidsongeschiktheid

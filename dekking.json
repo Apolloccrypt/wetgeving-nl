@@ -1,13 +1,13 @@
 {
- "gegenereerd": "2026-12-02",
+ "gegenereerd": "2026-12-03",
  "geverifieerd": true,
- "bwb_regelingen": 47123,
- "bwb_geldend": 22367,
- "site_totaal": 22655,
- "site_geldend": 22366,
+ "bwb_regelingen": 47135,
+ "bwb_geldend": 22376,
+ "site_totaal": 22667,
+ "site_geldend": 22375,
  "dekkingsgraad": 1.0,
  "aantal_ontbrekend": 1,
- "aantal_ten_onrechte_geldig": 289,
+ "aantal_ten_onrechte_geldig": 292,
  "aantal_onbekend": 0,
  "ontbrekend": [
   {
@@ -262,6 +262,10 @@
    "titel": "Beleidsregel toezichtkader zorgplicht zorgverzekeraars Zvw"
   },
   {
+   "id": "BWBR0040221",
+   "titel": "Maatregelbeleid Rechtsbijstand inzake de rechtsbijstandverlening asiel en vreemdelingenbewaring 2017"
+  },
+  {
    "id": "BWBR0040568",
    "titel": "Besluit van de Minister van Sociale Zaken en Werkgelegenheid van 22 januari 2018, 2018-0000002657, tot digitale vervanging archiefbescheiden Ministerie Sociale Zaken en Werkgelegenheid"
   },
@@ -336,6 +340,10 @@
   {
    "id": "BWBR0042079",
    "titel": "Besluit van de directeur Bureau Bestuursraad van 11 maart 2019, nr. 19067296, houdende verlening van ondermandaat, volmacht en machtiging voor de directie Bureau Bestuursraad van het Ministerie van Economische Zaken en Klimaat 2019 (Besluit ondermandaat, volmacht en machtiging voor de directie Bureau Bestuursraad van het Ministerie van Economische Zaken en Klimaat 2019)"
+  },
+  {
+   "id": "BWBR0042090",
+   "titel": "Maatregelbeleid Raad voor Rechtsbijstand"
   },
   {
    "id": "BWBR0042098",
@@ -616,6 +624,10 @@
   {
    "id": "BWBR0045939",
    "titel": "Besluit van de Minister voor Rechtsbescherming van 23 november 2021, nr. BOACAT2021/034, strekkende tot aanwijzing van buitengewoon opsporingsambtenaren bij de gemeente Hardenberg"
+  },
+  {
+   "id": "BWBR0045960",
+   "titel": "Besluit van de Minister voor Rechtsbescherming van 23 november 2021, nr. BOACAT2021/059, strekkende tot aanwijzing van buitengewoon opsporingsambtenaren bij Werkorganisatie Langedijk en Heerhugowaard"
   },
   {
    "id": "BWBR0045966",

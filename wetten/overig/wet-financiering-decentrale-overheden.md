@@ -9,7 +9,7 @@ laatste_update: 2013-12-15
 status: geldig
 toestand: 2013-12-15
 bron: "https://wetten.overheid.nl/BWBR0011987"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Wet van 14 december 2000, houdende nieuwe bepalingen inzake het financieringsbeleid van openbare lichamen (Wet financiering decentrale overheden)

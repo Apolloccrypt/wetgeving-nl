@@ -8,7 +8,7 @@ laatste_update: 2026-11-18
 status: geldig
 toestand: 2026-11-18
 bron: "https://wetten.overheid.nl/BWBR0053377"
-opgehaald: 2026-12-02
+opgehaald: 2026-12-03
 ---
 
 # Besluit beperking openbaarheid Naamswijzigingen 1973–2004

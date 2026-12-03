@@ -5,10 +5,11 @@ categorie: "Sociaal recht"
 soort: "zbo"
 publicatiedatum: 2019-04-02
 laatste_update: 2019-04-02
-status: geldig
+status: vervallen
+vervallen_op: 2026-11-26
 toestand: 2019-04-02
 bron: "https://wetten.overheid.nl/BWBR0042090"
-opgehaald: 2026-10-27
+opgehaald: 2026-12-03
 ---
 
 # Maatregelbeleid Raad voor Rechtsbijstand

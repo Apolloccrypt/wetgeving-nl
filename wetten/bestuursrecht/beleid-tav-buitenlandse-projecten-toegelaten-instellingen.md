@@ -8,7 +8,7 @@ laatste_update: 2001-02-09
 status: geldig
 toestand: 2001-02-09
 bron: "https://wetten.overheid.nl/BWBR0012208"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Beleid t.a.v. buitenlandse projecten toegelaten instellingen

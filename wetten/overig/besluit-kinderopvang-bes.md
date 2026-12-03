@@ -5,11 +5,11 @@ identifier: "BWBR0051582"
 categorie: "Overig"
 soort: "AMvB-BES"
 publicatiedatum: 2026-01-01
-laatste_update: 2026-01-01
+laatste_update: 2026-11-26
 status: geldig
-toestand: 2026-01-01
+toestand: 2026-11-26
 bron: "https://wetten.overheid.nl/BWBR0051582"
-opgehaald: 2026-11-08
+opgehaald: 2026-12-03
 ---
 
 # Besluit van 25 september 2025, houdende regels en nadere regels omtrent de kwaliteit, financiering en gegevensverwerking ten behoeve van kinderopvang in Caribisch Nederland (Besluit kinderopvang BES) [KetenID WGK013827]
@@ -109,7 +109,7 @@ In het kader van het bieden van verantwoorde kinderopvang draagt de houder of ga
 
 - e. een concrete beschrijving van de wijze waarop de houder ervoor zorgdraagt dat het actuele veiligheids- en gezondheidsbeleid en de evaluaties daarvan inzichtelijk zijn voor de beroepskrachten, beroepskrachten in opleiding, stagiairs, vrijwilligers en ouders; en
 
-- f. een concrete beschrijving van de wijze waarop achterwacht is geregeld, indien op grond van [artikel 2.13, zevende of achtste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.4&artikel=2.13&z=2026-01-01&g=2026-01-01), slechts een beroepskracht in het centrum aanwezig is.
+- f. een concrete beschrijving van de wijze waarop achterwacht is geregeld, indien op grond van [artikel 2.13, zevende of achtste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.4&artikel=2.13&z=2026-11-26&g=2026-11-26), slechts een beroepskracht in het centrum aanwezig is.
 
 2. In het plan van aanpak, bedoeld in het eerste lid, onderdeel c, beschrijft de houder hoe deze de dagopvang zodanig organiseert dat een beroepskracht, beroepskracht in opleiding of stagiair de werkzaamheden uitsluitend kan verrichten terwijl deze gezien of gehoord kan worden door een andere volwassene.
 
@@ -121,7 +121,7 @@ Het veiligheids- en gezondheidsbeleid bij een voorziening voor gastouderopvang b
 
 - b. de maatregelen om de risico’s, bedoeld in onderdeel a, in te perken waaronder de termijn waarbinnen maatregelen worden genomen, en de handelwijze indien deze risico’s zich verwezenlijken, onverminderd de werkwijze, bedoeld in [artikel 2.13 van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0049771&artikel=2.13); en
 
-- c. de wijze waarop achterwacht als bedoeld in [artikel 2.18](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.4&artikel=2.18&z=2026-01-01&g=2026-01-01) is geregeld.
+- c. de wijze waarop achterwacht als bedoeld in [artikel 2.18](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.4&artikel=2.18&z=2026-11-26&g=2026-11-26) is geregeld.
 
 #### Paragraaf 2.3. Opleidings-, scholings- en ervaringseisen
 
@@ -139,7 +139,7 @@ Bij ministeriële regeling kunnen nadere regels gesteld worden en bewijsstukken 
 
 - b. 2 van de Caribbean Vocational Qualification.
 
-3. In afwijking van het eerste en tweede lid en onverminderd [artikel 2.15, eerste en tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.4&artikel=2.15&z=2026-01-01&g=2026-01-01), is het toegestaan dat een beroepskracht beschikt over een opleiding tot pedagogisch medewerker of een opleiding met een pedagogische component, op ten minste het niveau:
+3. In afwijking van het eerste en tweede lid en onverminderd [artikel 2.15, eerste en tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.4&artikel=2.15&z=2026-11-26&g=2026-11-26), is het toegestaan dat een beroepskracht beschikt over een opleiding tot pedagogisch medewerker of een opleiding met een pedagogische component, op ten minste het niveau:
 
 - a. bedoeld in [artikel 7.2.2, eerste lid, onderdeel b, van de Wet educatie en beroepsonderwijs](https://wetten.overheid.nl/jci1.3:c:BWBR0007625&artikel=7.2.2) of [artikel 7.2.2, eerste lid, onderdeel b, van de Wet educatie en beroepsonderwijs BES](https://wetten.overheid.nl/jci1.3:c:BWBR0028395&artikel=7.2.2); of
 
@@ -183,9 +183,9 @@ Een gastouder beschikt over een opleiding tot pedagogisch medewerker of een ople
 
 4. Onverminderd het derde lid, volgt de maximale grootte van:
 
-- a. stamgroepen uit [bijlage 1](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&bijlage=1&z=2026-01-01&g=2026-01-01) bij dit besluit; en
+- a. stamgroepen uit [bijlage 1](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&bijlage=1&z=2026-11-26&g=2026-11-26) bij dit besluit; en
 
-- b. basisgroepen uit [bijlage 2](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&bijlage=2&z=2026-01-01&g=2026-01-01) bij dit besluit.
+- b. basisgroepen uit [bijlage 2](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&bijlage=2&z=2026-11-26&g=2026-11-26) bij dit besluit.
 
 5. De houder deelt de ouders en het kind mee tot welke stamgroep het kind behoort en welke beroepskracht dan wel beroepskrachten op welke dag aan de desbetreffende stamgroep zijn toegewezen.
 
@@ -193,13 +193,13 @@ Een gastouder beschikt over een opleiding tot pedagogisch medewerker of een ople
 
 7. In de dagopvang wordt een kind gedurende de week in ten hoogste twee verschillende stamgroepruimtes opgevangen.
 
-8. Indien kinderen bij activiteiten als bedoeld in [artikel 2.24, tweede lid, onderdeel b](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.7&artikel=2.24&z=2026-01-01&g=2026-01-01):
+8. Indien kinderen bij activiteiten als bedoeld in [artikel 2.24, tweede lid, onderdeel b](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.7&artikel=2.24&z=2026-11-26&g=2026-11-26):
 
 - a. de stamgroep of basisgroep verlaten, zijn het eerste, tweede en vierde lid niet van toepassing;
 
 - b. de stamgroepruimte verlaten, is het zevende lid niet van toepassing.
 
-9. Indien een stamgroep wordt gecombineerd met een basisgroep volgt de maximale grootte van de gecombineerde groep uit [bijlage 3](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&bijlage=3&z=2026-01-01&g=2026-01-01) bij dit besluit.
+9. Indien een stamgroep wordt gecombineerd met een basisgroep volgt de maximale grootte van de gecombineerde groep uit [bijlage 3](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&bijlage=3&z=2026-11-26&g=2026-11-26) bij dit besluit.
 
 ##### Artikel 2.13. Aantal beroepskrachten in een kindercentrum en beroepskracht-kindratio
 
@@ -207,17 +207,17 @@ Een gastouder beschikt over een opleiding tot pedagogisch medewerker of een ople
 
 2. Onverminderd het eerste lid volgt de verhouding tussen het minimaal aantal in te zetten beroepskrachten en het aantal aanwezige kinderen:
 
-- a. voor stamgroepen uit [bijlage 1](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&bijlage=1&z=2026-01-01&g=2026-01-01) bij dit besluit;
+- a. voor stamgroepen uit [bijlage 1](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&bijlage=1&z=2026-11-26&g=2026-11-26) bij dit besluit;
 
-- b. voor basisgroepen uit [bijlage 2](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&bijlage=2&z=2026-01-01&g=2026-01-01) bij dit besluit; en
+- b. voor basisgroepen uit [bijlage 2](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&bijlage=2&z=2026-11-26&g=2026-11-26) bij dit besluit; en
 
-- c. voor gecombineerde groepen uit [bijlage 3](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&bijlage=3&z=2026-01-01&g=2026-01-01) bij dit besluit.
+- c. voor gecombineerde groepen uit [bijlage 3](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&bijlage=3&z=2026-11-26&g=2026-11-26) bij dit besluit.
 
 3. In afwijking van het tweede lid kunnen voor ten hoogste drie uren per dag minder beroepskrachten worden ingezet, indien:
 
 - a. per dag ten minste tien aaneengesloten uren opvang wordt geboden;
 
-- b. de kaders, bedoeld in [artikel 2.24, tweede lid, onderdeel a](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.7&artikel=2.24&z=2026-01-01&g=2026-01-01), in acht worden genomen;
+- b. de kaders, bedoeld in [artikel 2.24, tweede lid, onderdeel a](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.7&artikel=2.24&z=2026-11-26&g=2026-11-26), in acht worden genomen;
 
 - c. gedurende die tijd ten minste de helft van het aantal beroepskrachten, vereist op grond van het tweede lid, wordt ingezet; en
 
@@ -225,7 +225,7 @@ Een gastouder beschikt over een opleiding tot pedagogisch medewerker of een ople
 
 4. In afwijking van het tweede lid kunnen bij buitenschoolse opvang voor en na de dagelijkse schooltijd en gedurende vrije middagen van de basisschool voor ten hoogste een half uur per dag minder beroepskrachten worden ingezet, indien gedurende die tijd ten minste de helft van het aantal beroepskrachten, vereist op grond van het tweede lid, wordt ingezet.
 
-5. Indien kinderen bij een activiteit als bedoeld in [artikel 2.24, tweede lid, onderdeel b](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.7&artikel=2.24&z=2026-01-01&g=2026-01-01), de stamgroep of basisgroep verlaten, leidt dit niet tot een verlaging van het totaal aantal minimaal in te zetten beroepskrachten op of vanuit het kindercentrum ten opzichte van de situatie direct voorafgaand aan de activiteit.
+5. Indien kinderen bij een activiteit als bedoeld in [artikel 2.24, tweede lid, onderdeel b](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.7&artikel=2.24&z=2026-11-26&g=2026-11-26), de stamgroep of basisgroep verlaten, leidt dit niet tot een verlaging van het totaal aantal minimaal in te zetten beroepskrachten op of vanuit het kindercentrum ten opzichte van de situatie direct voorafgaand aan de activiteit.
 
 6. In de dagopvang kan de afwijkende inzet, bedoeld in het derde lid, op de dagen van de week verschillen, met dien verstande dat de afwijkende inzet niet per week verschilt.
 
@@ -237,25 +237,25 @@ Een gastouder beschikt over een opleiding tot pedagogisch medewerker of een ople
 
 De houder toont aan, door middel van een overzicht van de ingezette beroepskrachten en presentielijsten van kinderen, inclusief een indicatie van aankomst- en vertrektijden:
 
-- a. de verhouding tussen het minimaal in te zetten aantal beroepskrachten en het aantal aanwezige kinderen in een stamgroep of basisgroep, bedoeld in [artikel 2.13, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.4&artikel=2.13&z=2026-01-01&g=2026-01-01); en
+- a. de verhouding tussen het minimaal in te zetten aantal beroepskrachten en het aantal aanwezige kinderen in een stamgroep of basisgroep, bedoeld in [artikel 2.13, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.4&artikel=2.13&z=2026-11-26&g=2026-11-26); en
 
-- b. indien van toepassing, de toepassing van [artikel 2.13, derde of vierde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.4&artikel=2.13&z=2026-01-01&g=2026-01-01).
+- b. indien van toepassing, de toepassing van [artikel 2.13, derde of vierde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.4&artikel=2.13&z=2026-11-26&g=2026-11-26).
 
 ##### Artikel 2.15. Teamkwalificatie
 
 1. Het totaal minimum aantal in te zetten beroepskrachten op de locatie waar de houder een kindercentrum exploiteert, dat wordt gevormd door de optelsom van het minimaal aantal in te zetten beroepskrachten op de afzonderlijke stamgroepen of basisgroepen binnen die locatie, bestaat gedurende de opvang:
 
-- a. voor minimaal twee derde uit beroepskrachten als bedoeld in [artikel 2.8, eerste, tweede of vierde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.3&artikel=2.8&z=2026-01-01&g=2026-01-01); en
+- a. voor minimaal twee derde uit beroepskrachten als bedoeld in [artikel 2.8, eerste, tweede of vierde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.3&artikel=2.8&z=2026-11-26&g=2026-11-26); en
 
 - b. voor maximaal een derde uit:
 
-   - 1°. beroepskrachten als bedoeld in [artikel 2.8, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.3&artikel=2.8&z=2026-01-01&g=2026-01-01);
+   - 1°. beroepskrachten als bedoeld in [artikel 2.8, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.3&artikel=2.8&z=2026-11-26&g=2026-11-26);
 
    - 2°. beroepskrachten in opleiding; of
 
    - 3°. stagiairs.
 
-2. Bij de inzet van beroepskrachten als bedoeld in [artikel 2.8, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.3&artikel=2.8&z=2026-01-01&g=2026-01-01):
+2. Bij de inzet van beroepskrachten als bedoeld in [artikel 2.8, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.3&artikel=2.8&z=2026-11-26&g=2026-11-26):
 
 - a. draagt de houder zorg voor begeleiding; en
 
@@ -263,7 +263,7 @@ De houder toont aan, door middel van een overzicht van de ingezette beroepskrach
 
 3. Bij de inzet van beroepskrachten in opleiding of stagiairs:
 
-- a. wordt te allen tijde binnen de betreffende stamgroep, basisgroep of gecombineerde stamgroep en basisgroep ook ten minste een beroepskracht ingezet als bedoeld in [artikel 2.8](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.3&artikel=2.8&z=2026-01-01&g=2026-01-01);
+- a. wordt te allen tijde binnen de betreffende stamgroep, basisgroep of gecombineerde stamgroep en basisgroep ook ten minste een beroepskracht ingezet als bedoeld in [artikel 2.8](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.3&artikel=2.8&z=2026-11-26&g=2026-11-26);
 
 - b. draagt de houder zorg voor begeleiding; en
 
@@ -333,19 +333,19 @@ De houder reflecteert periodiek op de ontwikkeling van het kind met de betrokken
 
 2. De houder draagt er zorg voor dat er bij het aanbieden van kinderopvang conform het pedagogisch en educatief beleidsplan wordt gehandeld.
 
-3. De houder maakt het pedagogisch en educatief beleid schriftelijk bekend aan de ouders die gebruikmaken van kinderopvang in het kindercentrum, met uitzondering van het plan van aanpak, de planning en de periodieke evaluatie van de kwaliteitsdoelen, bedoeld in [artikel 2.24, eerste lid, onderdeel h](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.7&artikel=2.24&z=2026-01-01&g=2026-01-01).
+3. De houder maakt het pedagogisch en educatief beleid schriftelijk bekend aan de ouders die gebruikmaken van kinderopvang in het kindercentrum, met uitzondering van het plan van aanpak, de planning en de periodieke evaluatie van de kwaliteitsdoelen, bedoeld in [artikel 2.24, eerste lid, onderdeel h](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.7&artikel=2.24&z=2026-11-26&g=2026-11-26).
 
 ##### Artikel 2.24. Inhoud van het pedagogisch en educatief beleid
 
 1. Een pedagogisch en educatief beleidsplan in een kindercentrum bevat ten minste een concrete beschrijving van:
 
-- a. de wijze waarop invulling wordt gegeven aan verantwoorde kinderopvang als bedoeld in [artikel 2.2](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.1&artikel=2.2&z=2026-01-01&g=2026-01-01);
+- a. de wijze waarop invulling wordt gegeven aan verantwoorde kinderopvang als bedoeld in [artikel 2.2](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.1&artikel=2.2&z=2026-11-26&g=2026-11-26);
 
 - b. de wijze waarop bijzonderheden in de ontwikkeling van het kind of problemen worden gesignaleerd en ouders worden doorverwezen naar passende instanties voor verdere ondersteuning;
 
-- c. de wijze waarop de mentor, bedoeld in [artikel 2.16](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.4&artikel=2.16&z=2026-01-01&g=2026-01-01), de verkregen informatie over de ontwikkeling van het kind periodiek met de ouders bespreekt en de wijze waarop aan de ouders en het kind bekend wordt gemaakt welke beroepskracht de mentor is van het kind;
+- c. de wijze waarop de mentor, bedoeld in [artikel 2.16](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.4&artikel=2.16&z=2026-11-26&g=2026-11-26), de verkregen informatie over de ontwikkeling van het kind periodiek met de ouders bespreekt en de wijze waarop aan de ouders en het kind bekend wordt gemaakt welke beroepskracht de mentor is van het kind;
 
-- d. de werkwijze, maximale omvang en leeftijdsopbouw van de stamgroepen of basisgroepen en de wijze waarop wordt voldaan aan [artikel 2.13, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.4&artikel=2.13&z=2026-01-01&g=2026-01-01);
+- d. de werkwijze, maximale omvang en leeftijdsopbouw van de stamgroepen of basisgroepen en de wijze waarop wordt voldaan aan [artikel 2.13, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.4&artikel=2.13&z=2026-11-26&g=2026-11-26);
 
 - e. de wijze waarop kinderen kunnen wennen aan een nieuwe stamgroep of basisgroep waarin zij zullen worden opgevangen;
 
@@ -369,15 +369,15 @@ De houder reflecteert periodiek op de ontwikkeling van het kind met de betrokken
 
 2. Indien van toepassing bevat het pedagogisch en educatief beleidsplan, in aanvulling op het eerste lid, tevens een concrete beschrijving van:
 
-- a. de kaders waarbinnen met inachtneming van [artikel 2.13, derde of vierde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.4&artikel=2.13&z=2026-01-01&g=2026-01-01), verantwoord afgeweken kan worden van de personele inzet, bedoeld in artikel 2.13, tweede lid;
+- a. de kaders waarbinnen met inachtneming van [artikel 2.13, derde of vierde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.4&artikel=2.13&z=2026-11-26&g=2026-11-26), verantwoord afgeweken kan worden van de personele inzet, bedoeld in artikel 2.13, tweede lid;
 
 - b. de aard en de organisatie van de activiteiten waarbij kinderen de stamgroep, stamgroepruimte of basisgroep kunnen verlaten;
 
 - c. het beleid ten aanzien van flexibele opvang;
 
-- d. de taken die beroepskrachten in opleiding, beroepskrachten als bedoeld in [artikel 2.8, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.3&artikel=2.8&z=2026-01-01&g=2026-01-01), stagiairs en vrijwilligers kunnen uitvoeren en de wijze waarop zij hierbij worden begeleid en ingezet;
+- d. de taken die beroepskrachten in opleiding, beroepskrachten als bedoeld in [artikel 2.8, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.3&artikel=2.8&z=2026-11-26&g=2026-11-26), stagiairs en vrijwilligers kunnen uitvoeren en de wijze waarop zij hierbij worden begeleid en ingezet;
 
-- e. indien het dagopvang betreft, de wijze waarop bij toepassing van [artikel 2.12, zesde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.4&artikel=2.12&z=2026-01-01&g=2026-01-01), de emotionele veiligheid van en stabiliteit voor de betreffende kinderen wordt geborgd; en
+- e. indien het dagopvang betreft, de wijze waarop bij toepassing van [artikel 2.12, zesde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.4&artikel=2.12&z=2026-11-26&g=2026-11-26), de emotionele veiligheid van en stabiliteit voor de betreffende kinderen wordt geborgd; en
 
 - f. indien het buitenschoolse opvang betreft, de omgang met de basisgroep bij activiteiten in groepen groter dan dertig kinderen.
 
@@ -421,7 +421,7 @@ De houder gebruikt voor de voorschoolse educatie in de dagopvang een programma d
 
 ##### Artikel 2.27. Gebruik van porches bij een kindercentrum
 
-1. Een porch kan tot maximaal 18 m2 worden meegerekend voor het minimale aantal vierkante meters binnenspeelruimte, bedoeld in [artikel 2.26, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.8&artikel=2.26&z=2026-01-01&g=2026-01-01), indien de porch:
+1. Een porch kan tot maximaal 18 m2 worden meegerekend voor het minimale aantal vierkante meters binnenspeelruimte, bedoeld in [artikel 2.26, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.8&artikel=2.26&z=2026-11-26&g=2026-11-26), indien de porch:
 
 - 1°. direct grenst aan het kindercentrum;
 
@@ -435,7 +435,7 @@ De houder gebruikt voor de voorschoolse educatie in de dagopvang een programma d
 
 2. Porches worden niet ingezet als afzonderlijke stamgroepruimte.
 
-3. Indien een porch niet voldoet aan de eisen, bedoeld in het eerste lid, kan deze worden meegerekend als buitenspeelruimte, indien de porch voldoet aan [artikel 2.26, eerste, derde en achtste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.8&artikel=2.26&z=2026-01-01&g=2026-01-01).
+3. Indien een porch niet voldoet aan de eisen, bedoeld in het eerste lid, kan deze worden meegerekend als buitenspeelruimte, indien de porch voldoet aan [artikel 2.26, eerste, derde en achtste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.8&artikel=2.26&z=2026-11-26&g=2026-11-26).
 
 ### Hoofdstuk 3. Financiering
 
@@ -446,6 +446,28 @@ De houder gebruikt voor de voorschoolse educatie in de dagopvang een programma d
 2. Onder incidentele afwezigheid wordt in ieder geval verstaan: afwezigheid zolang de verantwoordelijke personen, bedoeld in [artikel 6 van de Leerplichtwet BES](https://wetten.overheid.nl/jci1.3:c:BWBR0030281&artikel=6), ten aanzien van het kind zijn vrijgesteld van de leerplicht in overeenstemming met [paragraaf 4 van de Leerplichtwet BES](https://wetten.overheid.nl/jci1.3:c:BWBR0030281&paragraaf=4).
 
 3. Onverminderd het tweede lid wordt onder incidentele afwezigheid in ieder geval niet verstaan: onafgebroken afwezigheid gedurende meer dan drie maanden, buiten de schoolvakanties van scholen voor het basisonderwijs in het openbare lichaam.
+
+##### Artikel 3.1a. Gebruik van de kinderopvang in relatie tot sluiting van de kinderopvang
+
+1. Op dagen waarop volgens de kinderopvangovereenkomst gebruik wordt gemaakt van kinderopvang, maar waarop het kindercentrum of de gastouderopvang gesloten is, is sprake van gebruik van de kinderopvang als bedoeld in [artikel 3.2, eerste lid, onderdeel b, van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0049771&artikel=3.2) als:
+
+- a. het een algemeen erkende feestdag als bedoeld in [artikel 23 van de Arbeidswet 2000 BES](https://wetten.overheid.nl/jci1.3:c:BWBR0028202&artikel=23) betreft; of
+
+- b. het kindercentrum of de gastouderopvang om een andere reden gesloten is, tot een maximum van vijftien dagen per kalenderjaar.
+
+2. In afwijking van het eerste lid, is geen sprake van gebruik van de kinderopvang als bedoeld in [artikel 3.2, eerste lid, onderdeel b, van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0049771&artikel=3.2), wanneer het kindercentrum of de gastouderopvang gesloten is wegens een tijdelijke sluiting door Onze Minister als bedoeld in [artikel 5.10 van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0049771&artikel=5.10) of een schorsing of intrekking van de exploitatievergunning door het bestuurscollege als bedoeld in [artikel 5.11 van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0049771&artikel=5.11).
+
+##### Artikel 3.1b. Gebruik van de kinderopvang in relatie tot een noodgedwongen sluiting van de kinderopvang
+
+1. Onverminderd [artikel 3.1a](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=3&artikel=3.1a&z=2026-11-26&g=2026-11-26) is op dagen waarop volgens de kinderopvangovereenkomst gebruik wordt gemaakt van de kinderopvang, maar waarop het kindercentrum of de gastouderopvang noodgedwongen gesloten is, sprake van gebruik van de kinderopvang als bedoeld in [artikel 3.2, eerste lid, onderdeel b, van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0049771&artikel=3.2), tot een maximum van zes maanden per incident vanaf de startdatum van de noodgedwongen sluiting.
+
+2. Onder een noodgedwongen sluiting wordt verstaan een sluiting als gevolg van een bijzonder ingrijpend incident dat in omvang het individuele kindercentrum of de individuele gastouderopvang overstijgt, dat buiten de invloedssfeer van dat kindercentrum of die gastouderopvang is gelegen en geen aspect van het reguliere ondernemersrisico betreft, en waardoor het aanbieden van verantwoorde kinderopvang in redelijkheid niet gevraagd kan worden.
+
+3. Onze Minister informeert houders en gastouders in een getroffen gebied zo snel mogelijk dat er sprake is van een incident dat tot noodgedwongen sluiting van specifieke kindercentra of voorzieningen voor gastouderopvang kan leiden.
+
+4. De houder of gastouder die noodgedwongen gesloten is, informeert Onze Minister daarover zo snel mogelijk na ontvangst van de informatie, bedoeld in het derde lid, onder vermelding van de startdatum en de reden van de noodgedwongen sluiting en de aanvraag of aanvragen van kinderopvangvergoeding waarvoor deze sluiting gevolgen heeft.
+
+5. De houder of gastouder die na afloop van een periode van noodgedwongen sluiting weer open is, informeert Onze Minister daarover zo snel mogelijk, onder vermelding van de einddatum van de noodgedwongen sluiting.
 
 ##### Artikel 3.2. Verstrekken van kinderopvangvergoeding per kwartaal
 
@@ -487,11 +509,11 @@ De datum, bedoeld in [artikel 3.3, tweede lid, van de wet](https://wetten.overhe
 
 3. De kinderopvangvergoeding, bedoeld in het eerste en tweede lid, wordt per dagdeel per kind dat jonger is dan een jaar verhoogd met:
 
-- a. USD 6,46 *per 1 januari 2026: USD 6,66* op Bonaire;
+- a. USD 7,66 op Bonaire;
 
-- b. USD 7,16 *per 1 januari 2026: USD 7,40* op Sint Eustatius; en
+- b. USD 8,51 op Sint Eustatius; en
 
-- c. USD 7,62 *per 1 januari 2026: USD 7,86* op Saba.
+- c. USD 9,04 op Saba.
 
 4. Indien de bedragen, bedoeld in het eerste, tweede of derde lid, worden gewijzigd, verstrekt Onze Minister de gewijzigde kinderopvangvergoeding met ingang van het kwartaal nadat de wijziging heeft plaatsgevonden.
 
@@ -499,9 +521,9 @@ De datum, bedoeld in [artikel 3.3, tweede lid, van de wet](https://wetten.overhe
 
 ##### Artikel 3.5. Wijziging hoogte kinderopvangvergoeding
 
-1. De bedragen, bedoeld in [artikel 3.4, eerste, tweede en derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=3&artikel=3.4&z=2026-01-01&g=2026-01-01), worden jaarlijks aangepast met ingang van 1 januari, overeenkomstig de ontwikkeling van de consumentenprijsindexcijfers voor Bonaire, Sint Eustatius en Saba van het derde kwartaal van het lopende jaar, vergeleken met het derde kwartaal van het voorafgaande jaar, zoals blijkt uit de bekendmaking door het Centraal Bureau voor de Statistiek.
+1. De bedragen, bedoeld in [artikel 3.4, eerste, tweede en derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=3&artikel=3.4&z=2026-11-26&g=2026-11-26), worden jaarlijks aangepast met ingang van 1 januari, overeenkomstig de ontwikkeling van de consumentenprijsindexcijfers voor Bonaire, Sint Eustatius en Saba van het derde kwartaal van het lopende jaar, vergeleken met het derde kwartaal van het voorafgaande jaar, zoals blijkt uit de bekendmaking door het Centraal Bureau voor de Statistiek.
 
-2. Indien de toepassing van het eerste lid zou leiden tot verlaging van de bedragen, bedoeld in [artikel 3.4, eerste, tweede of derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=3&artikel=3.4&z=2026-01-01&g=2026-01-01):
+2. Indien de toepassing van het eerste lid zou leiden tot verlaging van de bedragen, bedoeld in [artikel 3.4, eerste, tweede of derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=3&artikel=3.4&z=2026-11-26&g=2026-11-26):
 
 - a. worden die bedragen in afwijking van het eerste lid ongewijzigd vastgesteld; en
 
@@ -509,7 +531,7 @@ De datum, bedoeld in [artikel 3.3, tweede lid, van de wet](https://wetten.overhe
 
 3. De overeenkomstig het eerste of tweede lid gewijzigde bedragen:
 
-- a. treden in de plaats van de bedragen, genoemd in [artikel 3.4, eerste, tweede of derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=3&artikel=3.4&z=2026-01-01&g=2026-01-01); en
+- a. treden in de plaats van de bedragen, genoemd in [artikel 3.4, eerste, tweede of derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=3&artikel=3.4&z=2026-11-26&g=2026-11-26); en
 
 - b. worden door of namens Onze Minister medegedeeld in de Staatscourant.
 
@@ -549,9 +571,9 @@ De datum, bedoeld in [artikel 3.3, tweede lid, van de wet](https://wetten.overhe
 
 De hoogte van de ouderbijdrage per dagdeel per kind bedraagt vanaf 1 januari 2027 4,17% van de op dat moment geldende hoogte van de kinderopvangvergoeding, bedoeld in:
 
-- a. indien het de dagopvang betreft: [artikel 3.4, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=3&artikel=3.4&z=2026-01-01&g=2026-01-01);
+- a. indien het de dagopvang betreft: [artikel 3.4, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=3&artikel=3.4&z=2026-11-26&g=2026-11-26);
 
-- b. indien het de buitenschoolse opvang betreft: [artikel 3.4, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=3&artikel=3.4&z=2026-01-01&g=2026-01-01).
+- b. indien het de buitenschoolse opvang betreft: [artikel 3.4, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=3&artikel=3.4&z=2026-11-26&g=2026-11-26).
 
 ### Hoofdstuk 4. Gegevensverwerking
 
@@ -623,13 +645,13 @@ De hoogte van de ouderbijdrage per dagdeel per kind bedraagt vanaf 1 januari 20
 
 Tot en met 31 december 2030 geldt in afwijking van:
 
-- a. [artikel 2.15, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.4&artikel=2.15&z=2026-01-01&g=2026-01-01):
+- a. [artikel 2.15, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.4&artikel=2.15&z=2026-11-26&g=2026-11-26):
 
    - 1°. onderdeel a, dat het totaal minimum aantal in te zetten beroepskrachten voor minimaal de helft uit beroepskrachten als bedoeld in dat onderdeel bestaat;
 
    - 2°. onderdeel b, dat het totaal minimum aantal in te zetten beroepskrachten voor maximaal de helft uit beroepskrachten als bedoeld in dat onderdeel bestaat; en
 
-- b. [artikel 2.26, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.8&artikel=2.26&z=2026-01-01&g=2026-01-01), dat de binnenspeelruimte, bedoeld in dat lid, bij buitenschoolse opvang ten minste 2,5 m2 betreft.
+- b. [artikel 2.26, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051582&hoofdstuk=2&paragraaf=2.8&artikel=2.26&z=2026-11-26&g=2026-11-26), dat de binnenspeelruimte, bedoeld in dat lid, bij buitenschoolse opvang ten minste 2,5 m2 betreft.
 
 ##### Artikel 5.2. Inwerkingtreding
 

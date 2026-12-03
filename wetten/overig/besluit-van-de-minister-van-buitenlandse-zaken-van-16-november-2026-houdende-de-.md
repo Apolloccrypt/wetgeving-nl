@@ -9,7 +9,7 @@ laatste_update: 2026-11-25
 status: geldig
 toestand: 2026-11-25
 bron: "https://wetten.overheid.nl/BWBR0053442"
-opgehaald: 2026-12-02
+opgehaald: 2026-12-03
 ---
 
 # Besluit van de Minister van Buitenlandse Zaken van 16 november 2026, houdende de beperking van de openbaarheid van de archiefbescheiden geborgen in het archief van de Nederlandse diplomatieke vertegenwoordiging in Suriname in Paramaribo, 1975–2013

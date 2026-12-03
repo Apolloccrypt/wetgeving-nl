@@ -10,7 +10,7 @@ status: vervallen
 vervallen_op: 2026-11-30
 toestand: 2025-02-28
 bron: "https://wetten.overheid.nl/BWBR0045758"
-opgehaald: 2026-12-02
+opgehaald: 2026-12-03
 ---
 
 # Regeling van de Minister van Volksgezondheid, Welzijn en Sport van 26 oktober 2021, kenmerk 3275465-1017787-DMO, houdende het verstrekken van een specifieke uitkering voor het lokaal versterken van de functie van cliëntondersteuning (Regeling specifieke uitkering versterking cliëntondersteuning)

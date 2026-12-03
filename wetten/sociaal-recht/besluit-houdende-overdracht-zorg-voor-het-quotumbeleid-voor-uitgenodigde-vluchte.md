@@ -9,7 +9,7 @@ laatste_update: 2000-06-09
 status: geldig
 toestand: 2000-06-09
 bron: "https://wetten.overheid.nl/BWBR0011364"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Besluit van 19 mei 2000, houdende de overdracht van de zorg voor het quotumbeleid voor uitgenodigde vluchtelingen

@@ -9,7 +9,7 @@ laatste_update: 2026-11-25
 status: geldig
 toestand: 2026-11-25
 bron: "https://wetten.overheid.nl/BWBR0049525"
-opgehaald: 2026-12-02
+opgehaald: 2026-12-03
 ---
 
 # Regeling van de Minister van Volksgezondheid, Welzijn en Sport van 25 maart 2024, kenmerk 3789648-1063016-S, houdende regels voor de subsidiëring van topsportevenementen 2024–2028 (Subsidieregeling topsportevenementen 2024–2028)

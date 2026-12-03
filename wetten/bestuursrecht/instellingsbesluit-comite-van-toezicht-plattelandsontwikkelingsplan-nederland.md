@@ -8,7 +8,7 @@ laatste_update: 2001-03-22
 status: geldig
 toestand: 2001-03-22
 bron: "https://wetten.overheid.nl/BWBR0012331"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Instellingsbesluit Comité van Toezicht Plattelandsontwikkelingsplan Nederland

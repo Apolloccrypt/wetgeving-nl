@@ -9,7 +9,7 @@ laatste_update: 2007-07-18
 status: geldig
 toestand: 2007-07-18
 bron: "https://wetten.overheid.nl/BWBR0012065"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Besluit van 20 december 2000 tot aanpassing van enige uitvoeringsbesluiten

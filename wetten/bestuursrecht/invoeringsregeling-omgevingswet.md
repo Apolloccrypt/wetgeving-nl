@@ -4,12 +4,12 @@ citeertitel: "Invoeringsregeling Omgevingswet"
 identifier: "BWBR0044722"
 categorie: "Belastingrecht"
 soort: "ministeriele-regeling"
-publicatiedatum: 2024-01-01
-laatste_update: 2024-01-01
+publicatiedatum: 2026-11-06
+laatste_update: 2026-11-21
 status: geldig
-toestand: 2024-01-01
+toestand: 2026-11-21
 bron: "https://wetten.overheid.nl/BWBR0044722"
-opgehaald: 2026-10-29
+opgehaald: 2026-12-03
 ---
 
 # Regeling van de Minister van Binnenlandse Zaken en Koninkrijksrelaties, de Minister van Economische Zaken en Klimaat, de Staatssecretaris van Financiën – Fiscaliteit en Belastingdienst, de Minister van Infrastructuur en Waterstaat, de Minister van Justitie en Veiligheid, de Minister van Landbouw, Natuur en Voedselkwaliteit, de Minister van Onderwijs, Cultuur en Wetenschap en de Staatssecretaris van Sociale Zaken en Werkgelegenheid van 1 december 2020 tot aanvulling en wijziging van de Omgevingsregeling, intrekking en wijziging van andere regelingen en regeling van overgangsrecht voor de invoering van de Omgevingswet (Invoeringsregeling Omgevingswet)
@@ -494,7 +494,15 @@ Een melding van een activiteit als bedoeld in [artikel 5, eerste lid, van de Reg
 
 ##### Artikel 4.1.8. (experiment duurzaam stortbeheer)
 
-[Hoofdstuk 5a van de Uitvoeringsregeling Stortbesluit bodembescherming](https://wetten.overheid.nl/jci1.3:c:BWBR0005877&hoofdstuk=5a) blijft van toepassing op het experiment duurzaam stortbeheer totdat uitvoering is gegeven aan [artikel 17f van het Stortbesluit bodembescherming](https://wetten.overheid.nl/jci1.3:c:BWBR0005858&artikel=17f).
+[Hoofdstuk 5a van de Uitvoeringsregeling Stortbesluit bodembescherming](https://wetten.overheid.nl/jci1.3:c:BWBR0005877&hoofdstuk=5a) blijft van toepassing op het experiment duurzaam stortbeheer, met dien verstande dat:
+
+- a. [hoofdstuk 5a](https://wetten.overheid.nl/jci1.3:c:BWBR0005877&hoofdstuk=5), in aanvulling op de stortplaatsen genoemd in [artikel 14d, eerste lid, van de Uitvoeringsregeling Stortbesluit bodembescherming](https://wetten.overheid.nl/jci1.3:c:BWBR0005877&artikel=14d), ook wordt toegepast op de stortplaatsen Boekelerdijk te Alkmaar en Bovenveld te Hardenberg, voor zover het de gedeelten betreft die zijn weergegeven op de kaarten van die stortplaatsen die zijn opgenomen in [bijlage III](https://wetten.overheid.nl/jci1.3:c:BWBR0044722&bijlage=III&z=2026-11-21&g=2026-11-21) bij de onderhavige regeling, en artikel 14d, tweede lid, van de Uitvoeringsregeling Stortbesluit bodembescherming, zoals gelezen op de wijze die is aangegeven in onderdeel d, ook wordt toegepast op genoemde stortplaatsen;
+
+- b. in plaats van de kaarten van de stortplaatsen Boeldershoek te Hengelo/Enschede en Elhorst Vloedbelt te Borne die waren opgenomen in [bijlage 3](https://wetten.overheid.nl/jci1.3:c:BWBR0005877&bijlage=3), behorende bij artikel 14d van de Uitvoeringsregeling Stortbesluit bodembescherming, voor de toepassing van [artikel 14d, eerste lid, van die regeling](https://wetten.overheid.nl/jci1.3:c:BWBR0005877&artikel=14d) de kaarten gelden die zijn opgenomen in [bijlage III](https://wetten.overheid.nl/jci1.3:c:BWBR0044722&bijlage=III&z=2026-11-21&g=2026-11-21) bij de onderhavige regeling, en artikel 14d, tweede lid, van de Uitvoeringsregeling Stortbesluit bodembescherming, zoals gelezen op de wijze die is aangegeven in onderdeel d, ook wordt toegepast op de gedeelten van die stortplaatsen die op die kaarten voor het eerst zijn aangegeven;
+
+- c. in plaats van de kaart van de stortplaats Nauerna te Zaanstad die was opgenomen in [bijlage 3](https://wetten.overheid.nl/jci1.3:c:BWBR0005877&bijlage=3), behorende bij artikel 14d van de Uitvoeringsregeling Stortbesluit bodembescherming, voor de toepassing van [artikel 14d, eerste lid, van die regeling](https://wetten.overheid.nl/jci1.3:c:BWBR0005877&artikel=14d) de kaart geldt die is opgenomen in [bijlage III](https://wetten.overheid.nl/jci1.3:c:BWBR0044722&bijlage=III&z=2026-11-21&g=2026-11-21) bij de onderhavige regeling, en artikel 14d, tweede lid, van de Uitvoeringsregeling Stortbesluit bodembescherming, zoals gelezen op de wijze die is aangegeven in onderdeel d, alleen wordt toegepast op de gedeelten van die stortplaats die op die kaart zijn aangegeven; en
+
+- d. in [artikel 14d, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0005877&artikel=14d), ‘13 jaar na de dag waarop [hoofdstuk IIIA van het Stortbesluit](https://wetten.overheid.nl/jci1.3:c:BWBR0005858&hoofdstuk=IIIa) in werking treedt, als deze termijn langer is dan de termijn bedoeld in [artikel 4, vierde lid, van dat besluit](https://wetten.overheid.nl/jci1.3:c:BWBR0005858&artikel=4)’, wordt gelezen als ‘op het in [artikel 8.2.20 van het Invoeringsbesluit Omgevingswet](https://wetten.overheid.nl/jci1.3:c:BWBR0044923&artikel=8.2.20) bedoelde tijdstip’.
 
 #### § 4.1.5. Overgangsbepalingen Waterregeling
 
@@ -524,15 +532,15 @@ Een verzoek om informatie als bedoeld in [artikel 6.14, derde lid, van de Waterr
 
 ##### Artikel 4.2.1. (aanwijzing vergevorderde projecten Tracéwet)
 
-1. Projecten als bedoeld in [artikel 4.45, eerste lid, van de Invoeringswet Omgevingswet](https://wetten.overheid.nl/jci1.3:c:BWBR0043660&artikel=4.45) waarvan van de beslissing als bedoeld in [artikel 2, eerste lid, van de Tracéwet](https://wetten.overheid.nl/jci1.3:c:BWBR0006147&artikel=2) voor de inwerkingtreding van [afdeling 5.2 van de Omgevingswet](https://wetten.overheid.nl/jci1.3:c:BWBR0037885&afdeling=5.2) is kennisgegeven en waarvan de verkenning in een vergevorderd stadium is, zijn de projecten, genoemd in [bijlage I](https://wetten.overheid.nl/jci1.3:c:BWBR0044722&bijlage=I&z=2024-01-01&g=2024-01-01).
+1. Projecten als bedoeld in [artikel 4.45, eerste lid, van de Invoeringswet Omgevingswet](https://wetten.overheid.nl/jci1.3:c:BWBR0043660&artikel=4.45) waarvan van de beslissing als bedoeld in [artikel 2, eerste lid, van de Tracéwet](https://wetten.overheid.nl/jci1.3:c:BWBR0006147&artikel=2) voor de inwerkingtreding van [afdeling 5.2 van de Omgevingswet](https://wetten.overheid.nl/jci1.3:c:BWBR0037885&afdeling=5.2) is kennisgegeven en waarvan de verkenning in een vergevorderd stadium is, zijn de projecten, genoemd in [bijlage I](https://wetten.overheid.nl/jci1.3:c:BWBR0044722&bijlage=I&z=2026-11-21&g=2026-11-21).
 
-2. Projecten als bedoeld in [artikel 4.45, tweede lid, van de Invoeringswet Omgevingswet](https://wetten.overheid.nl/jci1.3:c:BWBR0043660&artikel=4.45) die op grond van [artikel III, tweede lid, van de Wet van 1 december 2011 tot wijziging van de Tracéwet met het oog op de versnelling en verbetering van besluitvorming over infrastructurele projecten](https://wetten.overheid.nl/jci1.3:c:BWBR0030790&artikel=III) (Stb. 2011, 595) zijn aangewezen en waarvan de verkenning in een vergevorderd stadium is, zijn de projecten, genoemd in [bijlage II](https://wetten.overheid.nl/jci1.3:c:BWBR0044722&bijlage=II&z=2024-01-01&g=2024-01-01).
+2. Projecten als bedoeld in [artikel 4.45, tweede lid, van de Invoeringswet Omgevingswet](https://wetten.overheid.nl/jci1.3:c:BWBR0043660&artikel=4.45) die op grond van [artikel III, tweede lid, van de Wet van 1 december 2011 tot wijziging van de Tracéwet met het oog op de versnelling en verbetering van besluitvorming over infrastructurele projecten](https://wetten.overheid.nl/jci1.3:c:BWBR0030790&artikel=III) (Stb. 2011, 595) zijn aangewezen en waarvan de verkenning in een vergevorderd stadium is, zijn de projecten, genoemd in [bijlage II](https://wetten.overheid.nl/jci1.3:c:BWBR0044722&bijlage=II&z=2026-11-21&g=2026-11-21).
 
 ### Hoofdstuk 5. Slotbepalingen
 
 ##### Artikel 5.1. (Staatscourant)
 
-1. Na de inwerkingtreding van [hoofdstuk 1](https://wetten.overheid.nl/jci1.3:c:BWBR0044722&hoofdstuk=1&z=2024-01-01&g=2024-01-01) van:
+1. Na de inwerkingtreding van [hoofdstuk 1](https://wetten.overheid.nl/jci1.3:c:BWBR0044722&hoofdstuk=1&z=2026-11-21&g=2026-11-21) van:
 
 - a. deze regeling;
 
@@ -560,7 +568,7 @@ Een verzoek om informatie als bedoeld in [artikel 6.14, derde lid, van de Waterr
 
 ##### Artikel 5.2. (inwerkingtreding)
 
-1. Deze regeling treedt in werking op een bij ministerieel besluit te bepalen tijdstip dat voor de verschillende artikelen of onderdelen daarvan verschillend kan worden vastgesteld, met uitzondering van de wijziging van artikel 18.1 van de Omgevingsregeling in [artikel 1.1](https://wetten.overheid.nl/jci1.3:c:BWBR0044722&hoofdstuk=1&artikel=1.1&z=2024-01-01&g=2024-01-01), die in werking treedt met ingang van de dag na de datum van uitgifte van de Staatscourant waarin deze regeling wordt geplaatst.
+1. Deze regeling treedt in werking op een bij ministerieel besluit te bepalen tijdstip dat voor de verschillende artikelen of onderdelen daarvan verschillend kan worden vastgesteld, met uitzondering van de wijziging van artikel 18.1 van de Omgevingsregeling in [artikel 1.1](https://wetten.overheid.nl/jci1.3:c:BWBR0044722&hoofdstuk=1&artikel=1.1&z=2026-11-21&g=2026-11-21), die in werking treedt met ingang van de dag na de datum van uitgifte van de Staatscourant waarin deze regeling wordt geplaatst.
 
 2. Een ministerieel besluit als bedoeld in het eerste lid wordt in de Staatscourant bekendgemaakt.
 

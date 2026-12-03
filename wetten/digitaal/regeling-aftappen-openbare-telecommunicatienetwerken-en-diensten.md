@@ -8,7 +8,7 @@ laatste_update: 2016-12-28
 status: geldig
 toestand: 2016-12-28
 bron: "https://wetten.overheid.nl/BWBR0012525"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Regeling aftappen openbare telecommunicatienetwerken en -diensten

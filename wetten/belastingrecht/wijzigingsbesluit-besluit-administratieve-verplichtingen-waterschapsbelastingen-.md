@@ -9,7 +9,7 @@ laatste_update: 2000-12-15
 status: geldig
 toestand: 2000-12-15
 bron: "https://wetten.overheid.nl/BWBR0011866"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Besluit van 30 november 2000 tot wijziging van het Besluit administratieve verplichtingen waterschapsbelastingen en van het Rijksreglement ontgrondingen

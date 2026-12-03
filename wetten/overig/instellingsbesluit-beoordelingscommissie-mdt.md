@@ -5,11 +5,11 @@ identifier: "BWBR0048996"
 categorie: "Onderwijs"
 soort: "ministeriele-regeling"
 publicatiedatum: 2023-12-07
-laatste_update: 2023-12-07
+laatste_update: 2026-11-26
 status: geldig
-toestand: 2023-12-07
+toestand: 2026-11-26
 bron: "https://wetten.overheid.nl/BWBR0048996"
-opgehaald: 2026-11-04
+opgehaald: 2026-12-03
 ---
 
 # Besluit van de Minister voor Primair en Voortgezet Onderwijs van 22 november 2023, nr. MDT/42350254, houdende instelling van de beoordelingscommissie Maatschappelijke diensttijd (MDT) (Instellingsbesluit beoordelingscommissie MDT)
@@ -18,14 +18,16 @@ opgehaald: 2026-11-04
 
 In dit besluit wordt verstaan onder:
 
-- *commissie:* beoordelingscommissie als bedoeld in [artikel 2](https://wetten.overheid.nl/jci1.3:c:BWBR0048996&artikel=2&z=2023-12-07&g=2023-12-07);
+- *commissie:* beoordelingscommissie als bedoeld in [artikel 2](https://wetten.overheid.nl/jci1.3:c:BWBR0048996&artikel=2&z=2026-11-26&g=2026-11-26);
 
-- *minister:* Minister voor Primair en Voortgezet Onderwijs;
+- *jongerencoördinator:* lid van de beoordelingscommissie die als aanspreekpunt en belangenbehartiger van de jongeren in de commissie fungeert;
+
+- *minister:* Minister van Onderwijs, Cultuur en Wetenschap, handelend in overeenstemming met de Staatssecretaris van Onderwijs, Cultuur en Wetenschap;
 
 - *regeling:*
  [Subsidieregeling Maatschappelijke Diensttijd](https://wetten.overheid.nl/jci1.3:c:BWBR0048113) (MDT);
 
-- *subcommissie:* onderdeel van de commissie dat met een aantal leden over subsidieaanvragen adviseert als bedoeld in [artikel 2, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0048996&artikel=2&z=2023-12-07&g=2023-12-07);
+- *subcommissie:* onderdeel van de commissie dat met een aantal leden over subsidieaanvragen adviseert als bedoeld in [artikel 2, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0048996&artikel=2&z=2026-11-26&g=2026-11-26);
 
 - *vaste voorzitter:* lid van de commissie die door de Minister als voorzitter is benoemd.
 
@@ -91,25 +93,25 @@ De commissie verstrekt aan de Minister desgevraagd de door hem gewenste inlichti
 
 ##### Artikel 9. Vergoeding
 
-1. De leden van de commissie ontvangen voor het bijwonen van vergaderingen, de voorbereiding van de individuele beoordelingen en overige bijeenkomsten in het kader van hun werkzaamheden vacatiegelden overeenkomstig [artikel 2 van het Besluit vergoedingen adviescolleges en commissies](https://wetten.overheid.nl/jci1.3:c:BWBR0025279&artikel=2). Deze vergoeding wordt toegekend per dagdeel. De hoogte van de vergoeding wordt vastgesteld op 3% van het maximum van schaal 18 zoals overeengekomen in de laatstelijk afgesloten CAO Rijk. De vergoeding van de voorzitter van de commissie of de voorzitter van een subcommissie bedraagt 130% van de vergoeding die aan de overige leden van de commissie wordt toegekend.
+1. Een commissielid ontvangt een vaste vergoeding voor het bijwonen van een vergadering.
 
-2. Een commissielid ontvangt een vergoeding van twee dagdelen voor het bijwonen van een beoordelingsdag.
+2. Aan de leden van de beoordelingscommissie wordt een vaste vergoeding toegekend van € 360,– per vergadering, met dien verstande dat:
 
-3. Naast de vergoeding, bedoeld in het tweede lid, ontvangt de voorzitter van een subcommissie een vergoeding van één dagdeel voor het uitbrengen van het advies aan de Minister.
+- a. de vergoeding van de voorzitter bedraagt 130% van de vergoeding die aan de leden van de commissie wordt toegekend;
 
-4. Naast de vergoeding, bedoeld in het eerste en tweede lid, kan de voorzitter van de commissie in overleg met DUS-I ten hoogste één dagdeel per commissielid reserveren voor werkzaamheden betreffende voorbereiding en evaluatie.
+- b. de vergoeding van de vicevoorzitter en jongerencoördinatoren bedraagt 110% van de vergoeding van die aan de leden van de commissie wordt toegekend.
 
-5. Werkzaamheden in het kader van een aanvullend advies aan de Minister komen in beginsel niet voor vergoeding in aanmerking.
+3. Werkzaamheden in het kader van een aanvullend advies aan de minister en overige kosten komen in beginsel niet voor vergoeding in aanmerking.
 
-6. De leden en de voorzitter ontvangen een reiskostenvergoeding waarbij de vergoeding plaatsvindt op basis van:
+4. De leden van de beoordelingscommissie zijn na mei 2027 te consulteren door de minister, in verband met de rechten en plichten die voortvloeien uit de taken van de commissie als bedoeld in [artikel 2, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0048996&artikel=2&z=2026-11-26&g=2026-11-26). De leden van beoordelingscommissie en de voorzitter ontvangen voor die werkzaamheden een vaste vergoeding van € 120,– per vergadering, met dien verstande dat:
 
-- a. openbaar vervoer, 2e klasse; of
+- a. de vergoeding van de voorzitter bedraagt 130% van de vergoeding die aan de leden van de commissie wordt toegekend;
 
-- b. € 0,21 per kilometer en parkeerkosten.
+- b. de vergoeding van de vicevoorzitter en jongerencoördinatoren bedraagt 110% van de vergoeding van die aan de leden van de commissie wordt toegekend.
 
-7. Overige kosten komen niet in aanmerking voor vergoeding.
+5. De voorzitter en leden van de beoordelingscommissie ontvangen een reiskostenvergoeding overeenkomstig hetgeen daarover is overeengekomen in de laatstelijk afgesloten collectieve arbeidsovereenkomst voor rijksambtenaren. Deze vergoeding wordt door het secretariaat afgehandeld.
 
-##### Artikel 9*. Kosten van de commissie
+##### Artikel 9a. Kosten van de commissie
 
 De kosten van de commissie komen, voor zover goedgekeurd, voor rekening van de Minister.
 

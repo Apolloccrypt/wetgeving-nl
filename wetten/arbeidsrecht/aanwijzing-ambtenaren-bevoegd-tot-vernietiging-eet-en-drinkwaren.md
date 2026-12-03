@@ -8,7 +8,7 @@ laatste_update: 2020-01-01
 status: geldig
 toestand: 2020-01-01
 bron: "https://wetten.overheid.nl/BWBR0011594"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Aanwijzing ambtenaren bevoegd tot vernietiging eet- en drinkwaren

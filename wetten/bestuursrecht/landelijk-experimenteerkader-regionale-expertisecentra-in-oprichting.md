@@ -8,7 +8,7 @@ laatste_update: 2001-02-21
 status: geldig
 toestand: 2001-02-21
 bron: "https://wetten.overheid.nl/BWBR0012240"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Landelijk experimenteerkader Regionale Expertisecentra in oprichting

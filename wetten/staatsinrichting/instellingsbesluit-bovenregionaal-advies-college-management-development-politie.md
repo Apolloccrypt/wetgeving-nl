@@ -8,7 +8,7 @@ laatste_update: 2005-06-25
 status: geldig
 toestand: 2005-06-25
 bron: "https://wetten.overheid.nl/BWBR0012420"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Instellingsbesluit Bovenregionaal Advies College management development politie

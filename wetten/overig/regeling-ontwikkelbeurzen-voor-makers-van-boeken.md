@@ -4,11 +4,11 @@ identifier: "BWBR0051458"
 categorie: "Overig"
 soort: "zbo"
 publicatiedatum: 2026-01-01
-laatste_update: 2026-01-01
+laatste_update: 2026-11-27
 status: geldig
-toestand: 2026-01-01
+toestand: 2026-11-27
 bron: "https://wetten.overheid.nl/BWBR0051458"
-opgehaald: 2026-11-08
+opgehaald: 2026-12-03
 ---
 
 # Regeling ontwikkelbeurzen voor makers van boeken
@@ -57,9 +57,11 @@ In deze regeling wordt verstaan onder:
 
 2. De ontwikkelbeurs is een tegemoetkoming in de kosten van scholing, coaching, begeleiding en redactie, dan wel een tegemoetkoming in reis- en verblijfskosten voor scholing- of onderzoeksdoeleinden in binnen- of buitenland.
 
-3. De ontwikkelbeurs is bedoeld voor activiteiten die uiterlijk drie jaar na de subsidieverlening moeten plaatsvinden.
+3. De ontwikkelbeurs is bedoeld voor activiteiten die uiterlijk twee jaar na de subsidieverlening moeten plaatsvinden.
 
 4. De ontwikkelbeurs wordt niet gebruikt voor kosten van voltijdse of deeltijdse hbo- of wo-schrijfopleiding, of kosten van wonen, levensonderhoud en huishoudelijke zaken, elektronische hulpmiddelen zoals smartphones en laptops en andersoortige materialen.
+
+5. Voor subsidiëring komen uitsluitend activiteiten in aanmerking die starten vanaf zes weken na indiening van de subsidieaanvraag.
 
 ##### Artikel 3. Vereisten aanvrager
 
@@ -81,9 +83,9 @@ In deze regeling wordt verstaan onder:
 
 - viii. aanvrager heeft niet langer dan twee jaar geleden subsidie ontvangen op basis van de [Regeling Literatuur Caribe](https://wetten.overheid.nl/jci1.3:c:BWBR0050194).
 
-2. Als de aanvraag voor een ontwikkelbeurs is afgewezen, kan aanvrager pas in het volgende kalenderjaar een nieuwe aanvraag indienen.
+2. Als de aanvraag van een startende literaire maker voor een ontwikkelbeurs op inhoudelijke gronden is afgewezen, kan de aanvrager pas in het volgende kalenderjaar een nieuwe aanvraag indienen.
 
-3. De gevorderde literaire maker heeft op het moment van aanvragen in de afgelopen twee jaar een projectsubsidie ontvangen.
+3. Ten tijde van de aanvraag heeft de gevorderde literaire maker in de afgelopen twee jaar een projectsubsidie toegekend gekregen. De datum van de betreffende besluitbrief is daarbij bepalend.
 
 4. Als de gevorderde literaire maker eerder een ontwikkelbeurs heeft ontvangen, komt hij pas voor een volgende ontwikkelbeurs in aanmerking als aan hem sindsdien een projectsubsidie is toegekend en als de vorige met een ontwikkelbeurs gesubsidieerde activiteiten zijn uitgevoerd.
 
@@ -101,7 +103,7 @@ In deze regeling wordt verstaan onder:
 
 - c. een begroting;
 
-- d. stukken op grond waarvan aannemelijk wordt gemaakt dat is voldaan aan ten minste één van de voorwaarden, bedoeld in [artikel 3, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051458&artikel=3&z=2026-01-01&g=2026-01-01);
+- d. stukken op grond waarvan aannemelijk wordt gemaakt dat is voldaan aan ten minste één van de voorwaarden, bedoeld in [artikel 3, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051458&artikel=3&z=2026-11-27&g=2026-11-27);
 
 - e. indien van toepassing: een reflectie op hoe een eerder ontvangen ontwikkelbeurs heeft bijgedragen aan de eigen talentontwikkeling.
 
@@ -143,7 +145,7 @@ Het subsidiebedrag wordt bepaald op basis van de ingediende begroting en bedraag
 
 3. De subsidieontvanger dient de activiteiten zoals beschreven in het ontwikkelplan te hebben voltooid binnen een jaar na de datum van het subsidiebesluit.
 
-4. Indien de subsidieontvanger de activiteiten niet of niet binnen een jaar kan voltooien, stelt hij het bestuur hiervan onder vermelding van de redenen onverwijld in kennis.
+4. Indien de subsidieontvanger de activiteiten niet of niet binnen twee jaar kan voltooien, stelt hij het bestuur hiervan onder vermelding van de redenen onverwijld in kennis.
 
 5. Het bestuur kan in de beschikking tot subsidieverlening nadere verplichtingen opleggen.
 
@@ -155,7 +157,7 @@ Het subsidiebedrag wordt bepaald op basis van de ingediende begroting en bedraag
 
 ##### Artikel 10. Termijnen
 
-Het bestuur beslist binnen 8 weken na het moment waarop de aanvraag is ingediend.
+Het bestuur beslist binnen 6 weken na het moment waarop de aanvraag is ingediend.
 
 ##### Artikel 11. Intrekkings- en wijzigingsgronden subsidievaststelling
 
@@ -163,7 +165,7 @@ Het bestuur beslist binnen 8 weken na het moment waarop de aanvraag is ingediend
 
 2. Als het bestuur constateert dat substantiële wijzigingen zijn opgetreden ten opzichte van de bij de aanvraag verstrekte gegevens, kan het bestuur de subsidievaststelling intrekken of wijzigen.
 
-3. Het bestuur kan de subsidievaststelling wijzigen of intrekken als de activiteiten niet binnen drie jaar na de subsidieverlening hebben plaatsgevonden en de subsidieontvanger naar het oordeel van het bestuur hiervoor geen gegronde redenen heeft kunnen aanvoeren.
+3. Het bestuur kan de subsidievaststelling wijzigen of intrekken als de activiteiten niet binnen twee jaar na de subsidieverlening hebben plaatsgevonden en de subsidieontvanger naar het oordeel van het bestuur hiervoor geen gegronde redenen heeft kunnen aanvoeren.
 
 4. Het bestuur kan de subsidievaststelling wijzigen dan wel intrekken wegens het overlijden van de subsidieontvanger.
 

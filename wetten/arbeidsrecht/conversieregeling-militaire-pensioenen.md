@@ -8,7 +8,7 @@ laatste_update: 2001-06-01
 status: geldig
 toestand: 2001-06-01
 bron: "https://wetten.overheid.nl/BWBR0012511"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Conversieregeling militaire pensioenen

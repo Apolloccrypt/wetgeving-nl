@@ -8,7 +8,7 @@ laatste_update: 2001-06-27
 status: geldig
 toestand: 2001-06-27
 bron: "https://wetten.overheid.nl/BWBR0012567"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Opleiding lesgeven op onderwijskansenscholen

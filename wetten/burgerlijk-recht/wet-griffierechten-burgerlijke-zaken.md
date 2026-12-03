@@ -9,7 +9,7 @@ laatste_update: 2026-01-01
 status: geldig
 toestand: 2026-01-01
 bron: "https://wetten.overheid.nl/BWBR0028899"
-opgehaald: 2026-10-14
+opgehaald: 2026-12-03
 ---
 
 # Wet van 30 september 2010 tot invoering van een nieuw griffierechtenstelsel in burgerlijke zaken (Wet griffierechten burgerlijke zaken)

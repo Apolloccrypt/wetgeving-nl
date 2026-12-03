@@ -9,7 +9,7 @@ laatste_update: 2025-01-01
 status: geldig
 toestand: 2025-01-01
 bron: "https://wetten.overheid.nl/BWBR0012197"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Wet van 26 januari 2001 tot vaststelling van de Gerechtsdeurwaarderswet

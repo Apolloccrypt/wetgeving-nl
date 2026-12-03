@@ -4,12 +4,12 @@ citeertitel: "Besluit Tijdelijke wet Groningen"
 identifier: "BWBR0043726"
 categorie: "Overig"
 soort: "AMvB"
-publicatiedatum: 2023-10-26
-laatste_update: 2024-01-01
+publicatiedatum: 2026-11-03
+laatste_update: 2026-11-24
 status: geldig
-toestand: 2024-01-01
+toestand: 2026-11-24
 bron: "https://wetten.overheid.nl/BWBR0043726"
-opgehaald: 2026-10-28
+opgehaald: 2026-12-03
 ---
 
 # Besluit van 11 juni 2020, houdende regels ter uitvoering van de Tijdelijke wet Groningen (Besluit Tijdelijke wet Groningen)
@@ -32,11 +32,9 @@ In dit besluit en de daarop berustende bepalingen wordt verstaan onder:
 
 - *samenloop:* situatie waarin een gebouw in een programma is opgenomen en de eigenaar van dat gebouw een aanvraag om schadevergoeding heeft ingediend waarop nog niet is beslist;
 
-- *tegemoetkoming:* tegemoetkoming als bedoeld in [artikel 1b](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&paragraaf=1a&artikel=1b&z=2024-01-01&g=2024-01-01);
+- *tegemoetkoming:* tegemoetkoming als bedoeld in [artikel 1a](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&paragraaf=1a&artikel=1a&z=2026-11-24&g=2026-11-24);
 
 - *typologie:* bij ministeriële regeling vastgestelde verzameling gebouwen met dusdanig vergelijkbare constructieve kenmerken dat hun gedrag bij en weerstand tegen aardbevingen zich op een vergelijkbare wijze laat beschrijven;
-
-- *versterkingsmaatregelen:* maatregelen als bedoeld in [artikel 13j, eerste lid, onderdeel a, van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0043252&artikel=13j);
 
 - *waardedaling:* waardedaling van een woning als gevolg van het risico op beweging van de bodem als gevolg van de aanleg of exploitatie van een mijnbouwwerk ten behoeve van het winnen van gas uit het Groningenveld of als gevolg van de gasopslag Norg;
 
@@ -69,6 +67,12 @@ In dit besluit en de daarop berustende bepalingen wordt verstaan onder:
 
 De vergoeding voor overlast, bedoeld in [artikel 2, derde lid, onderdeel c, van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0043252&artikel=2) wordt vastgesteld op een bedrag van ten hoogste € 1.000,–.
 
+#### § 1c. Maximumbedrag als bedoeld in artikel 2, derde lid, onderdeel c, van de wet
+
+##### Artikel 1d
+
+Het bedrag, bedoeld in [artikel 2, derde lid, onderdeel c, van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0043252&artikel=2), bedraagt ten hoogste € 60.000.
+
 #### § 2. Procedure omtrent benoeming, schorsing en ontslag en de rechtspositie van leden van het Instituut
 
 ##### Artikel 2
@@ -97,27 +101,27 @@ De vergoeding voor overlast, bedoeld in [artikel 2, derde lid, onderdeel c, van 
 
 ##### Artikel 4
 
-1. Een lid van het Instituut legt voorafgaand aan de datum van indiensttreding de eed of belofte af volgens het formulier zoals dat is vastgesteld in [bijlage 1](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&bijlage=1&z=2024-01-01&g=2024-01-01) bij dit besluit.
+1. Een lid van het Instituut legt voorafgaand aan de datum van indiensttreding de eed of belofte af volgens het formulier zoals dat is vastgesteld in [bijlage 1](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&bijlage=1&z=2026-11-24&g=2026-11-24) bij dit besluit.
 
-2. De voorzitter van het Instituut legt de eed of belofte af ten overstaan van Onze Minister voor Rechtsbescherming. De andere leden van het Instituut leggen de eed of belofte af ten overstaan van de voorzitter van het Instituut.
+2. De voorzitter van het Instituut legt de eed of belofte af ten overstaan van Onze Minister. De andere leden van het Instituut leggen de eed of belofte af ten overstaan van de voorzitter van het Instituut.
 
 3. Het formulier, bedoeld in het eerste lid, wordt na het afleggen van de eed of belofte ondertekend door het lid van het Instituut en degene te wiens overstaan de eed of belofte is afgelegd.
 
 ##### Artikel 5
 
-Onze Minister voor Rechtsbescherming verstrekt aan een lid van het Instituut een afschrift van het koninklijk besluit waarbij hij is benoemd. Voorts doet Onze Minister voor Rechtsbescherming aan een lid van het Instituut schriftelijk mededeling van de standplaats, het salaris en de arbeidsduur waarvoor hij wordt aangesteld.
+Onze Minister verstrekt aan een lid van het Instituut een afschrift van het koninklijk besluit waarbij hij is benoemd. Voorts doet Onze Minister aan een lid van het Instituut schriftelijk mededeling van de standplaats, het salaris en de arbeidsduur waarvoor hij wordt aangesteld.
 
 ##### Artikel 6
 
 1. Aan de voorzitter en de leden wordt een vaste vergoeding per maand toegekend, waarbij het maximum van de salarisschaal bij een arbeidsduur van gemiddeld 36 uren per week gelijk is aan het maximum van salarisschaal 18 zoals overeengekomen in de laatstelijk afgesloten collectieve arbeidsovereenkomst voor rijksambtenaren.
 
-2. Een lid van het Instituut wordt door Onze Minister voor Rechtsbescherming aangesteld voor een arbeidsduur van ten hoogste gemiddeld 36 uren per week.
+2. Een lid van het Instituut wordt door Onze Minister aangesteld voor een arbeidsduur van ten hoogste gemiddeld 36 uren per week.
 
 3. Een lid van het Instituut dat is aangesteld voor een arbeidsduur van minder dan gemiddeld 36 uren per week, ontvangt een salaris overeenkomstig het eerste lid, vermenigvuldigd met de voor hem geldende arbeidsduurfactor. De arbeidsduurfactor, bedoeld in de eerste volzin, is een breuk waarvan de teller uit de voor het lid van het Instituut vastgestelde arbeidsduur bestaat en de noemer uit het getal 36 bestaat.
 
-4. Op eigen verzoek kan de arbeidsduur waarvoor een lid van het Instituut is aangesteld, door Onze Minister voor Rechtsbescherming worden gewijzigd.
+4. Op eigen verzoek kan de arbeidsduur waarvoor een lid van het Instituut is aangesteld, door Onze Minister worden gewijzigd.
 
-5. Onze Minister voor Rechtsbescherming neemt een besluit als bedoeld in het eerste of tweede lid niet dan nadat hij hierover het advies heeft ingewonnen van de voorzitter van het Instituut.
+5. Onze Minister neemt een besluit als bedoeld in het eerste of tweede lid niet dan nadat hij hierover het advies heeft ingewonnen van de voorzitter van het Instituut.
 
 6. Het vijfde lid is niet van toepassing voorzover het de aanstelling van de voorzitter van het Instituut betreft.
 
@@ -131,7 +135,7 @@ Ten aanzien van de leden van het Instituut is hetgeen in de laatstelijk afgeslot
 
 ##### Artikel 9
 
-Zo spoedig mogelijk na het overlijden van een lid van het Instituut wordt door Onze Minister voor Rechtsbescherming een overlijdensuitkering vastgelegd overeenkomstig hetgeen in de laatstelijk afgesloten collectieve arbeidsovereenkomst voor rijksambtenaren is overeengekomen.
+Zo spoedig mogelijk na het overlijden van een lid van het Instituut wordt door Onze Minister een overlijdensuitkering vastgelegd overeenkomstig hetgeen in de laatstelijk afgesloten collectieve arbeidsovereenkomst voor rijksambtenaren is overeengekomen.
 
 #### § 3. Jaarverslag
 
@@ -139,7 +143,7 @@ Zo spoedig mogelijk na het overlijden van een lid van het Instituut wordt door O
 
 1. Het jaarverslag, bedoeld in [artikel 18 van de Kaderwet zelfstandige bestuursorganen](https://wetten.overheid.nl/jci1.3:c:BWBR0020495&artikel=18), bevat over het verstreken boekjaar een rapportage en verantwoording over de volgende onderdelen:
 
-- a. een rapportage overeenkomstig [bijlage 2](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&bijlage=2&z=2024-01-01&g=2024-01-01);
+- a. een rapportage overeenkomstig [bijlage 2](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&bijlage=2&z=2026-11-24&g=2026-11-24);
 
 - b. een verantwoording van de uitgaven;
 
@@ -147,7 +151,7 @@ Zo spoedig mogelijk na het overlijden van een lid van het Instituut wordt door O
 
 - d. een toelichting inzake doelmatigheid van de gemaakte uitvoeringskosten ten opzichte van de uitgekeerde vergoedingen.
 
-2. De rapportage en verantwoording gaan vergezeld van een rapport van bevindingen van de Auditdienst Rijk, opgesteld in opdracht van het Instituut, bestaande uit een verslag van bevindingen over in ieder geval de specifieke werkzaamheden als bedoeld in [bijlage 3](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&bijlage=3&z=2024-01-01&g=2024-01-01).
+2. De rapportage en verantwoording gaan vergezeld van een rapport van bevindingen van de Auditdienst Rijk, opgesteld in opdracht van het Instituut, bestaande uit een verslag van bevindingen over in ieder geval de specifieke werkzaamheden als bedoeld in [bijlage 3](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&bijlage=3&z=2026-11-24&g=2026-11-24).
 
 #### § 3a. Versterking van gebouwen in de provincie Groningen
 
@@ -155,9 +159,9 @@ Zo spoedig mogelijk na het overlijden van een lid van het Instituut wordt door O
 
 1. [Hoofdstuk 5](https://wetten.overheid.nl/jci1.3:c:BWBR0043252&hoofdstuk=5), met uitzondering van [artikel 13ba van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0043252&artikel=13ba), is niet van toepassing op:
 
-- a. in [bijlage 4](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&bijlage=4&z=2024-01-01&g=2024-01-01) opgenomen scholen;
+- a. in [bijlage 4](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&bijlage=4&z=2026-11-24&g=2026-11-24) opgenomen scholen;
 
-- b. in [bijlage 5](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&bijlage=5&z=2024-01-01&g=2024-01-01) opgenomen zorggebouwen;
+- b. in [bijlage 5](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&bijlage=5&z=2026-11-24&g=2026-11-24) opgenomen zorggebouwen;
 
 - c. gebouwen die functioneel verbonden zijn met installaties van bedrijven:
 
@@ -173,9 +177,15 @@ Zo spoedig mogelijk na het overlijden van een lid van het Instituut wordt door O
 
 - e. nieuw te bouwen gebouwen, waaronder begrepen een zelfstandige uitbouw of aanbouw van een bestaand gebouw, anders dan nieuw te bouwen gebouwen die dienen ter vervanging van gebouwen die zijn opgenomen in de versterkingsoperatie;
 
-- f. gebouwen behorend tot batch 1.588 als bedoeld in [artikel 15a, eerste lid, van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0043252&artikel=15a).
+- f. gebouwen behorend tot batch 1.588 als bedoeld in [artikel 15a, eerste lid, van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0043252&artikel=15a);
 
-2. [Hoofdstuk 5](https://wetten.overheid.nl/jci1.3:c:BWBR0043252&hoofdstuk=5), met uitzondering van de [artikelen 13ba](https://wetten.overheid.nl/jci1.3:c:BWBR0043252&artikel=13ba) en [13n, van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0043252&artikel=13n) is niet van toepassing op gebouwen behorend tot Zandplatenbuurt Zuid te Delfzijl.
+- g. gebouwen behorend tot Zandplatenbuurt Zuid te Delfzijl.
+
+2. [Artikel 13m van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0043252&artikel=13n) is onverminderd van toepassing op:
+
+- a. een rechtmatig gebruiker, niet zijnde de eigenaar, van een adres in een zorggebouw als bedoeld in het eerste lid, onderdeel b, die geen zorg ontvangt van een zorgverlener die gericht is op het aanbieden van zorg in dat gebouw; en
+
+- b. een rechtmatig gebruiker, niet zijnde de eigenaar, van een gebouw als bedoeld in het eerste lid, onderdeel f of g, waarvoor een besluit over versterking van het gebouw is genomen.
 
 ##### Artikel 10b
 
@@ -195,7 +205,7 @@ Zo spoedig mogelijk na het overlijden van een lid van het Instituut wordt door O
 
 ##### Artikel 10c
 
-1. De meerjarige planning voor het opnemen en beoordelen van gebouwen, bedoeld in [artikel 13g, tweede lid, onderdeel b, van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0043252&artikel=13g), wordt bepaald op basis van de overeenkomstig [artikel 10b](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&paragraaf=3a&artikel=10b&z=2024-01-01&g=2024-01-01) vastgestelde risicoprofielen.
+1. De meerjarige planning voor het opnemen en beoordelen van gebouwen, bedoeld in [artikel 13g, tweede lid, onderdeel b, van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0043252&artikel=13g), wordt bepaald op basis van de overeenkomstig [artikel 10b](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&paragraaf=3a&artikel=10b&z=2026-11-24&g=2026-11-24) vastgestelde risicoprofielen.
 
 2. In de meerjarige planning krijgen gebouwen met een verhoogd risico voorrang op gebouwen met een licht verhoogd risico.
 
@@ -213,7 +223,7 @@ In het kader van zijn advies over het ontwerp van het programma van aanpak, bedo
 
 - a. voldoende gericht is op het zo snel mogelijk realiseren van de versterkingsopgave; en
 
-- b. voldoet aan [artikel 10c, tweede, derde of vierde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&paragraaf=3a&artikel=10c&z=2024-01-01&g=2024-01-01).
+- b. voldoet aan [artikel 10c, tweede, derde of vierde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&paragraaf=3a&artikel=10c&z=2026-11-24&g=2026-11-24).
 
 ##### Artikel 10e
 
@@ -253,37 +263,31 @@ In het kader van zijn advies over het ontwerp van het programma van aanpak, bedo
 
 1. De aanspraak van de eigenaar, bedoeld in [artikel 13j, eerste lid, onderdeel b, van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0043252&artikel=13j), bestaat voor zover van toepassing uit:
 
-- a. en aanspraak op de gehele of gedeeltelijke uitvoering door Onze Minister van de werkzaamheden ter uitvoering van de versterkingsmaatregelen;
+- a. een aanspraak op de gehele of gedeeltelijke uitvoering door Onze Minister van de werkzaamheden ter uitvoering van de versterkingsmaatregelen;
 
-- b. een budget voor het in eigen beheer door de eigenaar uitvoeren van de werkzaamheden ter uitvoering van de versterkingsmaatregelen die niet in opdracht van Onze Minister worden uitgevoerd; en
+- b. een budget voor het in eigen beheer door de eigenaar uitvoeren van de werkzaamheden ter uitvoering van de versterkingsmaatregelen die niet in opdracht van Onze Minister worden uitgevoerd.
 
-- c. een vergoeding van de schade die optreedt ten gevolge van de voorbereiding en de uitvoering van de versterkingsmaatregelen.
+2. Indien Onze Minister ondanks een verzoek van de eigenaar om zijn gebouw niet te versterken als bedoeld in [artikel 13i, zesde lid, van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0043252&artikel=13i), een versterkingsbesluit neemt omdat door dat verzoek de belangen van gebruikers of derde belanghebbenden zouden worden geschaad, bestaat de aanspraak in afwijking van het eerste lid uit een aanspraak op de gehele uitvoering door Onze Minister van de werkzaamheden ter uitvoering van de versterkingsmaatregelen.
 
-2. Indien Onze Minister ondanks een verzoek van de eigenaar om zijn gebouw niet te versterken als bedoeld in [artikel 13i, zesde lid, van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0043252&artikel=13i), een versterkingsbesluit neemt omdat door dat verzoek de belangen van gebruikers of derde belanghebbenden zouden worden geschaad, bestaat de aanspraak in afwijking van het eerste lid uit:
+3. Bij ministeriële regeling worden ten aanzien van de vergoeding, bedoeld in [artikel 13i, tweede lid, van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0043252&artikel=13i) en van de aanspraken, bedoeld in [artikel 13j, eerste lid, onderdelen b en c, van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0043252&artikel=13j) nadere regels gesteld over:
 
-- a. een aanspraak op de gehele uitvoering door Onze Minister van de werkzaamheden ter uitvoering van de versterkingsmaatregelen; en
+- a. de wijze waarop de hoogte van de vergoeding en aanspraken van de eigenaar worden bepaald;
 
-- b. indien van toepassing een vergoeding van de schade die optreedt als gevolg van de uitvoering van de versterkingsmaatregelen.
+- b. de wijze waarop de vergoeding en aanspraken aan de eigenaar ter beschikking worden gesteld; en
 
-3. Bij ministeriële regeling worden nadere regels gesteld over:
-
-- a. de wijze waarop de hoogte van de aanspraak van de eigenaar wordt bepaald;
-
-- b. de wijze waarop de aanspraak aan de eigenaar ter beschikking wordt gesteld; en
-
-- c. de verplichtingen van de eigenaar inzake de aanspraak.
+- c. de verplichtingen van de eigenaar inzake de vergoeding en aanspraken.
 
 4. Bij ministeriële regeling worden nadere regels gesteld over de wijze waarop de aanspraak van de eigenaar op vergoeding van de kosten voor de uitvoering van de versterkingsmaatregelen wordt vastgesteld.
 
 5. Bij ministeriële regeling worden gevallen aangewezen waarvoor de redelijke termijn, bedoeld in [artikel 13j, eerste lid, van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0043252&artikel=13j), maximaal zes maanden bedraagt en waarvoor de verlenging, bedoeld in het tweede lid van dat artikel, maximaal zes maanden bedraagt.
 
-6. Bij ministeriële regeling kunnen nadere regels worden gesteld over de wijze waarop Onze Minister bij de aanspraak rekening houdt met de door het Instituut uitgekeerde of uit te keren vergoeding van schade als bedoeld in [artikel 13j, achtste lid, van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0043252&artikel=13j).
+6. Bij ministeriële regeling kunnen nadere regels worden gesteld over de wijze waarop Onze Minister bij de aanspraak, bedoeld in [artikel 13j, eerste lid, onderdeel b, van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0043252&artikel=13j), rekening houdt met de door het Instituut uitgekeerde of uit te keren vergoeding van schade als bedoeld in [artikel 13j, achtste lid, van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0043252&artikel=13j).
 
 #### § 3b. Onderlinge afstemming bij mogelijke samenloop
 
 ##### Artikel 10h
 
-1. Voor gebouwen in de gemeenten Eemsdelta, Groningen, Het Hogeland, Midden-Groningen en Oldambt verstrekken Onze Minister en het Instituut elkaar desgevraagd of eigener beweging de gegevens die nodig zijn voor het vaststellen van samenloop, de gecoördineerde behandeling bij samenloop, bedoeld in [paragraaf 3c](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&paragraaf=3c&z=2024-01-01&g=2024-01-01), of het meenemen van schadeherstel bij het treffen van versterkingsmaatregelen, bedoeld in [paragraaf 3e](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&paragraaf=3e&z=2024-01-01&g=2024-01-01).
+1. Voor gebouwen in de gemeenten Eemsdelta, Groningen, Het Hogeland, Midden-Groningen en Oldambt verstrekken Onze Minister en het Instituut elkaar desgevraagd of eigener beweging de gegevens die nodig zijn voor het vaststellen van samenloop, de gecoördineerde behandeling bij samenloop, bedoeld in [paragraaf 3c](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&paragraaf=3c&z=2026-11-24&g=2026-11-24), of het meenemen van schadeherstel bij het treffen van versterkingsmaatregelen, bedoeld in [paragraaf 3e](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&paragraaf=3e&z=2026-11-24&g=2026-11-24).
 
 2. Voor de toepassing van het eerste lid kan Onze Minister aan het Instituut in ieder geval verstrekken:
 
@@ -317,7 +321,7 @@ Onze Minister en het Instituut voorzien in elk van de gemeenten Eemsdelta, Groni
 
 ##### Artikel 10j
 
-1. Indien het Instituut een aanvraag om schadevergoeding ontvangt van een eigenaar van een gebouw dat in een programma is opgenomen, en een opname van het gebouw als bedoeld in [artikel 10f, vierde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&paragraaf=3a&artikel=10f&z=2024-01-01&g=2024-01-01), heeft plaatsgevonden:
+1. Indien het Instituut een aanvraag om schadevergoeding ontvangt van een eigenaar van een gebouw dat in een programma is opgenomen, en een opname van het gebouw als bedoeld in [artikel 10f, vierde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&paragraaf=3a&artikel=10f&z=2026-11-24&g=2026-11-24), heeft plaatsgevonden:
 
 - a. informeert het de eigenaar over de mogelijkheid om de afhandeling van zijn aanvraag om schadevergoeding en de versterking van zijn gebouw gecoördineerd te laten behandelen; en
 
@@ -325,15 +329,15 @@ Onze Minister en het Instituut voorzien in elk van de gemeenten Eemsdelta, Groni
 
 2. Indien het Instituut een aanvraag om schadevergoeding ontvangt van een eigenaar van een gebouw waarbij sprake is van samenloop, en er een coördinator is aangewezen voor de afhandeling van de reeds in behandeling zijnde aanvraag om schadevergoeding, biedt het Instituut de eigenaar de mogelijkheid dat de reeds aangewezen coördinator ook de coördinatie voor de afhandeling van de nieuwe aanvraag om schadevergoeding op zich neemt.
 
-3. In een geval als bedoeld in het tweede lid worden voor de toepassing van de [artikelen 10l, derde en vierde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&paragraaf=3c&artikel=10l&z=2024-01-01&g=2024-01-01), [10m](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&paragraaf=3d&artikel=10m&z=2024-01-01&g=2024-01-01) en [10o](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&paragraaf=3e&artikel=10o&z=2024-01-01&g=2024-01-01), de in het tweede lid bedoelde aanvraag om schadevergoeding betrokken, indien dit redelijkerwijs mogelijk is.
+3. In een geval als bedoeld in het tweede lid worden voor de toepassing van de [artikelen 10l, derde en vierde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&paragraaf=3c&artikel=10l&z=2026-11-24&g=2026-11-24), [10m](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&paragraaf=3d&artikel=10m&z=2026-11-24&g=2026-11-24) en [10o](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&paragraaf=3e&artikel=10o&z=2026-11-24&g=2026-11-24), de in het tweede lid bedoelde aanvraag om schadevergoeding betrokken, indien dit redelijkerwijs mogelijk is.
 
 ##### Artikel 10k
 
-Indien het Instituut een aanvraag om schadevergoeding ontvangt van een eigenaar van een gebouw dat in een programma is opgenomen, en nog geen opname van het gebouw als bedoeld in [artikel 10f, vierde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&paragraaf=3a&artikel=10f&z=2024-01-01&g=2024-01-01), heeft plaatsgevonden:
+Indien het Instituut een aanvraag om schadevergoeding ontvangt van een eigenaar van een gebouw dat in een programma is opgenomen, en nog geen opname van het gebouw als bedoeld in [artikel 10f, zesde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&paragraaf=3a&artikel=10f&z=2026-11-24&g=2026-11-24), heeft plaatsgevonden:
 
-- a. informeert het de eigenaar over de mogelijkheid dat Onze Minister bij de opname van het gebouw gelijktijdig de schade opneemt als bedoeld in [artikel 10n](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&paragraaf=3e&artikel=10n&z=2024-01-01&g=2024-01-01); en
+- a. informeert het de eigenaar over de mogelijkheid dat Onze Minister bij de opname van het gebouw gelijktijdig de schade opneemt als bedoeld in [artikel 10n](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&paragraaf=3e&artikel=10n&z=2026-11-24&g=2026-11-24); en
 
-- b. biedt het de eigenaar de mogelijkheid binnen acht weken na ontvangst van de informatie, bedoeld in onderdeel a, de keuze te maken voor de totaalopname, bedoeld in [artikel 10m, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&paragraaf=3d&artikel=10m&z=2024-01-01&g=2024-01-01), indien de totaalopname redelijkerwijs mogelijk is.
+- b. biedt het de eigenaar de mogelijkheid binnen acht weken na ontvangst van de informatie, bedoeld in onderdeel a, de keuze te maken voor de totaalopname, bedoeld in [artikel 10m, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&paragraaf=3d&artikel=10m&z=2026-11-24&g=2026-11-24), indien de totaalopname redelijkerwijs mogelijk is.
 
 #### § 3c. Gecoördineerde behandeling bij samenloop
 
@@ -357,15 +361,15 @@ Indien het Instituut een aanvraag om schadevergoeding ontvangt van een eigenaar 
 
 ##### Artikel 10m
 
-1. Onze Minister voert op verzoek van de eigenaar van een gebouw waarbij sprake is van samenloop een totaalopname uit, door bij de opname van het gebouw op locatie, bedoeld in [artikel 10f, vijfde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&paragraaf=3a&artikel=10f&z=2024-01-01&g=2024-01-01), gelijktijdig ook schade aan het gebouw op te nemen, indien dit redelijkerwijs mogelijk is.
+1. Onze Minister voert op verzoek van de eigenaar van een gebouw waarbij sprake is van samenloop een totaalopname uit, door bij de opname van het gebouw op locatie, bedoeld in [artikel 10f, zesde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&paragraaf=3a&artikel=10f&z=2026-11-24&g=2026-11-24), gelijktijdig ook schade aan het gebouw op te nemen, indien dit redelijkerwijs mogelijk is.
 
-2. Indien Onze Minister bij de opname van een gebouw, bedoeld in [artikel 10f, vijfde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&paragraaf=3a&artikel=10f&z=2024-01-01&g=2024-01-01), schade aan het gebouw constateert waarvoor de eigenaar van het gebouw nog geen aanvraag om schadevergoeding heeft gedaan, neemt hij op verzoek van de eigenaar gelijktijdig ook die schade op, indien dit redelijkerwijs mogelijk is.
+2. Indien Onze Minister bij de opname van een gebouw, bedoeld in [artikel 10f, zesde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&paragraaf=3a&artikel=10f&z=2026-11-24&g=2026-11-24), schade aan het gebouw constateert waarvoor de eigenaar van het gebouw nog geen aanvraag om schadevergoeding heeft gedaan, neemt hij op verzoek van de eigenaar gelijktijdig ook die schade op, indien dit redelijkerwijs mogelijk is.
 
 #### § 3e. Schadeherstel meenemen bij treffen van versterkingsmaatregelen
 
 ##### Artikel 10n
 
-De coördinator of Onze Minister, indien er geen coördinator is aangewezen, informeert de eigenaar over de mogelijkheid dat Onze Minister tijdens het treffen van versterkingsmaatregelen ook schade aan het gebouw herstelt als bedoeld in [artikel 10o](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&paragraaf=3e&artikel=10o&z=2024-01-01&g=2024-01-01).
+De coördinator of Onze Minister, indien er geen coördinator is aangewezen, informeert de eigenaar over de mogelijkheid dat Onze Minister tijdens het treffen van versterkingsmaatregelen ook schade aan het gebouw herstelt als bedoeld in [artikel 10o](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&paragraaf=3e&artikel=10o&z=2026-11-24&g=2026-11-24).
 
 ##### Artikel 10o
 
@@ -391,7 +395,21 @@ Het vermoeden, bedoeld in [artikel 177a, eerste lid, van Boek 6 van het Burgerli
 
 - a. binnen de reikwijdte van de beweging van de bodem als gevolg van de gaswinning uit het Groningenveld of gasopslag bij Norg of de gasopslag bij Grijpskerk waar een minimale trilling van 2 millimeter per seconde met een overschrijdingskans van 1 procent is berekend; of
 
-- b. binnen 6 kilometer van de grens van het Groningenveld of gasopslag bij Norg of de gasopslag bij Grijpskerk.
+- b. binnen 6 kilometer van de grens van het Groningenveld of gasopslag bij Norg of de gasopslag bij Grijpskerk zoals aangegeven in [bijlage 6](https://wetten.overheid.nl/jci1.3:c:BWBR0043726&bijlage=6&z=2026-11-24&g=2026-11-24).
+
+#### § 3g. Bijstand
+
+##### Artikel 10ob
+
+1. [Artikel 13n, eerste lid, van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0043252&artikel=13n) is van overeenkomstige toepassing:
+
+- a. op besluiten over versterking van gebouwen in Zandplatenbuurt Zuid te Delfzijl en gebouwen behorend tot batch 1.588 als bedoeld in [artikel 15a, eerste lid, van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0043252&artikel=15a);
+
+- b. op besluiten gericht tot de rechtmatige gebruiker van een gebouw, niet zijnde de eigenaar.
+
+2. [Artikel 13n, vijfde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0043252&artikel=13n), is voor zover het bouwkundig en financieel advies betreft van overeenkomstige toepassing op de voorbereiding en de uitvoering van besluiten met betrekking tot het aanpakken van onaanvaardbare verschillen als bedoeld in artikel 19d van de wet.
+
+3. [Artikel 13n, vierde en vijfde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0043252&artikel=13n), is voor zover het financieel advies betreft van overeenkomstige toepassing op besluiten gericht tot de rechtmatige gebruiker van een gebouw, niet zijnde de eigenaar.
 
 #### § 4. Overige bepalingen
 

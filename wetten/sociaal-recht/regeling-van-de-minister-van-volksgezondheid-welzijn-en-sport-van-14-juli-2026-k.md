@@ -9,7 +9,7 @@ laatste_update: 2026-11-24
 status: geldig
 toestand: 2026-11-24
 bron: "https://wetten.overheid.nl/BWBR0052859"
-opgehaald: 2026-12-02
+opgehaald: 2026-12-03
 ---
 
 # Regeling van de Minister van Volksgezondheid, Welzijn en Sport van 14 juli 2026, kenmerk 4476325-1101043-DMO, houdende een specifieke uitkering voor AZWA- en HLO-doelen (Regeling specifieke uitkering AZWA en HLO) [KetenID WGK029253]

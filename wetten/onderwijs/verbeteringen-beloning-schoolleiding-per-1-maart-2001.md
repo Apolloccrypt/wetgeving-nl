@@ -8,7 +8,7 @@ laatste_update: 2001-03-01
 status: geldig
 toestand: 2001-03-01
 bron: "https://wetten.overheid.nl/BWBR0012246"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Verbeteringen beloning schoolleiding per 1 maart 2001

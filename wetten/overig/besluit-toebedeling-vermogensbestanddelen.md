@@ -8,7 +8,7 @@ laatste_update: 2000-10-15
 status: geldig
 toestand: 2000-10-15
 bron: "https://wetten.overheid.nl/BWBR0011691"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Besluit toebedeling vermogensbestanddelen

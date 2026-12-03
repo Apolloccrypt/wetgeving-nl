@@ -9,7 +9,7 @@ laatste_update: 2000-06-28
 status: geldig
 toestand: 2000-06-28
 bron: "https://wetten.overheid.nl/BWBR0011402"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Leerlingentelling voor groeiformatie basisscholen

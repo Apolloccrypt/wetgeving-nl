@@ -9,7 +9,7 @@ laatste_update: 2026-11-25
 status: geldig
 toestand: 2026-11-25
 bron: "https://wetten.overheid.nl/BWBR0053434"
-opgehaald: 2026-12-02
+opgehaald: 2026-12-03
 ---
 
 # Regeling van de Minister van Langdurige Zorg, Jeugd en Sport van 16 november 2026, kenmerk 4563566-1106128-LZ, houdende regels voor het compenseren van Zvw-budgethouders in verband met de Wet aanpassing Regeling dienstverlening aan huis (Regeling compensatie Zvw-budgethouders) [KetenID WGK029634]

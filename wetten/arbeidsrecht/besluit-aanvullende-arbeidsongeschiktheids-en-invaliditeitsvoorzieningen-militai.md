@@ -9,7 +9,7 @@ laatste_update: 2023-01-01
 status: geldig
 toestand: 2023-01-01
 bron: "https://wetten.overheid.nl/BWBR0012223"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Besluit van 6 februari 2001, houdende vaststelling van de regels rond het recht op militair arbeidsongeschiktheids- of invaliditeitspensioen voor het bereiken van de leeftijd van 65 jaar (Besluit aanvullende arbeidsongeschiktheids- en invaliditeitsvoorzieningen militairen)

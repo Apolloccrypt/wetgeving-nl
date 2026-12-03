@@ -9,7 +9,7 @@ laatste_update: 2001-02-01
 status: geldig
 toestand: 2001-02-01
 bron: "https://wetten.overheid.nl/BWBR0011954"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Wet van 13 december 2000 tot wijziging van de Wet rechtspositie rechterlijke ambtenaren (arbeidsvoorwaarden sector Rechterlijke Macht 1997/99)

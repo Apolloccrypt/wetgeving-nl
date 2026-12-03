@@ -8,7 +8,7 @@ laatste_update: 2002-07-06
 status: geldig
 toestand: 2002-07-06
 bron: "https://wetten.overheid.nl/BWBR0011459"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Regeling model legitimatiebewijs toezichthouders Awb

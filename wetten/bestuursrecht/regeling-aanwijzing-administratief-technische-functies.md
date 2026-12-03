@@ -8,7 +8,7 @@ laatste_update: 2013-09-14
 status: geldig
 toestand: 2013-09-14
 bron: "https://wetten.overheid.nl/BWBR0012102"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Regeling aanwijzing administratief-technische functies

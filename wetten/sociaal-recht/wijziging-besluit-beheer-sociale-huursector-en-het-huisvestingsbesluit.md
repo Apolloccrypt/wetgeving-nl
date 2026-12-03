@@ -8,7 +8,7 @@ laatste_update: 2001-02-19
 status: geldig
 toestand: 2001-02-19
 bron: "https://wetten.overheid.nl/BWBR0012097"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Wijziging Besluit beheer sociale huursector en het Huisvestingsbesluit

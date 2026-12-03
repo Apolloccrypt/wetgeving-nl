@@ -8,7 +8,7 @@ laatste_update: 2013-01-01
 status: geldig
 toestand: 2013-01-01
 bron: "https://wetten.overheid.nl/BWBR0012625"
-opgehaald: 2026-10-03
+opgehaald: 2026-12-03
 ---
 
 # Regeling gehandicaptenparkeerkaart

@@ -8,7 +8,7 @@ laatste_update: 2000-07-01
 status: geldig
 toestand: 2000-07-01
 bron: "https://wetten.overheid.nl/BWBR0011356"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Instelling werkgroep Vergroening van het fiscale stelsel II

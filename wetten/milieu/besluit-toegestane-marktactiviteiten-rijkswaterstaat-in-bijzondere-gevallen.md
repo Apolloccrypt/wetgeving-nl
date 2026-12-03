@@ -8,7 +8,7 @@ laatste_update: 2001-02-10
 status: geldig
 toestand: 2001-02-10
 bron: "https://wetten.overheid.nl/BWBR0012214"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Besluit toegestane marktactiviteiten Rijkswaterstaat in bijzondere gevallen

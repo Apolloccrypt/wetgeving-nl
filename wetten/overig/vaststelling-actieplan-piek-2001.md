@@ -8,7 +8,7 @@ laatste_update: 2001-04-14
 status: geldig
 toestand: 2001-04-14
 bron: "https://wetten.overheid.nl/BWBR0012283"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Vaststelling actieplan Piek 2001

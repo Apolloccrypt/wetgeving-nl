@@ -8,7 +8,7 @@ laatste_update: 2001-09-01
 status: geldig
 toestand: 2001-09-01
 bron: "https://wetten.overheid.nl/BWBR0012620"
-opgehaald: 2026-10-03
+opgehaald: 2026-12-03
 ---
 
 # Besluit vergoeding reiskosten bewindvoerders Wsnp

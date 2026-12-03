@@ -8,7 +8,7 @@ laatste_update: 2001-03-24
 status: geldig
 toestand: 2001-03-24
 bron: "https://wetten.overheid.nl/BWBR0012295"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Wijzigingsregeling Regeling afwikkeling overlopende personeelskosten en afdelingen voor svo/lom dan wel svo/mlk, enz. (vervallen overhevelingstoeslag)

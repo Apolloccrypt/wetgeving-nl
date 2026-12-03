@@ -8,7 +8,7 @@ laatste_update: 2000-12-13
 status: geldig
 toestand: 2000-12-13
 bron: "https://wetten.overheid.nl/BWBR0011842"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Verhoging flexibilisering arbeidsduur

@@ -10,7 +10,7 @@ status: vervallen
 vervallen_op: 2026-11-30
 toestand: 2024-06-06
 bron: "https://wetten.overheid.nl/BWBR0045939"
-opgehaald: 2026-12-02
+opgehaald: 2026-12-03
 ---
 
 # Besluit van de Minister voor Rechtsbescherming van 23 november 2021, nr. BOACAT2021/034, strekkende tot aanwijzing van buitengewoon opsporingsambtenaren bij de gemeente Hardenberg

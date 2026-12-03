@@ -9,7 +9,7 @@ laatste_update: 2026-07-01
 status: geldig
 toestand: 2026-07-01
 bron: "https://wetten.overheid.nl/BWBR0011470"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Wet van 6 juli 2000, houdende nieuwe regels omtrent het openbaar vervoer, besloten busvervoer en taxivervoer (Wet personenvervoer 2000)

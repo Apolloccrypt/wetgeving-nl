@@ -8,7 +8,7 @@ laatste_update: 2026-01-17
 status: geldig
 toestand: 2026-01-17
 bron: "https://wetten.overheid.nl/BWBR0012031"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Uitvoeringsregeling inkomstenbelasting 2001

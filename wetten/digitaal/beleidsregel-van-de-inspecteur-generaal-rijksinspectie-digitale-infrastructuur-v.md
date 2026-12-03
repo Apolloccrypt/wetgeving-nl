@@ -9,7 +9,7 @@ laatste_update: 2026-11-25
 status: geldig
 toestand: 2026-11-25
 bron: "https://wetten.overheid.nl/BWBR0053416"
-opgehaald: 2026-12-02
+opgehaald: 2026-12-03
 ---
 
 # Beleidsregel van de Inspecteur-generaal Rijksinspectie Digitale Infrastructuur van 12 november 2026, nr. RDI/9110009/JZ, houdende vaststelling van een beleidsregel met betrekking tot het voorkomen van ontoelaatbare belemmeringen door het gewenste signaal (Beleidsregel storing door het gewenste signaal van radioapparaten 2026)

@@ -10,7 +10,7 @@ status: vervallen
 vervallen_op: 2026-11-30
 toestand: 2024-01-13
 bron: "https://wetten.overheid.nl/BWBR0049255"
-opgehaald: 2026-12-02
+opgehaald: 2026-12-03
 ---
 
 # Besluit van de inspecteur-generaal van de Nederlandse Voedsel- en Warenautoriteit namens de Minister van Volksgezondheid, Welzijn en Sport van 19 december 2023 tot vaststelling van het Specifiek interventiebeleid NVWA voedselcontact-materialen (IB03-SPEC 61, versie 02)

@@ -8,7 +8,7 @@ laatste_update: 2011-02-17
 status: geldig
 toestand: 2011-02-17
 bron: "https://wetten.overheid.nl/BWBR0011435"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Verordening beroeps- en gedragsregels

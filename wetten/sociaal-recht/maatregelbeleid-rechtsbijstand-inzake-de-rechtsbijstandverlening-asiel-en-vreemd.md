@@ -5,10 +5,11 @@ categorie: "Sociaal recht"
 soort: "zbo"
 publicatiedatum: 2017-11-23
 laatste_update: 2017-11-23
-status: geldig
+status: vervallen
+vervallen_op: 2026-11-26
 toestand: 2017-11-23
 bron: "https://wetten.overheid.nl/BWBR0040221"
-opgehaald: 2026-10-24
+opgehaald: 2026-12-03
 ---
 
 # Maatregelbeleid Rechtsbijstand inzake de rechtsbijstandverlening asiel en vreemdelingenbewaring 2017

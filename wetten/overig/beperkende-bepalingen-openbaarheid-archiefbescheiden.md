@@ -8,7 +8,7 @@ laatste_update: 2000-11-23
 status: geldig
 toestand: 2000-11-23
 bron: "https://wetten.overheid.nl/BWBR0011771"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Beperkende bepalingen openbaarheid archiefbescheiden

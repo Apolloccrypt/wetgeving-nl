@@ -9,7 +9,7 @@ laatste_update: 2000-09-15
 status: geldig
 toestand: 2000-09-15
 bron: "https://wetten.overheid.nl/BWBR0011632"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Wet van 13 september 2000 tot samenvoeging van de gemeenten Venlo, Tegelen en Belfeld

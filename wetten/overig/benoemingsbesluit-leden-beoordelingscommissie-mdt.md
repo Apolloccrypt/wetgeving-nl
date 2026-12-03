@@ -4,12 +4,12 @@ citeertitel: "Benoemingsbesluit leden beoordelingscommissie MDT"
 identifier: "BWBR0049026"
 categorie: "Onderwijs"
 soort: "ministeriele-regeling"
-publicatiedatum: 2025-09-26
-laatste_update: 2025-10-16
+publicatiedatum: 2026-10-22
+laatste_update: 2026-11-26
 status: geldig
-toestand: 2025-10-16
+toestand: 2026-11-26
 bron: "https://wetten.overheid.nl/BWBR0049026"
-opgehaald: 2026-11-04
+opgehaald: 2026-12-03
 ---
 
 # Besluit van de Minister voor Primair en Voortgezet Onderwijs van 22 november 2023, nr. MDT/38992918, houdende benoeming van de leden van de beoordelingscommissie MDT (Benoemingsbesluit leden beoordelingscommissie MDT)
@@ -186,7 +186,93 @@ In dit besluit wordt verstaan onder:
 
 - – M.H. (Melle) Zwart.
 
-2. De minister benoemt de leden en de voorzitter ten behoeve van de beoordeling van subsidieregeling MDT 2025 voor de periode tot 1 februari 2026.
+3. De minister benoemt de leden en de voorzitter ten behoeve van de beoordeling van subsidieregeling MDT 2025 voor de periode tot 1 februari 2026.
+
+##### Artikel 2b. Beoordelingscommissie tijdvak 2026
+
+1. De vaste voorzitter van de commissie voor het tijdvak 2026 is H.A.M. Migchielsen.
+
+2. De vicevoorzitter van de commissie voor het tijdvak 2026 is A.P. Versteegh.
+
+3. De jongerencoördinatoren van de commissie voor het tijdvak 2026 zijn:
+
+- – N. F. van Tinteren
+
+- – Z. Bakdounes
+
+4. De jongerenleden van de commissie zijn:
+
+- – Z. Bakdounes
+
+- – X.T.N. van den Berg
+
+- – Y. Boutkabout
+
+- – R. Ezzimousa
+
+- – M. Ferizi
+
+- – I. Khogali
+
+- – L.L. Klos
+
+- – Y. Haggui
+
+- – P. Sira
+
+- – N. F. van Tinteren
+
+- – G. Uwineza
+
+- – N. D. R. Zagema
+
+5. De professionals van de commissie zijn:
+
+- – J.L. van Alkemade
+
+- – A. Bader
+
+- – T.E. van Eijle
+
+- – J. Faber
+
+- – F. de Graaf
+
+- – S. R. Hafkamp
+
+- – G.E. Heerema-Richardson
+
+- – S.R. Janssen
+
+- – A.R.M. Jetten
+
+- – J. Kruithof
+
+- – J. Kuijper
+
+- – R.P. van Leeuwen
+
+- – C.M. Meijerman
+
+- – H.A.M. Migchielsen
+
+- – E.D.K. Radius
+
+- – K.J. Retera
+
+- – S.O. Tan
+
+- – R.N.S. Sardjoe
+
+- – E. Starrevelt
+
+- – M. te Selle
+
+- – V. Verschoor
+
+- – A.P. Versteegh
+
+6. De minister benoemt de voorzitter, de vicevoorzitter en de overige hierboven genoemde leden ten behoeve van de beoordeling van Subsidieregeling MDT 2026 voor de periode tot 1 juli 2027.
 
 ##### Artikel 3. Inwerkingtreding
 

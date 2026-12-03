@@ -8,7 +8,7 @@ laatste_update: 2026-11-25
 status: geldig
 toestand: 2026-11-25
 bron: "https://wetten.overheid.nl/BWBR0053427"
-opgehaald: 2026-12-02
+opgehaald: 2026-12-03
 ---
 
 # Besluit vaststelling subsidierondes en subsidieplafonds subsidie ontwikkelbeurs muziekauteur binnen de Deelregeling compositie Fonds Podiumkunsten

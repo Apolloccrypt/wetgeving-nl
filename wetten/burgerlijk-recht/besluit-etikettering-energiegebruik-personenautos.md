@@ -9,7 +9,7 @@ laatste_update: 2014-03-20
 status: geldig
 toestand: 2014-03-20
 bron: "https://wetten.overheid.nl/BWBR0011761"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Besluit van 3 november 2000, houdende regels inzake de etikettering van het energiegebruik van personenauto's (Besluit etikettering energiegebruik personenauto's)

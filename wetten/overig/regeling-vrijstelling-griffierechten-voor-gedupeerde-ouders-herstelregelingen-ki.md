@@ -5,11 +5,11 @@ identifier: "BWBR0047361"
 categorie: "Overig"
 soort: "ministeriele-regeling"
 publicatiedatum: 2022-10-26
-laatste_update: 2024-12-19
+laatste_update: 2026-11-26
 status: geldig
-toestand: 2024-12-19
+toestand: 2026-11-26
 bron: "https://wetten.overheid.nl/BWBR0047361"
-opgehaald: 2026-11-01
+opgehaald: 2026-12-03
 ---
 
 # Regeling van de Minister voor Rechtsbescherming van 17 oktober, nr. 4218030 houdende regels met betrekking tot de vrijstelling van griffierechten voor gedupeerde ouders herstelregelingen kinderopvangtoeslag in procedures in verband met het herstel van gezag (Regeling vrijstelling griffierechten voor gedupeerde ouders herstelregelingen kinderopvangtoeslag)
@@ -20,7 +20,7 @@ Van een ouder als bedoeld in [artikel 1.1, eerste lid, van de Wet kinderopvang](
 
 ##### Artikel 2
 
-1. Om als gedupeerde ouder, als bedoeld in [artikel 1](https://wetten.overheid.nl/jci1.3:c:BWBR0047361&artikel=1&z=2024-12-19&g=2024-12-19), te worden aangemerkt legt de ouder een kopie van de beschikking van de Belastingdienst/Toeslagen over waaruit dit blijkt.
+1. Om als gedupeerde ouder, als bedoeld in [artikel 1](https://wetten.overheid.nl/jci1.3:c:BWBR0047361&artikel=1&z=2026-11-26&g=2026-11-26), te worden aangemerkt legt de ouder een kopie van de beschikking van de Belastingdienst/Toeslagen over waaruit dit blijkt.
 
 2. Indien de ouder op het moment van heffing van griffierecht nog geen beschikking als bedoeld in het eerste lid heeft ontvangen, legt de ouder een kopie van de bevestiging van de aanmelding bij de Belastingdienst/Toeslagen over. In dat geval wordt geen griffierecht geheven mits de beschikking alsnog wordt overgelegd voordat de rechter einduitspraak heeft gedaan.
 
@@ -30,4 +30,4 @@ Van een ouder als bedoeld in [artikel 1.1, eerste lid, van de Wet kinderopvang](
 
 - a. Deze regeling treedt in werking op de dag na publicatie daarvan in de Staatscourant en werkt terug tot en met 1 januari 2022.
 
-- b. Deze regeling vervalt op 31 december 2026.
+- b. Deze regeling vervalt per 1 april 2028.

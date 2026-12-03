@@ -8,7 +8,7 @@ laatste_update: 2007-05-27
 status: geldig
 toestand: 2007-05-27
 bron: "https://wetten.overheid.nl/BWBR0012040"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Regeling registratie arbeidstijden mijnbouw

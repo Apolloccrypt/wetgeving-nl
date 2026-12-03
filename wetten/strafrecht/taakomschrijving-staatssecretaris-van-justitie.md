@@ -8,7 +8,7 @@ laatste_update: 2001-03-01
 status: geldig
 toestand: 2001-03-01
 bron: "https://wetten.overheid.nl/BWBR0012178"
-opgehaald: 2026-10-02
+opgehaald: 2026-12-03
 ---
 
 # Taakomschrijving Staatssecretaris van Justitie
