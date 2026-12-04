@@ -8,7 +8,7 @@ laatste_update: 2001-09-01
 status: geldig
 toestand: 2001-09-01
 bron: "https://wetten.overheid.nl/BWBR0012779"
-opgehaald: 2026-10-03
+opgehaald: 2026-12-04
 ---
 
 # Uitwisseling persoonsgegevens tussen Nederland, de Nederlandse Antillen en Aruba

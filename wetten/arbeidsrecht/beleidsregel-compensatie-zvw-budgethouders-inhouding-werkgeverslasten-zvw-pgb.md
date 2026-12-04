@@ -9,7 +9,7 @@ laatste_update: 2026-11-25
 status: geldig
 toestand: 2026-11-25
 bron: "https://wetten.overheid.nl/BWBR0052846"
-opgehaald: 2026-12-03
+opgehaald: 2026-12-04
 ---
 
 # Beleidsregel van de Minister van Langdurige Zorg, Jeugd en Sport, van 7 juli 2026, kenmerk 4473372-1100592, houdende regels voor het compenseren van Zvw-budgethouders in verband met de inhouding van werkgeverslasten op het Zvw-pgb (Beleidsregel compensatie Zvw-budgethouders)

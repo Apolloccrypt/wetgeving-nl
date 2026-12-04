@@ -5,18 +5,18 @@ identifier: "BWBR0048476"
 categorie: "Bestuursrecht"
 soort: "ministeriele-regeling"
 publicatiedatum: 2023-11-06
-laatste_update: 2024-12-11
+laatste_update: 2026-11-28
 status: geldig
-toestand: 2024-12-11
+toestand: 2026-11-28
 bron: "https://wetten.overheid.nl/BWBR0048476"
-opgehaald: 2026-11-03
+opgehaald: 2026-12-04
 ---
 
 # Besluit van de Minister voor Rechtsbescherming van 5 juli 2023 nr. BOACAT2023/033, strekkende tot aanwijzing van buitengewoon opsporingsambtenaren bij de gemeente Hoorn
 
 ##### Artikel 1
 
-In dit besluit wordt verstaan onder buitengewoon opsporingsambtenaar: de persoon als bedoeld in [artikel 2](https://wetten.overheid.nl/jci1.3:c:BWBR0048476&artikel=2&z=2024-12-11&g=2024-12-11).
+In dit besluit wordt verstaan onder buitengewoon opsporingsambtenaar: de persoon als bedoeld in [artikel 2](https://wetten.overheid.nl/jci1.3:c:BWBR0048476&artikel=2&z=2026-11-28&g=2026-11-28).
 
 ##### Artikel 2
 
@@ -42,13 +42,13 @@ Op grond van dit besluit kunnen maximaal 30 personen als buitengewoon opsporings
 
 ##### Artikel 6
 
-De buitengewoon opsporingsambtenaar kan de in [artikel 7, eerste, derde en vierde lid (vervoersfouillering), van de Politiewet 2012](https://wetten.overheid.nl/jci1.3:c:BWBR0031788&artikel=7) omschreven bevoegdheden uitoefenen met gebruikmaking van het vrijheidsbeperkend middel handboeien en het geweldsmiddel korte wapenstok. De gebruikmaking van het geweldsmiddel korte wapenstok wordt toegekend tot 2 december 2026, onder de randvoorwaarden zoals gesteld op basis van [artikel 29 Besluit buitengewoon opsporingsambtenaar](https://wetten.overheid.nl/jci1.3:c:BWBR0007013&artikel=29) in het gezamenlijke advies van de toezichthouders. Hiertoe vindt op basis van [artikel 40](https://wetten.overheid.nl/jci1.3:c:BWBR0007013&artikel=40) en [41 van het Besluit buitengewoon opsporingsambtenaar](https://wetten.overheid.nl/jci1.3:c:BWBR0007013&artikel=41) regulier overleg plaats.
+De buitengewoon opsporingsambtenaar kan de in [artikel 7, lid 1 van de politiewet 2012](https://wetten.overheid.nl/jci1.3:c:BWBR0031788&artikel=7), artikel 7, lid 3 van de Politiewet 2012, artikel 7, lid 4 van de Politiewet 2012 (vervoersfouillering) omschreven bevoegdheden uitoefenen met gebruikmaking van het vrijheidsbeperkend middel handboeien en het geweldsmiddel korte wapenstok. Het geweldsmiddel korte wapenstok wordt toegekend tot 1 april 2027.
 
 ##### Artikel 7
 
 1. De gemeente Hoorn brengt jaarlijks, voor 1 april, verslag uit over:
 
-- a. het aantal buitengewoon opsporingsambtenaren werkzaam in de in [artikel 2](https://wetten.overheid.nl/jci1.3:c:BWBR0048476&artikel=2&z=2024-12-11&g=2024-12-11) genoemde functie;
+- a. het aantal buitengewoon opsporingsambtenaren werkzaam in de in [artikel 2](https://wetten.overheid.nl/jci1.3:c:BWBR0048476&artikel=2&z=2026-11-28&g=2026-11-28) genoemde functie;
 
 - b. de door die buitengewoon opsporingsambtenaren verrichte activiteiten;
 
@@ -58,7 +58,7 @@ De buitengewoon opsporingsambtenaar kan de in [artikel 7, eerste, derde en vierd
 
 ##### Artikel 8
 
-De op naam gestelde akten van beëdiging en de overige benoemingsbescheiden, afgegeven mede op basis van het in [artikel 9](https://wetten.overheid.nl/jci1.3:c:BWBR0048476&artikel=9&z=2024-12-11&g=2024-12-11) genoemde besluit, worden geacht mede te zijn afgegeven op basis van dit besluit.
+De op naam gestelde akten van beëdiging en de overige benoemingsbescheiden, afgegeven mede op basis van het in [artikel 9](https://wetten.overheid.nl/jci1.3:c:BWBR0048476&artikel=9&z=2026-11-28&g=2026-11-28) genoemde besluit, worden geacht mede te zijn afgegeven op basis van dit besluit.
 
 Dit artikel brengt geen wijziging in de resterende looptijd van de afgegeven aktes.
 

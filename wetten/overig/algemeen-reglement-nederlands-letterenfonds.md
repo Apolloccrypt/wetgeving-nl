@@ -4,39 +4,39 @@ identifier: "BWBR0032735"
 categorie: "Overig"
 soort: "zbo"
 publicatiedatum: 2013-01-01
-laatste_update: 2013-01-01
+laatste_update: 2026-11-27
 status: geldig
-toestand: 2013-01-01
+toestand: 2026-11-27
 bron: "https://wetten.overheid.nl/BWBR0032735"
-opgehaald: 2026-10-17
+opgehaald: 2026-12-04
 ---
 
 # Algemeen reglement Nederlands Letterenfonds
 
 ##### Artikel 1. Definities
 
-In deze regeling wordt verstaan onder:
+- a. *aanvraag:* een aanvraag voor een subsidie;
 
-- 1. *aanvraag:* een aanvraag voor een subsidie;
+- b. *bestuur:* het bestuur van het Letterenfonds;
 
-- 2. *bestuur:* het bestuur van het Letterenfonds;
+- c. *deelregeling:* een op dit Algemeen reglement gebaseerde regeling waarin nadere regels worden gesteld over de aard, omvang en samenstelling van subsidies, alsmede over het aanvragen, beoordelen, verlenen en vaststellen van subsidies;
 
-- 3. *deelregeling:* een op dit Algemeen reglement gebaseerde regeling waarin nadere regels worden gesteld over de aard, omvang en samenstelling van subsidies, alsmede over het aanvragen, beoordelen, verlenen en vaststellen van subsidies;
+- d. *het Letterenfonds:* de Stichting Nederlands Letterenfonds;
 
-- 4. *het Letterenfonds:* de Stichting Nederlands Letterenfonds;
+- e. *minister:* de Minister van Onderwijs, Cultuur en Wetenschap;
 
-- 5. *Minister:* de Minister van Onderwijs, Cultuur en Wetenschap;
+- f. *Papiaments:* Papiamento en Papiamentu
 
-- 6. *project:* een activiteit met een incidenteel en in tijd beperkt karakter op het terrein van de literatuur;
+- g. *project:* een activiteit met een incidenteel en in tijd beperkt karakter op het terrein van de literatuur;
 
-- 7. *raad van advies:* een raad als bedoeld in het Huishoudelijk reglement van het Letterenfonds;
+- h. *raad van advies:* een raad als bedoeld in het Huishoudelijk reglement van het Letterenfonds;
 
-- 8. *subsidie:* een subsidie in de zin van [artikel 4:21, eerste lid, van de Algemene wet bestuursrecht](https://wetten.overheid.nl/jci1.3:c:BWBR0005537&artikel=4:21) (hierna Awb);
+- i. *subsidie:* een subsidie in de zin van [artikel 4:21, eerste lid, van de Algemene wet bestuursrecht](https://wetten.overheid.nl/jci1.3:c:BWBR0005537&artikel=4:21) (hierna Awb);
 
-- 9. *uniform subsidiekader:*
- [Regeling vaststelling Aanwijzingen voor subsidieverstrekking](https://wetten.overheid.nl/jci1.3:c:BWBR0027023) van 15 december 2009;
+- j. *uniform subsidiekader:*
+ [Regeling vaststelling Aanwijzingen voor subsidieverstrekking](https://wetten.overheid.nl/jci1.3:c:BWBR0027023) van 15 december 2009;
 
-- 10. *wet:* de [Wet op het specifiek cultuurbeleid](https://wetten.overheid.nl/jci1.3:c:BWBR0005904).
+- k. *wet:* de [Wet op het specifiek cultuurbeleid](https://wetten.overheid.nl/jci1.3:c:BWBR0005904).
 
 ##### Artikel 2. Toepasselijkheid
 
@@ -54,19 +54,19 @@ Het bestuur kan subsidie verstrekken voor activiteiten die bijdragen aan één o
 
 Het Letterenfonds kan op aanvraag subsidie verstrekken aan:
 
-- a. auteurs van oorspronkelijk literair werk in de Nederlandse of Friese taal;
+- a. makers van oorspronkelijk literair werk in het Nederlands, Fries en Papiaments en in de Nederlandse gebarentaal;
 
-- b. literaire vertalers uit of naar de Nederlandse of Friese taal;
+- b. literair vertalers, die vertalen uit of in het Nederlands, Fries, Papiaments en de Nederlandse Gebarentaal;
 
-- c. auteurs of literaire vertalers anders dan genoemd onder a en b, door het bestuur per beleidsperiode aangewezen;
+- c. makers of literair vertalers, die niet onder a of b zijn begrepen en die door het bestuur per beleidsperiode worden aangewezen;
 
-- d. rechtspersonen met volledige rechtsbevoegdheid die mede tot doel hebben de schepping, productie, publicatie, distributie, presentatie of promotie van oorspronkelijk Nederlands- en Friestalige literaire werken dan wel van literaire vertalingen uit dan wel in de Nederlandse of Friese taal.
+- d. rechtspersonen met volledige rechtsbevoegdheid die mede tot doel hebben de schepping, productie, publicatie, distributie, presentatie of promotie van oorspronkelijk literair werk in het Nederlands, Fries, Papiaments of de Nederlandse Gebarentaal en literaire vertalingen uit of in het Nederlands, Fries, Papiaments of de Nederlandse Gebarentaal.
 
 ##### Artikel 5. Vereisten
 
 1. Een subsidie kan slechts worden verleend, indien naar het oordeel van het bestuur:
 
-- a. de activiteiten waarvoor subsidie wordt gevraagd naar verwachting in aanzienlijke mate zullen bijdragen aan één van de doelstellingen zoals genoemd in [artikel 3](https://wetten.overheid.nl/jci1.3:c:BWBR0032735&artikel=3&z=2013-01-01&g=2013-01-01);
+- a. de activiteiten waarvoor subsidie wordt gevraagd naar verwachting in aanzienlijke mate zullen bijdragen aan één van de doelstellingen zoals genoemd in [artikel 3](https://wetten.overheid.nl/jci1.3:c:BWBR0032735&artikel=3&z=2026-11-27&g=2026-11-27);
 
 - b. voldoende is aangetoond dat sprake is van een begrotingstekort of behoefte aan subsidie;
 
@@ -110,6 +110,16 @@ Het bestuur verstrekt projectsubsidies en meerjarige subsidies.
 
 2. Een aanvraag voor subsidie kan verder worden afgewezen, indien de aanvrager voor dezelfde activiteiten en binnen hetzelfde tijdvak reeds subsidie ontvangt van het Letterenfonds of de Minister op grond van de [Wet](https://wetten.overheid.nl/jci1.3:c:BWBR0005904).
 
+3. Subsidieverlening wordt geweigerd indien de uitbetaling van de subsidie mogelijk in strijd is met sanctieregels van de Europese Unie.
+
+4. Bij de toepassing van het vorige lid wordt mede in aanmerking genomen of de subsidieontvanger, dan wel een aan hem gelieerde natuurlijke persoon of rechtspersoon, voorkomt op een door de Europese Unie vastgestelde sanctielijst.
+
+5. In het kader van Europese wet- en regelgeving ten aanzien van staatssteun geldt dat voor aanvragers die kunnen worden beschouwd als onderneming, subsidie wordt geweigerd als:
+
+- a. ten aanzien van de aanvrager een bevel tot terugvordering uitstaat als bedoeld in artikel 1, vierde lid, onder a, van de algemene groepsvrijstellingsverordening 651/2014 PbEU L 187;
+
+- b. de aanvrager kan worden gekwalificeerd als een onderneming in moeilijkheden als bedoeld in artikel 2, onder 18 en artikel 1, vierde lid, onder c, van de algemene groepsvrijstellingsverordening 651/2014 PbEU L 187.
+
 ##### Artikel 10. Aanvraagtermijn
 
 De aanvraag kan het gehele jaar door worden ingediend, tenzij bij deelregeling anders is bepaald.
@@ -124,7 +134,7 @@ De aanvraag kan het gehele jaar door worden ingediend, tenzij bij deelregeling a
 
 4. Het aanvraagformulier is naar waarheid, volledig en volgens de bij het formulier vermelde richtlijnen ingevuld, voorzien van alle gevraagde bijlagen.
 
-5. Het bestuur kan besluiten dat een aanvraag die niet voldoet aan het gestelde in het vorige lid, nadat de aanvrager gedurende een periode van twee weken in staat is gesteld in de tekortkoming te voorzien, niet wordt behandeld.
+5. Het bestuur kan besluiten dat een aanvraag die niet voldoet aan het gestelde in het vorige lid, nadat de aanvrager gedurende een periode van twee weken in staat is gesteld in de tekortkoming te voorzien, niet wordt behandeld. Na het verstrijken van de van toepassing zijnde indiendingstermijn kan geen herstel meer plaatsvinden van een tekortkoming in de aanvraag.
 
 6. Indien de aanvraag binnen de gestelde termijn volledig is ingediend dan geldt de initiële datum van indiening.
 
@@ -146,7 +156,7 @@ De aanvraag kan het gehele jaar door worden ingediend, tenzij bij deelregeling a
 
 ##### Artikel 12. Beoordelingscriteria
 
-Het bestuur beoordeelt de aanvraag op grond van de doelstellingen zoals genoemd in [artikel 3](https://wetten.overheid.nl/jci1.3:c:BWBR0032735&artikel=3&z=2013-01-01&g=2013-01-01) en de daarmee verbonden beoordelingscriteria kwaliteit en diversiteit. De deelregelingen bevatten nadere beoordelingscriteria.
+Het bestuur beoordeelt de aanvraag op grond van de doelstellingen zoals genoemd in [artikel 3](https://wetten.overheid.nl/jci1.3:c:BWBR0032735&artikel=3&z=2026-11-27&g=2026-11-27) en de daarmee verbonden beoordelingscriteria kwaliteit en diversiteit. De deelregelingen bevatten nadere beoordelingscriteria.
 
 ##### Artikel 13. Hoogte van het subsidiebedrag
 
@@ -236,11 +246,11 @@ Het bestuur kan met inachtneming van deze regeling, buiten het toepassingsgebied
 
 2. Als het bestuur constateert dat substantiële wijzigingen zijn opgetreden ten opzichte van de bij de aanvraag verstrekte gegevens, kan het bestuur de subsidieverlening of -vaststelling intrekken of wijzigen.
 
-3. indien de aanvrager een natuurlijk persoon is, is het bestuur bevoegd de subsidieverlening of -vaststelling te wijzigen dan wel in te trekken op grond van het overlijden van de aanvrager. De subsidieverlening of -vaststelling wordt niet verlaagd met reeds uitbetaalde gedeelten van subsidies of voorschotten, tenzij bij deelregeling anders is bepaald.
+3. Indien de aanvrager een natuurlijk persoon is, is het bestuur bevoegd de subsidieverlening of -vaststelling te wijzigen dan wel in te trekken op grond van het overlijden van de aanvrager. De subsidieverlening of -vaststelling wordt niet verlaagd met reeds uitbetaalde gedeelten van subsidies of voorschotten, tenzij bij deelregeling anders is bepaald.
 
 4. De intrekking of wijziging werkt terug tot en met het tijdstip waarop de subsidie is verleend dan wel vastgesteld tenzij bij de intrekking of wijziging anders is bepaald.
 
-5. Het bedrag waarmee de subsidie eventueel wordt verlaagd wordt verrekend met eventueel reeds betaalde gedeelten van de subsidie of teruggevorderd. Indien de subsidieontvanger niet heeft voldaan aan de meldplicht zoals genoemd in [artikel 15, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0032735&artikel=15&z=2013-01-01&g=2013-01-01), kan het bestuur de subsidie op nihil stellen en het subsidiebedrag inclusief de verschuldigde wettelijke rente terugvorderen.
+5. Het bedrag waarmee de subsidie eventueel wordt verlaagd wordt verrekend met eventueel reeds betaalde gedeelten van de subsidie of teruggevorderd. Indien de subsidieontvanger niet heeft voldaan aan de meldplicht zoals genoemd in [artikel 15, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0032735&artikel=15&z=2026-11-27&g=2026-11-27), kan het bestuur de subsidie op nihil stellen en het subsidiebedrag inclusief de verschuldigde wettelijke rente terugvorderen.
 
 ##### Artikel 22. Bepalingen bij overlijden ontvanger
 
@@ -258,12 +268,12 @@ Het bestuur kan met inachtneming van deze regeling, buiten het toepassingsgebied
 
 2. Het bestuur kan om zwaarwegende redenen afwijken van deze regeling.
 
-3. Deze regeling is vastgesteld op 19 november 2012 door het op die datum vigerende bestuur.
+3. Deze regeling is vastgesteld op 19 november 2012 door het op die datum vigerende bestuur.
 
-4. Deze regeling treedt onmiddellijk in werking met ingang van 1 januari 2013.
+4. Deze regeling treedt onmiddellijk in werking met ingang van 1 januari 2013.
 
-5. Het Algemeen Reglement zoals vastgesteld op 23 november 2000 wordt met ingang van 1 januari 2013 ingetrokken.
+5. Het Algemeen Reglement zoals vastgesteld op 23 november 2000 wordt met ingang van 1 januari 2013 ingetrokken.
 
-6. In afwijking van het vorige lid blijft het Algemeen Reglement zoals vastgesteld op 23 november 2000 van toepassing ten aanzien van voor het tijdstip van inwerkingtreding van deze regeling tijdig ingestelde bezwaar- en beroepsschriften.
+6. In afwijking van het vorige lid blijft het Algemeen Reglement zoals vastgesteld op 23 november 2000 van toepassing ten aanzien van voor het tijdstip van inwerkingtreding van deze regeling tijdig ingestelde bezwaar- en beroepsschriften.
 
 7. Deze regeling wordt aangehaald als Algemeen reglement Nederlands Letterenfonds.

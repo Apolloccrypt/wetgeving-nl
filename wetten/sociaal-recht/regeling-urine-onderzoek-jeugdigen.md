@@ -8,7 +8,7 @@ laatste_update: 2011-07-17
 status: geldig
 toestand: 2011-07-17
 bron: "https://wetten.overheid.nl/BWBR0012738"
-opgehaald: 2026-10-03
+opgehaald: 2026-12-04
 ---
 
 # Regeling urine onderzoek jeugdigen

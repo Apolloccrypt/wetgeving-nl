@@ -9,7 +9,7 @@ laatste_update: 2001-12-19
 status: geldig
 toestand: 2001-12-19
 bron: "https://wetten.overheid.nl/BWBR0013087"
-opgehaald: 2026-10-03
+opgehaald: 2026-12-04
 ---
 
 # Besluit van 5 december 2001 tot vaststelling van de zomertijd

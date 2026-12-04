@@ -8,7 +8,7 @@ laatste_update: 2024-01-01
 status: geldig
 toestand: 2024-01-01
 bron: "https://wetten.overheid.nl/BWBR0012878"
-opgehaald: 2026-10-03
+opgehaald: 2026-12-04
 ---
 
 # Regeling inschrijving Nederlandse burgerluchtvaartuigen

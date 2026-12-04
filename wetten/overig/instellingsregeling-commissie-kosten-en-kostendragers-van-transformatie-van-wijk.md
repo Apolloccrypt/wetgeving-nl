@@ -8,7 +8,7 @@ laatste_update: 2002-01-01
 status: geldig
 toestand: 2002-01-01
 bron: "https://wetten.overheid.nl/BWBR0013024"
-opgehaald: 2026-10-03
+opgehaald: 2026-12-04
 ---
 
 # Instellingsregeling Commissie Kosten en kostendragers van transformatie van wijken

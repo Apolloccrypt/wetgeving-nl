@@ -8,7 +8,7 @@ laatste_update: 2014-01-01
 status: geldig
 toestand: 2014-01-01
 bron: "https://wetten.overheid.nl/BWBR0012978"
-opgehaald: 2026-10-03
+opgehaald: 2026-12-04
 ---
 
 # Regeling aanwijzing bromfietsen of motorfietsen ten behoeve van vrijstelling van de helmdraagplicht

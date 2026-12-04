@@ -9,7 +9,7 @@ laatste_update: 2026-11-13
 status: geldig
 toestand: 2026-11-13
 bron: "https://wetten.overheid.nl/BWBR0053444"
-opgehaald: 2026-12-03
+opgehaald: 2026-12-04
 ---
 
 # Regeling van de Staatssecretaris van Landbouw, Visserij, Voedselzekerheid en Natuur van 14 november 2026, nr. WJZ/109021908, houdende specifieke maatregelen in de beschermings- en de bewakingszone in verband met de bestrijding van hoogpathogene aviaire influenza in Hierden (Regeling maatregelen beschermings- en bewakingszone hoogpathogene vogelgriep Hierden III 2026)

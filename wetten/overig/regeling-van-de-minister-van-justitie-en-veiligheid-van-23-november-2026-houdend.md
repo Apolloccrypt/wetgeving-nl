@@ -9,7 +9,7 @@ laatste_update: 2026-11-26
 status: geldig
 toestand: 2026-11-26
 bron: "https://wetten.overheid.nl/BWBR0053446"
-opgehaald: 2026-12-03
+opgehaald: 2026-12-04
 ---
 
 # Regeling van de Minister van Justitie en Veiligheid van 23 november 2026, houdende de vaststelling van een accountantsprotocol (ook wel controleprotocol) voor de jaarverantwoording van de politie (Accountantsprotocol voor de jaarverantwoording politie over het jaar 2026)

@@ -8,7 +8,7 @@ laatste_update: 2002-11-01
 status: geldig
 toestand: 2002-11-01
 bron: "https://wetten.overheid.nl/BWBR0013997"
-opgehaald: 2026-10-03
+opgehaald: 2026-12-04
 ---
 
 # Vaststelling vergoeding voorzitter en leden Adviescommissie infrastructuur technostarters

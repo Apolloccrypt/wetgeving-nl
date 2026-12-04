@@ -9,7 +9,7 @@ laatste_update: 2026-11-25
 status: geldig
 toestand: 2026-11-25
 bron: "https://wetten.overheid.nl/BWBR0022841"
-opgehaald: 2026-12-03
+opgehaald: 2026-12-04
 ---
 
 # Regeling van de Staatssecretaris van Volksgezondheid, Welzijn en Sport van 8 november 2007, nr. DLZ-KZ-2802433, houdende subsidiëring van palliatieve terminale zorg (Regeling palliatieve terminale zorg)

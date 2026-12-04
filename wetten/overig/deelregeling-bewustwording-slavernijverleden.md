@@ -4,11 +4,11 @@ identifier: "BWBR0051800"
 categorie: "Overig"
 soort: "zbo"
 publicatiedatum: 2025-11-22
-laatste_update: 2025-11-22
+laatste_update: 2026-11-28
 status: geldig
-toestand: 2025-11-22
+toestand: 2026-11-28
 bron: "https://wetten.overheid.nl/BWBR0051800"
-opgehaald: 2026-11-08
+opgehaald: 2026-12-04
 ---
 
 # Deelregeling Bewustwording Slavernijverleden
@@ -33,11 +33,11 @@ Subsidie kan worden aangevraagd door:
 
 ##### Artikel 1.3. Subsidieplafond
 
-1. Voor de Deelregeling Bewustwording Slavernijverleden geldt in 2026 een subsidieplafond van € 711.443,– dat wordt verdeeld over twee deelplafonds.
+1. Voor de Deelregeling Bewustwording Slavernijverleden geldt in 2026 een subsidieplafond van € 1.024.418,– dat wordt verdeeld over twee deelplafonds.
 
-2. Voor instellingen, bedoeld in [artikel 1.2, lid 1](https://wetten.overheid.nl/jci1.3:c:BWBR0051800&paragraaf=1&artikel=1.2&z=2025-11-22&g=2025-11-22), geldt een deelplafond van € 400.000,–
+2. Voor instellingen, bedoeld in [artikel 1.2, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051800&paragraaf=1&artikel=1.2&z=2026-11-28&g=2026-11-28), geldt een deelplafond van € 550.000,–.
 
-3. Voor individuen, bedoeld in [artikel 1.2, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBR0051800&paragraaf=1&artikel=1.2&z=2025-11-22&g=2025-11-22), geldt een deelplafond van € 311.443,–
+3. Voor individuen, bedoeld in [artikel 1.2, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051800&paragraaf=1&artikel=1.2&z=2026-11-28&g=2026-11-28), geldt een deelplafond van € 474.418,–.
 
 4. Indien een deelplafond niet volledig wordt benut, kan het bestuur besluiten het resterende bedrag toe te voegen aan het andere deelplafond binnen het in het eerste lid bedoelde subsidieplafond.
 
@@ -55,7 +55,7 @@ Aanvraag kunnen worden ingediend vanaf 18 december 2025 tot en met 16 juli 202
 
 ##### Artikel 2.2. Subsidiabele activiteiten
 
-1. Instellingen, bedoeld in [artikel 2.1, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051800&paragraaf=2&artikel=2.1&z=2025-11-22&g=2025-11-22), kunnen subsidie aanvragen voor het aanstellen van, of een opdracht verlenen aan een beeldend kunstenaar, curator of erfgoedprofessional die een onderzoek gaat uitvoeren, een artistiek project gaat ontwikkelen en presenteren, of programma’s ontwikkelt die bijdragen aan bewustwording over het slavernijverleden.
+1. Instellingen, bedoeld in [artikel 2.1, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051800&paragraaf=2&artikel=2.1&z=2026-11-28&g=2026-11-28), kunnen subsidie aanvragen voor het aanstellen van, of een opdracht verlenen aan een beeldend kunstenaar, curator of erfgoedprofessional die een onderzoek gaat uitvoeren, een artistiek project gaat ontwikkelen en presenteren, of programma’s ontwikkelt die bijdragen aan bewustwording over het slavernijverleden.
 
 2. De betrokken beeldend kunstenaar, curator of erfgoedprofessional beschikt over een aantoonbare beroepspraktijk binnen de professionele beeldende kunst en/of het erfgoedveld.
 
@@ -119,9 +119,9 @@ Aanvraag kunnen worden ingediend vanaf 18 december 2025 tot en met 16 juli 202
 
 ##### Artikel 2.6. Honorering en verdeling budget
 
-1. Indien het deelplafond, bedoeld in [artikel 1.3, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051800&paragraaf=1&artikel=1.3&z=2025-11-22&g=2025-11-22), ontoereikend is om alle positief beoordeelde aanvragen te honoreren, worden de positief beoordeelde aanvragen gerangschikt op basis van de in [artikel 2.5, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051800&paragraaf=2&artikel=2.5&z=2025-11-22&g=2025-11-22), genoemde beoordelingscriteria.
+1. Indien het deelplafond, bedoeld in [artikel 1.3, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051800&paragraaf=1&artikel=1.3&z=2026-11-28&g=2026-11-28), ontoereikend is om alle positief beoordeelde aanvragen te honoreren, worden de positief beoordeelde aanvragen gerangschikt op basis van de in [artikel 2.5, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051800&paragraaf=2&artikel=2.5&z=2026-11-28&g=2026-11-28), genoemde beoordelingscriteria.
 
-2. Het bestuur verdeelt de beschikbare middelen overeenkomstig de rangorde, totdat het in [artikel 1.3, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051800&paragraaf=1&artikel=1.3&z=2025-11-22&g=2025-11-22), bedoelde deelplafond is bereikt.
+2. Het bestuur verdeelt de beschikbare middelen overeenkomstig de rangorde, totdat het in [artikel 1.3, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051800&paragraaf=1&artikel=1.3&z=2026-11-28&g=2026-11-28), bedoelde deelplafond is bereikt.
 
 3. Aanvragen die niet binnen het deelplafond kunnen worden gehonoreerd, worden afgewezen.
 
@@ -145,11 +145,11 @@ Aanvraag kunnen worden ingediend vanaf 18 december 2025 tot en met 16 juli 202
 
 ##### Artikel 3.2. Subsidiabele activiteiten
 
-1. Individuen, bedoeld in [artikel 3.1, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051800&paragraaf=3&artikel=3.1&z=2025-11-22&g=2025-11-22), kunnen subsidie aanvragen voor het uitvoeren van een specifiek plan, gebonden aan een duidelijke werkperiode, dat bijdraagt aan de bewustwording van het slavernijverleden. Hierbij geldt:
+1. Individuen, bedoeld in [artikel 3.1, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051800&paragraaf=3&artikel=3.1&z=2026-11-28&g=2026-11-28), kunnen subsidie aanvragen voor het uitvoeren van een specifiek plan, gebonden aan een duidelijke werkperiode, dat bijdraagt aan de bewustwording van het slavernijverleden. Hierbij geldt:
 
-- a. beeldend kunstenaars, bedoeld in [artikel 3.1, eerste lid, onder a](https://wetten.overheid.nl/jci1.3:c:BWBR0051800&paragraaf=3&artikel=3.1&z=2025-11-22&g=2025-11-22), kunnen subsidie aanvragen voor het realiseren van een artistiek plan;
+- a. beeldend kunstenaars, bedoeld in [artikel 3.1, eerste lid, onder a](https://wetten.overheid.nl/jci1.3:c:BWBR0051800&paragraaf=3&artikel=3.1&z=2026-11-28&g=2026-11-28), kunnen subsidie aanvragen voor het realiseren van een artistiek plan;
 
-- b. onafhankelijke curatoren en beschouwers, bedoeld in [artikel 3.1, eerste lid, onder b](https://wetten.overheid.nl/jci1.3:c:BWBR0051800&paragraaf=3&artikel=3.1&z=2025-11-22&g=2025-11-22), kunnen subsidie aanvragen voor het verrichten van vooronderzoek en/of het ontwikkelen en presenteren van visies en verhalen.
+- b. onafhankelijke curatoren en beschouwers, bedoeld in [artikel 3.1, eerste lid, onder b](https://wetten.overheid.nl/jci1.3:c:BWBR0051800&paragraaf=3&artikel=3.1&z=2026-11-28&g=2026-11-28), kunnen subsidie aanvragen voor het verrichten van vooronderzoek en/of het ontwikkelen en presenteren van visies en verhalen.
 
 2. Binnen de aangevraagde trajecten dient ruimte geboden te worden voor het perspectief van de van oorsprong niet-Europese gemeenschappen die onlosmakelijk verbonden zijn met het slavernijverleden, waaronder de nazaten van tot slaaf gemaakten, de oorspronkelijke bewoners in Suriname en Sint Maarten, Saba, Sint Eustatius, Aruba, Bonaire, Curaçao, Chinese, Javaanse, en Hindostaanse contractarbeiders, of bijvoorbeeld Molukse, Ghanese en Zuid-Afrikaanse gemeenschappen. Een of meer van deze gemeenschappen dienen een belangrijke rol in het plan te vervullen.
 
@@ -165,7 +165,7 @@ Aanvraag kunnen worden ingediend vanaf 18 december 2025 tot en met 16 juli 202
 
 ##### Artikel 3.3. Hoogte en vorm subsidie
 
-1. De hoogte van de subsidie voor activiteiten, bedoeld in [artikel 3.2, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051800&paragraaf=3&artikel=3.2&z=2025-11-22&g=2025-11-22), bedraagt minimaal € 20.000 en maximaal € 50.000, met een looptijd van maximaal 12 maanden.
+1. De hoogte van de subsidie voor activiteiten, bedoeld in [artikel 3.2, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051800&paragraaf=3&artikel=3.2&z=2026-11-28&g=2026-11-28), bedraagt minimaal € 20.000 en maximaal € 50.000, met een looptijd van maximaal 12 maanden.
 
 2. Subsidie kan worden aangevraagd in de vorm van:
 
@@ -235,9 +235,9 @@ Aanvraag kunnen worden ingediend vanaf 18 december 2025 tot en met 16 juli 202
 
 ##### Artikel 3.6. Honorering en verdeling
 
-1. Indien het deelplafond, bedoeld in [artikel 1.3, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051800&paragraaf=1&artikel=1.3&z=2025-11-22&g=2025-11-22), ontoereikend is om alle positief beoordeelde aanvragen te honoreren, worden deze aanvragen gerangschikt op basis van de in [artikel 3.5, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051800&paragraaf=3&artikel=3.5&z=2025-11-22&g=2025-11-22), genoemde beoordelingscriteria.
+1. Indien het deelplafond, bedoeld in [artikel 1.3, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051800&paragraaf=1&artikel=1.3&z=2026-11-28&g=2026-11-28), ontoereikend is om alle positief beoordeelde aanvragen te honoreren, worden deze aanvragen gerangschikt op basis van de in [artikel 3.5, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051800&paragraaf=3&artikel=3.5&z=2026-11-28&g=2026-11-28), genoemde beoordelingscriteria.
 
-2. Het bestuur verdeelt de beschikbare middelen overeenkomstig de rangorde, totdat het in [artikel 1.3, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051800&paragraaf=1&artikel=1.3&z=2025-11-22&g=2025-11-22), bedoelde deelplafond is bereikt.
+2. Het bestuur verdeelt de beschikbare middelen overeenkomstig de rangorde, totdat het in [artikel 1.3, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051800&paragraaf=1&artikel=1.3&z=2026-11-28&g=2026-11-28), bedoelde deelplafond is bereikt.
 
 3. Aanvragen die niet binnen het deelplafond kunnen worden gehonoreerd, worden afgewezen.
 

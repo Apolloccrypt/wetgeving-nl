@@ -8,7 +8,7 @@ laatste_update: 2002-03-03
 status: geldig
 toestand: 2002-03-03
 bron: "https://wetten.overheid.nl/BWBR0013471"
-opgehaald: 2026-10-03
+opgehaald: 2026-12-04
 ---
 
 # Vaststelling actieplan SSZ 2002

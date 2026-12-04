@@ -8,7 +8,7 @@ laatste_update: 2002-09-01
 status: geldig
 toestand: 2002-09-01
 bron: "https://wetten.overheid.nl/BWBR0013968"
-opgehaald: 2026-10-03
+opgehaald: 2026-12-04
 ---
 
 # Regeling Wet bescherming persoonsgegevens Ministerie van Financiën

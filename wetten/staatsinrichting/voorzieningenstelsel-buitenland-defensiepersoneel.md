@@ -8,7 +8,7 @@ laatste_update: 2026-11-24
 status: geldig
 toestand: 2026-11-24
 bron: "https://wetten.overheid.nl/BWBR0039849"
-opgehaald: 2026-12-03
+opgehaald: 2026-12-04
 ---
 
 # Voorzieningenstelsel buitenland defensiepersoneel

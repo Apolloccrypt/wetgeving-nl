@@ -9,7 +9,7 @@ laatste_update: 2026-11-25
 status: geldig
 toestand: 2026-11-25
 bron: "https://wetten.overheid.nl/BWBR0053433"
-opgehaald: 2026-12-03
+opgehaald: 2026-12-04
 ---
 
 # Beleidsregel van de Minister van Onderwijs, Cultuur en Wetenschap van 6 november 2026, nr. DUO/67041701, houdende regels voor de vergoeding van schade die (oud-)studenten hebben geleden als gevolg van het risicogerichte selectieproces bij de controle op de uitwonendenbeurs (Beleidsregel schadeafhandeling controle uitwonendenbeurs)

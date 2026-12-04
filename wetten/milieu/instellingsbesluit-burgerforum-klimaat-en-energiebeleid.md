@@ -10,7 +10,7 @@ status: vervallen
 vervallen_op: 2026-11-30
 toestand: 2024-09-11
 bron: "https://wetten.overheid.nl/BWBR0048436"
-opgehaald: 2026-12-03
+opgehaald: 2026-12-04
 ---
 
 # Besluit van de Minister voor Klimaat en Energie en de Minister van Binnenlandse Zaken en Koninkrijksrelaties van 18 juli 2023, nr. 2023-0000029558, houdende instelling van het Burgerforum klimaat- en energiebeleid (Instellingsbesluit Burgerforum klimaat- en energiebeleid)

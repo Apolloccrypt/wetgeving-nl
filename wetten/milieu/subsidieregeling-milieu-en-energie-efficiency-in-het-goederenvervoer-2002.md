@@ -8,7 +8,7 @@ laatste_update: 2006-04-20
 status: geldig
 toestand: 2006-04-20
 bron: "https://wetten.overheid.nl/BWBR0013040"
-opgehaald: 2026-10-03
+opgehaald: 2026-12-04
 ---
 
 # Subsidieregeling milieu- en energie-efficiency in het goederenvervoer 2002

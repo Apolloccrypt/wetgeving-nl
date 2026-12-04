@@ -8,7 +8,7 @@ laatste_update: 2026-11-25
 status: geldig
 toestand: 2026-11-25
 bron: "https://wetten.overheid.nl/BWBR0053429"
-opgehaald: 2026-12-03
+opgehaald: 2026-12-04
 ---
 
 # Besluit openstelling Deelregeling Internationale Werkreis voor Individuen Fonds Podiumkunsten en vaststelling van het subsidieplafond

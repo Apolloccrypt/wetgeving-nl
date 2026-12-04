@@ -8,7 +8,7 @@ laatste_update: 2002-02-22
 status: geldig
 toestand: 2002-02-22
 bron: "https://wetten.overheid.nl/BWBR0013377"
-opgehaald: 2026-10-03
+opgehaald: 2026-12-04
 ---
 
 # Vergoedingenregeling Algemene Energieraad

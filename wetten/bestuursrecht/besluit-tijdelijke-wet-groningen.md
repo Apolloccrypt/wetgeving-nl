@@ -9,7 +9,7 @@ laatste_update: 2026-11-24
 status: geldig
 toestand: 2026-11-24
 bron: "https://wetten.overheid.nl/BWBR0043726"
-opgehaald: 2026-12-03
+opgehaald: 2026-12-04
 ---
 
 # Besluit van 11 juni 2020, houdende regels ter uitvoering van de Tijdelijke wet Groningen (Besluit Tijdelijke wet Groningen)

@@ -9,7 +9,7 @@ laatste_update: 2026-11-21
 status: geldig
 toestand: 2026-11-21
 bron: "https://wetten.overheid.nl/BWBR0020104"
-opgehaald: 2026-12-03
+opgehaald: 2026-12-04
 ---
 
 # Regeling van de Staatssecretaris van Volkshuisvesting, Ruimtelijke Ordening en Milieubeheer van 12 juli 2006, nr. BWL/2006282070, houdende Regeling beoordeling reinigbaarheid van grond

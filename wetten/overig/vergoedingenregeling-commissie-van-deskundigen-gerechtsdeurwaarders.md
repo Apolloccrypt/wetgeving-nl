@@ -9,7 +9,7 @@ laatste_update: 2025-11-19
 status: geldig
 toestand: 2025-11-19
 bron: "https://wetten.overheid.nl/BWBR0012955"
-opgehaald: 2026-10-03
+opgehaald: 2026-12-04
 ---
 
 # Besluit van 1 november 2001 tot vaststelling van de Vergoedingenregeling Commissie van deskundigen gerechtsdeurwaarders

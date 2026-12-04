@@ -8,7 +8,7 @@ laatste_update: 2026-11-26
 status: geldig
 toestand: 2026-11-26
 bron: "https://wetten.overheid.nl/BWBR0053457"
-opgehaald: 2026-12-03
+opgehaald: 2026-12-04
 ---
 
 # Subsidieregeling beroepsopleiding sociaal advocaten 2026-2029

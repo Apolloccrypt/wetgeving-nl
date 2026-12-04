@@ -9,7 +9,7 @@ laatste_update: 2026-12-01
 status: geldig
 toestand: 2026-12-01
 bron: "https://wetten.overheid.nl/BWBR0053314"
-opgehaald: 2026-12-03
+opgehaald: 2026-12-04
 ---
 
 # Besluit van de Staatssecretaris van Landbouw, Visserij, Voedselzekerheid en Natuur 21 oktober 2026, nr. RT-0000160080, houdende tijdelijke vrijstelling op grond van artikel 38 van de Wet gewasbeschermingsmiddelen en biociden voor het behandelen van uienzaden bestemd voor export naar EU-lidstaten die vrijstelling verleend hebben voor de uitzaai van met Lumiderm VG behandelde uienzaden (Tijdelijke vrijstelling voor het behandelen van uienzaden bestemd voor export naar EU-lidstaten, 2027)

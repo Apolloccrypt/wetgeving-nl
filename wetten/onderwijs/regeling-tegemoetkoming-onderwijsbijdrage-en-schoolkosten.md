@@ -8,7 +8,7 @@ laatste_update: 2026-01-01
 status: geldig
 toestand: 2026-01-01
 bron: "https://wetten.overheid.nl/BWBR0012690"
-opgehaald: 2026-10-03
+opgehaald: 2026-12-04
 ---
 
 # Regeling tegemoetkoming onderwijsbijdrage en schoolkosten

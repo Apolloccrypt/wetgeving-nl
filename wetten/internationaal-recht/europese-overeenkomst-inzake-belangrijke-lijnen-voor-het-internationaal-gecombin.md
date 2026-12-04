@@ -4,11 +4,11 @@ identifier: "BWBV0003285"
 categorie: "Internationaal recht"
 soort: "verdrag"
 publicatiedatum: 1993-10-20
-laatste_update: 2025-12-11
+laatste_update: 2026-12-04
 status: geldig
-toestand: 2025-12-11
+toestand: 2026-12-04
 bron: "https://wetten.overheid.nl/BWBV0003285"
-opgehaald: 2026-12-03
+opgehaald: 2026-12-04
 ---
 
 # Europese Overeenkomst inzake belangrijke lijnen voor het internationaal gecombineerd vervoer en daarmee samenhangende installaties (AGTC)

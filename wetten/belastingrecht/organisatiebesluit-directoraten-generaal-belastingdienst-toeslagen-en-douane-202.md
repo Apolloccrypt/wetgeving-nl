@@ -9,7 +9,7 @@ laatste_update: 2026-11-25
 status: geldig
 toestand: 2026-11-25
 bron: "https://wetten.overheid.nl/BWBR0045076"
-opgehaald: 2026-12-03
+opgehaald: 2026-12-04
 ---
 
 # Besluit van de secretaris-generaal van 7 april 2021, (nr. 2021-63950) houdende vaststelling van het Organisatiebesluit van de Directoraten-Generaal Belastingdienst, Toeslagen en Douane 2021

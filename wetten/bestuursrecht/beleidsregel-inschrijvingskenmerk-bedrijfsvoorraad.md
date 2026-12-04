@@ -8,7 +8,7 @@ laatste_update: 2001-10-15
 status: geldig
 toestand: 2001-10-15
 bron: "https://wetten.overheid.nl/BWBR0012879"
-opgehaald: 2026-10-03
+opgehaald: 2026-12-04
 ---
 
 # Beleidsregel inschrijvingskenmerk bedrijfsvoorraad

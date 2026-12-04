@@ -9,7 +9,7 @@ laatste_update: 2005-04-24
 status: geldig
 toestand: 2005-04-24
 bron: "https://wetten.overheid.nl/BWBR0013837"
-opgehaald: 2026-10-03
+opgehaald: 2026-12-04
 ---
 
 # Besluit van het bestuur van het Productschap Tuinbouw van 3 juli 2002, houdende de vaststelling van een vakheffing voor bloemkwekerijproducten voor het jaar 2003 (Verordening PT vakheffing bloemkwekerijproducten 2003)

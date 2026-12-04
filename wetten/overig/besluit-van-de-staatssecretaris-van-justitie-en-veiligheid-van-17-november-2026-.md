@@ -9,7 +9,7 @@ laatste_update: 2026-11-26
 status: geldig
 toestand: 2026-11-26
 bron: "https://wetten.overheid.nl/BWBR0053452"
-opgehaald: 2026-12-03
+opgehaald: 2026-12-04
 ---
 
 # Besluit van de Staatssecretaris van Justitie en Veiligheid van 17 november 2026 nr. BOACAT2026/069, strekkende tot aanwijzing van buitengewoon opsporingsambtenaren informatiemedewerkers bij de Kustwacht Nederland

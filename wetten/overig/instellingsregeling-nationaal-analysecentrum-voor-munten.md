@@ -8,7 +8,7 @@ laatste_update: 2017-01-01
 status: geldig
 toestand: 2017-01-01
 bron: "https://wetten.overheid.nl/BWBR0013070"
-opgehaald: 2026-10-03
+opgehaald: 2026-12-04
 ---
 
 # Instellingsregeling Nationaal Analysecentrum voor Munten

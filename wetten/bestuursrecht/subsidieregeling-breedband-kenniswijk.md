@@ -8,7 +8,7 @@ laatste_update: 2014-01-06
 status: geldig
 toestand: 2014-01-06
 bron: "https://wetten.overheid.nl/BWBR0013686"
-opgehaald: 2026-10-03
+opgehaald: 2026-12-04
 ---
 
 # Subsidieregeling breedband Kenniswijk

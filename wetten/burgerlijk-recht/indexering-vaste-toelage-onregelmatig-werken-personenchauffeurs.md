@@ -8,7 +8,7 @@ laatste_update: 2001-10-01
 status: geldig
 toestand: 2001-10-01
 bron: "https://wetten.overheid.nl/BWBR0012788"
-opgehaald: 2026-10-03
+opgehaald: 2026-12-04
 ---
 
 # Indexering vaste toelage onregelmatig werken personenchauffeurs

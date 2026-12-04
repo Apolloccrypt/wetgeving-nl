@@ -8,7 +8,7 @@ laatste_update: 2012-01-01
 status: geldig
 toestand: 2012-01-01
 bron: "https://wetten.overheid.nl/BWBR0013110"
-opgehaald: 2026-10-03
+opgehaald: 2026-12-04
 ---
 
 # Regeling defensiesubsidies

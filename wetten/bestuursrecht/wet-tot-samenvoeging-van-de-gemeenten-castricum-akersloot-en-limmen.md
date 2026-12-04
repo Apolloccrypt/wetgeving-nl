@@ -9,7 +9,7 @@ laatste_update: 2001-08-22
 status: geldig
 toestand: 2001-08-22
 bron: "https://wetten.overheid.nl/BWBR0012696"
-opgehaald: 2026-10-03
+opgehaald: 2026-12-04
 ---
 
 # Wet van 16 juli 2001 tot samenvoeging van de gemeenten Castricum, Akersloot en Limmen

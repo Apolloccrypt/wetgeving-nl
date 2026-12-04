@@ -9,7 +9,7 @@ laatste_update: 2025-09-04
 status: geldig
 toestand: 2025-09-04
 bron: "https://wetten.overheid.nl/BWBR0012761"
-opgehaald: 2026-10-03
+opgehaald: 2026-12-04
 ---
 
 # Besluit aanwijzing toezichthouders Zeevaartbemanningswet

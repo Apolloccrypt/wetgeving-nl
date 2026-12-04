@@ -8,7 +8,7 @@ laatste_update: 2003-01-01
 status: geldig
 toestand: 2003-01-01
 bron: "https://wetten.overheid.nl/BWBR0013765"
-opgehaald: 2026-10-03
+opgehaald: 2026-12-04
 ---
 
 # Contributieverordening 2003

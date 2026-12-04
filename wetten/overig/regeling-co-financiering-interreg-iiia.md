@@ -8,7 +8,7 @@ laatste_update: 2002-11-16
 status: geldig
 toestand: 2002-11-16
 bron: "https://wetten.overheid.nl/BWBR0013182"
-opgehaald: 2026-10-03
+opgehaald: 2026-12-04
 ---
 
 # Regeling co-financiering Interreg IIIA

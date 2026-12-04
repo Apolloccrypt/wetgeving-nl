@@ -9,7 +9,7 @@ laatste_update: 2002-07-01
 status: geldig
 toestand: 2002-07-01
 bron: "https://wetten.overheid.nl/BWBR0013620"
-opgehaald: 2026-10-03
+opgehaald: 2026-12-04
 ---
 
 # Wet van 18 april 2002 tot samenvoeging van de gemeenten Oss en Ravenstein

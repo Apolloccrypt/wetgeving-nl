@@ -8,7 +8,7 @@ laatste_update: 2002-03-02
 status: geldig
 toestand: 2002-03-02
 bron: "https://wetten.overheid.nl/BWBR0013437"
-opgehaald: 2026-10-03
+opgehaald: 2026-12-04
 ---
 
 # Vergoedingenregeling Rfv 2002

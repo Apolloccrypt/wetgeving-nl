@@ -9,7 +9,7 @@ laatste_update: 2026-11-27
 status: geldig
 toestand: 2026-11-27
 bron: "https://wetten.overheid.nl/BWBR0053449"
-opgehaald: 2026-12-03
+opgehaald: 2026-12-04
 ---
 
 # Besluit van de Minister van Onderwijs, Cultuur en Wetenschap van 16 november 2026, nr. M&C/66904848, tot toekenning van een vergoeding aan de voorzitter en de andere leden van de raad van toezicht van de NLPO

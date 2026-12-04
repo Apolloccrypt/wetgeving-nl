@@ -9,7 +9,7 @@ laatste_update: 2026-11-24
 status: geldig
 toestand: 2026-11-24
 bron: "https://wetten.overheid.nl/BWBR0053421"
-opgehaald: 2026-12-03
+opgehaald: 2026-12-04
 ---
 
 # Besluit van de directeur van het Strategisch Kenniscentrum Ondermijnende Criminaliteit van het Ministerie van Justitie en Veiligheid van 16 november 2026 (8194441/26/DP&O) houdende verlening van ondermandaat en het doorgeven van volmacht en machtiging aan het Hoofd Onderzoek en Analyse en het hoofd Bedrijfsvoering (Mandaatbesluit SKC-OC Ministerie van Justitie en Veiligheid 2026)
