@@ -4,11 +4,11 @@ identifier: "BWBR0051328"
 categorie: "Overig"
 soort: "zbo"
 publicatiedatum: 2025-07-29
-laatste_update: 2026-01-01
+laatste_update: 2026-11-28
 status: geldig
-toestand: 2026-01-01
+toestand: 2026-11-28
 bron: "https://wetten.overheid.nl/BWBR0051328"
-opgehaald: 2026-11-07
+opgehaald: 2026-12-05
 ---
 
 # Regeling Leesbevordering Nederlands Letterenfonds
@@ -83,7 +83,7 @@ De subsidie wordt in ieder geval niet verleend indien:
 
 - d. een voorafgaand project waarvoor aan dezelfde aanvrager op grond van deze regeling subsidie is verleend nog niet is afgerond;
 
-- e. op één of meer van de beoordelingscriteria als bedoeld in [artikel 10](https://wetten.overheid.nl/jci1.3:c:BWBR0051328&artikel=10&z=2026-01-01&g=2026-01-01), lager dan een voldoende wordt gescoord.
+- e. op één of meer van de beoordelingscriteria als bedoeld in [artikel 10](https://wetten.overheid.nl/jci1.3:c:BWBR0051328&artikel=10&z=2026-11-28&g=2026-11-28), lager dan een voldoende wordt gescoord.
 
 ##### Artikel 7. Aanvraagperiode
 
@@ -99,7 +99,13 @@ De subsidie wordt in ieder geval niet verleend indien:
 
 1. Het subsidieplafond bedraagt € 1.100.000 per jaar. Indien in enig jaar meerdere aanvraagrondes worden gehouden, wordt het subsidieplafond voor dat jaar gelijkelijk over deze aanvraagrondes verdeeld. Dit zijn deelsubsidieplafonds.
 
-2. Wijzigingen in de hoogte van een subsidieplafond of de verdeling over de aanvraagrondes, worden bekendgemaakt in de Staatscourant en op de website van het Letterenfonds.
+2. In afwijking van het vorig lid bedraag het subsidieplafond € 1.400.000 voor subsidieverleningen ten laste van begrotingsjaar 2027. Dit subsidieplafond wordt als volgt over de aanvraagrondes verdeeld:
+
+- a. aanvraagronde 1: € 800.000;
+
+- b. aanvraagronde 2: € 600.000.
+
+3. Wijzigingen in de hoogte van een subsidieplafond of de verdeling over de aanvraagrondes, worden bekendgemaakt in de Staatscourant en op de website van het Letterenfonds.
 
 ##### Artikel 9. Aanvraag
 
@@ -127,13 +133,13 @@ De subsidie wordt in ieder geval niet verleend indien:
 
 6. Aanvragen die op het uiterste moment van indiening niet compleet zijn, worden niet in behandeling genomen.
 
-7. Aanvragen kunnen, na een afwijzend besluit gebaseerd op een negatief oordeel op grond van de toets aan de beoordelingscriteria, genoemd in [artikel 11](https://wetten.overheid.nl/jci1.3:c:BWBR0051328&artikel=11&z=2026-01-01&g=2026-01-01), in een volgende ronde niet meer voor hetzelfde project opnieuw worden ingediend. Aanvragers die vanwege te weinig budget zijn afgewezen, mogen in een volgende ronde eenmalig voor hetzelfde project opnieuw aanvragen.
+7. Aanvragen kunnen, na een afwijzend besluit gebaseerd op een negatief oordeel op grond van de toets aan de beoordelingscriteria, genoemd in [artikel 11](https://wetten.overheid.nl/jci1.3:c:BWBR0051328&artikel=11&z=2026-11-28&g=2026-11-28), in een volgende ronde niet meer voor hetzelfde project opnieuw worden ingediend. Aanvragers die vanwege te weinig budget zijn afgewezen, mogen in een volgende ronde eenmalig voor hetzelfde project opnieuw aanvragen.
 
 ##### Artikel 10. Hoogte subsidiebedrag
 
 1. Het aan te vragen subsidiebedrag bedraagt minimaal € 25.000 en maximaal € 50.000.
 
-2. Maximaal € 500 van het toegekende subsidiebedrag is bestemd als bijdrage aan kosten voor deelname aan een door of namens het Letterenfonds te verrichten impactonderzoek als bedoeld in [artikel 15, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051328&artikel=15&z=2026-01-01&g=2026-01-01).
+2. Maximaal € 500 van het toegekende subsidiebedrag is bestemd als bijdrage aan kosten voor deelname aan een door of namens het Letterenfonds te verrichten impactonderzoek als bedoeld in [artikel 15, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051328&artikel=15&z=2026-11-28&g=2026-11-28).
 
 3. Aanvragers dienen minimaal 25% van de kosten van het project uit eigen middelen of op andere wijze te financieren.
 
@@ -157,13 +163,13 @@ De subsidie wordt in ieder geval niet verleend indien:
 
 1. Aanvragen die in aanmerking komen voor een inhoudelijke beoordeling worden voor advies voorgelegd aan een adviescommissie.
 
-2. De adviescommissie geeft per beoordelingscriterium als bedoeld in [artikel 11](https://wetten.overheid.nl/jci1.3:c:BWBR0051328&artikel=11&z=2026-01-01&g=2026-01-01) een inhoudelijk advies, met als conclusie het oordeel onvoldoende, zwak, voldoende, goed of zeer goed, en adviseert over het al dan niet toewijzen van de aanvragen en de subsidiehoogte.
+2. De adviescommissie geeft per beoordelingscriterium als bedoeld in [artikel 11](https://wetten.overheid.nl/jci1.3:c:BWBR0051328&artikel=11&z=2026-11-28&g=2026-11-28) een inhoudelijk advies, met als conclusie het oordeel onvoldoende, zwak, voldoende, goed of zeer goed, en adviseert over het al dan niet toewijzen van de aanvragen en de subsidiehoogte.
 
 ##### Artikel 13. Verdeling budget
 
 1. Aanvragen die op één of meer onderdelen als onvoldoende of zwak zijn beoordeeld, worden op inhoudelijke gronden afgewezen.
 
-2. De overige aanvragen worden in een rangorde geplaatst. Daartoe worden de oordelen als bedoeld in [artikel 12, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051328&artikel=12&z=2026-01-01&g=2026-01-01), vertaald naar cijfers als bedoeld in onderstaande tabel.
+2. De overige aanvragen worden in een rangorde geplaatst. Daartoe worden de oordelen als bedoeld in [artikel 12, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051328&artikel=12&z=2026-11-28&g=2026-11-28), vertaald naar cijfers als bedoeld in onderstaande tabel.
 
 | Waardering | Cijfer | Toelichting |
 | --- | --- | --- |
@@ -173,7 +179,7 @@ De subsidie wordt in ieder geval niet verleend indien:
 | Zwak | 1 | Matig, met meer kritiekpunten dan positieve punten. |
 | Onvoldoende | 0 | Onder de maat, nauwelijks positieve elementen te benoemen. |
 
-3. Voor de beoordelingscriteria als bedoeld in [artikel 11 eerste lid onder a en b](https://wetten.overheid.nl/jci1.3:c:BWBR0051328&artikel=11&z=2026-01-01&g=2026-01-01) kan maximaal 8 punten per criterium worden behaald omdat deze criteria dubbel meewegen. Voor de beoordelingscriteria als bedoeld in artikel 11 eerste lid onder c en d kan maximaal 4 punten per criterium worden behaald.
+3. Voor de beoordelingscriteria als bedoeld in [artikel 11 eerste lid onder a en b](https://wetten.overheid.nl/jci1.3:c:BWBR0051328&artikel=11&z=2026-11-28&g=2026-11-28) kan maximaal 8 punten per criterium worden behaald omdat deze criteria dubbel meewegen. Voor de beoordelingscriteria als bedoeld in artikel 11 eerste lid onder c en d kan maximaal 4 punten per criterium worden behaald.
 
 4. De subsidie wordt volgens deze rangorde toegekend, waarbij als eersten de hoogst geëindigde aanvraag van een aanvrager gevestigd inde Cariben voor een project in het Papiaments, de hoogst geëindigde aanvraag van een aanvrager gevestigd in de Cariben voor een project in het Engels en de hoogst geëindigde aanvraag op het gebied van de Nederlandse Gebarentaal (NGT) worden toegekend. Daarna wordt subsidie volgens de rangschikking toegekend, totdat het subsidieplafond is bereikt.
 
@@ -219,7 +225,7 @@ Het bestuur informeert de aanvrager binnen 22 weken na de uiterste datum van ind
 
 4. Het bedrag waarmee de subsidie eventueel wordt verlaagd wordt verrekend met eventueel reeds betaalde gedeelten van de subsidie of teruggevorderd.
 
-5. Indien de subsidieontvanger niet heeft voldaan aan de meldplicht, bedoeld in [artikel 15, tweede lid onder c](https://wetten.overheid.nl/jci1.3:c:BWBR0051328&artikel=15&z=2026-01-01&g=2026-01-01), kan het bestuur de subsidie op nihil stellen en het subsidiebedrag inclusief de verschuldigde wettelijke rente terugvorderen.
+5. Indien de subsidieontvanger niet heeft voldaan aan de meldplicht, bedoeld in [artikel 15, tweede lid onder c](https://wetten.overheid.nl/jci1.3:c:BWBR0051328&artikel=15&z=2026-11-28&g=2026-11-28), kan het bestuur de subsidie op nihil stellen en het subsidiebedrag inclusief de verschuldigde wettelijke rente terugvorderen.
 
 ##### Artikel 18. Slotbepaling
 

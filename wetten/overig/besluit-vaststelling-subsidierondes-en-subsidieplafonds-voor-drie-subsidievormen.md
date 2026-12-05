@@ -8,7 +8,7 @@ laatste_update: 2026-11-25
 status: geldig
 toestand: 2026-11-25
 bron: "https://wetten.overheid.nl/BWBR0053428"
-opgehaald: 2026-12-04
+opgehaald: 2026-12-05
 ---
 
 # Besluit vaststelling subsidierondes en subsidieplafonds voor drie subsidievormen binnen de Deelregeling internationaliseringssubsidies Fonds Podiumkunsten

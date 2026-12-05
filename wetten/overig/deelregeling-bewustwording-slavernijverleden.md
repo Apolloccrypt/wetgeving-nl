@@ -8,7 +8,7 @@ laatste_update: 2026-11-28
 status: geldig
 toestand: 2026-11-28
 bron: "https://wetten.overheid.nl/BWBR0051800"
-opgehaald: 2026-12-04
+opgehaald: 2026-12-05
 ---
 
 # Deelregeling Bewustwording Slavernijverleden

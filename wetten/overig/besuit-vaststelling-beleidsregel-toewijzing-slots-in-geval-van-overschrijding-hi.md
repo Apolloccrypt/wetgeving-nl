@@ -1,5 +1,5 @@
 ---
-title: "Besuit vaststelling Beleidsregel toewijzing slots in geval van overschrijding historische aanspraak"
+title: "Besluit vaststelling Beleidsregel toewijzing slots in geval van overschrijding historische aanspraak"
 identifier: "BWBR0052563"
 categorie: "Overig"
 soort: "zbo"
@@ -8,10 +8,10 @@ laatste_update: 2026-03-29
 status: geldig
 toestand: 2026-03-29
 bron: "https://wetten.overheid.nl/BWBR0052563"
-opgehaald: 2026-11-21
+opgehaald: 2026-12-05
 ---
 
-# Besuit vaststelling Beleidsregel toewijzing slots in geval van overschrijding historische aanspraak
+# Besluit vaststelling Beleidsregel toewijzing slots in geval van overschrijding historische aanspraak
 
 ##### Artikel 1
 

@@ -8,7 +8,7 @@ laatste_update: 2003-07-01
 status: geldig
 toestand: 2003-07-01
 bron: "https://wetten.overheid.nl/BWBR0015295"
-opgehaald: 2026-10-04
+opgehaald: 2026-12-05
 ---
 
 # Wijziging Beschikking totalisator 1998

@@ -8,7 +8,7 @@ laatste_update: 2003-07-25
 status: geldig
 toestand: 2003-07-25
 bron: "https://wetten.overheid.nl/BWBR0015214"
-opgehaald: 2026-10-04
+opgehaald: 2026-12-05
 ---
 
 # Selectielijst neerslag handelingen Minister van SZW m.b.t. de SER 1970 - heden

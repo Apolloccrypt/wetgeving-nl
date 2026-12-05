@@ -8,7 +8,7 @@ laatste_update: 2026-11-27
 status: geldig
 toestand: 2026-11-27
 bron: "https://wetten.overheid.nl/BWBR0053458"
-opgehaald: 2026-12-04
+opgehaald: 2026-12-05
 ---
 
 # Deelregeling Herkomstonderzoek

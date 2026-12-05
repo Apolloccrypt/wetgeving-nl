@@ -8,7 +8,7 @@ laatste_update: 2003-09-16
 status: geldig
 toestand: 2003-09-16
 bron: "https://wetten.overheid.nl/BWBR0015548"
-opgehaald: 2026-10-04
+opgehaald: 2026-12-05
 ---
 
 # Eindejaarsuitkering burgemeester en wethouders

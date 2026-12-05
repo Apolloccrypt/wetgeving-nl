@@ -4,11 +4,11 @@ identifier: "BWBR0050194"
 categorie: "Overig"
 soort: "zbo"
 publicatiedatum: 2024-09-11
-laatste_update: 2024-09-11
+laatste_update: 2026-11-28
 status: geldig
-toestand: 2024-09-11
+toestand: 2026-11-28
 bron: "https://wetten.overheid.nl/BWBR0050194"
-opgehaald: 2026-11-05
+opgehaald: 2026-12-05
 ---
 
 # Regeling Literatuur Caribe
@@ -79,7 +79,7 @@ De subsidie wordt in ieder geval geweigerd als:
 
 3. Met inachtneming van [artikel 11, vijfde lid, van het Algemeen reglement](https://wetten.overheid.nl/jci1.3:c:BWBR0032735&artikel=11), geldt als datum van ontvangst de datum waarop het Letterenfonds de volledige aanvraag heeft ontvangen.
 
-4. Het subsidieplafond bedraagt voor 2024 € 300.000. Eventuele wijzigingen van dit plafond worden bekendgemaakt in de Staatscourant en op de website van het Letterenfonds.
+4. Het subsidieplafond bedraagt € 800.000 voor het jaar 2027. Eventuele wijzigingen van dit plafond worden bekendgemaakt in de Staatscourant en op de website van het Letterenfonds.
 
 5. De subsidieplafonds voor de jaren 2025 en later, alsook de start- en einddata van de aanvraagperiodes in die jaren, worden jaarlijks in januari bekendgemaakt op de website van het Letterenfonds en in de Staatscourant.
 
@@ -95,7 +95,7 @@ De subsidie wordt in ieder geval geweigerd als:
 
 3. Aanvragen worden ingediend in een van de volgende talen: Nederlands, Papiaments, Engels, Fries of de Nederlandse Gebarentaal.
 
-4. Aanvragen die op grond van de toets aan de beoordelingscriteria, genoemd in [artikel 9](https://wetten.overheid.nl/jci1.3:c:BWBR0050194&artikel=9&z=2024-09-11&g=2024-09-11), zijn afgewezen, kunnen niet meer voor hetzelfde project opnieuw worden ingediend.
+4. Aanvragen die op grond van de toets aan de beoordelingscriteria, genoemd in [artikel 9](https://wetten.overheid.nl/jci1.3:c:BWBR0050194&artikel=9&z=2026-11-28&g=2026-11-28), zijn afgewezen, kunnen niet meer voor hetzelfde project opnieuw worden ingediend.
 
 ##### Artikel 8. Hoogte van de subsidie en looptijd project
 
@@ -125,7 +125,7 @@ De subsidie wordt in ieder geval geweigerd als:
 
 1. Aanvragen die in aanmerking komen voor een inhoudelijke beoordeling worden voor advies voorgelegd aan ten minste één externe adviseur.
 
-2. De externe adviseur beoordeelt de aanvragen op basis van de beoordelingscriteria, genoemd in [artikel 9](https://wetten.overheid.nl/jci1.3:c:BWBR0050194&artikel=9&z=2024-09-11&g=2024-09-11), en adviseert over het al dan niet toewijzen van de subsidie en de subsidiehoogte.
+2. De externe adviseur beoordeelt de aanvragen op basis van de beoordelingscriteria, genoemd in [artikel 9](https://wetten.overheid.nl/jci1.3:c:BWBR0050194&artikel=9&z=2026-11-28&g=2026-11-28), en adviseert over het al dan niet toewijzen van de subsidie en de subsidiehoogte.
 
 ##### Artikel 11. Besluit
 
@@ -189,7 +189,7 @@ Het bestuur informeert de aanvrager binnen 22 weken na ontvangst van de volledig
 
 4. De intrekking of wijziging werkt terug tot en met het tijdstip waarop de subsidie is verleend dan wel vastgesteld tenzij bij de intrekking of wijziging anders is bepaald.
 
-5. Het bedrag waarmee de subsidie eventueel wordt verlaagd wordt verrekend met eventueel reeds betaalde gedeelten van de subsidie of teruggevorderd. Indien de subsidieontvanger niet heeft voldaan aan de meldplicht zoals genoemd in [artikel 12, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0050194&artikel=12&z=2024-09-11&g=2024-09-11), kan het bestuur de subsidie op nihil stellen en het subsidiebedrag inclusief de verschuldigde wettelijke rente terugvorderen.
+5. Het bedrag waarmee de subsidie eventueel wordt verlaagd wordt verrekend met eventueel reeds betaalde gedeelten van de subsidie of teruggevorderd. Indien de subsidieontvanger niet heeft voldaan aan de meldplicht zoals genoemd in [artikel 12, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0050194&artikel=12&z=2026-11-28&g=2026-11-28), kan het bestuur de subsidie op nihil stellen en het subsidiebedrag inclusief de verschuldigde wettelijke rente terugvorderen.
 
 ##### Artikel 16. Hardheidsclausule
 

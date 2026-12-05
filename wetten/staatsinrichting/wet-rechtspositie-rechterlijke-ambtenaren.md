@@ -1,18 +1,20 @@
 ---
-title: "Wet van 29 november 1996 tot vaststelling van de gewijzigde Wet rechtspositie rechterlijke ambtenaren (aanvulling met onder meer de onderwerpen omvang van de taak, arbeidstijd, vakantie en verlof)"
-citeertitel: "Wet rechtspositie rechterlijke ambtenaren"
+title: "Wet rechtspositie rechterlijke ambtenaren"
 identifier: "BWBR0008365"
-categorie: "Arbeidsrecht"
-soort: "wet"
-publicatiedatum: 2019-04-17
+categorie: "Staatsinrichting en bestuur"
+publicatiedatum: 2026-11-16
 laatste_update: 2026-11-16
 status: geldig
-toestand: 2026-11-16
 bron: "https://wetten.overheid.nl/BWBR0008365"
-opgehaald: 2026-11-19
 ---
 
-# Wet van 29 november 1996 tot vaststelling van de gewijzigde Wet rechtspositie rechterlijke ambtenaren (aanvulling met onder meer de onderwerpen omvang van de taak, arbeidstijd, vakantie en verlof)
+# Wet rechtspositie rechterlijke ambtenaren
+
+Allen, die deze zullen zien of horen lezen, saluut! doen te weten:
+
+Alzo Wij in overweging genomen hebben, dat het, mede ter uitvoering van [artikel 117, vierde lid, van de Grondwet](https://wetten.overheid.nl/jci1.3:c:BWBR0001840&artikel=117), wenselijk is de Wet rechtspositie rechterlijke ambtenaren uit te breiden met onder meer de onderwerpen omvang van de taak, arbeidstijd, vakantie en verlof, en dat het in verband daarmee gewenst is deze wet opnieuw vast te stellen;
+
+Zo is het, dat Wij, de Raad van State gehoord, en met gemeen overleg der Staten-Generaal, hebben goedgevonden en verstaan, gelijk Wij goedvinden en verstaan bij deze:
 
 ### Hoofdstuk 1. Algemeen
 
@@ -24,7 +26,7 @@ opgehaald: 2026-11-19
 
 - b. rechterlijke ambtenaren: de rechterlijke ambtenaren, bedoeld in [artikel 1, onderdeel b, van de Wet op de rechterlijke organisatie](https://wetten.overheid.nl/jci1.3:c:BWBR0001830&artikel=1);
 
-- c. salaris: het bedrag waarop de rechterlijk ambtenaar in verband met het vervullen van een ambt, met inachtneming van het bij of krachtens de [artikelen 1ab](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&hoofdstuk=1&artikel=1ab&z=2026-11-16&g=2026-11-16), [7](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&hoofdstuk=3&artikel=7&z=2026-11-16&g=2026-11-16) en [9, eerste en derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&hoofdstuk=3&artikel=9&z=2026-11-16&g=2026-11-16), van deze wet bepaalde, aanspraak heeft;
+- c. salaris: het bedrag waarop de rechterlijk ambtenaar in verband met het vervullen van een ambt, met inachtneming van het bij of krachtens de [artikelen 1ab](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&hoofdstuk=1&artikel=1ab&z=2026-11-16&g=2026-11-16), [7](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&hoofdstuk=3&artikel=7&z=2026-11-16&g=2026-11-16) en [9, eerste en derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&hoofdstuk=3&artikel=9&z=2026-11-16&g=2026-11-16), van deze wet bepaalde, aanspraak heeft;
 
 - d. bezoldiging: het salaris van de rechterlijk ambtenaar, vermeerderd met een periodieke schadeloosstelling of een andere geldelijke tegemoetkoming bij of krachtens deze wet, en met de toelagen, die in de op deze wet berustende regelgeving zijn aangewezen als tot de bezoldiging behorende toelagen, waarop hij aanspraak heeft;
 
@@ -118,7 +120,7 @@ Het in deze wet bepaalde ten aanzien van de leden van het College van procureurs
 
 - a. de wijze waarop met de Sectorcommissie rechterlijke macht overleg wordt gepleegd over aangelegenheden van algemeen belang voor de rechtstoestand van de rechterlijke ambtenaren, alsmede de gevallen waarin overeenstemming in dat overleg dient te worden bereikt;
 
-- b. het inwinnen van advies van een commissie over een geschil en het onderwerpen van een geschil aan een arbitrale uitspraak van een commissie door de deelnemers aan het in onderdeel a bedoelde overleg, waaronder in elk geval regels over de procedure voorafgaand aan het voorleggen van een geschil aan de commissie en over de samenstelling en de werkwijze van de commissie.
+- b. het inwinnen van advies van een commissie over een geschil en het onderwerpen van een geschil aan een arbitrale uitspraak van een commissie door de deelnemers aan het in onderdeel a bedoelde overleg, waaronder in elk geval regels over de procedure voorafgaand aan het voorleggen van een geschil aan de commissie en over de samenstelling en de werkwijze van de commissie.
 
 3. Bij algemene maatregel van bestuur kunnen regels worden gesteld over de samenstelling, de werkwijze, de besluitvorming, de stemverhouding daaronder begrepen, de onderwerpen waarover de Sectorcommissie Onze Minister dient in te lichten, de intrekking en schorsing van de toelating van verenigingen of centrales van verenigingen tot de Sectorcommissie en de schorsing van vertegenwoordigers in de Sectorcommissie.
 
@@ -130,35 +132,35 @@ Het in deze wet bepaalde ten aanzien van de leden van het College van procureurs
 
 ##### Artikel 1b
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 1c
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 1d
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 1e
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 1f
 
-*Vervallen*
+Vervallen
 
 #### § 1A.2. Beëdiging en installatie
 
 ##### Artikel 1g
 
-*Vervallen*
+Vervallen
 
 #### § 1A.3. Het ambtskostuum
 
 ##### Artikel 1h
 
-*Vervallen*
+Vervallen
 
 ### Hoofdstuk 2. Benoeming en beëdiging
 
@@ -166,13 +168,13 @@ Het in deze wet bepaalde ten aanzien van de leden van het College van procureurs
 
 1. De benoeming in het ambt van president van, vice-president van, raadsheer in of raadsheer in buitengewone dienst bij de Hoge Raad, senior raadsheer, raadsheer of raadsheer-plaatsvervanger in een gerechtshof, senior rechter A, senior rechter, rechter of rechter-plaatsvervanger in een rechtbank, of procureur-generaal, plaatsvervangend procureur-generaal, advocaat-generaal of advocaat-generaal in buitengewone dienst bij de Hoge Raad, geschiedt bij koninklijk besluit op voordracht van Onze Minister voor het leven.
 
-2. De benoeming in het ambt van procureur-generaal, deel uitmakend van het College van procureurs-generaal, landelijk hoofdadvocaat-generaal bij het ressortsparket, hoofdadvocaat-generaal, senior advocaat-generaal of advocaat-generaal bij het ressortsparket of het parket-generaal, dan wel hoofdofficier van justitie, plaatsvervangend hoofdofficier van justitie, senior officier van justitie A, senior officier van justitie, officier van justitie of substituut-officier van justitie bij een arrondissementsparket, het landelijk parket, het functioneel parket, het parket centrale verwerking openbaar ministerie of het parket-generaal geschiedt bij koninklijk besluit op voordracht van Onze Minister.
+2. De benoeming in het ambt van procureur-generaal, deel uitmakend van het College van procureurs-generaal, landelijk hoofdadvocaat-generaal bij het ressortsparket, hoofdadvocaat-generaal, senior advocaat-generaal of advocaat-generaal bij het ressortsparket of het parket-generaal, dan wel hoofdofficier van justitie, plaatsvervangend hoofdofficier van justitie, senior officier van justitie A, senior officier van justitie, officier van justitie of substituut-officier van justitie bij een arrondissementsparket, het landelijk parket, het functioneel parket, het parket centrale verwerking openbaar ministerie of het parket-generaal geschiedt bij koninklijk besluit op voordracht van Onze Minister.
 
 3. De benoeming in het ambt van plaatsvervangend advocaat-generaal bij het ressortsparket of het parket-generaal, plaatsvervangend officier van justitie, officier enkelvoudige zittingen dan wel plaatsvervangend officier enkelvoudige zittingen geschiedt bij besluit van Onze Minister.
 
-4. In afwijking van het derde lid kan het College van procureurs-generaal de landelijk hoofdadvocaat-generaal of een hoofdadvocaat-generaal, senior advocaat-generaal, advocaat-generaal of plaatsvervangend advocaat-generaal bij het ressortsparket of het parket-generaal benoemen tot plaatsvervangend officier van justitie bij een arrondissementsparket, het landelijk parket, het functioneel parket, het parket centrale verwerking openbaar ministerie of het parket-generaal.
+4. In afwijking van het derde lid kan het College van procureurs-generaal de landelijk hoofdadvocaat-generaal of een hoofdadvocaat-generaal, senior advocaat-generaal, advocaat-generaal of plaatsvervangend advocaat-generaal bij het ressortsparket of het parket-generaal benoemen tot plaatsvervangend officier van justitie bij een arrondissementsparket, het landelijk parket, het functioneel parket, het parket centrale verwerking openbaar ministerie of het parket-generaal.
 
-5. In afwijking van het derde lid kan het College van procureurs-generaal een hoofdofficier van justitie, plaatsvervangend hoofdofficier van justitie, senior officier van justitie A, senior officier van justitie, officier van justitie, substituut-officieren van justitie of plaatsvervangend officier van justitie bij een arrondissementsparket, het landelijk parket, het functioneel parket, het parket centrale verwerking openbaar ministerie of het parket-generaal benoemen tot plaatsvervangend advocaat-generaal bij het ressortsparket of het parket-generaal.
+5. In afwijking van het derde lid kan het College van procureurs-generaal een hoofdofficier van justitie, plaatsvervangend hoofdofficier van justitie, senior officier van justitie A, senior officier van justitie, officier van justitie, substituut-officieren van justitie of plaatsvervangend officier van justitie bij een arrondissementsparket, het landelijk parket, het functioneel parket, het parket centrale verwerking openbaar ministerie of het parket-generaal benoemen tot plaatsvervangend advocaat-generaal bij het ressortsparket of het parket-generaal.
 
 6. De benoeming in het ambt van senior-gerechtsauditeur of gerechtsauditeur geschiedt bij besluit van Onze Minister, indien het een benoeming in tijdelijke dienst betreft, onderscheidenlijk bij koninklijk besluit op voordracht van Onze Minister, indien het een benoeming in vaste dienst betreft. Onze Minister benoemt niet onderscheidenlijk doet geen voordracht voor benoeming dan op voorstel van de betrokken functionele autoriteit.
 
@@ -182,7 +184,7 @@ Het in deze wet bepaalde ten aanzien van de leden van het College van procureurs
 
 ##### Artikel 3
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 4
 
@@ -240,11 +242,11 @@ Tot rechterlijk ambtenaar kan alleen een Nederlander worden benoemd.
 
 ##### Artikel 5d
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 5e
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 5f
 
@@ -274,7 +276,7 @@ Tot rechterlijk ambtenaar kan alleen een Nederlander worden benoemd.
 
 ##### Artikel 6
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 7
 
@@ -282,11 +284,11 @@ De rechterlijke ambtenaren die hun ambt op basis van een aanstelling vervullen, 
 
 ##### Artikel 8
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 9
 
-1. De rechterlijke ambtenaren, bedoeld in [artikel 5f, tweede en derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&hoofdstuk=2&artikel=5f&z=2026-11-16&g=2026-11-16), die een ambt op basis van een aanwijzing vervullen en niet reeds uit anderen hoofde als rechterlijk ambtenaar salaris genieten, ontvangen over de periode van hun aanwijzing een salaris overeenkomstig het bij en krachtens de [artikelen 1ab](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&hoofdstuk=1&artikel=1ab&z=2026-11-16&g=2026-11-16) en [7](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&hoofdstuk=3&artikel=7&z=2026-11-16&g=2026-11-16) bepaalde.
+1. De rechterlijke ambtenaren, bedoeld in [artikel 5f, tweede en derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&hoofdstuk=2&artikel=5f&z=2026-11-16&g=2026-11-16), die een ambt op basis van een aanwijzing vervullen en niet reeds uit anderen hoofde als rechterlijk ambtenaar salaris genieten, ontvangen over de periode van hun aanwijzing een salaris overeenkomstig het bij en krachtens de [artikelen 1ab](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&hoofdstuk=1&artikel=1ab&z=2026-11-16&g=2026-11-16) en [7](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&hoofdstuk=3&artikel=7&z=2026-11-16&g=2026-11-16) bepaalde.
 
 2. De rechterlijke ambtenaren, bedoeld in [artikel 5f, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&hoofdstuk=2&artikel=5f&z=2026-11-16&g=2026-11-16), die werkzaamheden verrichten na daartoe door de functionele autoriteit te zijn opgeroepen en niet reeds uit anderen hoofde in een rechterlijke functie salaris genieten, ontvangen een vergoeding volgens bij algemene maatregel van bestuur te stellen regels.
 
@@ -304,31 +306,31 @@ De rechterlijke ambtenaren die hun ambt op basis van een aanstelling vervullen, 
 
 ##### Artikel 10
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 11
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 12
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 13
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 14
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 15
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 16
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 17
 
@@ -348,23 +350,23 @@ De rechterlijke ambtenaren die hun ambt op basis van een aanstelling vervullen, 
 
 ##### Artikel 18
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 18a
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 19
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 19a
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 19b
 
-*Vervallen*
+Vervallen
 
 ### Hoofdstuk 3A. Beslag, terugvordering, verrekening en korting
 
@@ -372,9 +374,9 @@ De rechterlijke ambtenaren die hun ambt op basis van een aanstelling vervullen, 
 
 1. Voor de toepassing van dit hoofdstuk wordt verstaan of mede verstaan onder:
 
-- – de rechterlijk ambtenaar: de nagelaten betrekkingen van een rechterlijk ambtenaar die uit hoofde van diens overlijden pensioen genieten;
+- –. de rechterlijk ambtenaar: de nagelaten betrekkingen van een rechterlijk ambtenaar die uit hoofde van diens overlijden pensioen genieten;
 
-- – bezoldiging: de bedragen – onder de benaming pensioen, wachtgeld, uitkering of welke benaming ook – waarop de rechterlijk ambtenaar of gewezen rechterlijk ambtenaar als zodanig uit hoofde van zijn dienstbetrekking of vroegere dienstbetrekking aanspraak heeft of waarop zijn nagelaten betrekkingen uit hoofde van zijn overlijden aanspraak hebben.
+- –. bezoldiging: de bedragen – onder de benaming pensioen, wachtgeld, uitkering of welke benaming ook – waarop de rechterlijk ambtenaar of gewezen rechterlijk ambtenaar als zodanig uit hoofde van zijn dienstbetrekking of vroegere dienstbetrekking aanspraak heeft of waarop zijn nagelaten betrekkingen uit hoofde van zijn overlijden aanspraak hebben.
 
 2. Beslag omvat in dit hoofdstuk ook de vordering, bedoeld in [artikel 19 van de Invorderingswet 1990](https://wetten.overheid.nl/jci1.3:c:BWBR0004770&artikel=19).
 
@@ -428,15 +430,15 @@ Betaling of afgifte aan een gemachtigde, nadat een volmacht tot voldoening of in
 
 ##### Artikel 20
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 21
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 22
 
-*Vervallen*
+Vervallen
 
 ### Hoofdstuk 5. Vakantie en verlof
 
@@ -444,83 +446,83 @@ Betaling of afgifte aan een gemachtigde, nadat een volmacht tot voldoening of in
 
 ##### Artikel 23
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 24
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 25
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 26
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 27
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 27a
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 28
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 29
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 30
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 31
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 32
 
-*Vervallen*
+Vervallen
 
 #### Paragraaf 5.2. Verlof
 
 ##### Artikel 33
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 34
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 35
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 36
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 37
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 38
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 39
 
-*Vervallen*
+Vervallen
 
 ### Hoofdstuk 6. Overige rechten en plichten
 
 ##### Artikel 40
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 41
 
@@ -532,7 +534,7 @@ Betaling of afgifte aan een gemachtigde, nadat een volmacht tot voldoening of in
 
 4. Van de in het eerste tot en met derde lid bedoelde verdeling van werkzaamheden kan slechts worden afgeweken voor een beperkte duur en indien het dienstbelang dit naar het oordeel van het bestuur van het gerecht, de president van de Hoge Raad onderscheidenlijk het hoofd van het parket onvermijdelijk maakt.
 
-5. Het hoofd van het parket waarbij rechterlijke ambtenaren werkzaam zijn die tevens zijn benoemd als gedelegeerd Europese aanklager als bedoeld in artikel 13 van de Verordening (EU) 2017/1939 van de Raad van 12 oktober 2017 betreffende nauwere samenwerking bij de instelling bij de instelling van het Europees Openbaar Ministerie («EOM») (PbEU 2017, L 283), deelt aan deze rechterlijke ambtenaren slechts werkzaamheden toe als hen dat niet belet te voldoen aan de verplichtingen die krachtens de verordening op hen rusten.
+5. Het hoofd van het parket waarbij rechterlijke ambtenaren werkzaam zijn die tevens zijn benoemd als gedelegeerd Europese aanklager als bedoeld in artikel 13 van de Verordening (EU) 2017/1939 van de Raad van 12 oktober 2017 betreffende nauwere samenwerking bij de instelling bij de instelling van het Europees Openbaar Ministerie («EOM») (PbEU 2017, L 283), deelt aan deze rechterlijke ambtenaren slechts werkzaamheden toe als hen dat niet belet te voldoen aan de verplichtingen die krachtens de verordening op hen rusten.
 
 ##### Artikel 42
 
@@ -546,7 +548,7 @@ Betaling of afgifte aan een gemachtigde, nadat een volmacht tot voldoening of in
 
 5. In het besluit wordt het bedrag van de vergoeding vermeld. Indien het bedrag nog niet kan worden vastgesteld, worden de reden daarvan en zo mogelijk een voorlopige raming van het bedrag in het besluit vermeld, waarna Onze Minister zo spoedig mogelijk bij afzonderlijk besluit het bedrag vaststelt.
 
-6. Het eerste en tweede lid zijn niet van toepassing als artikel 113, derde lid, van de Verordening (EU) 2017/1939 van de Raad van 12 oktober 2017 betreffende nauwere samenwerking bij de instelling bij de instelling van het Europees Openbaar Ministerie («EOM») (PbEU 2017, L 283) van toepassing is.
+6. Het eerste en tweede lid zijn niet van toepassing als artikel 113, derde lid, van de Verordening (EU) 2017/1939 van de Raad van 12 oktober 2017 betreffende nauwere samenwerking bij de instelling bij de instelling van het Europees Openbaar Ministerie («EOM») (PbEU 2017, L 283) van toepassing is.
 
 ##### Artikel 43
 
@@ -560,7 +562,7 @@ Betaling of afgifte aan een gemachtigde, nadat een volmacht tot voldoening of in
 
 ##### Artikel 44
 
-1. Rechterlijke ambtenaren, met uitzondering van de plaatsvervangers, rechters in opleiding en officieren in opleiding, kunnen niet tevens advocaat of notaris zijn dan wel anderszins van het verlenen van rechtskundige bijstand een beroep maken.
+1. Rechterlijke ambtenaren, met uitzondering van de plaatsvervangers, rechters in opleiding en officieren in opleiding, kunnen niet tevens advocaat of notaris zijn dan wel anderszins van het verlenen van rechtskundige bijstand een beroep maken.
 
 2. Een advocaat kan niet tevens werkzaam zijn als rechter-plaatsvervanger in de rechtbank in het arrondissement waarin hij kantoor houdt onderscheidenlijk als raadsheer-plaatsvervanger in het gerechtshof tot het rechtsgebied waarvan het arrondissement behoort waarin hij kantoor houdt.
 
@@ -620,15 +622,15 @@ met dien verstande dat de plaatsvervangers, in afwijking van de onderdelen f en 
 
 ##### Artikel 45
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 46
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 46a
 
-*Vervallen*
+Vervallen
 
 ### Hoofdstuk 6A. Disciplinaire maatregelen, schorsing en ontslag
 
@@ -852,11 +854,11 @@ De rechterlijk ambtenaar kan door de Hoge Raad worden ontslagen, indien hij:
 
 1. Ingeval van een ontslag ingevolge de [artikelen 46ca, eerste lid, onderdeel d](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&hoofdstuk=6A&paragraaf=6A.2&artikel=46ca&z=2026-11-16&g=2026-11-16), [46ka](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&hoofdstuk=6A&paragraaf=6A.4&artikel=46ka&z=2026-11-16&g=2026-11-16), [46l](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&hoofdstuk=6A&paragraaf=6A.4&artikel=46l&z=2026-11-16&g=2026-11-16) of [artikel 46m, onderdelen a, b en c](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&hoofdstuk=6A&paragraaf=6A.4&artikel=46m&z=2026-11-16&g=2026-11-16), kan de Hoge Raad een voorziening treffen onderscheidenlijk kan bij koninklijk besluit op voordracht van Onze Minister een voorziening worden getroffen waarbij de rechterlijk ambtenaar een uitkering wordt verleend die naar het oordeel van de Hoge Raad onderscheidenlijk Onze Minister met het oog op de omstandigheden redelijk is te achten.
 
-2. De uitkering is ten hoogste gelijk aan het voor de rechterlijk ambtenaar geldende totaal van uitkeringen berekend op basis van de [Werkloosheidswet](https://wetten.overheid.nl/jci1.3:c:BWBR0004045) en het krachtens [artikel 1ab](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&hoofdstuk=1&artikel=1ab&z=2026-11-16&g=2026-11-16) bepaalde ter zake van voorzieningen in geval van werkloosheid, als ware als gevolg van het ontslag geen sprake van verwijtbare werkloosheid als bedoeld in [artikel 24 van de Werkloosheidswet](https://wetten.overheid.nl/jci1.3:c:BWBR0004045&artikel=24).
+2. De uitkering is ten hoogste gelijk aan het voor de rechterlijk ambtenaar geldende totaal van uitkeringen berekend op basis van de [Werkloosheidswet](https://wetten.overheid.nl/jci1.3:c:BWBR0004045) en het krachtens [artikel 1ab](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&hoofdstuk=1&artikel=1ab&z=2026-11-16&g=2026-11-16) bepaalde ter zake van voorzieningen in geval van werkloosheid, als ware als gevolg van het ontslag geen sprake van verwijtbare werkloosheid als bedoeld in [artikel 24 van de Werkloosheidswet](https://wetten.overheid.nl/jci1.3:c:BWBR0004045&artikel=24).
 
-3. Op de uitkering zijn voor het overige de [Werkloosheidswet](https://wetten.overheid.nl/jci1.3:c:BWBR0004045) en het krachtens [artikel 1ab](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&hoofdstuk=1&artikel=1ab&z=2026-11-16&g=2026-11-16) bepaalde ter zake van voorzieningen in geval van werkloosheid van overeenkomstige toepassing.
+3. Op de uitkering zijn voor het overige de [Werkloosheidswet](https://wetten.overheid.nl/jci1.3:c:BWBR0004045) en het krachtens [artikel 1ab](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&hoofdstuk=1&artikel=1ab&z=2026-11-16&g=2026-11-16) bepaalde ter zake van voorzieningen in geval van werkloosheid van overeenkomstige toepassing.
 
-4. Indien de rechterlijk ambtenaar ter zake van hetzelfde ontslag recht heeft op een uitkering krachtens de [Werkloosheidswet](https://wetten.overheid.nl/jci1.3:c:BWBR0004045) of het krachtens [artikel 1ab](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&hoofdstuk=1&artikel=1ab&z=2026-11-16&g=2026-11-16) bepaalde ter zake van voorzieningen in geval van werkloosheid, vervalt de door de Hoge Raad of bij koninklijk besluit toegekende uitkering.
+4. Indien de rechterlijk ambtenaar ter zake van hetzelfde ontslag recht heeft op een uitkering krachtens de [Werkloosheidswet](https://wetten.overheid.nl/jci1.3:c:BWBR0004045) of het krachtens [artikel 1ab](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&hoofdstuk=1&artikel=1ab&z=2026-11-16&g=2026-11-16) bepaalde ter zake van voorzieningen in geval van werkloosheid, vervalt de door de Hoge Raad of bij koninklijk besluit toegekende uitkering.
 
 #### § 6A.5. Procedure bij de Hoge Raad
 
@@ -890,43 +892,43 @@ Indien het ontslag, de schorsing of het bij ongeschiktheid wegens ziekte opdrage
 
 ##### Artikel 47
 
-*Vervallen*
+Vervallen
 
 ### Hoofdstuk 8. Overleg
 
 ##### Artikel 48
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 49
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 50
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 51
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 52
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 53
 
-*Vervallen*
+Vervallen
 
 ### Hoofdstuk 9. Slotbepalingen
 
 ##### Artikel 54
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 54a
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 55
 
@@ -934,44 +936,58 @@ Deze wet wordt aangehaald als: Wet rechtspositie rechterlijke ambtenaren.
 
 ##### Artikel 56
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 57
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 58
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 59
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 60
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 61
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 62
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 63
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 64
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 65
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 66
 
-*Vervallen*
+Vervallen
+
+## Bijlage. als bedoeld in [artikel 5g, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&hoofdstuk=2&artikel=5g&z=2026-11-16&g=2026-11-16), van de Wet rechtspositie rechterlijke ambtenaren
+
+Vervallen
+
+## Bijlage Tweede. als bedoeld in artikel 1g, zesde lid, van de Wet rechtspositie rechterlijke ambtenaren
+
+Vervallen
+
+## Bijlage Derde. als bedoeld in artikel 7, tweede lid, van de Wet rechtspositie rechterlijke ambtenaren
+
+Vervallen
+
+Lasten en bevelen dat deze in het **Staatsblad** zal worden geplaatst en dat alle ministeries, autoriteiten, colleges en ambtenaren wie zulks aangaat, aan de nauwkeurige uitvoering de hand zullen houden.

@@ -9,7 +9,7 @@ laatste_update: 2026-11-21
 status: geldig
 toestand: 2026-11-21
 bron: "https://wetten.overheid.nl/BWBR0047808"
-opgehaald: 2026-12-04
+opgehaald: 2026-12-05
 ---
 
 # Regeling van de Staatssecretaris van Infrastructuur en Waterstaat, van 18 november 2022, nr. IENW/BSK-2022/203483, houdende vaststelling van de Regeling bodemkwaliteit 2022

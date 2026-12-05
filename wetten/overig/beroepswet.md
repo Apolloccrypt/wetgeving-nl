@@ -1,20 +1,22 @@
 ---
-title: "Wet van 2 februari 1955, houdende nieuwe regeling van de organisatie en procedure van de Centrale Raad van Beroep en de raden van beroep"
-citeertitel: "Beroepswet"
+title: "Beroepswet"
 identifier: "BWBR0002170"
 categorie: "Overig"
-soort: "wet"
-publicatiedatum: 2013-01-01
+publicatiedatum: 2026-11-16
 laatste_update: 2026-11-16
 status: geldig
-toestand: 2026-11-16
 bron: "https://wetten.overheid.nl/BWBR0002170"
-opgehaald: 2026-11-19
 ---
 
-# Wet van 2 februari 1955, houdende nieuwe regeling van de organisatie en procedure van de Centrale Raad van Beroep en de raden van beroep
+# Beroepswet
 
-### Titel I. De Centrale Raad van Beroep
+Allen, die deze zullen zien of horen lezen, saluut! doen te weten:
+
+Alzo Wij in overweging genomen hebben, dat het wenselijk is de organisatie en procedure van de Centrale Raad van Beroep en de raden van beroep opnieuw te regelen;
+
+Zo is het, dat Wij, de Raad van State gehoord, en met gemeen overleg der Staten-Generaal, hebben goedgevonden en verstaan, gelijk Wij goedvinden en verstaan bij deze:
+
+## Titel I. De Centrale Raad van Beroep
 
 ##### Artikel 1
 
@@ -42,9 +44,9 @@ Het bepaalde bij en krachtens de [afdelingen 1](https://wetten.overheid.nl/jci1.
 
 - a. het bestuur bestaat uit drie leden, waaronder de voorzitter, waarbij geldt dat twee leden, waaronder de voorzitter, leden met rechtspraak belast van de Centrale Raad van Beroep als bedoeld in [artikel 2, tweede lid, onderdeel a of b](https://wetten.overheid.nl/jci1.3:c:BWBR0002170&titeldeel=I&artikel=2&z=2026-11-16&g=2026-11-16), zijn;
 
-- b. de voorzitter onderscheidenlijk het andere rechterlijk lid gedurende zijn benoemingsduur als voorzitter onderscheidenlijk ander rechterlijk lid, in plaats van zijn salaris overeenkomstig het bepaalde bij en krachtens de [artikelen 1ab](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&artikel=1ab) en [7 van de Wet rechtspositie rechterlijke ambtenaren](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&artikel=7), een bij algemene maatregel van bestuur vast te stellen salaris behorende bij de vervulling van de functie van voorzitter onderscheidenlijk ander rechterlijk lid ontvangt;
+- b. de voorzitter onderscheidenlijk het andere rechterlijk lid gedurende zijn benoemingsduur als voorzitter onderscheidenlijk ander rechterlijk lid, in plaats van zijn salaris overeenkomstig het bepaalde bij en krachtens de [artikelen 1ab](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&artikel=1ab) en [7 van de Wet rechtspositie rechterlijke ambtenaren](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&artikel=7), een bij algemene maatregel van bestuur vast te stellen salaris behorende bij de vervulling van de functie van voorzitter onderscheidenlijk ander rechterlijk lid ontvangt;
 
-- c. de voorzitter onderscheidenlijk het andere rechterlijk lid na het verstrijken van een benoemingsduur van ten minste zes aaneengesloten jaren, met ingang van de datum waarop hij zijn werkzaamheden als zodanig beëindigt, gedurende drie jaren een toelage ontvangt op het salaris dat hij overeenkomstig het bepaalde bij en krachtens de [artikelen 1ab](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&artikel=1ab) en [7 van de Wet rechtspositie rechterlijke ambtenaren](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&artikel=7) geniet, waarvan het bedrag gelijk is aan het verschil tussen dat salaris en de bij algemene maatregel van bestuur voor de functie van voorzitter onderscheidenlijk ander rechterlijk lid vast te stellen salarishoogte;
+- c. de voorzitter onderscheidenlijk het andere rechterlijk lid na het verstrijken van een benoemingsduur van ten minste zes aaneengesloten jaren, met ingang van de datum waarop hij zijn werkzaamheden als zodanig beëindigt, gedurende drie jaren een toelage ontvangt op het salaris dat hij overeenkomstig het bepaalde bij en krachtens de [artikelen 1ab](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&artikel=1ab) en [7 van de Wet rechtspositie rechterlijke ambtenaren](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&artikel=7) geniet, waarvan het bedrag gelijk is aan het verschil tussen dat salaris en de bij algemene maatregel van bestuur voor de functie van voorzitter onderscheidenlijk ander rechterlijk lid vast te stellen salarishoogte;
 
 - d. bij algemene maatregel van bestuur regels worden gesteld over het salaris van de leden van het bestuur en de onkostenvergoeding van de voorzitter en het andere rechterlijk lid;
 
@@ -78,13 +80,13 @@ De Centrale Raad van Beroep vormt en bezet op voorstel van de president grote ka
 
 - b. het bestuur de werkzaamheden van de senior-gerechtsauditeurs en gerechtsauditeurs verdeelt; en
 
-- c. *door vernummering vervallen.*
+- c. door vernummering vervallen.
 
-3. Bij of krachtens algemene maatregel van bestuur worden regels gesteld met betrekking tot de overeenkomstige toepassing van het krachtens de [Wet rechtspositie rechterlijke ambtenaren](https://wetten.overheid.nl/jci1.3:c:BWBR0008365) bepaalde ten aanzien van de in het eerste en tweede lid genoemde leden met rechtspraak belast, senior-gerechtsauditeurs en gerechtsauditeurs.
+3. Bij of krachtens algemene maatregel van bestuur worden regels gesteld met betrekking tot de overeenkomstige toepassing van het krachtens de [Wet rechtspositie rechterlijke ambtenaren](https://wetten.overheid.nl/jci1.3:c:BWBR0008365) bepaalde ten aanzien van de in het eerste en tweede lid genoemde leden met rechtspraak belast, senior-gerechtsauditeurs en gerechtsauditeurs.
 
 ##### Artikel 4a
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 5
 
@@ -96,102 +98,108 @@ De rechtbanken en de presidenten geven inlichtingen wanneer die door de presiden
 
 ##### Artikel 7
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 8
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 9
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 10
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 11
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 12
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 13
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 14
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 15
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 16
 
-*Vervallen*
+Vervallen
 
-### Titel II. Slotbepalingen
+## Titel II. Slotbepalingen
 
 ##### Artikel 17
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 18
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 19
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 20
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 21
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 21a
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 22
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 23
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 24
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 25
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 26
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 27
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 28
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 28a
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 29
 
-*Vervallen*
+Vervallen
+
+## Bijlage. bij de Beroepswet
+
+Vervallen
+
+Lasten en bevelen, dat deze in het **Staatsblad** zal worden geplaatst, en dat alle Ministeriële Departementen, Autoriteiten, Colleges en Ambtenaren, wie zulks aangaat, aan de nauwkeurige uitvoering de hand zullen houden.

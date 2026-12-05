@@ -1,26 +1,28 @@
 ---
-title: "Wet van 16 september 1954, houdende administratieve rechtspraak bedrijfsorganisatie"
-citeertitel: "Wet bestuursrechtspraak bedrijfsorganisatie"
+title: "Wet bestuursrechtspraak bedrijfsorganisatie"
 identifier: "BWBR0002144"
 categorie: "Bestuursrecht"
-soort: "wet"
-publicatiedatum: 2000-01-01
+publicatiedatum: 2026-11-16
 laatste_update: 2026-11-16
 status: geldig
-toestand: 2026-11-16
 bron: "https://wetten.overheid.nl/BWBR0002144"
-opgehaald: 2026-11-19
 ---
 
-# Wet van 16 september 1954, houdende administratieve rechtspraak bedrijfsorganisatie
+# Wet bestuursrechtspraak bedrijfsorganisatie
 
-### Titel I. Algemene bepaling
+Allen, die deze zullen zien of horen lezen, saluut! doen te weten:
+
+Alzo Wij in overweging genomen hebben, dat het wenselijk is regelen te geven omtrent het beroep tegen besluiten en handelingen van publiekrechtelijke bedrijfsorganisaties;
+
+Zo is het, dat Wij, de Raad van State gehoord, en met gemeen overleg der Staten-Generaal, hebben goedgevonden en verstaan, gelijk Wij goedvinden en verstaan bij deze:
+
+## Titel I. Algemene bepaling
 
 ##### Artikel 1
 
-*Vervallen*
+Vervallen
 
-### Titel II. Het College van Beroep voor het bedrijfsleven
+## Titel II. Het College van Beroep voor het bedrijfsleven
 
 ##### Artikel 2
 
@@ -48,9 +50,9 @@ Het bepaalde bij en krachtens de [afdelingen 1](https://wetten.overheid.nl/jci1.
 
 - a. het bestuur bestaat uit drie leden, waaronder de voorzitter, waarbij geldt dat twee leden, waaronder de voorzitter, leden met rechtspraak belast van het College als bedoeld in [artikel 3, tweede lid, onderdeel a of b](https://wetten.overheid.nl/jci1.3:c:BWBR0002144&titeldeel=II&artikel=3&z=2026-11-16&g=2026-11-16), zijn;
 
-- b. de voorzitter onderscheidenlijk het andere rechterlijk lid gedurende zijn benoemingsduur als voorzitter onderscheidenlijk ander rechterlijk lid, in plaats van zijn salaris overeenkomstig het bepaalde bij en krachtens de [artikelen 1ab](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&artikel=1ab) en [7 van de Wet rechtspositie rechterlijke ambtenaren](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&artikel=7), een bij algemene maatregel van bestuur vast te stellen salaris behorende bij de vervulling van de functie van voorzitter onderscheidenlijk ander rechterlijk lid ontvangt;
+- b. de voorzitter onderscheidenlijk het andere rechterlijk lid gedurende zijn benoemingsduur als voorzitter onderscheidenlijk ander rechterlijk lid, in plaats van zijn salaris overeenkomstig het bepaalde bij en krachtens de [artikelen 1ab](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&artikel=1ab) en [7 van de Wet rechtspositie rechterlijke ambtenaren](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&artikel=7), een bij algemene maatregel van bestuur vast te stellen salaris behorende bij de vervulling van de functie van voorzitter onderscheidenlijk ander rechterlijk lid ontvangt;
 
-- c. de voorzitter onderscheidenlijk het andere rechterlijk lid na het verstrijken van een benoemingsduur van ten minste zes aaneengesloten jaren, met ingang van de datum waarop hij zijn werkzaamheden als zodanig beëindigt, gedurende drie jaren een toelage ontvangt op het salaris dat hij overeenkomstig het bepaalde bij en krachtens de [artikelen 1ab](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&artikel=1ab) en [7 van de Wet rechtspositie rechterlijke ambtenaren](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&artikel=7) geniet, waarvan het bedrag gelijk is aan het verschil tussen dat salaris en de bij algemene maatregel van bestuur voor de functie van voorzitter onderscheidenlijk ander rechterlijk lid vast te stellen salarishoogte;
+- c. de voorzitter onderscheidenlijk het andere rechterlijk lid na het verstrijken van een benoemingsduur van ten minste zes aaneengesloten jaren, met ingang van de datum waarop hij zijn werkzaamheden als zodanig beëindigt, gedurende drie jaren een toelage ontvangt op het salaris dat hij overeenkomstig het bepaalde bij en krachtens de [artikelen 1ab](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&artikel=1ab) en [7 van de Wet rechtspositie rechterlijke ambtenaren](https://wetten.overheid.nl/jci1.3:c:BWBR0008365&artikel=7) geniet, waarvan het bedrag gelijk is aan het verschil tussen dat salaris en de bij algemene maatregel van bestuur voor de functie van voorzitter onderscheidenlijk ander rechterlijk lid vast te stellen salarishoogte;
 
 - d. bij algemene maatregel van bestuur regels worden gesteld over het salaris van de leden van het bestuur en de onkostenvergoeding van de voorzitter en het andere rechterlijk lid;
 
@@ -84,13 +86,13 @@ Het College vormt en bezet op voorstel van de president grote kamers. Deze besta
 
 - b. het bestuur de werkzaamheden van de senior-gerechtsauditeurs en gerechtsauditeurs verdeelt; en
 
-- c. *door vernummering vervallen.*
+- c. door vernummering vervallen.
 
-3. Bij of krachtens algemene maatregel van bestuur worden regels gesteld met betrekking tot de overeenkomstige toepassing van het krachtens de [Wet rechtspositie rechterlijke ambtenaren](https://wetten.overheid.nl/jci1.3:c:BWBR0008365) bepaalde ten aanzien van de in het eerste en tweede lid genoemde leden met rechtspraak belast, senior-gerechtsauditeurs en gerechtsauditeurs.
+3. Bij of krachtens algemene maatregel van bestuur worden regels gesteld met betrekking tot de overeenkomstige toepassing van het krachtens de [Wet rechtspositie rechterlijke ambtenaren](https://wetten.overheid.nl/jci1.3:c:BWBR0008365) bepaalde ten aanzien van de in het eerste en tweede lid genoemde leden met rechtspraak belast, senior-gerechtsauditeurs en gerechtsauditeurs.
 
 ##### Artikel 5a
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 6
 
@@ -102,104 +104,110 @@ De rechtbanken en de presidenten geven inlichtingen wanneer die door de presiden
 
 ##### Artikel 8
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 9
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 10
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 11
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 12
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 13
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 14
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 15
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 16
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 17
 
-*Vervallen*
+Vervallen
 
-### TITEL III. BEROEP EN HOGER BEROEP BIJ HET COLLEGE
+## TITEL III. BEROEP EN HOGER BEROEP BIJ HET COLLEGE
 
 ### HOOFDSTUK I. BEROEP
 
 ##### Artikel 18
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 19
 
-*Vervallen*
+Vervallen
 
 ### HOOFDSTUK II. HOGER BEROEP
 
 ##### Artikel 20
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 21
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 22
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 23
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 24
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 25
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 26
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 27
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 28
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 29
 
-*Vervallen*
+Vervallen
 
 ##### Artikel 30
 
-*Vervallen*
+Vervallen
 
-### Titel IV. Citeertitel
+## Titel IV. Citeertitel
 
 ##### Artikel 31
 
 Deze wet wordt aangehaald als: Wet bestuursrechtspraak bedrijfsorganisatie.
+
+## Bijlage. bij de Wet bestuursrechtspraak bedrijfsorganisatie
+
+Vervallen
+
+Lasten en bevelen, dat deze in het **Staatsblad** zal worden geplaatst, en dat alle Ministeriële Departementen, Autoriteiten, Colleges en Ambtenaren, wie zulks aangaat, aan de nauwkeurige uitvoering de hand zullen houden.

@@ -4,11 +4,11 @@ identifier: "BWBR0050883"
 categorie: "Overig"
 soort: "zbo"
 publicatiedatum: 2025-03-26
-laatste_update: 2025-05-27
+laatste_update: 2026-12-01
 status: geldig
-toestand: 2025-05-27
+toestand: 2026-12-01
 bron: "https://wetten.overheid.nl/BWBR0050883"
-opgehaald: 2026-11-07
+opgehaald: 2026-12-05
 ---
 
 # Regeling constanten en waarden voor berekening van relatieve energiezuinigheid van personenauto’s voor 2026 en 2027
@@ -25,13 +25,11 @@ De constanten en waarden voor de in de [Regeling relatieve zuinigheid personenau
 | C1, benzine | 243.4153 |
 | C2, benzine | –44.4051 |
 | C3, benzine | 3.7095 |
-| 3. Constanten dieselauto’s: |  |
-| C1, diesel | –495.2234 |
-| C2, diesel | 116.1547 |
-| C3, diesel | –4.6688 |
-| 4. Waarden gemiddeldeCO2-uitstoot: |  |
-| CO2-uitstoot totaal gem. benzine | 122.6653 |
-| CO2-uitstoot totaal gem. diesel | 126.4887 |
+| Constanten dieselauto’s: |  |
+| C1diesel | 616,5673 |
+| C2diesel | –140,0225 |
+| C3diesel | 9,7649 |
+| CO2, -uitstoot totaal gen. diesel | 117,2813 |
 
 B
 

@@ -6,10 +6,11 @@ categorie: "Verkeer"
 soort: "ministeriele-regeling"
 publicatiedatum: 1995-12-31
 laatste_update: 2025-01-01
-status: geldig
+status: vervallen
+vervallen_op: 2026-12-04
 toestand: 2025-01-01
 bron: "https://wetten.overheid.nl/BWBR0007778"
-opgehaald: 2026-11-29
+opgehaald: 2026-12-05
 ---
 
 # Regeling aanwijzing bevoegde autoriteiten Wet toezicht effectenverkeer 1995

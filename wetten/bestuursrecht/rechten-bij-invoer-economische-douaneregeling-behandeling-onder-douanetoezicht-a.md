@@ -8,7 +8,7 @@ laatste_update: 2003-07-29
 status: geldig
 toestand: 2003-07-29
 bron: "https://wetten.overheid.nl/BWBR0015409"
-opgehaald: 2026-10-04
+opgehaald: 2026-12-05
 ---
 
 # Rechten bij invoer, economische douaneregeling behandeling onder douanetoezicht; alternatief bewijs wederuitvoer

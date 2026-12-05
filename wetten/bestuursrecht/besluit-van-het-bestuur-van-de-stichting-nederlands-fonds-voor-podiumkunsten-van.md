@@ -9,7 +9,7 @@ laatste_update: 2026-11-27
 status: geldig
 toestand: 2026-11-27
 bron: "https://wetten.overheid.nl/BWBR0053463"
-opgehaald: 2026-12-04
+opgehaald: 2026-12-05
 ---
 
 # Besluit van het bestuur van de Stichting Nederlands Fonds voor Podiumkunsten van 25 november 2026, houdende vormeisen voor verplichte bijlagen bij subsidieaanvragen voor de subsidie voor het verlenen van een opdracht compositie of libretto op grond van de Deelregeling compositie Fonds Podiumkunsten

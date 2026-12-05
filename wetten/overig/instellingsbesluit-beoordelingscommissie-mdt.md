@@ -9,7 +9,7 @@ laatste_update: 2026-11-26
 status: geldig
 toestand: 2026-11-26
 bron: "https://wetten.overheid.nl/BWBR0048996"
-opgehaald: 2026-12-04
+opgehaald: 2026-12-05
 ---
 
 # Besluit van de Minister voor Primair en Voortgezet Onderwijs van 22 november 2023, nr. MDT/42350254, houdende instelling van de beoordelingscommissie Maatschappelijke diensttijd (MDT) (Instellingsbesluit beoordelingscommissie MDT)

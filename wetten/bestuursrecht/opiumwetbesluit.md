@@ -9,7 +9,7 @@ laatste_update: 2023-01-01
 status: geldig
 toestand: 2023-01-01
 bron: "https://wetten.overheid.nl/BWBR0014405"
-opgehaald: 2026-10-04
+opgehaald: 2026-12-05
 ---
 
 # Besluit van 9 december 2002, houdende uitvoeringsvoorschriften krachtens de Opiumwet (Opiumwetbesluit)

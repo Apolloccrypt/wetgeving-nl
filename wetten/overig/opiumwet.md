@@ -9,7 +9,7 @@ laatste_update: 2026-11-26
 status: geldig
 toestand: 2026-11-26
 bron: "https://wetten.overheid.nl/BWBR0001941"
-opgehaald: 2026-12-04
+opgehaald: 2026-12-05
 ---
 
 # Wet van 12 mei 1928, tot vaststelling van bepalingen betreffende het opium en andere verdoovende middelen

@@ -9,7 +9,7 @@ status: vervallen
 vervallen_op: 2026-11-26
 toestand: 2019-04-02
 bron: "https://wetten.overheid.nl/BWBR0042090"
-opgehaald: 2026-12-04
+opgehaald: 2026-12-05
 ---
 
 # Maatregelbeleid Raad voor Rechtsbijstand

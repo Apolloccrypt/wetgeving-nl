@@ -9,7 +9,7 @@ laatste_update: 2026-11-27
 status: geldig
 toestand: 2026-11-27
 bron: "https://wetten.overheid.nl/BWBR0037088"
-opgehaald: 2026-12-04
+opgehaald: 2026-12-05
 ---
 
 # Besluit van 30 september 2015, houdende vaststelling van nieuwe regels voor bepaalde gefluoreerde broeikasgassen en ozonlaagafbrekende stoffen ter uitvoering van Verordening (EU) nr. 517/2014 van 16 april 2014 betreffende gefluoreerde broeikasgassen en een aantal daarmee verband houdende verordeningen en ter uitvoering van Verordening (EG) nr. 1005/2009 van 16 september 2009 betreffende ozonlaagafbrekende stoffen (Besluit gefluoreerde broeikasgassen en ozonlaagafbrekende stoffen)

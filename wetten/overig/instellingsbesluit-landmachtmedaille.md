@@ -8,7 +8,7 @@ laatste_update: 2018-07-01
 status: geldig
 toestand: 2018-07-01
 bron: "https://wetten.overheid.nl/BWBR0014016"
-opgehaald: 2026-10-04
+opgehaald: 2026-12-05
 ---
 
 # Instellingsbesluit Landmachtmedaille

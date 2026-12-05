@@ -6,10 +6,11 @@ categorie: "Overig"
 soort: "ministeriele-regeling"
 publicatiedatum: 2026-04-13
 laatste_update: 2026-04-13
-status: geldig
+status: vervallen
+vervallen_op: 2026-11-30
 toestand: 2026-04-13
 bron: "https://wetten.overheid.nl/BWBR0052525"
-opgehaald: 2026-11-09
+opgehaald: 2026-12-05
 ---
 
 # Besluit van de Minister van Volkshuisvesting en Ruimtelijke Ordening van 8 april 2026, nr. 2026-0000149542, tot verlenging van de instellingsduur, bedoeld in artikel 3, eerste lid, van het Instellingsbesluit landelijke versnellingstafel woningbouw

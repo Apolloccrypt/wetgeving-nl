@@ -5,11 +5,11 @@ identifier: "BWBR0051623"
 categorie: "Milieu"
 soort: "ministeriele-regeling"
 publicatiedatum: 2025-12-22
-laatste_update: 2025-12-22
+laatste_update: 2026-12-01
 status: geldig
-toestand: 2025-12-22
+toestand: 2026-12-01
 bron: "https://wetten.overheid.nl/BWBR0051623"
-opgehaald: 2026-11-08
+opgehaald: 2026-12-05
 ---
 
 # Besluit van de Minister van Klimaat en Groene Groei van 11 oktober 2025, nr. WJZ/101291496, over de verstrekking van een tegemoetkoming voor schade aan particuliere woningeigenaren door bodembeweging als gevolg van de voormalige steenkoolwinning in Limburg (Besluit tegemoetkoming particuliere woningeigenaren mijnbouwschade steenkoolwinning Limburg)
@@ -37,7 +37,7 @@ In dit besluit wordt verstaan onder:
 
    - b. materiële schade die het directe gevolg is van de in onderdeel a bedoelde fysieke schade of het herstel daarvan, met in achtneming van [bijlage 2 bij het Instellingsbesluit](https://wetten.overheid.nl/jci1.3:c:BWBR0043624&bijlage=2);
 
-- *mijnbouwschadegebied:* gebied als bedoeld in [bijlage 1](https://wetten.overheid.nl/jci1.3:c:BWBR0051623&bijlage=1&z=2025-12-22&g=2025-12-22);
+- *mijnbouwschadegebied:* gebied als bedoeld in [bijlage 1](https://wetten.overheid.nl/jci1.3:c:BWBR0051623&bijlage=1&z=2026-12-01&g=2026-12-01);
 
 - *minister:* Minister van Klimaat en Groene Groei;
 
@@ -81,7 +81,7 @@ In dit besluit wordt verstaan onder:
 
 ##### Artikel 3. voorziening
 
-1. Een voorziening als bedoeld in het [artikel 2, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051623&artikel=2&z=2025-12-22&g=2025-12-22), bestaat in het geval van:
+1. Een voorziening als bedoeld in het [artikel 2, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051623&artikel=2&z=2026-12-01&g=2026-12-01), bestaat in het geval van:
 
 - a. kleine mijnbouwschade uit een financiële tegemoetkoming ter hoogte van de mijnbouwschade waarvoor een voorziening is toegekend;
 
@@ -99,7 +99,7 @@ In dit besluit wordt verstaan onder:
 
 4. In afwijking van het eerste lid, onderdeel c, kent de minister indien het door de minister vastgestelde bedrag aan mijnbouwschade groter is dan de waarde van de woning in onbeschadigde staat in beginsel een financiële tegemoetkoming toe waarmee de aanvrager een vergelijkbare andere woning in onbeschadigde staat kan kopen. De minister kan hier voorwaarden aan verbinden.
 
-5. In afwijking van het eerste lid kan de minister, als er op grond van [artikel 2, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051623&artikel=2&z=2025-12-22&g=2025-12-22), een voorziening is toegekend voor een deel van de schade aan de woning, de schade aan de woning volledig herstellen indien er sprake is van een schrijnend geval.
+5. In afwijking van het eerste lid kan de minister, als er op grond van [artikel 2, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051623&artikel=2&z=2026-12-01&g=2026-12-01), een voorziening is toegekend voor een deel van de schade aan de woning, de schade aan de woning volledig herstellen indien er sprake is van een schrijnend geval.
 
 6. In afwijking van het eerste lid ontvangt de aanvrager voor mijnbouwschade aan de gemeenschappelijke delen van een complex beheerd door een vereniging van eigenaren, of een daarmee vergelijkbare rechtsvorm, een financiële tegemoetkoming die wordt berekend naar evenredigheid van diens procentuele aandeel in die vereniging of rechtsvorm.
 
@@ -113,7 +113,7 @@ In dit besluit wordt verstaan onder:
 
 ##### Artikel 5. advies Limburg kamer van de Commissie Mijnbouwschade
 
-1. De minister vraagt, tenzij is besloten om de aanvraag met toepassing van het bepaalde in [artikel 2, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051623&artikel=2&z=2025-12-22&g=2025-12-22), niet in behandeling te nemen, ten behoeve van de beslissing op een aanvraag als bedoeld in het artikel 2, eerste lid, advies van de Limburg kamer van de Commissie Mijnbouwschade over de vraag:
+1. De minister vraagt, tenzij is besloten om de aanvraag met toepassing van het bepaalde in [artikel 2, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051623&artikel=2&z=2026-12-01&g=2026-12-01), niet in behandeling te nemen, ten behoeve van de beslissing op een aanvraag als bedoeld in het artikel 2, eerste lid, advies van de Limburg kamer van de Commissie Mijnbouwschade over de vraag:
 
 - a. of er sprake is van schade; en
 
@@ -131,33 +131,27 @@ In dit besluit wordt verstaan onder:
 
 - b. het adres van de woning waarop de aanvraag betrekking heeft;
 
-- c. een vermelding of er sprake is van een vermoeden van een onveilige situatie;
+- c. indien bekend de vermelding dat de schade bij een ander orgaan aanhangig is gemaakt, en zo ja, welk deel van de schade, wanneer en bij welk orgaan;
 
-- d. indien bekend de vermelding dat de schade bij een ander orgaan aanhangig is gemaakt, en zo ja, welk deel van de schade, wanneer en bij welk orgaan;
+- d. indien bekend vermelding of eerder een bouwkundige opname is uitgevoerd al dan niet in opdracht van de mijnbouwonderneming of diens rechtsopvolger, en zo ja, met datum van de uitvoering van de bouwkundige opname en kopie van het rapport;
 
-- e. indien bekend vermelding of eerder een bouwkundige opname is uitgevoerd al dan niet in opdracht van de mijnbouwonderneming of diens rechtsopvolger, en zo ja, met datum van de uitvoering van de bouwkundige opname en kopie van het rapport;
+- e. indien van toepassing, de mededeling dat eerder schade aan de woning is gemeld en zo ja welk deel is vergoed en door welk orgaan;
 
-- f. indien van toepassing, de mededeling dat eerder schade aan de woning is gemeld en zo ja welk deel is vergoed en door welk orgaan;
+- f. een verklaring van de aanvrager van overdracht aan de Staat van de vordering op de mijnbouwonderneming of diens rechtsopvolger ter zake van de schade waarvoor vergoeding wordt aangevraagd;
 
-- g. een verklaring van de aanvrager van overdracht aan de Staat van de vordering op de mijnbouwonderneming of diens rechtsopvolger ter zake van de schade waarvoor vergoeding wordt aangevraagd;
+- g. overige relevante informatie; en
 
-- h. overige relevante informatie; en
+- h. een verklaring dat het aanvraagformulier naar waarheid is ingevuld, en dat de voorwaarden zijn begrepen.
 
-- i. een verklaring dat het aanvraagformulier naar waarheid is ingevuld, en dat de voorwaarden zijn begrepen.
-
-2. Een digitale aanvraag kan niet worden ingediend, voordat de minister de mogelijkheid tot het doen van de betreffende aanvraag voor een voorziening heeft opengesteld als bedoeld in [artikel 2, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051623&artikel=2&z=2025-12-22&g=2025-12-22).
+3. Een digitale aanvraag kan niet worden ingediend, voordat de minister de mogelijkheid tot het doen van de betreffende aanvraag voor een voorziening heeft opengesteld als bedoeld in [artikel 2, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051623&artikel=2&z=2026-12-01&g=2026-12-01).
 
 ##### Artikel 7. beslistermijn
 
-De minister neemt een besluit op de aanvraag binnen zes weken na ontvangst van:
-
-- a. het advies van de Limburg kamer van de Commissie Mijnbouwschade, of
-
-- b. de aanvraag, indien ten aanzien van de schade waarop de aanvraag betrekking heeft op het moment van inwerkingtreding van dit besluit reeds een advies is uitgebracht door de Technische Commissie Bodembeweging.
+*Vervallen*
 
 ##### Artikel 8. overgangsbepaling
 
-1. Een verzoek om vergoeding van schade als bedoeld in [artikel 137 van de Mijnbouwwet](https://wetten.overheid.nl/jci1.3:c:BWBR0014168&artikel=137) die betrekking heeft op mijnbouwschade als bedoeld in dit besluit waarop door de minister op het moment van inwerkingtreding van dit besluit nog geen beslissing is genomen wordt geacht een aanvraag voor een voorziening als bedoeld in [artikel 2, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051623&artikel=2&z=2025-12-22&g=2025-12-22), te zijn.
+1. Een verzoek om vergoeding van schade als bedoeld in [artikel 137 van de Mijnbouwwet](https://wetten.overheid.nl/jci1.3:c:BWBR0014168&artikel=137) die betrekking heeft op mijnbouwschade als bedoeld in dit besluit waarop door de minister op het moment van inwerkingtreding van dit besluit nog geen beslissing is genomen wordt geacht een aanvraag voor een voorziening als bedoeld in [artikel 2, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051623&artikel=2&z=2026-12-01&g=2026-12-01), te zijn.
 
 2. De minister doet hiervan schriftelijk mededeling aan de verzoeker:
 
@@ -165,15 +159,15 @@ De minister neemt een besluit op de aanvraag binnen zes weken na ontvangst van:
 
 - b. binnen twee weken na ontvangst van het verzoek, indien het verzoek om vergoeding van schade als bedoeld in [artikel 137 van de Mijnbouwwet](https://wetten.overheid.nl/jci1.3:c:BWBR0014168&artikel=137) na inwerkingtreding van dit besluit wordt ontvangen.
 
-3. De minister stelt de verzoeker in de gelegenheid om binnen 4 weken na ontvangst van de mededeling, als bedoeld in het tweede lid, schriftelijk aan te geven dat hij zijn verzoek niet wil laten behandelen als een aanvraag om een voorziening als bedoeld in [artikel 2, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051623&artikel=2&z=2025-12-22&g=2025-12-22).
+3. De minister stelt de verzoeker in de gelegenheid om binnen 4 weken na ontvangst van de mededeling, als bedoeld in het tweede lid, schriftelijk aan te geven dat hij zijn verzoek niet wil laten behandelen als een aanvraag om een voorziening als bedoeld in [artikel 2, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051623&artikel=2&z=2026-12-01&g=2026-12-01).
 
 ##### Artikel 9. evaluatie
 
-De minister publiceert één jaar na de datum van het eerste besluit op een aanvraag een verslag over de doeltreffendheid en de effecten van onderhavig besluit in de praktijk en vervolgens ten minste eenmaal in de vijf jaren. De doeltreffendheid wordt daarbij in ieder geval beoordeeld vanuit het perspectief van de aanvragers van een voorziening als bedoeld in [artikel 2, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051623&artikel=2&z=2025-12-22&g=2025-12-22), en de samenleving. Vanaf 2030 wordt in dit verslag tevens ingegaan op de noodzaak van het voortduren van de voorziening waarin dit besluit voorziet.
+De minister publiceert één jaar na de datum van het eerste besluit op een aanvraag een verslag over de doeltreffendheid en de effecten van onderhavig besluit in de praktijk en vervolgens ten minste eenmaal in de vijf jaren. De doeltreffendheid wordt daarbij in ieder geval beoordeeld vanuit het perspectief van de aanvragers van een voorziening als bedoeld in [artikel 2, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051623&artikel=2&z=2026-12-01&g=2026-12-01), en de samenleving. Vanaf 2030 wordt in dit verslag tevens ingegaan op de noodzaak van het voortduren van de voorziening waarin dit besluit voorziet.
 
 ##### Artikel 10. gegevensverwerking
 
-Ten behoeve van de goede uitvoering van [artikel 2, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051623&artikel=2&z=2025-12-22&g=2025-12-22), verwerkt de minister de nodige gegevens, waaronder persoonsgegevens. De minister is verwerkingsverantwoordelijke voor deze verwerking.
+Ten behoeve van de goede uitvoering van [artikel 2, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051623&artikel=2&z=2026-12-01&g=2026-12-01), verwerkt de minister de nodige gegevens, waaronder persoonsgegevens. De minister is verwerkingsverantwoordelijke voor deze verwerking.
 
 ##### Artikel 11. inwerkingtreding
 

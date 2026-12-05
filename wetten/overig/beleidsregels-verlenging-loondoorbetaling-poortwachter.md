@@ -8,7 +8,7 @@ laatste_update: 2005-12-21
 status: geldig
 toestand: 2005-12-21
 bron: "https://wetten.overheid.nl/BWBR0014800"
-opgehaald: 2026-10-04
+opgehaald: 2026-12-05
 ---
 
 # Beleidsregels verlenging loondoorbetaling poortwachter

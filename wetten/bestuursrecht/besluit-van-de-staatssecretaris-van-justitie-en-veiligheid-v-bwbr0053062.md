@@ -9,7 +9,7 @@ laatste_update: 2026-12-02
 status: geldig
 toestand: 2026-12-02
 bron: "https://wetten.overheid.nl/BWBR0053062"
-opgehaald: 2026-12-04
+opgehaald: 2026-12-05
 ---
 
 # Besluit van de Staatssecretaris van Justitie en Veiligheid van 21 augustus 2026 nr. BOACAT2026/053, strekkende tot aanwijzing van buitengewoon opsporingsambtenaren bij gemeente Dijk en Waard

@@ -8,7 +8,7 @@ laatste_update: 2003-08-28
 status: geldig
 toestand: 2003-08-28
 bron: "https://wetten.overheid.nl/BWBR0015454"
-opgehaald: 2026-10-04
+opgehaald: 2026-12-05
 ---
 
 # Instelling Kwaliteitscollege Studiekeuze Informatie

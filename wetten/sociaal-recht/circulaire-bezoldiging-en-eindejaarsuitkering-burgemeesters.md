@@ -8,7 +8,7 @@ laatste_update: 2002-12-11
 status: geldig
 toestand: 2002-12-11
 bron: "https://wetten.overheid.nl/BWBR0014367"
-opgehaald: 2026-10-04
+opgehaald: 2026-12-05
 ---
 
 # Circulaire bezoldiging en eindejaarsuitkering burgemeesters

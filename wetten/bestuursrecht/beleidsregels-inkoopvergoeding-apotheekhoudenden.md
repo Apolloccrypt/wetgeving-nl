@@ -8,7 +8,7 @@ laatste_update: 2003-03-12
 status: geldig
 toestand: 2003-03-12
 bron: "https://wetten.overheid.nl/BWBR0014781"
-opgehaald: 2026-10-04
+opgehaald: 2026-12-05
 ---
 
 # Beleidsregels inkoopvergoeding apotheekhoudenden
