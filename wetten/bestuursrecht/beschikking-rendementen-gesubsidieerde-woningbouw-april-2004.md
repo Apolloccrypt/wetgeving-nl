@@ -8,7 +8,7 @@ laatste_update: 2004-06-01
 status: geldig
 toestand: 2004-06-01
 bron: "https://wetten.overheid.nl/BWBR0016626"
-opgehaald: 2026-10-05
+opgehaald: 2026-12-06
 ---
 
 # Beschikking rendementen gesubsidieerde woningbouw, april 2004

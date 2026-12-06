@@ -8,7 +8,7 @@ laatste_update: 2026-11-27
 status: geldig
 toestand: 2026-11-27
 bron: "https://wetten.overheid.nl/BWBR0051439"
-opgehaald: 2026-12-05
+opgehaald: 2026-12-06
 ---
 
 # Regeling projectsubsidies voor makers van boeken

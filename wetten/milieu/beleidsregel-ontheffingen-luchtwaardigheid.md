@@ -8,7 +8,7 @@ laatste_update: 2004-07-14
 status: geldig
 toestand: 2004-07-14
 bron: "https://wetten.overheid.nl/BWBR0016401"
-opgehaald: 2026-10-05
+opgehaald: 2026-12-06
 ---
 
 # Beleidsregel ontheffingen luchtwaardigheid

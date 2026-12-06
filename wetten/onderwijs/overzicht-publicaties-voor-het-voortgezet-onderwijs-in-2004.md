@@ -8,7 +8,7 @@ laatste_update: 2004-03-17
 status: geldig
 toestand: 2004-03-17
 bron: "https://wetten.overheid.nl/BWBR0016404"
-opgehaald: 2026-10-05
+opgehaald: 2026-12-06
 ---
 
 # Overzicht publicaties voor het voortgezet onderwijs in 2004

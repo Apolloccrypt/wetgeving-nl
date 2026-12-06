@@ -8,7 +8,7 @@ laatste_update: 2004-05-16
 status: geldig
 toestand: 2004-05-16
 bron: "https://wetten.overheid.nl/BWBR0016712"
-opgehaald: 2026-10-05
+opgehaald: 2026-12-06
 ---
 
 # Beleidsregel College tarieven gezondheidszorg

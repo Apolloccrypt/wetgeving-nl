@@ -8,7 +8,7 @@ laatste_update: 2005-06-16
 status: geldig
 toestand: 2005-06-16
 bron: "https://wetten.overheid.nl/BWBR0016651"
-opgehaald: 2026-10-05
+opgehaald: 2026-12-06
 ---
 
 # Besluit landelijk overleg milieuwethandhaving

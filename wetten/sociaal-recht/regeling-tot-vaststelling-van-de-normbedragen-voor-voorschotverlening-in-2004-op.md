@@ -9,7 +9,7 @@ laatste_update: 2004-01-01
 status: geldig
 toestand: 2004-01-01
 bron: "https://wetten.overheid.nl/BWBR0016052"
-opgehaald: 2026-10-05
+opgehaald: 2026-12-06
 ---
 
 # Regeling van de Minister van Justitie tot uitvoering van het Besluit vergoedingen rechtsbijstand 2000

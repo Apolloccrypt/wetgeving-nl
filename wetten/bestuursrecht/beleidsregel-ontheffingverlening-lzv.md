@@ -9,7 +9,7 @@ laatste_update: 2003-12-20
 status: geldig
 toestand: 2003-12-20
 bron: "https://wetten.overheid.nl/BWBR0016099"
-opgehaald: 2026-10-05
+opgehaald: 2026-12-06
 ---
 
 # Beleidsregel ontheffingverlening ten behoeve van de proef met langere of langere en zwaardere vrachtautocombinaties (Beleidsregel ontheffingverlening LZV)

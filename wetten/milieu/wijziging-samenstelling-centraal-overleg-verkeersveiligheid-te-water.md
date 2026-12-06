@@ -8,7 +8,7 @@ laatste_update: 2004-01-28
 status: geldig
 toestand: 2004-01-28
 bron: "https://wetten.overheid.nl/BWBR0016096"
-opgehaald: 2026-10-05
+opgehaald: 2026-12-06
 ---
 
 # Wijziging samenstelling Centraal Overleg Verkeersveiligheid te Water

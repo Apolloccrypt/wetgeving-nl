@@ -8,7 +8,7 @@ laatste_update: 2004-02-27
 status: geldig
 toestand: 2004-02-27
 bron: "https://wetten.overheid.nl/BWBR0016408"
-opgehaald: 2026-10-05
+opgehaald: 2026-12-06
 ---
 
 # Besluit slotallocatie burgermedegebruik militair luchtvaartterrein Eindhoven

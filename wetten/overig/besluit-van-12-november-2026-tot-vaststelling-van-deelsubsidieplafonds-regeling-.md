@@ -9,7 +9,7 @@ laatste_update: 2026-11-28
 status: geldig
 toestand: 2026-11-28
 bron: "https://wetten.overheid.nl/BWBR0053467"
-opgehaald: 2026-12-05
+opgehaald: 2026-12-06
 ---
 
 # Besluit van 12 november 2026 tot vaststelling van deelsubsidieplafonds Regeling projectsubsidies voor makers van boeken en data subsidierondes Literatuur Caribe, Regeling Leesbevordering en Regeling projectsubsidies voor makers van boeken

@@ -8,7 +8,7 @@ laatste_update: 2026-11-28
 status: geldig
 toestand: 2026-11-28
 bron: "https://wetten.overheid.nl/BWBR0050194"
-opgehaald: 2026-12-05
+opgehaald: 2026-12-06
 ---
 
 # Regeling Literatuur Caribe

@@ -9,7 +9,7 @@ laatste_update: 2026-11-26
 status: geldig
 toestand: 2026-11-26
 bron: "https://wetten.overheid.nl/BWBR0051582"
-opgehaald: 2026-12-05
+opgehaald: 2026-12-06
 ---
 
 # Besluit van 25 september 2025, houdende regels en nadere regels omtrent de kwaliteit, financiering en gegevensverwerking ten behoeve van kinderopvang in Caribisch Nederland (Besluit kinderopvang BES) [KetenID WGK013827]

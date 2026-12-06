@@ -9,7 +9,7 @@ laatste_update: 2026-11-27
 status: geldig
 toestand: 2026-11-27
 bron: "https://wetten.overheid.nl/BWBR0053464"
-opgehaald: 2026-12-05
+opgehaald: 2026-12-06
 ---
 
 # Besluit van het bestuur van de Stichting Nederlands Fonds voor Podiumkunsten van 25 november 2026, houdende vormeisen voor verplichte bijlagen bij subsidieaanvragen voor de subsidie ontwikkelbeurs muziekauteur op grond van de Deelregeling compositie Fonds Podiumkunsten

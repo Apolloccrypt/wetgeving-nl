@@ -9,7 +9,7 @@ laatste_update: 2004-08-15
 status: geldig
 toestand: 2004-08-15
 bron: "https://wetten.overheid.nl/BWBR0016889"
-opgehaald: 2026-10-05
+opgehaald: 2026-12-06
 ---
 
 # Vaststellingsbesluit selectielijst neerslag handelingen op het beleidsterrein Deviezenbeleid over de periode 1945–1981 (Minister van Financiën)

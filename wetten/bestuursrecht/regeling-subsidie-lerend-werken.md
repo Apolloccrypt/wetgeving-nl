@@ -9,7 +9,7 @@ laatste_update: 2026-11-26
 status: geldig
 toestand: 2026-11-26
 bron: "https://wetten.overheid.nl/BWBR0039410"
-opgehaald: 2026-12-05
+opgehaald: 2026-12-06
 ---
 
 # Regeling Subsidie Lerend Werken, Stichting Vervangingsfonds en Bedrijfsgezondheidszorg voor het Onderwijs

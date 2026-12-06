@@ -9,7 +9,7 @@ laatste_update: 2026-12-01
 status: geldig
 toestand: 2026-12-01
 bron: "https://wetten.overheid.nl/BWBR0053469"
-opgehaald: 2026-12-05
+opgehaald: 2026-12-06
 ---
 
 # Besluit van 17 november 2026, houdende regels over gegevensverwerking voor de uitvoering van de Tijdelijke regeling tegemoetkoming energiearmoede (Besluit gegevensverwerking Tijdelijke regeling tegemoetkoming energiearmoede) [KetenID WGK029098]
