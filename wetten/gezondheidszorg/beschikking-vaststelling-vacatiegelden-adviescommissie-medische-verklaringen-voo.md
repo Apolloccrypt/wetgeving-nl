@@ -8,7 +8,7 @@ laatste_update: 2004-09-10
 status: geldig
 toestand: 2004-09-10
 bron: "https://wetten.overheid.nl/BWBR0017146"
-opgehaald: 2026-10-05
+opgehaald: 2026-12-07
 ---
 
 # Beschikking vaststelling vacatiegelden adviescommissie medische verklaringen voor de luchtvaart 2004

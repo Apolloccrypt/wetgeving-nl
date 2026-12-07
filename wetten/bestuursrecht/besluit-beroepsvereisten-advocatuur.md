@@ -9,7 +9,7 @@ laatste_update: 2008-10-01
 status: geldig
 toestand: 2008-10-01
 bron: "https://wetten.overheid.nl/BWBR0017969"
-opgehaald: 2026-10-06
+opgehaald: 2026-12-07
 ---
 
 # Besluit van 27 januari 2005, houdende nadere regels over de beroepsvereisten voor het beroep advocaat (Besluit beroepsvereisten advocatuur)

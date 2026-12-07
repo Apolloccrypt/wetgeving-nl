@@ -7,7 +7,7 @@ laatste_update: 2026-11-16
 status: geldig
 toestand: 2026-11-16
 bron: "https://wetten.overheid.nl/BWBV0007193"
-opgehaald: 2026-12-06
+opgehaald: 2026-12-07
 ---
 
 # Verdrag inzake luchtdiensten tussen het Koninkrijk der Nederlanden, ten behoeve van Curaçao, en de Coöperatieve Republiek Guyana

@@ -8,7 +8,7 @@ laatste_update: 2004-10-25
 status: geldig
 toestand: 2004-10-25
 bron: "https://wetten.overheid.nl/BWBR0017524"
-opgehaald: 2026-10-06
+opgehaald: 2026-12-07
 ---
 
 # Fiscale beleidsregels september 2004

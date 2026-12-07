@@ -9,7 +9,7 @@ laatste_update: 2004-12-11
 status: geldig
 toestand: 2004-12-11
 bron: "https://wetten.overheid.nl/BWBR0017615"
-opgehaald: 2026-10-06
+opgehaald: 2026-12-07
 ---
 
 # Besluit van het bestuur van het Productschap Tuinbouw, d.d. 2 december 2003, houdende de vaststelling van het percentage van de heffing op witlof voor het jaar 2004 (Besluit 2004/1 PT heffing promotie witlof 2004)

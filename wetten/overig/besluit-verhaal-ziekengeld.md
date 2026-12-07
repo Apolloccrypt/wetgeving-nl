@@ -8,7 +8,7 @@ laatste_update: 2005-03-01
 status: geldig
 toestand: 2005-03-01
 bron: "https://wetten.overheid.nl/BWBR0017876"
-opgehaald: 2026-10-06
+opgehaald: 2026-12-07
 ---
 
 # Besluit verhaal ziekengeld

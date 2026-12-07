@@ -9,7 +9,7 @@ laatste_update: 2005-07-01
 status: geldig
 toestand: 2005-07-01
 bron: "https://wetten.overheid.nl/BWBR0018317"
-opgehaald: 2026-10-06
+opgehaald: 2026-12-07
 ---
 
 # Instelling Commissie toetredingsvereisten juridische beroepen (Commissie Hoekstra)

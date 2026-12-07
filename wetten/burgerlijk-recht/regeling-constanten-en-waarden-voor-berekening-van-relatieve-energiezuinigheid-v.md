@@ -8,7 +8,7 @@ laatste_update: 2026-12-01
 status: geldig
 toestand: 2026-12-01
 bron: "https://wetten.overheid.nl/BWBR0050883"
-opgehaald: 2026-12-06
+opgehaald: 2026-12-07
 ---
 
 # Regeling constanten en waarden voor berekening van relatieve energiezuinigheid van personenauto’s voor 2026 en 2027

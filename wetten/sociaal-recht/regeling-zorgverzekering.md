@@ -9,7 +9,7 @@ laatste_update: 2026-12-03
 status: geldig
 toestand: 2026-12-03
 bron: "https://wetten.overheid.nl/BWBR0018715"
-opgehaald: 2026-12-06
+opgehaald: 2026-12-07
 ---
 
 # Regeling van de Minister van Volksgezondheid, Welzijn en Sport van 1 september 2005, nr. Z/VV-2611957, houdende regels ter zake van de uitvoering van de Zorgverzekeringswet (Regeling zorgverzekering)

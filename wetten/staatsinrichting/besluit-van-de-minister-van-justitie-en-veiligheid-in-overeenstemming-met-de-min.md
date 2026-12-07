@@ -9,7 +9,7 @@ laatste_update: 2026-11-28
 status: geldig
 toestand: 2026-11-28
 bron: "https://wetten.overheid.nl/BWBR0053475"
-opgehaald: 2026-12-06
+opgehaald: 2026-12-07
 ---
 
 # Besluit van de Minister van Justitie en Veiligheid in overeenstemming met de Minister van Buitenlandse Handel en Ontwikkelingssamenwerking en de Staatssecretaris van Binnenlandse Zaken en Koninkrijksrelaties van 1 december 2026 nr. 8190121, houdende de instelling van het team Urban Search and Rescue Nederland (Instellingsbesluit USAR.NL 2026)

@@ -8,7 +8,7 @@ laatste_update: 2026-12-01
 status: geldig
 toestand: 2026-12-01
 bron: "https://wetten.overheid.nl/BWBR0053478"
-opgehaald: 2026-12-06
+opgehaald: 2026-12-07
 ---
 
 # Nadere beleidsregel prioriteringsbeleid handhavingsverzoeken IGJ geneesmiddelen en medische technologie

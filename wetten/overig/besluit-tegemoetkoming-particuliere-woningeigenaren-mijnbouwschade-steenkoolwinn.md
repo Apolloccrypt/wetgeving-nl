@@ -9,7 +9,7 @@ laatste_update: 2026-12-01
 status: geldig
 toestand: 2026-12-01
 bron: "https://wetten.overheid.nl/BWBR0051623"
-opgehaald: 2026-12-06
+opgehaald: 2026-12-07
 ---
 
 # Besluit van de Minister van Klimaat en Groene Groei van 11 oktober 2025, nr. WJZ/101291496, over de verstrekking van een tegemoetkoming voor schade aan particuliere woningeigenaren door bodembeweging als gevolg van de voormalige steenkoolwinning in Limburg (Besluit tegemoetkoming particuliere woningeigenaren mijnbouwschade steenkoolwinning Limburg)

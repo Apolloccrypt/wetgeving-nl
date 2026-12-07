@@ -8,7 +8,7 @@ laatste_update: 2026-12-04
 status: geldig
 toestand: 2026-12-04
 bron: "https://wetten.overheid.nl/BWBV0003285"
-opgehaald: 2026-12-06
+opgehaald: 2026-12-07
 ---
 
 # Europese Overeenkomst inzake belangrijke lijnen voor het internationaal gecombineerd vervoer en daarmee samenhangende installaties (AGTC)

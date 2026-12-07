@@ -8,7 +8,7 @@ laatste_update: 2018-01-19
 status: geldig
 toestand: 2018-01-19
 bron: "https://wetten.overheid.nl/BWBR0018341"
-opgehaald: 2026-10-06
+opgehaald: 2026-12-07
 ---
 
 # Aanwijzingsregeling boeteopleggers arbeidstijden vervoer

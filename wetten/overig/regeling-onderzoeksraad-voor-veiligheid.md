@@ -8,7 +8,7 @@ laatste_update: 2021-11-09
 status: geldig
 toestand: 2021-11-09
 bron: "https://wetten.overheid.nl/BWBR0017940"
-opgehaald: 2026-10-06
+opgehaald: 2026-12-07
 ---
 
 # Regeling Onderzoeksraad voor veiligheid

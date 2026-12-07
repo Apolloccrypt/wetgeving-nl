@@ -9,7 +9,7 @@ laatste_update: 2026-11-27
 status: geldig
 toestand: 2026-11-27
 bron: "https://wetten.overheid.nl/BWBR0053455"
-opgehaald: 2026-12-06
+opgehaald: 2026-12-07
 ---
 
 # Besluit van de Minister van Infrastructuur en Waterstaat van 25 november 2026, nr. IENW/BSK-2026/220509, houdende vaststelling van het uitkeringsplafond voor het kalenderjaar 2027 met betrekking tot de Tijdelijke stimuleringsregeling slim, veilig, doelmatig en duurzaam gebruik van mobiliteitsinfrastructuur 2023–2027

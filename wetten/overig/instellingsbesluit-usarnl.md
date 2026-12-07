@@ -10,7 +10,7 @@ status: vervallen
 vervallen_op: 2026-11-27
 toestand: 2016-03-11
 bron: "https://wetten.overheid.nl/BWBR0033753"
-opgehaald: 2026-12-06
+opgehaald: 2026-12-07
 ---
 
 # Besluit van de Minister van Veiligheid en Justitie in overeenstemming met de Minister voor Buitenlandse Handel en Ontwikkelingssamenwerking en de Minister van Buitenlandse Zaken van 1 juli 2013, nr. 396425, houdende de instelling van het team Urban Search and Rescue Nederland (Instellingsbesluit USAR.NL)

@@ -8,7 +8,7 @@ laatste_update: 2004-12-10
 status: geldig
 toestand: 2004-12-10
 bron: "https://wetten.overheid.nl/BWBR0017568"
-opgehaald: 2026-10-06
+opgehaald: 2026-12-07
 ---
 
 # Vaststelling subsidieplafond 2005 in het kader van de ’Subsidieregeling beurzenprogramma Delta’

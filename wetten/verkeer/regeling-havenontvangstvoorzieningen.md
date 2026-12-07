@@ -9,7 +9,7 @@ laatste_update: 2022-06-01
 status: geldig
 toestand: 2022-06-01
 bron: "https://wetten.overheid.nl/BWBR0017228"
-opgehaald: 2026-10-05
+opgehaald: 2026-12-07
 ---
 
 # Regeling houdende regels voor havenontvangstvoorzieningen (Regeling havenontvangstvoorzieningen)

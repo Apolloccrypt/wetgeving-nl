@@ -9,7 +9,7 @@ laatste_update: 2005-05-15
 status: geldig
 toestand: 2005-05-15
 bron: "https://wetten.overheid.nl/BWBR0017851"
-opgehaald: 2026-10-06
+opgehaald: 2026-12-07
 ---
 
 # Besluit van het Bestuur van het Productschap Tuinbouw, d.d. 28 september 2004, houdende vaststelling van criteria voor gedeeltelijke restitutie van de vakheffing bloemkwekerijproducten (Besluit 2005/1 PT bloemkwekerijproducten: restitutie vakheffing 2005)

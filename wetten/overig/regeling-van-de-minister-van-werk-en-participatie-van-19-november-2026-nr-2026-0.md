@@ -9,7 +9,7 @@ laatste_update: 2026-11-28
 status: geldig
 toestand: 2026-11-28
 bron: "https://wetten.overheid.nl/BWBR0053473"
-opgehaald: 2026-12-06
+opgehaald: 2026-12-07
 ---
 
 # Regeling van de Minister van Werk en Participatie van 19 november 2026, nr. 2026-0000417677 tot verlening van mandaat, volmacht en machtiging aan de Inspecteur-Generaal der Mijnen in verband met de Aanwijzingsregeling toezichthoudende ambtenaren en ambtenaren met specifieke uitvoeringstaken op grond van SZW-wetgeving
