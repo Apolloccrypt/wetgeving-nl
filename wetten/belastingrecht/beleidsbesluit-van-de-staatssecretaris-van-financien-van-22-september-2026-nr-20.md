@@ -9,7 +9,7 @@ laatste_update: 2026-09-26
 status: geldig
 toestand: 2026-09-26
 bron: "https://wetten.overheid.nl/BWBR0053134"
-opgehaald: 2026-10-06
+opgehaald: 2026-12-08
 ---
 
 # Beleidsbesluit van de Staatssecretaris van Financiën van 22 september 2026, nr. 2026-15692 over de toepassing van voorschriften in de Wet minimumbelasting 2024 (Beleidsbesluit minimumbelasting 2024)

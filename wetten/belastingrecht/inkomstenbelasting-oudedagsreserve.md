@@ -8,7 +8,7 @@ laatste_update: 2005-06-24
 status: geldig
 toestand: 2005-06-24
 bron: "https://wetten.overheid.nl/BWBR0018479"
-opgehaald: 2026-10-06
+opgehaald: 2026-12-08
 ---
 
 # Inkomstenbelasting, oudedagsreserve

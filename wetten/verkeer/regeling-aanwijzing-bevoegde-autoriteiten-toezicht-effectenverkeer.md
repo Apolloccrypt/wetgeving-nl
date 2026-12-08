@@ -10,7 +10,7 @@ status: vervallen
 vervallen_op: 2026-12-04
 toestand: 2025-01-01
 bron: "https://wetten.overheid.nl/BWBR0007778"
-opgehaald: 2026-12-07
+opgehaald: 2026-12-08
 ---
 
 # Regeling aanwijzing bevoegde autoriteiten Wet toezicht effectenverkeer 1995

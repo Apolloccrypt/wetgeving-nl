@@ -9,7 +9,7 @@ laatste_update: 2026-12-01
 status: geldig
 toestand: 2026-12-01
 bron: "https://wetten.overheid.nl/BWBR0051990"
-opgehaald: 2026-12-07
+opgehaald: 2026-12-08
 ---
 
 # Besluit van de Minister van Klimaat en Groene Groei van 16 december 2025, nr. WJZ/102802534, tot openstelling van het Besluit tegemoetkoming particuliere woningeigenaren mijnbouwschade steenkoolwinning Limburg

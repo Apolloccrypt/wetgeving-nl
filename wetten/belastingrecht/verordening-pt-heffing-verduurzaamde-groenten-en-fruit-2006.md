@@ -9,7 +9,7 @@ laatste_update: 2005-10-02
 status: geldig
 toestand: 2005-10-02
 bron: "https://wetten.overheid.nl/BWBR0018504"
-opgehaald: 2026-10-06
+opgehaald: 2026-12-08
 ---
 
 # Besluit van het bestuur van het Productschap Tuinbouw van 28 juni 2005, houdende de vaststelling van een heffing op verduurzaamde producten voor het jaar 2006 (Verordening PT heffing teelt groenten en fruit 2006)

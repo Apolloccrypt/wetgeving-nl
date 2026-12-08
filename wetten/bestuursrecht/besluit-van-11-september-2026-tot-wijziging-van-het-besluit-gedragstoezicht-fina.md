@@ -9,7 +9,7 @@ laatste_update: 2026-09-29
 status: geldig
 toestand: 2026-09-29
 bron: "https://wetten.overheid.nl/BWBR0053159"
-opgehaald: 2026-10-06
+opgehaald: 2026-12-08
 ---
 
 # Besluit van 11 september 2026 tot wijziging van het Besluit Gedragstoezicht financiële ondernemingen Wft, het Besluit bestuurlijke boetes financiële sector en het Besluit EU-verordeningen Wft ter implementatie van Richtlijn (EU) 2024/2811 en Gedelegeerde Richtlijn (EU) 2026/374 alsmede ter uitvoering van Verordening (EU) 2024/2809 met als doel de publieke kapitaalmarkten in de Unie aantrekkelijker te maken voor ondernemingen en de toegang tot kapitaal voor kleine en middelgrote ondernemingen te vergemakkelijken en van Verordening (EU) 2025/914 (benchmarks) en tot vaststelling van het tijdstip van inwerkingtreding van de Implementatiewet noteringen en benchmarks (Implementatiebesluit noteringen en benchmarks) [KetenID WGK027810]

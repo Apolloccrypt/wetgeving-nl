@@ -8,7 +8,7 @@ laatste_update: 2009-12-31
 status: geldig
 toestand: 2009-12-31
 bron: "https://wetten.overheid.nl/BWBR0019481"
-opgehaald: 2026-10-07
+opgehaald: 2026-12-08
 ---
 
 # Uitvoeringsreglement Distributie Buitenlandse Arthousefilm

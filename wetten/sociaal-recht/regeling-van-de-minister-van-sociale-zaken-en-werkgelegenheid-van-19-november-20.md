@@ -9,7 +9,7 @@ laatste_update: 2026-12-01
 status: geldig
 toestand: 2026-12-01
 bron: "https://wetten.overheid.nl/BWBR0053471"
-opgehaald: 2026-12-07
+opgehaald: 2026-12-08
 ---
 
 # Regeling van de Minister van Sociale Zaken en Werkgelegenheid van 19 november 2026, nr. 2026-0000419707, houdende tijdelijke inkomensondersteuning bij energiearmoede (Tijdelijke regeling tegemoetkoming energiearmoede) [KetenID WGK29544]

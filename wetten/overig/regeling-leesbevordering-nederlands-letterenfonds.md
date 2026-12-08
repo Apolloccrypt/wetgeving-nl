@@ -8,7 +8,7 @@ laatste_update: 2026-11-28
 status: geldig
 toestand: 2026-11-28
 bron: "https://wetten.overheid.nl/BWBR0051328"
-opgehaald: 2026-12-07
+opgehaald: 2026-12-08
 ---
 
 # Regeling Leesbevordering Nederlands Letterenfonds

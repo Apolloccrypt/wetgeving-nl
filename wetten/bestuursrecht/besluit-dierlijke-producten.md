@@ -9,7 +9,7 @@ laatste_update: 2026-10-01
 status: geldig
 toestand: 2026-10-01
 bron: "https://wetten.overheid.nl/BWBR0032335"
-opgehaald: 2026-10-06
+opgehaald: 2026-12-08
 ---
 
 # Besluit van 2 november 2012, houdende regels met betrekking tot dierlijke producten (Besluit dierlijke producten)

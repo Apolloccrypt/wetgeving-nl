@@ -8,7 +8,7 @@ laatste_update: 2005-12-03
 status: geldig
 toestand: 2005-12-03
 bron: "https://wetten.overheid.nl/BWBR0018840"
-opgehaald: 2026-10-07
+opgehaald: 2026-12-08
 ---
 
 # Vaststellingsbesluit selectielijst neerslag handelingen beleidsterrein Rijksdienst voor het Wegverkeer vanaf 1951 (Rijksdienst voor het Wegverkeer)

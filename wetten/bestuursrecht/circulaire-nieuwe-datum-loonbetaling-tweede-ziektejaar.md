@@ -8,7 +8,7 @@ laatste_update: 2005-11-02
 status: geldig
 toestand: 2005-11-02
 bron: "https://wetten.overheid.nl/BWBR0018917"
-opgehaald: 2026-10-07
+opgehaald: 2026-12-08
 ---
 
 # Circulaire nieuwe datum loonbetaling tweede ziektejaar

@@ -9,7 +9,7 @@ laatste_update: 2026-09-29
 status: geldig
 toestand: 2026-09-29
 bron: "https://wetten.overheid.nl/BWBR0053135"
-opgehaald: 2026-10-06
+opgehaald: 2026-12-08
 ---
 
 # Regeling van de Minister van Infrastructuur en Waterstaat van 18 september 2026, nr. IENW/BSK-2026/168689, houdende tijdelijke regels ter stimulering van vroege opschaling van de energietransitie van binnenschepen 2026–2029 (Tijdelijke subsidieregeling vroege opschaling energietransitie binnenschepen 2026–2029) [KetenID WGK028924]

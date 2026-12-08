@@ -8,7 +8,7 @@ laatste_update: 2026-07-01
 status: geldig
 toestand: 2026-07-01
 bron: "https://wetten.overheid.nl/BWBR0019237"
-opgehaald: 2026-10-07
+opgehaald: 2026-12-08
 ---
 
 # Uitvoeringsregeling Algemene wet inkomensafhankelijke regelingen

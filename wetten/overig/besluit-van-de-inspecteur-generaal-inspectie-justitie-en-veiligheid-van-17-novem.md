@@ -9,7 +9,7 @@ laatste_update: 2026-12-01
 status: geldig
 toestand: 2026-12-01
 bron: "https://wetten.overheid.nl/BWBR0053466"
-opgehaald: 2026-12-07
+opgehaald: 2026-12-08
 ---
 
 # Besluit van de inspecteur-generaal Inspectie Justitie en Veiligheid van 17 november 2026, kenmerk nr. 6754064, houdende verlening van mandaat tot de ondertekening van beleidsregels met betrekking tot betalingsregelingen als onderdeel van de Centrale Rijksincasso (Ondertekeningsmandaat Inspectie JenV beleidsregels betalingsregelingen CJIB)

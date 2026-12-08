@@ -9,7 +9,7 @@ laatste_update: 2006-01-01
 status: geldig
 toestand: 2006-01-01
 bron: "https://wetten.overheid.nl/BWBR0019287"
-opgehaald: 2026-10-07
+opgehaald: 2026-12-08
 ---
 
 # Wet van 15 december 2005, houdende wijziging van enkele belastingwetten (Wet VPB-pakket 2006)

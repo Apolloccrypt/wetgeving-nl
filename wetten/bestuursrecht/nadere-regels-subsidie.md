@@ -8,7 +8,7 @@ laatste_update: 2006-11-06
 status: geldig
 toestand: 2006-11-06
 bron: "https://wetten.overheid.nl/BWBR0019505"
-opgehaald: 2026-10-07
+opgehaald: 2026-12-08
 ---
 
 # Nadere regels subsidie

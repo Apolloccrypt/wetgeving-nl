@@ -6,10 +6,11 @@ categorie: "Overig"
 soort: "ministeriele-regeling"
 publicatiedatum: 2021-12-08
 laatste_update: 2021-12-08
-status: geldig
+status: vervallen
+vervallen_op: 2026-12-07
 toestand: 2021-12-08
 bron: "https://wetten.overheid.nl/BWBR0045988"
-opgehaald: 2026-10-31
+opgehaald: 2026-12-08
 ---
 
 # Besluit van de Minister voor Rechtsbescherming van 30 november 2021, nr. BOACAT2021/046, strekkende tot aanwijzing van buitengewoon opsporingsambtenaren bij Sportvisserij Fryslân

@@ -8,7 +8,7 @@ laatste_update: 2006-02-05
 status: geldig
 toestand: 2006-02-05
 bron: "https://wetten.overheid.nl/BWBR0019484"
-opgehaald: 2026-10-07
+opgehaald: 2026-12-08
 ---
 
 # Tijdelijk instellingsbesluit Commissie eindtermen accountantsopleiding

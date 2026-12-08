@@ -8,7 +8,7 @@ laatste_update: 2006-05-04
 status: geldig
 toestand: 2006-05-04
 bron: "https://wetten.overheid.nl/BWBR0019675"
-opgehaald: 2026-10-07
+opgehaald: 2026-12-08
 ---
 
 # Herziening Circulaire schietlawaai

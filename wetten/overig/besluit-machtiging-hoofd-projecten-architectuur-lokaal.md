@@ -9,7 +9,7 @@ laatste_update: 2006-01-19
 status: geldig
 toestand: 2006-01-19
 bron: "https://wetten.overheid.nl/BWBR0019374"
-opgehaald: 2026-10-07
+opgehaald: 2026-12-08
 ---
 
 # Besluit tot verlening machtiging voor uitvoering Subsidieregeling prijsvraag verbetering architectuur bestaande bedrijventerreinen
