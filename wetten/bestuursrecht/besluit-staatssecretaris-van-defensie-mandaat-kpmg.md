@@ -8,7 +8,7 @@ laatste_update: 2006-07-01
 status: geldig
 toestand: 2006-07-01
 bron: "https://wetten.overheid.nl/BWBR0020130"
-opgehaald: 2026-10-08
+opgehaald: 2026-12-09
 ---
 
 # Besluit Staatssecretaris van Defensie Mandaat KPMG

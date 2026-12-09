@@ -9,7 +9,7 @@ laatste_update: 2026-06-04
 status: geldig
 toestand: 2026-06-04
 bron: "https://wetten.overheid.nl/BWBR0020027"
-opgehaald: 2026-10-07
+opgehaald: 2026-12-09
 ---
 
 # Wet van 29 juni 2006 tot wijziging van de Wet bevordering eigenwoningbezit (afschaffing van de correctie verzamelinkomen)

@@ -6,10 +6,11 @@ categorie: "Bestuursrecht"
 soort: "ministeriele-regeling"
 publicatiedatum: 2020-04-01
 laatste_update: 2020-04-01
-status: geldig
+status: vervallen
+vervallen_op: 2026-12-01
 toestand: 2020-04-01
 bron: "https://wetten.overheid.nl/BWBR0043064"
-opgehaald: 2026-10-28
+opgehaald: 2026-12-09
 ---
 
 # Regeling van de Minister van Economische Zaken en Klimaat van 13 december 2019, nr. WJZ/ 19201387, houdende nadere regels tot vergunningverlening windenergie op zee voor het kavel V van het windenergiegebied Hollandse Kust (noord) (Regeling vergunningverlening windenergie op zee kavel V Hollandse Kust (noord))

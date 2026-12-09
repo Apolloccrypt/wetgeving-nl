@@ -9,7 +9,7 @@ laatste_update: 2025-01-01
 status: geldig
 toestand: 2025-01-01
 bron: "https://wetten.overheid.nl/BWBR0020416"
-opgehaald: 2026-10-08
+opgehaald: 2026-12-09
 ---
 
 # Besluit van 12 oktober 2006, houdende regels ter uitvoering van hoofdstuk 5.3 van de Wet op het financieel toezicht voor het melden van stemmen, kapitaal, zeggenschap en kapitaalbelang in uitgevende instellingen (Besluit melding zeggenschap en kapitaalbelang in uitgevende instellingen)

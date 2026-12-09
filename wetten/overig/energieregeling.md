@@ -5,11 +5,11 @@ identifier: "BWBR0051774"
 categorie: "Milieu"
 soort: "ministeriele-regeling"
 publicatiedatum: 2026-07-01
-laatste_update: 2026-09-02
+laatste_update: 2026-12-02
 status: geldig
-toestand: 2026-09-02
+toestand: 2026-12-02
 bron: "https://wetten.overheid.nl/BWBR0051774"
-opgehaald: 2026-11-05
+opgehaald: 2026-12-09
 ---
 
 # Regeling van de Minister van Klimaat en Groene Groei van 9 november 2025, nr. WJZ/102130805, houdende regels ter uitvoering van de Energiewet en het Energiebesluit (Energieregeling)
@@ -41,7 +41,7 @@ In deze regeling wordt verstaan onder:
 
    - c. verwijzingen naar beschikbare referentiebronnen, waar voor eenieder toegankelijke informatie beschikbaar is over de milieugevolgen, in termen van uitstoot van koolstofdioxide en van radioactief afval, als gevolg van elektriciteitsproductie met verschillende energiebronnen veroorzaakt door de totale brandstofmix die de leverancier in het voorafgaande jaar heeft geleverd aan zijn eindafnemers;
 
-- *G-gas:* gas van een kwaliteit als bedoeld in [bijlage 1, onderdelen B en D](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&bijlage=1&z=2026-09-02&g=2026-09-02);
+- *G-gas:* gas van een kwaliteit als bedoeld in [bijlage 1, onderdelen B en D](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&bijlage=1&z=2026-12-02&g=2026-12-02);
 
 - *gedelegeerde verordening 2024/1366:* Gedelegeerde Verordening (EU) 2024/1366 van de Commissie van 11 maart 2024 tot aanvulling van Verordening (EU) 2019/943 van het Europees Parlement en de Raad door middel van de vaststelling van een netcode inzake sectorspecifieke regels voor met cyberbeveiliging samenhangende aspecten van grensoverschrijdende elektriciteitsstromen;
 
@@ -49,7 +49,7 @@ In deze regeling wordt verstaan onder:
 
 - *gemiddelde effectieve temperatuur:* gemiddelde luchttemperatuur te De Bilt (T) over een periode, gecorrigeerd voor de gemiddelde windsnelheid op hetzelfde station (V) in dezelfde periode uitgedrukt in meters per seconde, volgens de formule: Teff = T – (V/1,5);
 
-- *H-gas:* gas van een kwaliteit als bedoeld in [bijlage 1, onderdelen A en C](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&bijlage=1&z=2026-09-02&g=2026-09-02);
+- *H-gas:* gas van een kwaliteit als bedoeld in [bijlage 1, onderdelen A en C](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&bijlage=1&z=2026-12-02&g=2026-12-02);
 
 - *hogere koolwaterstoffen:* koolwaterstoffen met meer dan één koolstofatoom per molecuul;
 
@@ -63,9 +63,9 @@ In deze regeling wordt verstaan onder:
 
 - *kwaliteitsplan:* kwaliteitsplan als bedoeld in [artikel 3.32 van het besluit](https://wetten.overheid.nl/jci1.3:c:BWBR0051745&artikel=3.32);
 
-- *L-gas:* gas van een kwaliteit als bedoeld in [bijlage 1, onderdeel E](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&bijlage=1&z=2026-09-02&g=2026-09-02), bestemd voor export;
+- *L-gas:* gas van een kwaliteit als bedoeld in [bijlage 1, onderdeel E](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&bijlage=1&z=2026-12-02&g=2026-12-02), bestemd voor export;
 
-- *LiDAR-systeem:* een apparaat dat afstanden tot en snelheden van objecten bepaalt door middel van reflectie van door het apparaat uitgezonden lasersignalen en dat voldoet aan [artikel 3.50](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.12&artikel=3.50&z=2026-09-02&g=2026-09-02);
+- *LiDAR-systeem:* een apparaat dat afstanden tot en snelheden van objecten bepaalt door middel van reflectie van door het apparaat uitgezonden lasersignalen en dat voldoet aan [artikel 3.50](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.12&artikel=3.50&z=2026-12-02&g=2026-12-02);
 
 - *m3(n):* hoeveelheid gas die bij een temperatuur van 273,15 K en een druk van 101,325 kPa een volume inneemt van één m3;
 
@@ -284,13 +284,13 @@ Een leverancier of een marktdeelnemer die aggregeert, verstrekt op verzoek van e
 
 - a. de periode waarop het verbruikskostenoverzicht betrekking heeft;
 
-- b. de gegevens, bedoeld in [artikel 2.5, eerste lid, aanhef en onderdelen b tot en met e](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.1&paragraaf=2.1.2&artikel=2.5&z=2026-09-02&g=2026-09-02);
+- b. de gegevens, bedoeld in [artikel 2.5, eerste lid, aanhef en onderdelen b tot en met e](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.1&paragraaf=2.1.2&artikel=2.5&z=2026-12-02&g=2026-12-02);
 
 - c. de standaard jaarafname en de standaard jaarinvoeding van elektriciteit of het standaard jaarverbruik van gas van de eindafnemer;
 
 - d. indien een eindafnemer beschikt over een meetinrichting waarvan de communicatiefunctionaliteit administratief is ingeschakeld, een vergelijking van het energieverbruik met het energieverbruik van een gemiddelde eindafnemer uit een vergelijkbare verbruikerscategorie;
 
-- e. indien een eindafnemer beschikt over een meetinrichting waarvan de communicatiefunctionaliteit administratief is ingeschakeld, een vergelijking in grafische vorm, van de in [artikel 2.5, eerste lid, aanhef en onderdeel b](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.1&paragraaf=2.1.2&artikel=2.5&z=2026-09-02&g=2026-09-02), bedoelde gegevens, met dezelfde gegevens uit dezelfde periode van het voorgaande jaar;
+- e. indien een eindafnemer beschikt over een meetinrichting waarvan de communicatiefunctionaliteit administratief is ingeschakeld, een vergelijking in grafische vorm, van de in [artikel 2.5, eerste lid, aanhef en onderdeel b](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.1&paragraaf=2.1.2&artikel=2.5&z=2026-12-02&g=2026-12-02), bedoelde gegevens, met dezelfde gegevens uit dezelfde periode van het voorgaande jaar;
 
 - f. de contactinformatie en de internetadressen van consumentenorganisaties of soortgelijke organisaties die informatie verstrekken over energiebesparende maatregelen, over vergelijkende verbruiksprofielen of over objectieve technische specificaties van energieverbruikende apparatuur.
 
@@ -300,9 +300,9 @@ Een leverancier of een marktdeelnemer die aggregeert, verstrekt op verzoek van e
 
 - b. de gegevens, bedoeld in het eerste lid, onderdelen c tot en met f;
 
-- c. de gegevens, bedoeld in [artikel 2.5, eerste lid, aanhef en onderdelen b, f en h](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.1&paragraaf=2.1.2&artikel=2.5&z=2026-09-02&g=2026-09-02);
+- c. de gegevens, bedoeld in [artikel 2.5, eerste lid, aanhef en onderdelen b, f en h](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.1&paragraaf=2.1.2&artikel=2.5&z=2026-12-02&g=2026-12-02);
 
-- d. de kosten, bedoeld in [artikel 2.5, eerste lid, aanhef en onderdelen c, d, e en m](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.1&paragraaf=2.1.2&artikel=2.5&z=2026-09-02&g=2026-09-02), gebaseerd op de actuele hoogtes van de verbruiksafhankelijke en verbruiksonafhankelijke kosten voor de afgenomen elektriciteit of gas en de actuele kosten voor de netto hoeveelheid afgenomen elektriciteit of gas van de eindafnemer in de periode waarop het verbruikskostenoverzicht betrekking heeft.
+- d. de kosten, bedoeld in [artikel 2.5, eerste lid, aanhef en onderdelen c, d, e en m](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.1&paragraaf=2.1.2&artikel=2.5&z=2026-12-02&g=2026-12-02), gebaseerd op de actuele hoogtes van de verbruiksafhankelijke en verbruiksonafhankelijke kosten voor de afgenomen elektriciteit of gas en de actuele kosten voor de netto hoeveelheid afgenomen elektriciteit of gas van de eindafnemer in de periode waarop het verbruikskostenoverzicht betrekking heeft.
 
 3. Een leverancier hoeft in een verbruikskostenoverzicht niet te voorzien in:
 
@@ -318,7 +318,7 @@ Een leverancier vermeldt op het verbruikskostenoverzicht van een eindafnemer die
 
 ##### Artikel 2.12. advies energiebesparing verbruikskostenoverzicht
 
-Indien een leverancier op het verbruikskostenoverzicht aan de eindafnemer een advies verstrekt over de energiebesparende maatregelen die de desbetreffende eindafnemer kan nemen om zijn energieverbruik te verminderen, is het advies gebaseerd op de verbruiksgegevens van de desbetreffende eindafnemer, waar de leverancier toegang tot heeft ter voldoening van zijn verplichtingen als bedoeld in de [artikelen 2.3 tot en met 2.11](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.1&paragraaf=2.1.2&artikel=2.3&z=2026-09-02&g=2026-09-02) en, indien nuttig, openbare gegevens.
+Indien een leverancier op het verbruikskostenoverzicht aan de eindafnemer een advies verstrekt over de energiebesparende maatregelen die de desbetreffende eindafnemer kan nemen om zijn energieverbruik te verminderen, is het advies gebaseerd op de verbruiksgegevens van de desbetreffende eindafnemer, waar de leverancier toegang tot heeft ter voldoening van zijn verplichtingen als bedoeld in de [artikelen 2.3 tot en met 2.11](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.1&paragraaf=2.1.2&artikel=2.3&z=2026-12-02&g=2026-12-02) en, indien nuttig, openbare gegevens.
 
 #### Paragraaf 2.1.4. Informatie-uitwisseling factuur en verbruikskostenoverzicht
 
@@ -326,7 +326,7 @@ Indien een leverancier op het verbruikskostenoverzicht aan de eindafnemer een ad
 
 1. Een leverancier verzendt een factuur en een verbruikskostenoverzicht naar de desbetreffende eindafnemer langs elektronische weg, tenzij de eindafnemer verzoekt om verzending van een verbruikskostenoverzicht per post of indien verzending langs elektronische weg niet mogelijk is.
 
-2. Ingeval van elektronische facturering kan een leverancier ervoor kiezen de vergelijkingen bedoeld in [artikel 2.10, eerste lid, onderdeel d](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.1&paragraaf=2.1.3&artikel=2.10&z=2026-09-02&g=2026-09-02), online beschikbaar te stellen en daar in de factuur naar te verwijzen.
+2. Ingeval van elektronische facturering kan een leverancier ervoor kiezen de vergelijkingen bedoeld in [artikel 2.10, eerste lid, onderdeel d](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.1&paragraaf=2.1.3&artikel=2.10&z=2026-12-02&g=2026-12-02), online beschikbaar te stellen en daar in de factuur naar te verwijzen.
 
 ##### Artikel 2.14. verstrekking verbruiksgegevens
 
@@ -348,7 +348,7 @@ Een leverancier stelt gegevens over het verbruik per dag, week, maand en jaar di
 
 - a. het eerste lid, onderdeel a, op of bij de factuur een etiket wordt geplaatst of gevoegd;
 
-- b. het eerste lid, onderdeel b, op of bij de factuur een etiket wordt geplaatst of gevoegd, dat de totale hoeveelheid van de door hem in het voorafgaande kalenderjaar, respectievelijk in de periode waarop de factuur betrekking heeft, aan eindafnemers geleverde elektriciteit vermeldt, uitgedrukt in het aantal kilowatturen, uitgesplitst naar energiebronnen en onder vermelding van het procentuele aandeel van elke energiebron in zijn totale brandstofmix, met inachtneming van [bijlage 2](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&bijlage=2&z=2026-09-02&g=2026-09-02) bij deze regeling.
+- b. het eerste lid, onderdeel b, op of bij de factuur een etiket wordt geplaatst of gevoegd, dat de totale hoeveelheid van de door hem in het voorafgaande kalenderjaar, respectievelijk in de periode waarop de factuur betrekking heeft, aan eindafnemers geleverde elektriciteit vermeldt, uitgedrukt in het aantal kilowatturen, uitgesplitst naar energiebronnen en onder vermelding van het procentuele aandeel van elke energiebron in zijn totale brandstofmix, met inachtneming van [bijlage 2](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&bijlage=2&z=2026-12-02&g=2026-12-02) bij deze regeling.
 
 3. Indien een energiebron, genoemd in het etiket, geen deel uitmaakt van de totale brandstofmix van de leverancier, wordt het procentuele aandeel van de desbetreffende bron op nul gesteld.
 
@@ -364,9 +364,9 @@ Een leverancier stelt gegevens over het verbruik per dag, week, maand en jaar di
 
 - a. het etiket dat hij in dat kalenderjaar op of bij de factuur heeft geplaatst of gevoegd;
 
-- b. een overzicht van de totale hoeveelheid in het voorafgaande kalenderjaar aan eindafnemers geleverde elektriciteit, onderverdeeld naar energiebronnen en het procentuele aandeel van elke energiebron in de totale brandstofmix, overeenkomstig [bijlage 2](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&bijlage=2&z=2026-09-02&g=2026-09-02) behorende bij deze regeling;
+- b. een overzicht van de totale hoeveelheid in het voorafgaande kalenderjaar aan eindafnemers geleverde elektriciteit, onderverdeeld naar energiebronnen en het procentuele aandeel van elke energiebron in de totale brandstofmix, overeenkomstig [bijlage 2](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&bijlage=2&z=2026-12-02&g=2026-12-02) behorende bij deze regeling;
 
-- c. een overzicht van de hoeveelheid elektriciteit ten behoeve van de levering aan eindafnemers waarvoor garanties van oorsprong zijn afgeboekt, onderverdeeld naar energiebronnen, overeenkomstig [bijlage 2](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&bijlage=2&z=2026-09-02&g=2026-09-02) bij deze regeling, en het land van herkomst van die elektriciteit.
+- c. een overzicht van de hoeveelheid elektriciteit ten behoeve van de levering aan eindafnemers waarvoor garanties van oorsprong zijn afgeboekt, onderverdeeld naar energiebronnen, overeenkomstig [bijlage 2](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&bijlage=2&z=2026-12-02&g=2026-12-02) bij deze regeling, en het land van herkomst van die elektriciteit.
 
 #### Paragraaf 2.1.6. Overstappen
 
@@ -414,7 +414,7 @@ waarbij:
 
 ##### Artikel 2.21. referentieproductaanbod
 
-1. Een leverancier vermeldt in de leveringsovereenkomst de vindplaats van een openbaar bekendgemaakt referentieproductaanbod als bedoeld in [artikel 2.19](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.1&paragraaf=2.1.7&artikel=2.19&z=2026-09-02&g=2026-09-02), dat geschikt is om de hoogte van de opzegvergoeding, bedoeld in [artikel 2.15 van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0050714&artikel=2.15), te berekenen.
+1. Een leverancier vermeldt in de leveringsovereenkomst de vindplaats van een openbaar bekendgemaakt referentieproductaanbod als bedoeld in [artikel 2.19](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.1&paragraaf=2.1.7&artikel=2.19&z=2026-12-02&g=2026-12-02), dat geschikt is om de hoogte van de opzegvergoeding, bedoeld in [artikel 2.15 van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0050714&artikel=2.15), te berekenen.
 
 2. Een leverancier hanteert een geschikt referentieproductaanbod indien het, afgezien van de prijs, gelijk is aan het aanbod dat door de huishoudelijk eindafnemer of micro-onderneming is aanvaard bij het aangaan van de leveringsovereenkomst of leveringsovereenkomst inzake peer-to-peer-handel wat betreft het type product en de herkomst van de elektriciteit of gas, met dien verstande dat het gehanteerde referentieproductaanbod een vaste looptijd heeft die zo dicht mogelijk aansluit bij de resterende looptijd van de overeenkomst.
 
@@ -424,7 +424,7 @@ waarbij:
 
 ##### Artikel 2.22. actuele prijs referentieproductaanbod
 
-1. De prijs van het referentieproductaanbod, bedoeld in [artikel 2.19](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.1&paragraaf=2.1.7&artikel=2.19&z=2026-09-02&g=2026-09-02) is actueel en geldt:
+1. De prijs van het referentieproductaanbod, bedoeld in [artikel 2.19](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.1&paragraaf=2.1.7&artikel=2.19&z=2026-12-02&g=2026-12-02) is actueel en geldt:
 
 - a. op de dag dat de huishoudelijk eindafnemer of micro-onderneming een indicatie van de hoogte van de opzegvergoeding opvraagt, indien de prijs van het referentieproductaanbod wordt gehanteerd voor de berekening van deze indicatie; of
 
@@ -520,7 +520,7 @@ Het maximaal aantal leden van een energiegemeenschap of het maximaal aantal afzo
 
 ##### Artikel 2.29. financiële positie
 
-1. Een leverancier die krachtens [artikel 2.17 van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0050714&artikel=2.17) vergunningplichtig is, beschikt over een solide financiële positie als bedoeld in [artikel 2.10, eerste lid, onderdeel b, van het besluit](https://wetten.overheid.nl/jci1.3:c:BWBR0051745&artikel=2.10), indien hij in ieder geval beschikt over een solvabiliteitsprognose, een liquiditeitsprognose, een risicomanagementplan en een beschrijving van de procedures die de leverancier intern heeft ingericht om blijvend te voldoen aan de vergunningseisen en voor het treffen van herstelmaatregelen als bedoeld in [artikel 2.34, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.2&paragraaf=2.2.4&artikel=2.34&z=2026-09-02&g=2026-09-02).
+1. Een leverancier die krachtens [artikel 2.17 van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0050714&artikel=2.17) vergunningplichtig is, beschikt over een solide financiële positie als bedoeld in [artikel 2.10, eerste lid, onderdeel b, van het besluit](https://wetten.overheid.nl/jci1.3:c:BWBR0051745&artikel=2.10), indien hij in ieder geval beschikt over een solvabiliteitsprognose, een liquiditeitsprognose, een risicomanagementplan en een beschrijving van de procedures die de leverancier intern heeft ingericht om blijvend te voldoen aan de vergunningseisen en voor het treffen van herstelmaatregelen als bedoeld in [artikel 2.34, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.2&paragraaf=2.2.4&artikel=2.34&z=2026-12-02&g=2026-12-02).
 
 2. Uit de solvabiliteitsprognose blijkt in ieder geval dat gedurende een periode van drie jaar:
 
@@ -568,7 +568,7 @@ Een leverancier die krachtens [artikel 2.17 van de wet](https://wetten.overheid
 
 ##### Artikel 2.31. onafhankelijke risicomanager
 
-1. Een risicomanager als bedoeld in [artikel 2.10, eerste lid, onderdeel d, van het besluit](https://wetten.overheid.nl/jci1.3:c:BWBR0051745&artikel=2.10), is verantwoordelijk voor de beheersing van de risico’s bedoeld in [artikel 2.29, tweede lid, onderdeel b](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.2&paragraaf=2.2.2&artikel=2.29&z=2026-09-02&g=2026-09-02).
+1. Een risicomanager als bedoeld in [artikel 2.10, eerste lid, onderdeel d, van het besluit](https://wetten.overheid.nl/jci1.3:c:BWBR0051745&artikel=2.10), is verantwoordelijk voor de beheersing van de risico’s bedoeld in [artikel 2.29, tweede lid, onderdeel b](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.2&paragraaf=2.2.2&artikel=2.29&z=2026-12-02&g=2026-12-02).
 
 2. Een risicomanager oefent niet tevens een functie uit voor de inkoop of de verkoop van elektriciteit of gas en rapporteert onafhankelijk en rechtstreeks aan de personen die het dagelijks beleid van een leverancier die krachtens [artikel 2.17 van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0050714&artikel=2.17) vergunningplichtig is, bepalen.
 
@@ -582,7 +582,7 @@ Een leverancier die krachtens [artikel 2.17 van de wet](https://wetten.overheid
 
 2. De aanvraag voor een vergunning bevat naast de gegevens, bedoeld in [artikel 4:2, eerste lid, van de Algemene wet bestuursrecht](https://wetten.overheid.nl/jci1.3:c:BWBR0005537&artikel=4:2):
 
-- a. informatie met betrekking tot de financiële positie en de financiering van de aanvrager in verband met de vereisten in [artikel 2.29](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.2&paragraaf=2.2.2&artikel=2.29&z=2026-09-02&g=2026-09-02);
+- a. informatie met betrekking tot de financiële positie en de financiering van de aanvrager in verband met de vereisten in [artikel 2.29](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.2&paragraaf=2.2.2&artikel=2.29&z=2026-12-02&g=2026-12-02);
 
 - b. de unieke identificatiecode van de aanvrager;
 
@@ -592,7 +592,7 @@ Een leverancier die krachtens [artikel 2.17 van de wet](https://wetten.overheid
 
 - e. de toelating door de transmissiesysteembeheerder voor elektriciteit of gas als balanceringsverantwoordelijke voor elektriciteit of gas overeenkomstig de methoden of voorwaarden voor elektriciteit of gas, bedoeld in [artikel 3.119 van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0050714&artikel=3.119) of een overeenkomst van de aanvrager met een balanceringsverantwoordelijke voor het overdragen van de balanceringsverantwoordelijkheid;
 
-- f. één of meer overeenkomsten ten behoeve van de inkoop van elektriciteit of gas en voor het daarvoor benodigde transport, met inbegrip van een toelichting op de wijze waarop de aanvrager daarmee uitvoering geeft aan de vereisten met betrekking tot de inkoopstrategie, bedoeld in [artikel 2.30](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.2&paragraaf=2.2.2&artikel=2.30&z=2026-09-02&g=2026-09-02);
+- f. één of meer overeenkomsten ten behoeve van de inkoop van elektriciteit of gas en voor het daarvoor benodigde transport, met inbegrip van een toelichting op de wijze waarop de aanvrager daarmee uitvoering geeft aan de vereisten met betrekking tot de inkoopstrategie, bedoeld in [artikel 2.30](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.2&paragraaf=2.2.2&artikel=2.30&z=2026-12-02&g=2026-12-02);
 
 - g. een recente jaarrekening of een openingsbalans, welke is voorzien van een verklaring omtrent de getrouwheid, ondertekend door een accountant als bedoeld in [artikel 393, eerste lid, van Boek 2 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0003045&artikel=393);
 
@@ -608,11 +608,11 @@ Een leverancier die krachtens [artikel 2.17 van de wet](https://wetten.overheid
 
 - m. het formulier, bedoeld in [artikel 7a, vijfde lid, van de Wet bevordering integriteitsbeoordelingen](https://wetten.overheid.nl/jci1.3:c:BWBR0013798&artikel=7a) door het openbaar bestuur, dat op het tijdstip van indienen van de aanvraag niet ouder is dan twee maanden;
 
-- n. een beschrijving van de administratieve organisatie van de aanvrager waarmee wordt aangetoond dat aan de vereisten in [artikel 2.28, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.2&paragraaf=2.2.2&artikel=2.28&z=2026-09-02&g=2026-09-02), wordt voldaan;
+- n. een beschrijving van de administratieve organisatie van de aanvrager waarmee wordt aangetoond dat aan de vereisten in [artikel 2.28, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.2&paragraaf=2.2.2&artikel=2.28&z=2026-12-02&g=2026-12-02), wordt voldaan;
 
 - o. informatie waaruit de structuur van de onderneming van de aanvrager blijkt en de natuurlijke personen, personenvennootschappen of rechtspersonen die in de onderneming van de aanvrager feitelijke zeggenschap of een belang in het geplaatste kapitaal hebben;
 
-- p. het risicomanagementplan, bedoeld in [artikel 2.29, vijfde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.2&paragraaf=2.2.2&artikel=2.29&z=2026-09-02&g=2026-09-02); en
+- p. het risicomanagementplan, bedoeld in [artikel 2.29, vijfde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.2&paragraaf=2.2.2&artikel=2.29&z=2026-12-02&g=2026-12-02); en
 
 - q. ingeval van een aansprakelijkstelling als bedoeld in [artikel 403 van Boek 2 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0003045&artikel=403), de in artikel 403, eerste lid, onderdelen b en f, van Boek 2 van het Burgerlijk Wetboek bedoelde verklaringen.
 
@@ -622,27 +622,27 @@ Een leverancier die krachtens [artikel 2.17 van de wet](https://wetten.overheid
 
 1. Een vergunninghouder verstrekt op verzoek van de Autoriteit Consument en Markt:
 
-- a. een rapportage over de wijze waarop in het vorige boekjaar uitvoering is gegeven aan de onderdelen van het risicomanagementplan, bedoeld in [artikel 2.29, vijfde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.2&paragraaf=2.2.2&artikel=2.29&z=2026-09-02&g=2026-09-02), en op welke wijze daaraan uitvoering wordt gegeven in het lopende boekjaar;
+- a. een rapportage over de wijze waarop in het vorige boekjaar uitvoering is gegeven aan de onderdelen van het risicomanagementplan, bedoeld in [artikel 2.29, vijfde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.2&paragraaf=2.2.2&artikel=2.29&z=2026-12-02&g=2026-12-02), en op welke wijze daaraan uitvoering wordt gegeven in het lopende boekjaar;
 
 - b. de definitieve jaarrekening over het voorgaande boekjaar.
 
 - c. een balans per 31 december van het voorgaande kalenderjaar en een tussentijdse balans van het huidige kalenderjaar;
 
-- d. informatie over hoe de vergunninghouder voldoet aan de vereisten ten aanzien van de solvabiliteit en liquiditeit, bedoeld in [artikel 2.29, tweede en derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.2&paragraaf=2.2.2&artikel=2.29&z=2026-09-02&g=2026-09-02), en de inkoopstrategie, bedoeld in [artikel 2.30](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.2&paragraaf=2.2.2&artikel=2.30&z=2026-09-02&g=2026-09-02).
+- d. informatie over hoe de vergunninghouder voldoet aan de vereisten ten aanzien van de solvabiliteit en liquiditeit, bedoeld in [artikel 2.29, tweede en derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.2&paragraaf=2.2.2&artikel=2.29&z=2026-12-02&g=2026-12-02), en de inkoopstrategie, bedoeld in [artikel 2.30](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.2&paragraaf=2.2.2&artikel=2.30&z=2026-12-02&g=2026-12-02).
 
-- e. een beschrijving van de administratieve organisatie van de vergunninghouder waarmee wordt aangetoond dat aan de vereisten in [artikel 2.28, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.2&paragraaf=2.2.2&artikel=2.28&z=2026-09-02&g=2026-09-02), wordt voldaan;
+- e. een beschrijving van de administratieve organisatie van de vergunninghouder waarmee wordt aangetoond dat aan de vereisten in [artikel 2.28, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.2&paragraaf=2.2.2&artikel=2.28&z=2026-12-02&g=2026-12-02), wordt voldaan;
 
 - f. het formulier, bedoeld in [artikel 7a, vijfde lid, van de Wet bevordering integriteitsbeoordelingen](https://wetten.overheid.nl/jci1.3:c:BWBR0013798&artikel=7a) door het openbaar bestuur, dat op het tijdstip van aanleveren niet ouder is dan twee maanden;
 
 - g. een verklaring omtrent het gedrag met betrekking tot het gedrag van de betrokken natuurlijke persoon, bedoeld in [artikel 28 van de Wet justitiële en strafvorderlijke gegevens](https://wetten.overheid.nl/jci1.3:c:BWBR0014194&artikel=28) of een met die verklaring overeenkomend document, afgegeven door het bevoegd gezag van de betrokken staat van oorsprong of herkomst die op het tijdstip van indienen van de aanvraag niet ouder is dan twee maanden, voor een bestuurder die na de vergunningverlening aantreedt.
 
-2. Indien de vergunninghouder beschikt over een rechtsgeldige verklaring als bedoeld in [artikel 403, eerste lid, onderdeel f, van Boek 2 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0003045&artikel=403), van een rechtspersoon of vennootschap door wie de financiële gegevens van de vergunning zijn geconsolideerd, verstrekt de vergunninghouder de verklaring aan de Autoriteit Consument en Markt en kan voor de solvabiliteitsprognose en liquiditeitsprognose bedoeld in [artikel 2.29, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.2&paragraaf=2.2.2&artikel=2.29&z=2026-09-02&g=2026-09-02), gebruik worden gemaakt van de geconsolideerde financiële gegevens van die rechtspersoon of vennootschap.
+2. Indien de vergunninghouder beschikt over een rechtsgeldige verklaring als bedoeld in [artikel 403, eerste lid, onderdeel f, van Boek 2 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0003045&artikel=403), van een rechtspersoon of vennootschap door wie de financiële gegevens van de vergunning zijn geconsolideerd, verstrekt de vergunninghouder de verklaring aan de Autoriteit Consument en Markt en kan voor de solvabiliteitsprognose en liquiditeitsprognose bedoeld in [artikel 2.29, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.2&paragraaf=2.2.2&artikel=2.29&z=2026-12-02&g=2026-12-02), gebruik worden gemaakt van de geconsolideerde financiële gegevens van die rechtspersoon of vennootschap.
 
 ##### Artikel 2.34. herstelplan
 
 1. Indien een vergunninghouder niet langer voldoet aan een van de vereisten gesteld bij of krachtens [artikel 2.18, eerste en tweede lid, van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0050714&artikel=2.18), doet hij daarvan onverwijld mededeling aan de Autoriteit Consument en Markt en stelt hij eigener beweging een herstelplan op.
 
-2. In afwijking van het eerste lid, stelt een vergunninghouder op verzoek van de Autoriteit Consument en Markt een herstelplan op indien hij niet langer voldoet aan het vereiste inzake het afdekken van afgesloten leveringsovereenkomsten, gesteld in [artikel 2.30](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.2&paragraaf=2.2.2&artikel=2.30&z=2026-09-02&g=2026-09-02).
+2. In afwijking van het eerste lid, stelt een vergunninghouder op verzoek van de Autoriteit Consument en Markt een herstelplan op indien hij niet langer voldoet aan het vereiste inzake het afdekken van afgesloten leveringsovereenkomsten, gesteld in [artikel 2.30](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.2&paragraaf=2.2.2&artikel=2.30&z=2026-12-02&g=2026-12-02).
 
 3. Het herstelplan bevat een overzicht van de benodigde herstelmaatregelen, de effecten daarvan en de termijn waarbinnen de herstelmaatregelen worden getroffen om aan de vereisten te voldoen.
 
@@ -664,7 +664,7 @@ Een distributiesysteembeheerder stelt een aansluit- en transportovereenkomst met
 
 - b. een omschrijving van de te leveren goederen en diensten en de overeengekomen kwaliteitsniveaus van de diensten;
 
-- c. een verwijzing naar de geldende tarieven, bedoeld in [artikel 2.35](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.3&artikel=2.35&z=2026-09-02&g=2026-09-02);
+- c. een verwijzing naar de geldende tarieven, bedoeld in [artikel 2.35](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.3&artikel=2.35&z=2026-12-02&g=2026-12-02);
 
 - d. de looptijd en de voorwaarden voor verlenging, wijziging en beëindiging van de overeenkomst;
 
@@ -686,13 +686,13 @@ Een distributiesysteembeheerder stelt een aansluit- en transportovereenkomst met
 
 - b. de algemene voorwaarden die op een overeenkomst als bedoeld in onderdeel a, van toepassing zijn;
 
-- c. de bij de aansluiting behorende tarieven, bedoeld in [artikel 2.35](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.3&artikel=2.35&z=2026-09-02&g=2026-09-02).
+- c. de bij de aansluiting behorende tarieven, bedoeld in [artikel 2.35](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.3&artikel=2.35&z=2026-12-02&g=2026-12-02).
 
-2. In geval van wijzigingen in de aansluit- en transportovereenkomst, de algemene voorwaarden en de tarieven, bedoeld in [artikel 2.35](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.3&artikel=2.35&z=2026-09-02&g=2026-09-02), zorgt de distributiesysteembeheerder dat de leveranciers hier tenminste een maand voor de ingangsdatum ervan over beschikken.
+2. In geval van wijzigingen in de aansluit- en transportovereenkomst, de algemene voorwaarden en de tarieven, bedoeld in [artikel 2.35](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.3&artikel=2.35&z=2026-12-02&g=2026-12-02), zorgt de distributiesysteembeheerder dat de leveranciers hier tenminste een maand voor de ingangsdatum ervan over beschikken.
 
 ##### Artikel 2.38. informeren aangeslotene over wijzigingen aansluit- en transportovereenkomst
 
-De distributiesysteembeheerder informeert een aangeslotene met een kleine aansluiting over wijzigingen in de aansluit- en transportovereenkomst, de algemene voorwaarden die op de overeenkomst van toepassing zijn en de tarieven, bedoeld in [artikel 2.35](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.3&artikel=2.35&z=2026-09-02&g=2026-09-02).
+De distributiesysteembeheerder informeert een aangeslotene met een kleine aansluiting over wijzigingen in de aansluit- en transportovereenkomst, de algemene voorwaarden die op de overeenkomst van toepassing zijn en de tarieven, bedoeld in [artikel 2.35](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.3&artikel=2.35&z=2026-12-02&g=2026-12-02).
 
 ##### Artikel 2.39. specificatie van te factureren en te innen tarieven
 
@@ -712,7 +712,7 @@ De distributiesysteembeheerder informeert een aangeslotene met een kleine aanslu
 
    - 1°. de unieke identificatiecode van de aansluiting;
 
-   - 2°. de aanduiding van het tarief volgens de systematiek, bedoeld in [artikel 2.35](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.3&artikel=2.35&z=2026-09-02&g=2026-09-02);
+   - 2°. de aanduiding van het tarief volgens de systematiek, bedoeld in [artikel 2.35](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.3&artikel=2.35&z=2026-12-02&g=2026-12-02);
 
    - 3°. het aantal dagen dat de verplichting, bedoeld in het eerste lid, op de leverancier rust op de betreffende aansluiting met de bijbehorende aanduiding, bedoeld in subonderdeel 2°;
 
@@ -754,7 +754,7 @@ De distributiesysteembeheerder informeert een aangeslotene met een kleine aanslu
 
 ##### Artikel 2.41. controleren gegevens aansluit- en transportovereenkomst door leverancier
 
-1. Een leverancier die faciliteert bij de totstandkoming van een aansluit- en transportovereenkomst als bedoeld in [artikel 2.40](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.3&artikel=2.40&z=2026-09-02&g=2026-09-02) controleert de betrouwbaarheid en de volledigheid van de gegevens met betrekking tot de naam van de aangeslotene uiterlijk 90 dagen na aanvang van de levering op basis van de bankgegevens van de aangeslotene, of, indien mogelijk, op basis van een elektronisch identificatiemiddel als bedoeld in artikel 6, eerste lid, onderdeel a, van de eIDAS-verordening met tenminste het betrouwbaarheidsniveau substantieel.
+1. Een leverancier die faciliteert bij de totstandkoming van een aansluit- en transportovereenkomst als bedoeld in [artikel 2.40](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.3&artikel=2.40&z=2026-12-02&g=2026-12-02) controleert de betrouwbaarheid en de volledigheid van de gegevens met betrekking tot de naam van de aangeslotene uiterlijk 90 dagen na aanvang van de levering op basis van de bankgegevens van de aangeslotene, of, indien mogelijk, op basis van een elektronisch identificatiemiddel als bedoeld in artikel 6, eerste lid, onderdeel a, van de eIDAS-verordening met tenminste het betrouwbaarheidsniveau substantieel.
 
 2. Indien de leverancier vaststelt dat de gegevens met betrekking tot de naam van degene die de aansluit- en transportovereenkomst is aangegaan niet overeenkomen met de gegevens die bekend zijn op basis van de controle, bedoeld in het eerste lid, past de leverancier een redelijke procedure toe voor controle en indien nodig correctie van die gegevens.
 
@@ -774,7 +774,7 @@ De distributiesysteembeheerder informeert een aangeslotene met een kleine aanslu
 
 1. Een leverancier die actief is op een primair allocatiepunt behorend bij een kleine aansluiting houdt een administratie bij van de namens de distributiesysteembeheerder gefactureerde of te factureren bedragen inclusief btw en draagt die administratie op verzoek over aan de distributiesysteembeheerder.
 
-2. Een leverancier draagt de bedragen zoals opgenomen op de specificatie, bedoeld in [artikel 2.39, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.3&artikel=2.39&z=2026-09-02&g=2026-09-02), binnen 28 kalenderdagen na afloop van de maand waarop deze betrekking hebben, inclusief btw af aan de distributiesysteembeheerder.
+2. Een leverancier draagt de bedragen zoals opgenomen op de specificatie, bedoeld in [artikel 2.39, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.3&artikel=2.39&z=2026-12-02&g=2026-12-02), binnen 28 kalenderdagen na afloop van de maand waarop deze betrekking hebben, inclusief btw af aan de distributiesysteembeheerder.
 
 3. Indien op de aangeslotene een bijzonder btw-tarief van toepassing is, kan de leverancier de distributiesysteembeheerder verzoeken om verrekening van het verschil in afdracht.
 
@@ -790,7 +790,7 @@ Een vergunninghouder beëindigt een leveringsovereenkomst of leveringsovereenkom
 
 - b. er sprake is van fraude of misbruik;
 
-- c. er sprake is van een betalingsachterstand, mits de maatregelen, bedoeld in de [artikelen 2.44](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.4&artikel=2.44&z=2026-09-02&g=2026-09-02) en [2.45](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.4&artikel=2.45&z=2026-09-02&g=2026-09-02), zijn toegepast en [artikel 2.46](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.4&artikel=2.46&z=2026-09-02&g=2026-09-02) beëindiging van de leveringsovereenkomst of leveringsovereenkomst inzake peer-to-peer-handel niet verbiedt.
+- c. er sprake is van een betalingsachterstand, mits de maatregelen, bedoeld in de [artikelen 2.44](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.4&artikel=2.44&z=2026-12-02&g=2026-12-02) en [2.45](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.4&artikel=2.45&z=2026-12-02&g=2026-12-02), zijn toegepast en [artikel 2.46](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.4&artikel=2.46&z=2026-12-02&g=2026-12-02) beëindiging van de leveringsovereenkomst of leveringsovereenkomst inzake peer-to-peer-handel niet verbiedt.
 
 ##### Artikel 2.44. maatregelen bij betalingsachterstand
 
@@ -804,7 +804,7 @@ Een vergunninghouder neemt, indien een eindafnemer met een kleine aansluiting ee
 
    - 3°. het aanbod om, indien de eindafnemer een natuurlijk persoon is, zijn contactgegevens, geboortedatum, klantnummer en informatie over de hoogte van de betalingsachterstand te verstrekken aan een instantie voor schuldhulpverlening;
 
-   - 4°. vermelding van de uitzonderingssituaties waarin de levering niet zal worden beëindigd, bedoeld in [artikel 2.46](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.4&artikel=2.46&z=2026-09-02&g=2026-09-02);
+   - 4°. vermelding van de uitzonderingssituaties waarin de levering niet zal worden beëindigd, bedoeld in [artikel 2.46](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.4&artikel=2.46&z=2026-12-02&g=2026-12-02);
 
 - b. de vergunninghouder spant zich maximaal in om in persoonlijk contact te treden met de eindafnemer, zo nodig herhaaldelijk en via diverse communicatiekanalen, teneinde deze te wijzen op mogelijkheden om betalingsachterstanden te voorkomen of te beëindigen;
 
@@ -816,7 +816,7 @@ Een vergunninghouder neemt, indien een eindafnemer met een kleine aansluiting ee
 
 - a. heeft ingestemd met deze verstrekking; of
 
-- b. niet heeft gereageerd op het aanbod tot gegevensverstrekking aan een instantie voor schuldhulpverlening, bedoeld in [artikel 2.44, onderdeel a, subonderdeel 3°](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.4&artikel=2.44&z=2026-09-02&g=2026-09-02), en twee of meer facturen niet zijn voldaan nadat de vergunninghouder voor de betalingsachterstand ten minste tweemaal een schriftelijke betalingsherinnering heeft gestuurd en de vergunninghouder heeft voldaan aan de verplichtingen, bedoeld in artikel 2.44, onderdelen b en c, maar er geen betalingsregeling is overeengekomen.
+- b. niet heeft gereageerd op het aanbod tot gegevensverstrekking aan een instantie voor schuldhulpverlening, bedoeld in [artikel 2.44, onderdeel a, subonderdeel 3°](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.4&artikel=2.44&z=2026-12-02&g=2026-12-02), en twee of meer facturen niet zijn voldaan nadat de vergunninghouder voor de betalingsachterstand ten minste tweemaal een schriftelijke betalingsherinnering heeft gestuurd en de vergunninghouder heeft voldaan aan de verplichtingen, bedoeld in artikel 2.44, onderdelen b en c, maar er geen betalingsregeling is overeengekomen.
 
 2. De vergunninghouder verstrekt de instantie voor schuldhulpverlening een actualisatie van de verstrekte gegevens en informatie:
 
@@ -840,11 +840,11 @@ Een vergunninghouder beëindigt een leveringsovereenkomst of leveringsovereenkom
 
 - b. een conform de klachtenprocedure van de vergunninghouder ingediende klacht van de eindafnemer over de facturen of betaling van facturen waar de betalingsachterstand op ziet in behandeling is bij de vergunninghouder of een geschil over een dergelijke klacht van de eindafnemer aanhangig is bij een buitengerechtelijke geschilinstantie waar de vergunninghouder bij is aangesloten;
 
-- c. de vordering van de vergunninghouder wegens de betalingsachterstand van de eindafnemer binnen een redelijke termijn, in ieder geval vier weken na een herinnering als bedoeld in [artikel 2.44, onderdeel a](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.4&artikel=2.44&z=2026-09-02&g=2026-09-02), wordt betrokken bij een traject van schuldhulpverlening aan de eindafnemer en zo lang dit traject loopt, of:
+- c. de vordering van de vergunninghouder wegens de betalingsachterstand van de eindafnemer binnen een redelijke termijn, in ieder geval vier weken na een herinnering als bedoeld in [artikel 2.44, onderdeel a](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.4&artikel=2.44&z=2026-12-02&g=2026-12-02), wordt betrokken bij een traject van schuldhulpverlening aan de eindafnemer en zo lang dit traject loopt, of:
 
-   - 1°. nog geen vier weken zijn verstreken na de verstrekking van gegevens aan een instantie voor schuldhulpverlening, bedoeld in [artikel 2.45, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.4&artikel=2.45&z=2026-09-02&g=2026-09-02);
+   - 1°. nog geen vier weken zijn verstreken na de verstrekking van gegevens aan een instantie voor schuldhulpverlening, bedoeld in [artikel 2.45, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.4&artikel=2.45&z=2026-12-02&g=2026-12-02);
 
-   - 2°. de eindafnemer binnen een redelijke termijn, in ieder geval vier weken na een herinnering als bedoeld in [artikel 2.44, onderdeel a](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.4&artikel=2.44&z=2026-09-02&g=2026-09-02), aan de vergunninghouder een bewijs verstrekt dat hij zich heeft gewend tot een instantie voor schuldhulpverlening en in afwachting is van een beschikking als bedoeld in [artikel 4a van de Wet gemeentelijke schuldhulpverlening](https://wetten.overheid.nl/jci1.3:c:BWBR0031331&artikel=4a).
+   - 2°. de eindafnemer binnen een redelijke termijn, in ieder geval vier weken na een herinnering als bedoeld in [artikel 2.44, onderdeel a](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.4&artikel=2.44&z=2026-12-02&g=2026-12-02), aan de vergunninghouder een bewijs verstrekt dat hij zich heeft gewend tot een instantie voor schuldhulpverlening en in afwachting is van een beschikking als bedoeld in [artikel 4a van de Wet gemeentelijke schuldhulpverlening](https://wetten.overheid.nl/jci1.3:c:BWBR0031331&artikel=4a).
 
 - d. de eindafnemer aan de vergunninghouder een verklaring verstrekt van een arts, die geen behandelend arts van de betrokkene is, waaruit volgt dat beëindiging van de levering van elektriciteit of gas zeer ernstige gezondheidsrisico’s tot gevolg zou hebben voor de eindafnemer of voor een huisgenoot van de eindafnemer, en zo lang als deze situatie bestaat.
 
@@ -980,7 +980,7 @@ De beschrijving en onderbouwing van de in het investeringsplan opgenomen uitbrei
 
 - a. de duiding van een investering als vervangingsinvestering of uitbreidingsinvestering;
 
-- b. de wijze waarop de volgorde van de uitvoering van de investeringen is bepaald overeenkomstig [artikel 3.25 van het besluit](https://wetten.overheid.nl/jci1.3:c:BWBR0051745&artikel=3.25) en [artikel 3.8](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.1&paragraaf=3.1.1&artikel=3.8&z=2026-09-02&g=2026-09-02);
+- b. de wijze waarop de volgorde van de uitvoering van de investeringen is bepaald overeenkomstig [artikel 3.25 van het besluit](https://wetten.overheid.nl/jci1.3:c:BWBR0051745&artikel=3.25) en [artikel 3.8](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.1&paragraaf=3.1.1&artikel=3.8&z=2026-12-02&g=2026-12-02);
 
 - c. voor de investeringen van een transmissiesysteembeheerder voor elektriciteit of een transmissiesysteembeheerder voor elektriciteit op zee, de verwachte capaciteit die na de investering beschikbaar komt voor grensoverschrijdende handel door middel van interconnectoren;
 
@@ -1064,17 +1064,17 @@ Een transmissie- of distributiesysteembeheerder kent bij het bepalen van de volg
 
 - a. de distributiesysteembeheerder informeert de aangeslotene zo spoedig mogelijk dat de aansluiting of een aan zijn aansluiting toegekend additioneel allocatiepunt buiten werking wordt gesteld na de datum waarop de leveringsovereenkomst of leveringsovereenkomst inzake peer-to-peer-handel eindigt en vermeldt daarbij de kosten voor het buiten werking stellen en voor het weer in werking stellen van de aansluiting of het additionele allocatiepunt;
 
-- b. de distributiesysteembeheerder informeert de aangeslotene dat de aansluiting of het aan de aansluiting toegekend additionele allocatiepunt niet buiten werking zal worden gesteld in de uitzonderingssituaties, bedoeld in [artikel 2.46](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.4&artikel=2.46&z=2026-09-02&g=2026-09-02), dan wel indien de aangeslotene weer een leveringsovereenkomst of leveringsovereenkomst inzake peer-to-peer-handel heeft gesloten voor het verbruik op de aansluiting of het aan de aansluiting toegekende additionele allocatiepunt.
+- b. de distributiesysteembeheerder informeert de aangeslotene dat de aansluiting of het aan de aansluiting toegekend additionele allocatiepunt niet buiten werking zal worden gesteld in de uitzonderingssituaties, bedoeld in [artikel 2.46](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.4&artikel=2.46&z=2026-12-02&g=2026-12-02), dan wel indien de aangeslotene weer een leveringsovereenkomst of leveringsovereenkomst inzake peer-to-peer-handel heeft gesloten voor het verbruik op de aansluiting of het aan de aansluiting toegekende additionele allocatiepunt.
 
 2. Een distributiesysteembeheerder stelt de aansluiting of het aan de aansluiting toegekende additionele allocatiepunt niet eerder buiten werking dan nadat de maatregelen, bedoeld in het eerste lid, zijn genomen en de leveringsovereenkomst of de leveringsovereenkomst inzake peer-to-peer-handel is geëindigd en voorts geen melding is ontvangen van hervatting van de levering of van een nieuwe leverancier voor levering op de aansluiting of het aan de aansluiting toegekende additionele allocatiepunt. De distributiesysteembeheerder spant zich maximaal in om de aangeslotene in een persoonlijk contact voorafgaand aan het uitvoeren van de werkzaamheden voor het buiten werking stellen van de aansluiting of het aan de aansluiting toegekende additionele allocatiepunt te wijzen op mogelijkheden als bedoeld in het eerste lid, onderdeel b, om het buiten werking stellen en de daaraan verbonden kosten alsnog te voorkomen.
 
 3. De distributiesysteembeheerder biedt de aangeslotene aan om met hem in contact te treden om een betalingsregeling te treffen voor de kosten van het buiten werking stellen van de aansluiting of het aan de aansluiting toegekende additionele allocatiepunt en, indien van toepassing, de kosten voor het weer in werking stellen daarvan, en biedt een redelijke en passende betalingsregeling aan indien de aangeslotene op dit aanbod in gaat. Indien betaling uitblijft en de aangeslotene niet zelf in contact treedt met de distributiesysteembeheerder spant de distributiesysteembeheerder zich maximaal in om in persoonlijk contact te treden met de aangeslotene, zo nodig herhaaldelijk en via diverse communicatiekanalen, teneinde deze te wijzen op mogelijkheden om een betalingsregeling te treffen of zich te wenden tot een instantie voor schuldhulpverlening.
 
-4. De distributiesysteembeheerder draagt er zorg voor dat de aansluiting of het aan de aansluiting toegekende additionele allocatiepunt zo spoedig mogelijk weer in werking wordt gesteld indien hij een melding ontvangt dat de vergunninghouder de levering hervat op grond van het bepaalde in [artikel 2.47](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.4&artikel=2.47&z=2026-09-02&g=2026-09-02) en, tenzij sprake is van de situatie, bedoeld in artikel 2.47, onderdeel c, zijn vordering voor de kosten van het buiten werking stellen en weer in werking stellen van de aansluiting of het aan de aansluiting toegekende additionele allocatiepunt wordt betrokken bij het traject van schuldhulpverlening.
+4. De distributiesysteembeheerder draagt er zorg voor dat de aansluiting of het aan de aansluiting toegekende additionele allocatiepunt zo spoedig mogelijk weer in werking wordt gesteld indien hij een melding ontvangt dat de vergunninghouder de levering hervat op grond van het bepaalde in [artikel 2.47](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.4&artikel=2.47&z=2026-12-02&g=2026-12-02) en, tenzij sprake is van de situatie, bedoeld in artikel 2.47, onderdeel c, zijn vordering voor de kosten van het buiten werking stellen en weer in werking stellen van de aansluiting of het aan de aansluiting toegekende additionele allocatiepunt wordt betrokken bij het traject van schuldhulpverlening.
 
 ##### Artikel 3.13. procedure afsluiten buiten beëindiging leveringsovereenkomst of leveringsovereenkomst inzake peer-to-peer-handel wegens betalingsachterstand
 
-Een transmissie- of distributiesysteembeheerder informeert een aangeslotene zo spoedig mogelijk na ontvangst van een melding op grond van het bepaalde bij of krachtens [artikel 4.8 van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0050714&artikel=4.8) van een situatie als bedoeld in [artikel 3.29, eerste lid, van het besluit](https://wetten.overheid.nl/jci1.3:c:BWBR0051745&artikel=3.29) met betrekking tot diens aansluiting, met uitzondering van de situatie, bedoeld in [artikel 3.12](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.2&artikel=3.12&z=2026-09-02&g=2026-09-02), en vermeldt daarbij:
+Een transmissie- of distributiesysteembeheerder informeert een aangeslotene zo spoedig mogelijk na ontvangst van een melding op grond van het bepaalde bij of krachtens [artikel 4.8 van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0050714&artikel=4.8) van een situatie als bedoeld in [artikel 3.29, eerste lid, van het besluit](https://wetten.overheid.nl/jci1.3:c:BWBR0051745&artikel=3.29) met betrekking tot diens aansluiting, met uitzondering van de situatie, bedoeld in [artikel 3.12](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.2&artikel=3.12&z=2026-12-02&g=2026-12-02), en vermeldt daarbij:
 
 - a. dat de aansluiting of een aan de aansluiting toegekend additionele allocatiepunt buiten werking wordt gesteld nadat de betreffende situatie, bedoeld in [artikel 3.29, eerste lid, van het besluit](https://wetten.overheid.nl/jci1.3:c:BWBR0051745&artikel=3.29) intreedt;
 
@@ -1114,7 +1114,7 @@ Een transmissie- of distributiesysteembeheerder informeert een aangeslotene zo s
 
 ##### Artikel 3.16. invoed- en afleverspecificaties gas
 
-1. Gas dat wordt ingevoed of afgeleverd op een aansluiting of systeemkoppeling, dan wel ingevoerd of uitgevoerd op een grenspunt, voldoet aan de in [bijlage 1](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&bijlage=1&z=2026-09-02&g=2026-09-02) bij deze regeling opgenomen waarden, waarbij:
+1. Gas dat wordt ingevoed of afgeleverd op een aansluiting of systeemkoppeling, dan wel ingevoerd of uitgevoerd op een grenspunt, voldoet aan de in [bijlage 1](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&bijlage=1&z=2026-12-02&g=2026-12-02) bij deze regeling opgenomen waarden, waarbij:
 
 - a. H-gas bij invoeding op een aansluiting of systeemkoppeling voldoet aan de in onderdeel A opgenomen waarden;
 
@@ -1220,7 +1220,7 @@ Een transmissie- of distributiesysteembeheerder informeert een aangeslotene zo s
 
 1. Als essentieel in het kader van de bescherming van vitale processen voor de nationale veiligheid, als bedoeld in [artikel 3.18, eerste lid, onderdeel a, van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0050714&artikel=3.18), zijn voor de transmissie- of distributiesysteembeheerder voor elektriciteit en de transmissiesysteembeheerder voor elektriciteit op zee aangewezen:
 
-- a. de soorten van gegevens als bedoeld in [artikel 3.21](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.4&artikel=3.21&z=2026-09-02&g=2026-09-02) over of ontleend aan de ondersteunende bedrijfsmiddelen voor processen met kritieke impact, bedoeld in gedelegeerde verordening 2024/1366, waarvan uit een risicobeoordeling gebaseerd op NTA 8120 of NEN-ISO 55001 blijkt dat er een voorstelbare dreiging of kans bestaat van de aantasting van de beschikbaarheid, integriteit of vertrouwelijkheid van die gegevens, die kan leiden tot:
+- a. de soorten van gegevens als bedoeld in [artikel 3.21](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.4&artikel=3.21&z=2026-12-02&g=2026-12-02) over of ontleend aan de ondersteunende bedrijfsmiddelen voor processen met kritieke impact, bedoeld in gedelegeerde verordening 2024/1366, waarvan uit een risicobeoordeling gebaseerd op NTA 8120 of NEN-ISO 55001 blijkt dat er een voorstelbare dreiging of kans bestaat van de aantasting van de beschikbaarheid, integriteit of vertrouwelijkheid van die gegevens, die kan leiden tot:
 
    - 1°. uitval van het transmissie- of distributiesysteem voor elektriciteit van ten minste 100 miljoen verbruikersminuten, of uitval van het transmissiesysteem voor elektriciteit op zee van tenminste 1 gigawatt;
 
@@ -1238,7 +1238,7 @@ Een transmissie- of distributiesysteembeheerder informeert een aangeslotene zo s
 
 ##### Artikel 3.20. vitale processen transmissie- of distributiesysteembeheerder voor gas
 
-1. Als essentieel in het kader van de bescherming van vitale processen voor de nationale veiligheid, als bedoeld in [artikel 3.18, eerste lid, onderdeel a, van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0050714&artikel=3.18), zijn voor de transmissie- of distributiesysteembeheerder voor gas aangewezen de soorten van gegevens, bedoeld in [artikel 3.21](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.4&artikel=3.21&z=2026-09-02&g=2026-09-02), over of ontleend aan de ondersteunende bedrijfsmiddelen:
+1. Als essentieel in het kader van de bescherming van vitale processen voor de nationale veiligheid, als bedoeld in [artikel 3.18, eerste lid, onderdeel a, van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0050714&artikel=3.18), zijn voor de transmissie- of distributiesysteembeheerder voor gas aangewezen de soorten van gegevens, bedoeld in [artikel 3.21](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.4&artikel=3.21&z=2026-12-02&g=2026-12-02), over of ontleend aan de ondersteunende bedrijfsmiddelen:
 
 - a. die noodzakelijk zijn voor:
 
@@ -1278,7 +1278,7 @@ Een transmissie- of distributiesysteembeheerder informeert een aangeslotene zo s
 
 - f. informatie of gegevens die tijdens de operatie worden gegenereerd, verwerkt of gebruikt voor het elektrotechnisch, digitaal en fysiek beveiligen, besturen, bewaken of bedienen van transmissie- of distributiesystemen.
 
-2. De inventaris van de processen met kritieke impact, ondersteunende bedrijfsmiddelen en de soorten van gegevens, bedoeld in het eerste lid, en de gegevens die noodzakelijk zijn voor de totstandkoming van en besluitvorming over de inventaris, waaronder het ontwerp of een ontwerpwijziging van de inventaris, de voorbereidende risico- en dreigingsanalyses en inschatting van kans op verwerkelijking van de risico’s bedoeld in [artikel 3.19, eerste lid, onderdeel b](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.4&artikel=3.19&z=2026-09-02&g=2026-09-02), en [artikel 3.20, eerste lid, onderdeel c](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.4&artikel=3.20&z=2026-09-02&g=2026-09-02), is vertrouwelijk.
+2. De inventaris van de processen met kritieke impact, ondersteunende bedrijfsmiddelen en de soorten van gegevens, bedoeld in het eerste lid, en de gegevens die noodzakelijk zijn voor de totstandkoming van en besluitvorming over de inventaris, waaronder het ontwerp of een ontwerpwijziging van de inventaris, de voorbereidende risico- en dreigingsanalyses en inschatting van kans op verwerkelijking van de risico’s bedoeld in [artikel 3.19, eerste lid, onderdeel b](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.4&artikel=3.19&z=2026-12-02&g=2026-12-02), en [artikel 3.20, eerste lid, onderdeel c](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.4&artikel=3.20&z=2026-12-02&g=2026-12-02), is vertrouwelijk.
 
 3. In afwijking van het eerste lid zijn gegevens als bedoeld in dat lid, die openbaar zijn gemaakt vóórafgaand aan het tijdstip van inwerkingtreding van dat lid, niet vertrouwelijk.
 
@@ -1286,7 +1286,7 @@ Een transmissie- of distributiesysteembeheerder informeert een aangeslotene zo s
 
 1. Iedere transmissie- en distributiesysteembeheerder en de transmissiesysteembeheerder voor elektriciteit op zee, legt de wijze waarop hij uitvoering geeft aan de maatregelen, bedoeld in [artikel 3.4, tweede lid, van het besluit](https://wetten.overheid.nl/jci1.3:c:BWBR0051745&artikel=3.4), vast.
 
-2. Iedere transmissie- en distributiesysteembeheerder en de transmissiesysteembeheerder voor elektriciteit op zee, voert een registratie van de aangewezen soorten gegevens, bedoeld in de [artikelen 3.19](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.4&artikel=3.19&z=2026-09-02&g=2026-09-02) en [3.20](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.4&artikel=3.20&z=2026-09-02&g=2026-09-02), die hij onder zich heeft.
+2. Iedere transmissie- en distributiesysteembeheerder en de transmissiesysteembeheerder voor elektriciteit op zee, voert een registratie van de aangewezen soorten gegevens, bedoeld in de [artikelen 3.19](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.4&artikel=3.19&z=2026-12-02&g=2026-12-02) en [3.20](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.4&artikel=3.20&z=2026-12-02&g=2026-12-02), die hij onder zich heeft.
 
 3. De registratie, bedoeld in het tweede lid, bevat in ieder geval eenieder die voor de uitvoering van zijn werkzaamheden toegang heeft tot deze aangewezen soorten gegevens of eenieder aan wie deze zijn verstrekt.
 
@@ -1354,7 +1354,7 @@ De datum, bedoeld in [artikel 3.66, eerste lid, van de wet](https://wetten.over
 
 ##### Artikel 3.25. voorwaardenscheppende, ondersteunende, controlerende en evaluerende processen
 
-De voorwaardenscheppende, ondersteunende, controlerende en evaluerende processen, bedoeld in [artikel 3.24, eerste lid, onderdeel a](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.6&artikel=3.24&z=2026-09-02&g=2026-09-02), zijn ten minste:
+De voorwaardenscheppende, ondersteunende, controlerende en evaluerende processen, bedoeld in [artikel 3.24, eerste lid, onderdeel a](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.6&artikel=3.24&z=2026-12-02&g=2026-12-02), zijn ten minste:
 
 - a. het vaststellen en registreren van de benodigde gegevens voor het monitoren van de kwaliteitsniveaus;
 
@@ -1412,7 +1412,7 @@ De voorwaardenscheppende, ondersteunende, controlerende en evaluerende processen
 
 - b. de kritische prestatie-indicatoren en streefwaardes, weergegeven per kwaliteitsaspect;
 
-- c. de realisatie per kalenderjaar ten aanzien van de kritische prestatie-indicatoren en streefwaardes ten opzichte van de vijf voorgaande jaren, waarbij de kritische prestatie-indicatoren, genoemd in de [artikelen 3.28](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.6&artikel=3.28&z=2026-09-02&g=2026-09-02) en [3.29](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.6&artikel=3.29&z=2026-09-02&g=2026-09-02), apart worden weergegeven;
+- c. de realisatie per kalenderjaar ten aanzien van de kritische prestatie-indicatoren en streefwaardes ten opzichte van de vijf voorgaande jaren, waarbij de kritische prestatie-indicatoren, genoemd in de [artikelen 3.28](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.6&artikel=3.28&z=2026-12-02&g=2026-12-02) en [3.29](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.6&artikel=3.29&z=2026-12-02&g=2026-12-02), apart worden weergegeven;
 
 - d. een weergave van de toestand van alle leidingen en daarmee verbonden hulpmiddelen ten behoeve van het transport van elektriciteit of gas, waarbij:
 
@@ -1420,7 +1420,7 @@ De voorwaardenscheppende, ondersteunende, controlerende en evaluerende processen
 
    - 2°. onderscheid wordt gemaakt tussen bedrijfsmiddelen en, indien van toepassing, druk- of spanningsniveaus;
 
-- e. een vermelding van de actualiteit en volledigheid van het bedrijfsmiddelenregister, zoals voorgeschreven in [artikel 3.25, onderdeel d](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.6&artikel=3.25&z=2026-09-02&g=2026-09-02);
+- e. een vermelding van de actualiteit en volledigheid van het bedrijfsmiddelenregister, zoals voorgeschreven in [artikel 3.25, onderdeel d](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.6&artikel=3.25&z=2026-12-02&g=2026-12-02);
 
 - f. de belangrijkste bestaande en toekomstige risico’s voor de kwaliteitsniveaus op de verschillende kwaliteitsaspecten die worden nagestreefd;
 
@@ -1430,7 +1430,7 @@ De voorwaardenscheppende, ondersteunende, controlerende en evaluerende processen
 
 - i. een beschrijving van de maatregelen voor het adresseren van de knelpunten, waarbij onderscheid wordt gemaakt tussen organisatorische en fysieke knelpunten;
 
-- j. een beschrijving van de systematiek waarmee knelpunten worden geanalyseerd, waarbij wordt aangegeven hoe de systematiek zich verhoudt tot de gehanteerde systematiek voor de analyse van knelpunten, bedoeld in [artikel 3.4](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.1&paragraaf=3.1.1&artikel=3.4&z=2026-09-02&g=2026-09-02);
+- j. een beschrijving van de systematiek waarmee knelpunten worden geanalyseerd, waarbij wordt aangegeven hoe de systematiek zich verhoudt tot de gehanteerde systematiek voor de analyse van knelpunten, bedoeld in [artikel 3.4](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.1&paragraaf=3.1.1&artikel=3.4&z=2026-12-02&g=2026-12-02);
 
 - k. de uitkomsten van de jaarlijkse beoordeling door de directie die vermeldt:
 
@@ -1448,7 +1448,7 @@ De voorwaardenscheppende, ondersteunende, controlerende en evaluerende processen
 
 2. Indien een transmissiesysteembeheerder zowel beheerder is van het transmissiesysteem voor elektriciteit op zee als van een ander systeem, wordt in het kwaliteitsplan informatie over het transmissiesysteem voor elektriciteit op zee zelfstandig weergegeven.
 
-3. Indien een transmissie- of distributiesysteembeheerder kritische prestatie-indicatoren hanteert in aanvulling op kritische prestatie-indicatoren die in de [artikelen 3.28](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.6&artikel=3.28&z=2026-09-02&g=2026-09-02) en [3.29](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.6&artikel=3.29&z=2026-09-02&g=2026-09-02) zijn genoemd, beschrijft de transmissie- of distributiesysteembeheerder in het kwaliteitsplan op welke wijze de uitkomst van de belangrijkste indicatoren wordt berekend.
+3. Indien een transmissie- of distributiesysteembeheerder kritische prestatie-indicatoren hanteert in aanvulling op kritische prestatie-indicatoren die in de [artikelen 3.28](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.6&artikel=3.28&z=2026-12-02&g=2026-12-02) en [3.29](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.6&artikel=3.29&z=2026-12-02&g=2026-12-02) zijn genoemd, beschrijft de transmissie- of distributiesysteembeheerder in het kwaliteitsplan op welke wijze de uitkomst van de belangrijkste indicatoren wordt berekend.
 
 ##### Artikel 3.28. kritische prestatie-indicatoren elektriciteit
 
@@ -1760,13 +1760,13 @@ De transmissiesysteembeheerder voor elektriciteit stelt het verslag op over de g
 | Hollandse Kust Zuid | Europlatform, Goeree, IJmuiden Ver, OWEZ | Hoek van Holland, IJmuiden |
 | Hollandse Kust Noord | IJmuiden Ver, K-13 | IJmuiden, De Kooy |
 
-2. Indien de op grond van [artikel 3.48](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.12&artikel=3.48&z=2026-09-02&g=2026-09-02) bepaalde windrichting tussen 0 en 180 graden is, wordt alleen gebruik gemaakt van de gegevens van meetstations op zee.
+2. Indien de op grond van [artikel 3.48](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.12&artikel=3.48&z=2026-12-02&g=2026-12-02) bepaalde windrichting tussen 0 en 180 graden is, wordt alleen gebruik gemaakt van de gegevens van meetstations op zee.
 
-3. Indien met betrekking tot de windsnelheid sprake is van onvoldoende beschikbaarheid van gegevens als bedoeld in [artikel 3.51](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.12&artikel=3.51&z=2026-09-02&g=2026-09-02), wordt de windsnelheid bepaald op basis van metingen van de windsnelheid door één of meerdere LiDAR-systemen binnen of nabij het desbetreffende windenergiegebied.
+3. Indien met betrekking tot de windsnelheid sprake is van onvoldoende beschikbaarheid van gegevens als bedoeld in [artikel 3.51](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.12&artikel=3.51&z=2026-12-02&g=2026-12-02), wordt de windsnelheid bepaald op basis van metingen van de windsnelheid door één of meerdere LiDAR-systemen binnen of nabij het desbetreffende windenergiegebied.
 
 ##### Artikel 3.46. nadere regels windsnelheid
 
-1. Voor het bepalen van de windsnelheid worden de windsnelheidsmetingen op basis van [artikel 3.45](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.12&artikel=3.45&z=2026-09-02&g=2026-09-02) verticaal geëxtrapoleerd tot de ashoogte van een windpark door middel van de volgende formule:
+1. Voor het bepalen van de windsnelheid worden de windsnelheidsmetingen op basis van [artikel 3.45](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.12&artikel=3.45&z=2026-12-02&g=2026-12-02) verticaal geëxtrapoleerd tot de ashoogte van een windpark door middel van de volgende formule:
 
 , waarin
 
@@ -1804,11 +1804,11 @@ Het productieprofiel van een windpark, bedoeld in [artikel 3.51, tweede en vier
 
 1. De windrichting wordt bepaald op basis van metingen van de windrichting door één of meerdere LiDAR-systemen die zijn gesitueerd binnen of nabij het desbetreffende windenergiegebied.
 
-2. Indien op basis van het eerste lid onvoldoende meetgegevens beschikbaar zijn, wordt de windrichting bepaald op basis van metingen van de windrichting van de meetstations, genoemd in [artikel 3.45, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.12&artikel=3.45&z=2026-09-02&g=2026-09-02).
+2. Indien op basis van het eerste lid onvoldoende meetgegevens beschikbaar zijn, wordt de windrichting bepaald op basis van metingen van de windrichting van de meetstations, genoemd in [artikel 3.45, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.12&artikel=3.45&z=2026-12-02&g=2026-12-02).
 
 ##### Artikel 3.49. nadere regels windrichting
 
-Voor het bepalen van de windrichting worden de op basis van [artikel 3.48](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.12&artikel=3.48&z=2026-09-02&g=2026-09-02) gemeten windrichtingen horizontaal geïnterpoleerd naar de locatie van het centrum van het desbetreffende windpark. Daarbij worden de gemeten windrichtingen gewogen naar de afstanden tussen de meetstations en de locatie van het platform van het transmissiesysteem voor elektriciteit op zee waarop het desbetreffende windpark is aangesloten, volgens de onderstaande formule:
+Voor het bepalen van de windrichting worden de op basis van [artikel 3.48](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.12&artikel=3.48&z=2026-12-02&g=2026-12-02) gemeten windrichtingen horizontaal geïnterpoleerd naar de locatie van het centrum van het desbetreffende windpark. Daarbij worden de gemeten windrichtingen gewogen naar de afstanden tussen de meetstations en de locatie van het platform van het transmissiesysteem voor elektriciteit op zee waarop het desbetreffende windpark is aangesloten, volgens de onderstaande formule:
 
 , waarin
 
@@ -1869,6 +1869,10 @@ Indien sprake is van onvoldoende gegevens als bedoeld in [artikel 3.51, vierde 
 
 De hoeveelheid elektriciteit die niet via het transmissiesysteem voor elektriciteit op zee getransporteerd kan worden voor windparken die tevens zijn ontsloten door middel van een interconnector, wordt bepaald door de beschikbare transportcapaciteit op die interconnector in mindering te brengen op de hoeveelheid elektriciteit die niet via het transmissiesysteem voor elektriciteit op zee kan worden getransporteerd, bedoeld in [artikel 3.51, vierde lid van het besluit](https://wetten.overheid.nl/jci1.3:c:BWBR0051745&artikel=3.51).
 
+##### Artikel 3.53a. discontovoet i
+
+De discontovoet i, bedoeld in [artikel 3.52, tweede en derde lid, van het besluit](https://wetten.overheid.nl/jci1.3:c:BWBR0051745&artikel=3.52), is 5,2% voor de kavels Gamma-A en Gamma B in windenergiegebied IJmuiden Ver.
+
 #### Afdeling 3.13. Overige bepalingen
 
 ##### Artikel 3.54. termijn erkenning gesloten systeem
@@ -1909,7 +1913,7 @@ De artikelen 15, eerste, tweede, derde en vijfde lid, 26, 27, 28, tweede en derd
 
 1. Een melding tot wijziging van zeggenschap als bedoeld in [artikel 6.3, eerste of tweede lid, van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0050714&artikel=6.3) geschiedt uiterlijk vier maanden voor de datum van de voorgenomen wijziging.
 
-2. Een melding als bedoeld in [artikel 6.3, eerste of tweede lid, van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0050714&artikel=6.3) wordt ingediend door middel van het formulier dat is opgenomen in [bijlage 3](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&bijlage=3&z=2026-09-02&g=2026-09-02) bij deze regeling.
+2. Een melding als bedoeld in [artikel 6.3, eerste of tweede lid, van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0050714&artikel=6.3) wordt ingediend door middel van het formulier dat is opgenomen in [bijlage 3](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&bijlage=3&z=2026-12-02&g=2026-12-02) bij deze regeling.
 
 3. De termijn voor het nemen van een beschikking, bedoeld in [artikel 6.3, derde lid, van de wet](https://wetten.overheid.nl/jci1.3:c:BWBR0050714&artikel=6.3) is vier maanden na de melding.
 
@@ -1983,7 +1987,7 @@ De minister stelt een projectbesluit vast, als bedoeld in [artikel 6.1, eerste 
 
    - 3°. de gemeenten Borsele, Terneuzen en Vlissingen;
 
-   - 4°. de havengebieden van Delfzijl en Eemshaven zoals opgenomen in [bijlage 4](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&bijlage=4&z=2026-09-02&g=2026-09-02) bij deze regeling.
+   - 4°. de havengebieden van Delfzijl en Eemshaven zoals opgenomen in [bijlage 4](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&bijlage=4&z=2026-12-02&g=2026-12-02) bij deze regeling.
 
 ### Hoofdstuk 5. Slotbepalingen
 
@@ -1991,9 +1995,9 @@ De minister stelt een projectbesluit vast, als bedoeld in [artikel 6.1, eerste 
 
 Deze regeling treedt in werking met ingang van 1 januari 2026, met uitzondering van:
 
-- a. de [artikelen 3.17, vierde lid, onderdeel a, en zesde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.3&artikel=3.17&z=2026-09-02&g=2026-09-02), en [3.18, zevende lid, onderdeel a](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.3&artikel=3.18&z=2026-09-02&g=2026-09-02), die in werking treden op 1 mei 2026;
+- a. de [artikelen 3.17, vierde lid, onderdeel a, en zesde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.3&artikel=3.17&z=2026-12-02&g=2026-12-02), en [3.18, zevende lid, onderdeel a](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=3&afdeling=3.3&artikel=3.18&z=2026-12-02&g=2026-12-02), die in werking treden op 1 mei 2026;
 
-- b. de [artikelen 2.36](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.3&artikel=2.36&z=2026-09-02&g=2026-09-02), [2.40](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.3&artikel=2.40&z=2026-09-02&g=2026-09-02) en [2.41](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.3&artikel=2.41&z=2026-09-02&g=2026-09-02) die in werking treden op 1 januari 2027.
+- b. de [artikelen 2.36](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.3&artikel=2.36&z=2026-12-02&g=2026-12-02), [2.40](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.3&artikel=2.40&z=2026-12-02&g=2026-12-02) en [2.41](https://wetten.overheid.nl/jci1.3:c:BWBR0051774&hoofdstuk=2&afdeling=2.3&artikel=2.41&z=2026-12-02&g=2026-12-02) die in werking treden op 1 januari 2027.
 
 ##### Artikel 5.2. citeertitel
 

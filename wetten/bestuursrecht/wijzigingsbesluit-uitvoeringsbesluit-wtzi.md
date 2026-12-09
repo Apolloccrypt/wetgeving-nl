@@ -9,7 +9,7 @@ laatste_update: 2008-01-01
 status: geldig
 toestand: 2008-01-01
 bron: "https://wetten.overheid.nl/BWBR0020380"
-opgehaald: 2026-10-08
+opgehaald: 2026-12-09
 ---
 
 # Besluit van 2 oktober 2006, houdende wijziging van het Uitvoeringsbesluit WTZi

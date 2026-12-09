@@ -9,7 +9,7 @@ laatste_update: 2008-12-31
 status: geldig
 toestand: 2008-12-31
 bron: "https://wetten.overheid.nl/BWBR0020830"
-opgehaald: 2026-10-08
+opgehaald: 2026-12-09
 ---
 
 # Wet van 14 december 2006, houdende wijziging van enkele belastingwetten en enige andere wetten (Belastingplan 2007)

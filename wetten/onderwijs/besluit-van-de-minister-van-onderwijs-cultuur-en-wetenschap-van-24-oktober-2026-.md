@@ -9,7 +9,7 @@ laatste_update: 2026-11-19
 status: geldig
 toestand: 2026-11-19
 bron: "https://wetten.overheid.nl/BWBR0053389"
-opgehaald: 2026-12-08
+opgehaald: 2026-12-09
 ---
 
 # Besluit van de Minister van Onderwijs, Cultuur en Wetenschap van 24 oktober 2026, nr. HO&S/1929451, tot aanwijzing van personen belast met het toezicht op de naleving van artikel 1.5 van de Wet studiefinanciering 2000

@@ -5,10 +5,11 @@ categorie: "Overig"
 soort: "beleidsregel"
 publicatiedatum: 2022-07-01
 laatste_update: 2022-07-01
-status: geldig
+status: vervallen
+vervallen_op: 2026-11-30
 toestand: 2022-07-01
 bron: "https://wetten.overheid.nl/BWBR0046816"
-opgehaald: 2026-11-01
+opgehaald: 2026-12-09
 ---
 
 # Aanwijzing geweldsaanwending opsporingsambtenaar

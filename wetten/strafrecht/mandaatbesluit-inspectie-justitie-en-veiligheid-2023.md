@@ -5,11 +5,12 @@ identifier: "BWBR0048431"
 categorie: "Overig"
 soort: "ministeriele-regeling"
 publicatiedatum: 2023-07-22
-laatste_update: 2024-06-28
-status: geldig
-toestand: 2024-06-28
+laatste_update: 2026-10-01
+status: vervallen
+vervallen_op: 2026-12-03
+toestand: 2026-10-01
 bron: "https://wetten.overheid.nl/BWBR0048431"
-opgehaald: 2026-11-03
+opgehaald: 2026-12-09
 ---
 
 # Besluit van de inspecteur-generaal van de Inspectie Justitie en Veiligheid van het Ministerie van Justitie en Veiligheid van 11 juli 2023, houdende verlening van ondermandaat en het doorgeven van volmacht en machtiging aan onder de inspecteur-generaal ressorterende ambtenaren (Mandaatbesluit Inspectie Justitie en Veiligheid 2023)
@@ -68,13 +69,13 @@ Van het ingevolge [artikel 1 van het Mandaatbesluit hoofden clusters Ministerie 
 
 ##### Artikel 3. Aanwijzing leidinggevende en doorgeven volmacht en machtiging
 
-1. Als leidinggevende in de zin van paragraaf 1.3 van de CAO Rijk, ten aanzien van de onder hun dienstonderdeel ressorterende ambtenaren, worden aangewezen en gevolmachtigd de functionarissen, genoemd in kolom 1 van [bijlage 1](https://wetten.overheid.nl/jci1.3:c:BWBR0048431&bijlage=1&z=2024-06-28&g=2024-06-28) bij dit besluit, voor zover het betreft de uitoefening van de bevoegdheden, vermeld in kolom 2 van die bijlage.
+1. Als leidinggevende in de zin van paragraaf 1.3 van de CAO Rijk, ten aanzien van de onder hun dienstonderdeel ressorterende ambtenaren, worden aangewezen en gevolmachtigd de functionarissen, genoemd in kolom 1 van [bijlage 1](https://wetten.overheid.nl/jci1.3:c:BWBR0048431&bijlage=1&z=2024-06-28&g=2026-10-01) bij dit besluit, voor zover het betreft de uitoefening van de bevoegdheden, vermeld in kolom 2 van die bijlage.
 
 2. Als leidinggevende in de zin van paragraaf 1.3 van de CAO Rijk, ten aanzien van de onder de afdeling Strategie en Communicatie ressorterende ambtenaren wordt de directeur van de directie Strategie, Kwaliteit en Bedrijfsvoering aangewezen en gevolmachtigd.
 
 ##### Artikel 4. Mandaten en volmachten voor het aangaan van financiële verplichtingen en het doen van uitgaven
 
-Als bevoegd om te beschikken over bedragen voor het aangaan van financiële verplichtingen en voor het verrichten van uitgaven, worden aangewezen de functionarissen, genoemd in kolom 1 van [bijlage 2](https://wetten.overheid.nl/jci1.3:c:BWBR0048431&bijlage=2&z=2024-06-28&g=2024-06-28) bij dit besluit voor zover het betreft de bedragen, genoemd in kolom 2 van die bijlage.
+Als bevoegd om te beschikken over bedragen voor het aangaan van financiële verplichtingen en voor het verrichten van uitgaven, worden aangewezen de functionarissen, genoemd in kolom 1 van [bijlage 2](https://wetten.overheid.nl/jci1.3:c:BWBR0048431&bijlage=2&z=2024-06-28&g=2026-10-01) bij dit besluit voor zover het betreft de bedragen, genoemd in kolom 2 van die bijlage.
 
 ##### Artikel 5. Mandaat en volmacht hoofdinspecteur-directeur BSH en afdelingsmanager afdeling Handhaving voor handhavingsbesluiten
 

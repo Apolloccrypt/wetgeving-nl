@@ -8,7 +8,7 @@ laatste_update: 2006-12-03
 status: geldig
 toestand: 2006-12-03
 bron: "https://wetten.overheid.nl/BWBR0020505"
-opgehaald: 2026-10-08
+opgehaald: 2026-12-09
 ---
 
 # Besluit vaststelling selectielijst neerslag handelingen beleidsterrein Relatienotabeleid vanaf 1974 (Minister van Financiën)

@@ -5,11 +5,11 @@ identifier: "BWBR0053470"
 categorie: "Milieu"
 soort: "ministeriele-regeling"
 publicatiedatum: 2026-11-21
-laatste_update: 2026-11-21
+laatste_update: 2026-11-27
 status: geldig
-toestand: 2026-11-21
+toestand: 2026-11-27
 bron: "https://wetten.overheid.nl/BWBR0053470"
-opgehaald: 2026-12-08
+opgehaald: 2026-12-09
 ---
 
 # Regeling van de Staatssecretaris van Landbouw, Visserij, Voedselzekerheid en Natuur van 21 november 2026, nr. WJZ/109149247, houdende specifieke maatregelen in de beschermings- en de bewakingszone in verband met de bestrijding van hoogpathogene aviaire influenza in Collendoorn (Regeling maatregelen beschermings- en bewakingszone hoogpathogene vogelgriep Collendoorn 2026)
@@ -20,9 +20,9 @@ opgehaald: 2026-12-08
 
 1. In deze regeling wordt verstaan onder:
 
-- *beschermingszone:* gebied als bedoeld in [artikel 2, eerste lid, onderdeel a](https://wetten.overheid.nl/jci1.3:c:BWBR0053470&hoofdstuk=1&artikel=2&z=2026-11-21&g=2026-11-21);
+- *beschermingszone:* gebied als bedoeld in [artikel 2, eerste lid, onderdeel a](https://wetten.overheid.nl/jci1.3:c:BWBR0053470&hoofdstuk=1&artikel=2&z=2026-11-27&g=2026-11-27);
 
-- *bewakingszone:* gebied als bedoeld in [artikel 2, eerste lid, onderdeel b](https://wetten.overheid.nl/jci1.3:c:BWBR0053470&hoofdstuk=1&artikel=2&z=2026-11-21&g=2026-11-21);
+- *bewakingszone:* gebied als bedoeld in [artikel 2, eerste lid, onderdeel b](https://wetten.overheid.nl/jci1.3:c:BWBR0053470&hoofdstuk=1&artikel=2&z=2026-11-27&g=2026-11-27);
 
 - *commercieel gehouden vogels:* pluimvee of in gevangenschap levende vogels die worden gekweekt of gehouden met de bedoeling geld te verdienen;
 
@@ -59,13 +59,13 @@ opgehaald: 2026-12-08
 
 1. Aangewezen worden:
 
-- a. als beschermingszone het gebied dat zich bevindt op en binnen de straal van 3 kilometer rondom de coördinaten, genoemd in [bijlage 1](https://wetten.overheid.nl/jci1.3:c:BWBR0053470&bijlage=1&z=2026-11-21&g=2026-11-21);
+- a. als beschermingszone het gebied dat zich bevindt op en binnen de straal van 3 kilometer rondom de coördinaten, genoemd in [bijlage 1](https://wetten.overheid.nl/jci1.3:c:BWBR0053470&bijlage=1&z=2026-11-27&g=2026-11-27);
 
-- b. als bewakingszone het gebied dat zich bevindt op en binnen de straal van 10 kilometer rondom de coördinaten, genoemd in [bijlage 1](https://wetten.overheid.nl/jci1.3:c:BWBR0053470&bijlage=1&z=2026-11-21&g=2026-11-21).
+- b. als bewakingszone het gebied dat zich bevindt op en binnen de straal van 10 kilometer rondom de coördinaten, genoemd in [bijlage 1](https://wetten.overheid.nl/jci1.3:c:BWBR0053470&bijlage=1&z=2026-11-27&g=2026-11-27).
 
-2. In de beschermingszone en de bewakingszone zijn de [artikelen 4 tot en met 29](https://wetten.overheid.nl/jci1.3:c:BWBR0053470&hoofdstuk=2&paragraaf=2.1&artikel=4&z=2026-11-21&g=2026-11-21) van toepassing, tenzij dit in een bepaling of een onderdeel daarvan anders is bepaald.
+2. In de beschermingszone en de bewakingszone zijn de [artikelen 4 tot en met 29](https://wetten.overheid.nl/jci1.3:c:BWBR0053470&hoofdstuk=2&paragraaf=2.1&artikel=4&z=2026-11-27&g=2026-11-27) van toepassing, tenzij dit in een bepaling of een onderdeel daarvan anders is bepaald.
 
-3. De [artikelen 12 tot en met 19](https://wetten.overheid.nl/jci1.3:c:BWBR0053470&hoofdstuk=2&paragraaf=2.1&artikel=12&z=2026-11-21&g=2026-11-21) zijn mede van toepassing op de verplaatsing van dieren of producten als bedoeld in die artikelen van een inrichting binnen de beschermingszone of de bewakingszone naar een inrichting buiten die gebieden.
+3. De [artikelen 12 tot en met 19](https://wetten.overheid.nl/jci1.3:c:BWBR0053470&hoofdstuk=2&paragraaf=2.1&artikel=12&z=2026-11-27&g=2026-11-27) zijn mede van toepassing op de verplaatsing van dieren of producten als bedoeld in die artikelen van een inrichting binnen de beschermingszone of de bewakingszone naar een inrichting buiten die gebieden.
 
 4. Voor zover in de zones, bedoeld in het eerste lid, uit hoofde van andere regelgeving voorschriften ter preventie of bestrijding van aviaire influenza gelden, zijn telkens de meest verstrekkende voorschriften van toepassing.
 
@@ -101,7 +101,7 @@ In het geval een verplaatsing van dieren of producten in de beschermingszone of 
 
 - c. de verzender de verplaatsing voorafgaand heeft gemeld aan de minister.
 
-4. Het verbod, bedoeld in het tweede lid, is niet van toepassing op de verplaatsing van vogels die gehouden zijn op inrichtingen buiten de bewakingszone, indien de vogels worden verplaatst naar Plukon Dedemsvaart met gebruikmaking van de route, beschreven in [bijlage 2](https://wetten.overheid.nl/jci1.3:c:BWBR0053470&bijlage=2&z=2026-11-21&g=2026-11-21), en is voldaan aan artikel 29, derde lid, van verordening (EU) nr. 2020/687, waarbij voor ‘beschermingszone’ wordt gelezen ‘bewakingszone’.
+4. Het verbod, bedoeld in het tweede lid, is niet van toepassing op de verplaatsing van vogels die gehouden zijn op inrichtingen buiten de bewakingszone, indien de vogels worden verplaatst naar Plukon Dedemsvaart met gebruikmaking van de route, beschreven in [bijlage 2](https://wetten.overheid.nl/jci1.3:c:BWBR0053470&bijlage=2&z=2026-11-27&g=2026-11-27), en is voldaan aan artikel 29, derde lid, van verordening (EU) nr. 2020/687, waarbij voor ‘beschermingszone’ wordt gelezen ‘bewakingszone’.
 
 ##### Artikel 5. Verplaatsen broedeieren
 
@@ -207,7 +207,7 @@ Het is toegestaan om monsters als bedoeld in artikel 22, zevende lid, van verord
 
 ##### Artikel 19. Verplaatsing vervoermiddel
 
-1. Het is verboden een vervoermiddel te verplaatsen dat is gebruikt of kennelijk bestemd is om te worden gebruikt voor het verplaatsen of het vervoer van dieren, producten of voorwerpen als bedoeld in de [artikelen 3 tot en met 18](https://wetten.overheid.nl/jci1.3:c:BWBR0053470&hoofdstuk=1&artikel=3&z=2026-11-21&g=2026-11-21).
+1. Het is verboden een vervoermiddel te verplaatsen dat is gebruikt of kennelijk bestemd is om te worden gebruikt voor het verplaatsen of het vervoer van dieren, producten of voorwerpen als bedoeld in de [artikelen 3 tot en met 18](https://wetten.overheid.nl/jci1.3:c:BWBR0053470&hoofdstuk=1&artikel=3&z=2026-11-27&g=2026-11-27).
 
 2. Het verbod, bedoeld in het eerste lid, is niet van toepassing op een vervoermiddel dat is gereinigd en ontsmet overeenkomstig een hygiëneprotocol.
 

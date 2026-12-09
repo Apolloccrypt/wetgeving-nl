@@ -1,13 +1,13 @@
 {
- "gegenereerd": "2026-12-08",
+ "gegenereerd": "2026-12-09",
  "geverifieerd": true,
- "bwb_regelingen": 47153,
- "bwb_geldend": 22390,
- "site_totaal": 22685,
- "site_geldend": 22389,
+ "bwb_regelingen": 47159,
+ "bwb_geldend": 22378,
+ "site_totaal": 22691,
+ "site_geldend": 22377,
  "dekkingsgraad": 1.0,
  "aantal_ontbrekend": 1,
- "aantal_ten_onrechte_geldig": 296,
+ "aantal_ten_onrechte_geldig": 314,
  "aantal_onbekend": 0,
  "ontbrekend": [
   {
@@ -114,6 +114,10 @@
    "titel": "Besluit van de Minister van Economische Zaken, de Minister van Onderwijs, Cultuur en Wetenschap, de Minister en Staatssecretaris van Verkeer en Waterstaat, het Algemeen Bestuur van NWO en het NWO Gebiedsbestuur Aard- en Levenswetenschappen van 8 juni 2009, nr. WJZ/9098704, houdende regels inzake mandaat, volmacht en machtiging aan de directeur NSO inzake aangelegenheden van het Netherlands Space Office (Besluit mandaat, volmacht en machtiging directeur NSO)"
   },
   {
+   "id": "BWBR0026690",
+   "titel": "Regeling van de Minister van Economische Zaken van 18 november 2009, nr. WJZ/9203919, tot aanwijzing van productie-installaties voor het opwekken van hernieuwbare elektriciteit met behulp van windenergie op zee als een subsidiabele categorie in het kader van de stimulering van duurzame energieproductie (Regeling windenergie op zee 2009)"
+  },
+  {
    "id": "BWBR0027522",
    "titel": "Besluit van de Minister van Volkshuisvesting, Ruimtelijke Ordening en Milieubeheer van 12 april 2010, nr. BJZ2010010749, houdende machtiging van ambtenaren tot het horen van belanghebbenden ingevolge Titel IV van de onteigeningswet (Besluit machtiging ambtenaren horen belanghebbenden Titel IV onteigeningswet)"
   },
@@ -202,6 +206,14 @@
    "titel": "Regeling van de Minister van Sociale Zaken en Werkgelegenheid van 21 april 2015, tot Besluit digitale vervanging personele archiefbescheiden SZW systeem cRMA van P-Direkt"
   },
   {
+   "id": "BWBR0036785",
+   "titel": "Regeling van de Minister van Economische Zaken van 30 juni 2015, nr. WJZ/15031513, tot aanwijzing van productie-installaties voor het opwekken van hernieuwbare elektriciteit met behulp van windenergie op zee als een subsidiabele categorie in het kader van de stimulering van duurzame energieproductie (Regeling windenergie op zee 2015)"
+  },
+  {
+   "id": "BWBR0036786",
+   "titel": "Regeling van de Minister van Economische Zaken van 30 juni 2015, nr. WJZ/15083277, houdende regels ter uitvoering van de Wet windenergie op zee (Uitvoeringsregeling windenergie op zee)"
+  },
+  {
    "id": "BWBR0037034",
    "titel": "Voorlopige voorziening tegemoetkoming inkomensderving als gevolg van ophoging AOW-leeftijd"
   },
@@ -246,6 +258,10 @@
    "titel": "Klachtenregeling Defensie"
   },
   {
+   "id": "BWBR0038221",
+   "titel": "Regeling van de Minister van Economische Zaken van 1 juli 2016, nr. WJZ/16097774, tot aanwijzing van productie-installaties voor het opwekken van hernieuwbare elektriciteit met behulp van windenergie op zee als een subsidiabele categorie voor 2016 in het kader van de stimulering van duurzame energieproductie (Regeling windenergie op zee 2016)"
+  },
+  {
    "id": "BWBR0038618",
    "titel": "Besluit beleidsregel naamgeving biociden en gewasbeschermingsmiddelen"
   },
@@ -258,12 +274,20 @@
    "titel": "Wet van 25 januari 2017 tot wijziging van de Huisvestingswet 2014, de Wet op de huurtoeslag, de Woningwet en enkele andere wetten teneinde daarin een aantal technische wijzigingen en een aantal wijzigingen met beperkte beleidsmatige gevolgen aan te brengen (Veegwet wonen)"
   },
   {
+   "id": "BWBR0039382",
+   "titel": "Regeling van de Minister van Economische Zaken van 24 maart 2017, nr. WJZ/17043557, tot wijziging van de Algemene uitvoeringsregeling stimulering duurzame energieproductie en de Uitvoeringsregeling windenergie op zee (aanpassing voorschriften inzake de aanvraag)"
+  },
+  {
    "id": "BWBR0039527",
    "titel": "Beleidsregels RCN-unit SZW uitvoering Wav BES"
   },
   {
    "id": "BWBR0040041",
    "titel": "Besluit van de directeur Eenheid Secretariaten Tuchtcolleges en Toetsingscommissies van 21 september 2017, kenmerk 1129617-163472-ESTT, houdende de verlening van ondervolmacht aan de secretariaatsmedewerkers van het bedrijfsbureau"
+  },
+  {
+   "id": "BWBR0040074",
+   "titel": "Regeling van de Minister van Economische Zaken van 13 oktober 2017, nr. WJZ/17122295, houdende nadere regels tot vergunningverlening windenergie op zee voor de kavels I en II van het windenergiegebied Hollandse Kust (zuid) (Regeling vergunningverlening windenergie op zee kavels I en II Hollandse Kust (zuid))"
   },
   {
    "id": "BWBR0040215",
@@ -320,6 +344,10 @@
   {
    "id": "BWBR0041536",
    "titel": "Besluit van 30 oktober 2018 tot aanwijzing van het CSIRT voor digitale diensten en tot vaststelling van het tijdstip van inwerkingtreding van de Wet en het Besluit beveiliging netwerk- en informatiesystemen"
+  },
+  {
+   "id": "BWBR0041607",
+   "titel": "Regeling van de Minister van Economische Zaken en Klimaat van 23 november 2018, nr. WJZ/18199760, houdende nadere regels tot vergunningverlening windenergie op zee voor de kavels III en IV van het windenergiegebied Hollandse Kust (zuid) (Regeling vergunningverlening windenergie op zee kavels III en IV Hollandse Kust (zuid))"
   },
   {
    "id": "BWBR0041819",
@@ -396,6 +424,10 @@
   {
    "id": "BWBR0042676",
    "titel": "Besluit van de waarnemend directeur van de Directie Internationale Zaken van 10 oktober 2019, kenmerk 1582184-195102-IZ, houdende het verlenen van ondervolmacht aan het afdelingshoofd Jeugd van de Programmadirectie Zorg en Jeugd in Caribisch Nederland i.o."
+  },
+  {
+   "id": "BWBR0043064",
+   "titel": "Regeling van de Minister van Economische Zaken en Klimaat van 13 december 2019, nr. WJZ/ 19201387, houdende nadere regels tot vergunningverlening windenergie op zee voor het kavel V van het windenergiegebied Hollandse Kust (noord) (Regeling vergunningverlening windenergie op zee kavel V Hollandse Kust (noord))"
   },
   {
    "id": "BWBR0043095",
@@ -650,6 +682,14 @@
    "titel": "Besluit van de Minister voor Rechtsbescherming van 30 november 2021, nr. BOACAT2021/046, strekkende tot aanwijzing van buitengewoon opsporingsambtenaren bij Sportvisserij Fryslân"
   },
   {
+   "id": "BWBR0046405",
+   "titel": "Regeling van de Minister voor Klimaat en Energie van 5 maart 2022, nr. WJZ/ 21196433, houdende regels inzake de vergunningverlening windenergiegebied Hollandse Kust (west) kavel VII (Regeling vergunningverlening windenergiegebied Hollandse Kust (west) kavel VII)"
+  },
+  {
+   "id": "BWBR0046407",
+   "titel": "Regeling van de Minister voor Klimaat en Energie van 5 maart 2022, nr. WJZ/ 21307522, houdende regels inzake de vergunningverlening windenergiegebied Hollandse Kust (west) kavel VI (Regeling vergunningverlening windenergiegebied Hollandse Kust (west) kavel VI)"
+  },
+  {
    "id": "BWBR0046496",
    "titel": "Beleidsregel van de Staatssecretaris van Infrastructuur en Waterstaat, van 21 februari 2022, nr. IENW/ILT-2022/12059, houdende vaststelling van beleid inzake de kwalificatie van verontreinigd papier-, kunststof- en metaalafval in verband met de bestuursrechtelijke handhaving van Verordening (EG) Nr. 1013/2006 van het Europees Parlement en Raad van 14 juni 2006 betreffende de overbrenging van afvalstoffen (PbEU 2006, L 190)"
   },
@@ -668,6 +708,10 @@
   {
    "id": "BWBR0046805",
    "titel": "Regeling van de Minister voor Primair en Voortgezet Onderwijs van 15 juni 2022, nr. 32713080, houdende regels voor subsidieverstrekking aan samenwerkingsverbanden voor het bereiken van niet-ingeschreven jongeren ten behoeve van de stimulering van hun ontwikkeling (Subsidieregeling Wel in Ontwikkeling)"
+  },
+  {
+   "id": "BWBR0046816",
+   "titel": "Aanwijzing geweldsaanwending opsporingsambtenaar"
   },
   {
    "id": "BWBR0046857",
@@ -754,6 +798,10 @@
    "titel": "Regeling van de Minister van Justitie en Veiligheid en de Minister voor Rechtsbescherming van 4 juli 2023, nr. 4605733, houdende regels met betrekking tot het verstrekken van een eenmalige specifieke uitkering ter voorkoming van jeugdcriminaliteit (Regeling specifieke uitkering ter voorkoming van jeugdcriminaliteit 2023)"
   },
   {
+   "id": "BWBR0048431",
+   "titel": "Besluit van de inspecteur-generaal van de Inspectie Justitie en Veiligheid van het Ministerie van Justitie en Veiligheid van 11 juli 2023, houdende verlening van ondermandaat en het doorgeven van volmacht en machtiging aan onder de inspecteur-generaal ressorterende ambtenaren (Mandaatbesluit Inspectie Justitie en Veiligheid 2023)"
+  },
+  {
    "id": "BWBR0048436",
    "titel": "Besluit van de Minister voor Klimaat en Energie en de Minister van Binnenlandse Zaken en Koninkrijksrelaties van 18 juli 2023, nr. 2023-0000029558, houdende instelling van het Burgerforum klimaat- en energiebeleid (Instellingsbesluit Burgerforum klimaat- en energiebeleid)"
   },
@@ -780,6 +828,14 @@
   {
    "id": "BWBR0049170",
    "titel": "Bestuursreglement werkwijze College voor de toelating van gewasbeschermingsmiddelen en biociden 2024"
+  },
+  {
+   "id": "BWBR0049179",
+   "titel": "Regeling van de Minister voor Klimaat en Energie van 12 december 2023, nr. WJZ/ 41336172, houdende regels inzake de vergunningverlening kavel Alpha in windenergiegebied IJmuiden Ver (Regeling vergunningverlening kavel Alpha in windenergiegebied IJmuiden Ver)"
+  },
+  {
+   "id": "BWBR0049182",
+   "titel": "Regeling van de Minister voor Klimaat en Energie van 12 december 2023, nr. WJZ/ 41337641, houdende regels inzake de vergunningverlening kavel Beta in windenergiegebied IJmuiden Ver (Regeling vergunningverlening kavel Beta in windenergiegebied IJmuiden Ver)"
   },
   {
    "id": "BWBR0049246",
@@ -944,6 +1000,10 @@
   {
    "id": "BWBR0050982",
    "titel": "Regeling commissie bezwaarschriften dekens 2025"
+  },
+  {
+   "id": "BWBR0051043",
+   "titel": "Regeling van de Minister van Klimaat en Groene Groei van 15 mei 2025, nr. WJZ/ 97895810, houdende regels inzake de vergunningverlening kavel I-A in windenergiegebied Nederwiek (Regeling vergunningverlening kavel I-A in windenergiegebied Nederwiek)"
   },
   {
    "id": "BWBR0051048",
@@ -1184,6 +1244,18 @@
   {
    "id": "BWBR0052956",
    "titel": "Beleidsregel budgettair kader Wlz 2026"
+  },
+  {
+   "id": "BWBR0053245",
+   "titel": "Regeling van de Staatssecretaris van Landbouw, Visserij, Voedselzekerheid en Natuur van 26 oktober 2026, nr. WJZ/108753673, houdende specifieke maatregelen in de beschermings- en de bewakingszone in verband met de bestrijding van hoogpathogene aviaire influenza in Lutjegast (Regeling maatregelen beschermings- en bewakingszone hoogpathogene vogelgriep Lutjegast 2026)"
+  },
+  {
+   "id": "BWBR0053254",
+   "titel": "Regeling van de Staatssecretaris van Landbouw, Visserij, Voedselzekerheid en Natuur van 27 oktober 2026, nr. WJZ/108769744, houdende specifieke maatregelen in de beschermings- en de bewakingszone in verband met de bestrijding van hoogpathogene aviaire influenza in Middelie (Regeling maatregelen beschermings- en bewakingszone hoogpathogene vogelgriep Middelie 2026)"
+  },
+  {
+   "id": "BWBR0053286",
+   "titel": "Regeling van de Staatssecretaris van Landbouw, Visserij, Voedselzekerheid en Natuur van 28 oktober 2026, nr. WJZ/108786347, houdende specifieke maatregelen in de beschermings- en de bewakingszone in verband met de bestrijding van hoogpathogene aviaire influenza in Grootegast (Regeling maatregelen beschermings- en bewakingszone hoogpathogene vogelgriep Grootegast 2026)"
   },
   {
    "id": "BWBV0004357",

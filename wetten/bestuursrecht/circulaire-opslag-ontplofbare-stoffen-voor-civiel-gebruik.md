@@ -8,7 +8,7 @@ laatste_update: 2006-07-26
 status: geldig
 toestand: 2006-07-26
 bron: "https://wetten.overheid.nl/BWBR0020120"
-opgehaald: 2026-10-08
+opgehaald: 2026-12-09
 ---
 
 # Circulaire opslag ontplofbare stoffen voor civiel gebruik

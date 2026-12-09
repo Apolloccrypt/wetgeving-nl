@@ -6,10 +6,11 @@ categorie: "Overig"
 soort: "ministeriele-regeling"
 publicatiedatum: 2015-12-01
 laatste_update: 2024-01-01
-status: geldig
+status: vervallen
+vervallen_op: 2026-12-01
 toestand: 2024-01-01
 bron: "https://wetten.overheid.nl/BWBR0036786"
-opgehaald: 2026-10-21
+opgehaald: 2026-12-09
 ---
 
 # Regeling van de Minister van Economische Zaken van 30 juni 2015, nr. WJZ/15083277, houdende regels ter uitvoering van de Wet windenergie op zee (Uitvoeringsregeling windenergie op zee)

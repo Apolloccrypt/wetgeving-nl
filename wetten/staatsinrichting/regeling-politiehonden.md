@@ -8,7 +8,7 @@ laatste_update: 2020-05-15
 status: geldig
 toestand: 2020-05-15
 bron: "https://wetten.overheid.nl/BWBR0019728"
-opgehaald: 2026-10-07
+opgehaald: 2026-12-09
 ---
 
 # Regeling politiehonden

@@ -8,7 +8,7 @@ laatste_update: 2006-12-20
 status: geldig
 toestand: 2006-12-20
 bron: "https://wetten.overheid.nl/BWBR0020767"
-opgehaald: 2026-10-08
+opgehaald: 2026-12-09
 ---
 
 # Regeling Instructie DBC-registratie

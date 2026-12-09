@@ -9,7 +9,7 @@ laatste_update: 2006-12-01
 status: geldig
 toestand: 2006-12-01
 bron: "https://wetten.overheid.nl/BWBR0020322"
-opgehaald: 2026-10-08
+opgehaald: 2026-12-09
 ---
 
 # Besluit vaststelling subsidieplafonds Fonds voor Podiumprogrammering en Marketing voor 2007

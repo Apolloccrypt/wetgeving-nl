@@ -10,7 +10,7 @@ status: vervallen
 vervallen_op: 2026-12-07
 toestand: 2021-12-08
 bron: "https://wetten.overheid.nl/BWBR0045988"
-opgehaald: 2026-12-08
+opgehaald: 2026-12-09
 ---
 
 # Besluit van de Minister voor Rechtsbescherming van 30 november 2021, nr. BOACAT2021/046, strekkende tot aanwijzing van buitengewoon opsporingsambtenaren bij Sportvisserij Fryslân

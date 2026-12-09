@@ -6,10 +6,11 @@ categorie: "Bestuursrecht"
 soort: "ministeriele-regeling"
 publicatiedatum: 2022-04-01
 laatste_update: 2022-04-01
-status: geldig
+status: vervallen
+vervallen_op: 2026-12-01
 toestand: 2022-04-01
 bron: "https://wetten.overheid.nl/BWBR0046407"
-opgehaald: 2026-10-31
+opgehaald: 2026-12-09
 ---
 
 # Regeling van de Minister voor Klimaat en Energie van 5 maart 2022, nr. WJZ/ 21307522, houdende regels inzake de vergunningverlening windenergiegebied Hollandse Kust (west) kavel VI (Regeling vergunningverlening windenergiegebied Hollandse Kust (west) kavel VI)

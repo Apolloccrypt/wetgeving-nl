@@ -8,7 +8,7 @@ laatste_update: 2006-07-06
 status: geldig
 toestand: 2006-07-06
 bron: "https://wetten.overheid.nl/BWBR0020005"
-opgehaald: 2026-10-07
+opgehaald: 2026-12-09
 ---
 
 # Besluit project afbouw IBS

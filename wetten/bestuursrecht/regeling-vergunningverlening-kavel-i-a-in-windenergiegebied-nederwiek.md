@@ -6,10 +6,11 @@ categorie: "Bestuursrecht"
 soort: "ministeriele-regeling"
 publicatiedatum: 2025-07-01
 laatste_update: 2025-07-01
-status: geldig
+status: vervallen
+vervallen_op: 2026-12-01
 toestand: 2025-07-01
 bron: "https://wetten.overheid.nl/BWBR0051043"
-opgehaald: 2026-11-07
+opgehaald: 2026-12-09
 ---
 
 # Regeling van de Minister van Klimaat en Groene Groei van 15 mei 2025, nr. WJZ/ 97895810, houdende regels inzake de vergunningverlening kavel I-A in windenergiegebied Nederwiek (Regeling vergunningverlening kavel I-A in windenergiegebied Nederwiek)

@@ -8,7 +8,7 @@ laatste_update: 2006-10-11
 status: geldig
 toestand: 2006-10-11
 bron: "https://wetten.overheid.nl/BWBR0020160"
-opgehaald: 2026-10-08
+opgehaald: 2026-12-09
 ---
 
 # Vaststellingsbesluit selectielijst neerslag handelingen beleidsterrein Exportbevordering, internationaal ondernemen en samenwerking vanaf 1945 (Minister van Financiën)

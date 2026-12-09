@@ -9,7 +9,7 @@ laatste_update: 2026-12-02
 status: geldig
 toestand: 2026-12-02
 bron: "https://wetten.overheid.nl/BWBR0053468"
-opgehaald: 2026-12-08
+opgehaald: 2026-12-09
 ---
 
 # Besluit van de Directeur-Generaal van de Dienst Justitiële Inrichtingen van 6 oktober 2026, kenmerk 8085431, inzake het aanwijzen van Stichting patiëntenvertrouwenspersonen als geprivilegieerde instantie

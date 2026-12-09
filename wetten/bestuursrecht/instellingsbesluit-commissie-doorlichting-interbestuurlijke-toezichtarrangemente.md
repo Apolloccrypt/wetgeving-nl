@@ -8,7 +8,7 @@ laatste_update: 2007-05-16
 status: geldig
 toestand: 2007-05-16
 bron: "https://wetten.overheid.nl/BWBR0020203"
-opgehaald: 2026-10-08
+opgehaald: 2026-12-09
 ---
 
 # Instellingsbesluit Commissie Doorlichting Interbestuurlijke Toezichtarrangementen

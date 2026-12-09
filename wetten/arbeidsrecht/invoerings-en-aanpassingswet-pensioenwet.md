@@ -9,7 +9,7 @@ laatste_update: 2019-01-01
 status: geldig
 toestand: 2019-01-01
 bron: "https://wetten.overheid.nl/BWBR0020828"
-opgehaald: 2026-10-08
+opgehaald: 2026-12-09
 ---
 
 # Wet van 7 december 2006 houdende invoering van de Pensioenwet (Invoerings- en aanpassingswet Pensioenwet)
