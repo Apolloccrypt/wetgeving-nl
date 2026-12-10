@@ -8,7 +8,7 @@ laatste_update: 2007-07-01
 status: geldig
 toestand: 2007-07-01
 bron: "https://wetten.overheid.nl/BWBR0021778"
-opgehaald: 2026-10-08
+opgehaald: 2026-12-10
 ---
 
 # Regeling termijnverlenging behandeling vergunningaanvragen overgangsregime Wet op het financieel toezicht

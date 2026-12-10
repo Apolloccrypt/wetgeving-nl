@@ -8,7 +8,7 @@ laatste_update: 2007-11-01
 status: geldig
 toestand: 2007-11-01
 bron: "https://wetten.overheid.nl/BWBR0022742"
-opgehaald: 2026-10-09
+opgehaald: 2026-12-10
 ---
 
 # Besluit vaststelling selectielijst neerslag handelingen beleidsterrein Buitensectorale Arbeidsvoorwaarden 1945 tot heden (Minister van Economische Zaken)

@@ -8,7 +8,7 @@ laatste_update: 2026-12-03
 status: geldig
 toestand: 2026-12-03
 bron: "https://wetten.overheid.nl/BWBR0053497"
-opgehaald: 2026-12-09
+opgehaald: 2026-12-10
 ---
 
 # Beleidsregel kostprijsonderzoek beschikbaarheidbijdrage tandheelkundige vervolgopleiding orthodontie (bronjaar 2025)

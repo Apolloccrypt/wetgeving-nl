@@ -10,7 +10,7 @@ status: vervallen
 vervallen_op: 2026-11-27
 toestand: 2026-11-19
 bron: "https://wetten.overheid.nl/BWBR0053286"
-opgehaald: 2026-12-09
+opgehaald: 2026-12-10
 ---
 
 # Regeling van de Staatssecretaris van Landbouw, Visserij, Voedselzekerheid en Natuur van 28 oktober 2026, nr. WJZ/108786347, houdende specifieke maatregelen in de beschermings- en de bewakingszone in verband met de bestrijding van hoogpathogene aviaire influenza in Grootegast (Regeling maatregelen beschermings- en bewakingszone hoogpathogene vogelgriep Grootegast 2026)

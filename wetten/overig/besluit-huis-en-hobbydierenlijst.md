@@ -5,11 +5,11 @@ identifier: "BWBR0049611"
 categorie: "Milieu"
 soort: "ministeriele-regeling"
 publicatiedatum: 2024-07-01
-laatste_update: 2025-06-21
+laatste_update: 2026-12-04
 status: geldig
-toestand: 2025-06-21
+toestand: 2026-12-04
 bron: "https://wetten.overheid.nl/BWBR0049611"
-opgehaald: 2026-11-05
+opgehaald: 2026-12-10
 ---
 
 # Besluit van de Minister van Landbouw, Natuur en Voedselkwaliteit van 17 april 2024, nr. WJZ/ 52639951, tot aanwijzing van diersoorten die gehouden mogen worden (Besluit huis- en hobbydierenlijst)
@@ -33,7 +33,7 @@ Als diersoorten als bedoeld in [artikel 2.2, eerste lid, van de Wet dieren](http
 | Ezel | Equus asinus |
 | Fret | Mustela putorius furo |
 | Geit | Capra aegagrus hircus |
-| Goudhamster | Mesocricetus auratus (forma domestica) |
+| Goudhamster | Mesocricetus auratus |
 | Grote Egyptische renmuis | Gerbillus pyramidum |
 | Harrington’s gerbil | Taterillus harringtoni |
 | Hond | Canis lupus familiaris |
@@ -73,7 +73,7 @@ Aan de volgende houders wordt vrijstelling verleend van het verbod, bedoeld in [
 
 ##### Artikel 3. Overgangsrecht voor het houden van dieren van niet aangewezen soorten
 
-1. Aan degene die op het moment van inwerkingtreding van dit besluit dieren houdt van een soort die niet is aangewezen in [artikel 1](https://wetten.overheid.nl/jci1.3:c:BWBR0049611&artikel=1&z=2025-06-21&g=2025-06-21), wordt vrijstelling verleend van het verbod, bedoeld in [artikel 2.2, eerste lid, van de Wet dieren](https://wetten.overheid.nl/jci1.3:c:BWBR0030250&artikel=2.2) voor het houden van de op dat moment gehouden dieren, en wanneer een dier op dat moment drachtig is, voor het houden van de desbetreffende nakomelingen van dat dier.
+1. Aan degene die op het moment van inwerkingtreding van dit besluit dieren houdt van een soort die niet is aangewezen in [artikel 1](https://wetten.overheid.nl/jci1.3:c:BWBR0049611&artikel=1&z=2026-12-04&g=2026-12-04), wordt vrijstelling verleend van het verbod, bedoeld in [artikel 2.2, eerste lid, van de Wet dieren](https://wetten.overheid.nl/jci1.3:c:BWBR0030250&artikel=2.2) voor het houden van de op dat moment gehouden dieren, en wanneer een dier op dat moment drachtig is, voor het houden van de desbetreffende nakomelingen van dat dier.
 
 2. De vrijstelling, bedoeld in het eerste lid, is uitsluitend van toepassing op dieren ten aanzien waarvan de houder een maatregel heeft getroffen om te voorkomen dat het zich voortplant.
 
@@ -83,7 +83,7 @@ Aan de volgende houders wordt vrijstelling verleend van het verbod, bedoeld in [
 
 ##### Artikel 4. Algemene vrijstelling voor het houden dieren van niet aangewezen soorten als productiedier en voor het houden van dieren voor vertoning
 
-1. Houders als bedoeld in [artikel 2, onderdeel a](https://wetten.overheid.nl/jci1.3:c:BWBR0049611&artikel=2&z=2025-06-21&g=2025-06-21), zijn tevens vrijgesteld van [artikel 2.3, eerste lid, van de Wet dieren](https://wetten.overheid.nl/jci1.3:c:BWBR0030250&artikel=2.3) en [artikel 4.2, eerste lid, van het Besluit houders van dieren](https://wetten.overheid.nl/jci1.3:c:BWBR0035217&artikel=4.2).
+1. Houders als bedoeld in [artikel 2, onderdeel a](https://wetten.overheid.nl/jci1.3:c:BWBR0049611&artikel=2&z=2026-12-04&g=2026-12-04), zijn tevens vrijgesteld van [artikel 2.3, eerste lid, van de Wet dieren](https://wetten.overheid.nl/jci1.3:c:BWBR0030250&artikel=2.3) en [artikel 4.2, eerste lid, van het Besluit houders van dieren](https://wetten.overheid.nl/jci1.3:c:BWBR0035217&artikel=4.2).
 
 2. Aan degenen die op het moment van inwerkingtreding van dit besluit dromedarissen (Camelus dromedarius) houden met het oog op de productie van die dieren afkomstige producten wordt vrijstelling verleend van het verbod, bedoeld in [artikel 2.2, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0030250&artikel=2.2), en het verbod, bedoeld in [artikel 2.3, eerste lid, van de Wet dieren](https://wetten.overheid.nl/jci1.3:c:BWBR0030250&artikel=2.3).
 

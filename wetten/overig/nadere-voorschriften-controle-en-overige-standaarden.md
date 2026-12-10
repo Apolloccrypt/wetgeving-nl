@@ -9,7 +9,7 @@ laatste_update: 2026-11-25
 status: geldig
 toestand: 2026-11-25
 bron: "https://wetten.overheid.nl/BWBR0049711"
-opgehaald: 2026-12-09
+opgehaald: 2026-12-10
 ---
 
 # Nadere voorschriften controle- en overige standaarden

@@ -7,18 +7,18 @@ laatste_update: 2024-02-15
 status: geldig
 toestand: 2024-02-15
 bron: "https://wetten.overheid.nl/BWBV0007040"
-opgehaald: 2026-11-17
+opgehaald: 2026-12-10
 ---
 
 # Verdrag van Ljubljana-Den Haag inzake internationale samenwerking bij de opsporing en vervolging van genocide, misdrijven tegen de menselijkheid, oorlogsmisdrijven en andere internationale misdrijven
 
-*Preamble The States Parties to this Convention Recalling that the international crimes to which this Convention applies are among the most serious crimes of concern to the international community as a whole, Emphasizing that fighting impunity for these crimes is essential for peace, stability, justice and the rule of law, Stressing that States have the primary responsibility to investigate the international crimes to which this Convention applies and to prosecute the alleged offenders of the crimes in question and that they must take all necessary legislative and executive measures to that effect, affirming their willingness to foster conditions allowing States to assume fully that primary responsibility, Striving to pursue the development of international law to fight against impunity for the crime of genocide, crimes against humanity, war crimes and other international crimes, Reaffirming the rights, obligations and responsibilities of States under international law, including international humanitarian law, international human rights law and international refugee law and the principle of non-refoulement as contained therein, Recognizing the rights of victims, witnesses and other persons in relation to the international crimes to which this Convention applies, the vital part they play in the judicial process and the need to protect their physical and psychological well-being and to adopt a survivor-centered approach as well as to provide access to justice and adequate redress, including through reparative justice where appropriate, Recognizing also the right of alleged offenders to fair treatment at all stages of proceedings, Observing that investigating and prosecuting these international crimes often involves suspects, witnesses, evidence or assets located outside the territory of the State that is conducting the investigation or prosecution, Acknowledging that the effective investigation and prosecution of these international crimes at the national level must be ensured by enhancing international cooperation, Recognizing that international cooperation in criminal matters in accordance with international obligations and domestic law is a cornerstone of continued efforts by States in their fight against impunity, and encouraging the continuation and reinforcement of such efforts at all levels, Recalling the principles of sovereign equality and territorial integrity of States and the principle of non-intervention in the internal affairs of other States, Taking note with appreciation of existing customary international law and provisions under multilateral instruments that seek to fight against impunity for the crime of genocide, crimes against humanity and war crimes, including, inter alia, the Convention on the Prevention and Punishment of the Crime of Genocide, the Geneva Convention for the Amelioration of the Condition of the Wounded and Sick in Armed Forces in the Field, the Geneva Convention for the Amelioration of the Condition of Wounded, Sick and Shipwrecked Members of Armed Forces at Sea, the Geneva Convention relative to the Treatment of Prisoners of War, the Geneva Convention relative to the Protection of Civilian Persons in Time of War, and the additional protocols thereto, the Convention for the Protection of Cultural Property in the Event of Armed Conflict and the additional protocols thereto, and the Rome Statute of the International Criminal Court, Mindful that during the 20th and 21st centuries millions of people have been victims of unimaginable atrocities that deeply shock the conscience of humanity, Determined to investigate and prosecute in a more effective manner the international crimes to which this Convention applies and recognizing the need to strengthen the international legal framework for cooperation to this end, Have agreed as follows:*
+*Preamble The States Parties to this Convention Recalling that the international crimes to which this Convention applies are among the most serious crimes of concern to the international community as a whole, Emphasizing that fighting impunity for these crimes is essential for peace, stability, justice and the rule of law, Stressing that States have the primary responsibility to investigate the international crimes to which this Convention applies and to prosecute the alleged offenders of the crimes in question and that they must take all necessary legislative and executive measures to that effect, affirming their willingness to foster conditions allowing States to assume fully that primary responsibility, Striving to pursue the development of international law to fight against impunity for the crime of genocide, crimes against humanity, war crimes and other international crimes, Reaffirming the rights, obligations and responsibilities of States under international law, including international humanitarian law, international human rights law and international refugee law and the principle of non-refoulement as contained therein, Recognizing the rights of victims, witnesses and other persons in relation to the international crimes to which this Convention applies, the vital part they play in the judicial process and the need to protect their physical and psychological well-being and to adopt a survivor-centered approach as well as to provide access to justice and adequate redress, including through reparative justice where appropriate, Recognizing also the right of alleged offenders to fair treatment at all stages of proceedings, Observing that investigating and prosecuting these international crimes often involves suspects, witnesses, evidence or assets located outside the territory of the State that is conducting the investigation or prosecution, Acknowledging that the effective investigation and prosecution of these international crimes at the national level must be ensured by enhancing international cooperation, Recognizing that international cooperation in criminal matters in accordance with international obligations and domestic law is a cornerstone of continued efforts by States in their fight against impunity, and encouraging the continuation and reinforcement of such efforts at all levels, Recalling the principles of sovereign equality and territorial integrity of States and the principle of non-intervention in the internal affairs of other States, Taking note with appreciation of existing customary international law and provisions under multilateral instruments that seek to fight against impunity for the crime of genocide, crimes against humanity and war crimes, including, inter alia, the Convention on the Prevention and Punishment of the Crime of Genocide, the Geneva Convention for the Amelioration of the Condition of the Wounded and Sick in Armed Forces in the Field, the Geneva Convention for the Amelioration of the Condition of Wounded, Sick and Shipwrecked Members of Armed Forces at Sea, theGeneva Convention relative to the Treatment of Prisoners of War, the Geneva Convention relative to the Protection of Civilian Persons in Time of War, and the additional protocols thereto, the Convention for the Protection of Cultural Property in the Event of Armed Conflict and the additional protocols thereto, and theRome Statute of the International Criminal Court, Mindful that during the 20th and 21st centuries, millions of people have been victims of unimaginable atrocities that deeply shock the conscience of humanity, Determined to investigate and prosecute in a more effective manner the international crimes to which this Convention applies and recognizing the need to strengthen the international legal framework for cooperation to this end, Have agreed as follows:*
 
 ### PART I. GENERAL PROVISIONS
 
 ##### Article 1. Objective of this Convention
 
-The objective of this Convention is to facilitate international cooperation in criminal matters between States Parties with a view to strengthening the fight against impunity for the crime of genocide, crimes against humanity, war crimes, and, where applicable, other international crimes.
+The objective of this Convention is to facilitate international cooperation in criminal matters between States Parties, with a view to strengthening the fight against impunity for the crime of genocide, crimes against humanity, war crimes, and, where applicable, other international crimes.
 
 ##### Article 2. Scope of this Convention
 
@@ -32,7 +32,7 @@ Nothing in this Convention shall be interpreted as limiting or prejudicing in an
 
 ##### Article 4. Relation with other agreements
 
-Nothing in this Convention shall prevent States Parties that have concluded other agreements, or have in any other manner established relations between themselves, in respect of a subject-matter within the scope of this Convention from applying such agreements or from conducting their relations accordingly, in place of this Convention, if that facilitates their cooperation.
+Nothing in this Convention shall prevent States Parties that have concluded other agreements, or have in any other manner established relations between themselves, in respect of a subject-matter within the scope of this Convention, from applying such agreements or from conducting their relations accordingly, in place of this Convention, if that facilitates their cooperation.
 
 ##### Article 5. Definitions of international crimes
 
@@ -74,23 +74,23 @@ Nothing in this Convention shall prevent States Parties that have concluded othe
 
 3. For the purposes of paragraph 2:
 
-- a) “Attack directed against any civilian population” means a course of conduct involving the multiple commission of acts referred to in paragraph 2 against any civilian population, pursuant to or in furtherance of a State or organizational policy to commit such attack;
+- a) „Attack directed against any civilian population” means a course of conduct involving the multiple commission of acts referred to in paragraph 2 against any civilian population, pursuant to or in furtherance of a State or organizational policy to commit such attack;
 
-- b) “Extermination” includes the intentional infliction of conditions of life, inter alia the deprivation of access to food and medicine, calculated to bring about the destruction of part of a population;
+- b) „Extermination” includes the intentional infliction of conditions of life, inter alia the deprivation of access to food and medicine, calculated to bring about the destruction of part of a population;
 
-- c) “Enslavement” means the exercise of any or all of the powers attaching to the right of ownership over a person and includes the exercise of such power in the course of trafficking in persons, in particular women and children;
+- c) „Enslavement” means the exercise of any or all of the powers attaching to the right of ownership over a person and includes the exercise of such power in the course of trafficking in persons, in particular women and children;
 
-- d) “Deportation or forcible transfer of population” means forced displacement of the persons concerned by expulsion or other coercive acts from the area in which they are lawfully present, without grounds permitted under international law;
+- d) „Deportation or forcible transfer of population” means forced displacement of the persons concerned by expulsion or other coercive acts from the area in which they are lawfully present, without grounds permitted under international law;
 
-- e) “Torture” means the intentional infliction of severe pain or suffering, whether physical or mental, upon a person in the custody or under the control of the accused; except that torture shall not include pain or suffering arising only from, inherent in or incidental to, lawful sanctions;
+- e) „Torture” means the intentional infliction of severe pain or suffering, whether physical or mental, upon a person in the custody or under the control of the accused; except that torture shall not include pain or suffering arising only from, inherent in or incidental to, lawful sanctions;
 
-- f) “Forced pregnancy” means the unlawful confinement of a woman forcibly made pregnant, with the intent of affecting the ethnic composition of any population or carrying out other grave violations of international law. This definition shall not in any way be interpreted as affecting domestic laws relating to pregnancy;
+- f) „Forced pregnancy” means the unlawful confinement of a woman forcibly made pregnant, with the intent of affecting the ethnic composition of any population or carrying out other grave violations of international law. This definition shall not in any way be interpreted as affecting domestic laws relating to pregnancy;
 
-- g) “Persecution” means the intentional and severe deprivation of fundamental rights contrary to international law by reason of the identity of the group or collectivity;
+- g) „Persecution” means the intentional and severe deprivation of fundamental rights contrary to international law by reason of the identity of the group or collectivity;
 
-- h) “The crime of apartheid” means inhumane acts of a character similar to those referred to in paragraph 2, committed in the context of an institutionalized regime of systematic oppression and domination by one racial group over any other racial group or groups and committed with the intention of maintaining that regime;
+- h) „The crime of apartheid” means inhumane acts of a character similar to those referred to in paragraph 2, committed in the context of an institutionalized regime of systematic oppression and domination by one racial group over any other racial group or groups and committed with the intention of maintaining that regime;
 
-- i) “Enforced disappearance of persons” means the arrest, detention or abduction of persons by, or with the authorization, support or acquiescence of, a State or a political organization, followed by a refusal to acknowledge that deprivation of freedom or to give information on the fate or whereabouts of those persons, with the intention of removing them from the protection of the law for a prolonged period of time.
+- i) „Enforced disappearance of persons” means the arrest, detention or abduction of persons by, or with the authorization, support or acquiescence of, a State or a political organization, followed by a refusal to acknowledge that deprivation of freedom or to give information on the fate or whereabouts of those persons, with the intention of removing them from the protection of the law for a prolonged period of time.
 
 4. For the purposes of this Convention, “war crimes” means:
 
@@ -182,7 +182,7 @@ Nothing in this Convention shall prevent States Parties that have concluded othe
 
    - (ii) Intentionally directing attacks against buildings, material, medical units and transport, and personnel using the distinctive emblems of the Geneva Conventions in conformity with international law;
 
-   - (iii) Intentionally directing attacks against personnel, installations, material, units or vehicles involved in a humanitarian assistance or peacekeeping mission in accordance with the [Charter of the United Nations](https://wetten.overheid.nl/BWBV0004143), as long as they are entitled to the protection given to civilians or civilian objects under the international law of armed conflict;
+   - (iii) Intentionally directing attacks against personnel, installations, material, units or vehicles involved in a humanitarian assistance or peacekeeping mission in accordance with the Charter of the United Nations, as long as they are entitled to the protection given to civilians or civilian objects under the international law of armed conflict;
 
    - (iv) Intentionally directing attacks against buildings dedicated to religion, education, art, science or charitable purposes, historic monuments, hospitals and places where the sick and wounded are collected, provided they are not military objectives;
 
@@ -204,7 +204,7 @@ Nothing in this Convention shall prevent States Parties that have concluded othe
 
 - f) Paragraph 4, subparagraph (e), applies to armed conflicts not of an international character and thus does not apply to situations of internal disturbances and tensions, such as riots, isolated and sporadic acts of violence or other acts of a similar nature. It applies to armed conflicts that take place in the territory of a State when there is protracted armed conflict between governmental authorities and organized armed groups or between such groups.
 
-5. Nothing in paragraph 4, subparagraphs (c) and (e), shall affect the responsibility of a Government to maintain or reestablish law and order in the State or to defend the unity and territorial integrity of the State, by all legitimate means.
+5. Nothing in paragraph 4, subparagraphs (c) and (e) shall affect the responsibility of a Government to maintain or reestablish law and order in the State or to defend the unity and territorial integrity of the State, by all legitimate means.
 
 6. For the purposes of this Convention, the crimes to which this Convention applies shall not be considered as political crimes, as crimes connected with a political crime or as crimes inspired by political motives.
 
@@ -212,9 +212,9 @@ Nothing in this Convention shall prevent States Parties that have concluded othe
 
 Without prejudice to [article 2](https://wetten.overheid.nl/BWBV0007040), States Parties may agree to apply this Convention to any request that refers to conduct to which all of the following conditions apply:
 
-- a) The conduct is a crime of genocide, crime against humanity, war crime, crime of aggression, torture or enforced disappearance under international law;
+- a) The conduct is a crime of genocide, a crime against humanity, a war crime, a crime of aggression, torture or enforced disappearance under international law;
 
-- b) The conduct is a crime of genocide, crime against humanity, war crime, crime of aggression, torture or enforced disappearance under the domestic law of the requesting State Party;
+- b) The conduct is a crime of genocide, a crime against humanity, a war crime, a crime of aggression, torture or enforced disappearance under the domestic law of the requesting State Party;
 
 - c) The conduct is an extraditable offence under the domestic law of the requested State Party.
 
@@ -238,7 +238,7 @@ Without prejudice to [article 2](https://wetten.overheid.nl/BWBV0007040), States
 
 - b) When the victim is a national of that State.
 
-3. Each State Party shall likewise take such measures as may be necessary to establish its jurisdiction over such crimes in cases where the alleged offender is present in any territory under its jurisdiction and it does not extradite the alleged offender to any of the States referred to in paragraphs 1 or 2, or surrender the alleged offender to a competent international criminal court or tribunal.
+3. Each State Party shall likewise take such measures as may be necessary to establish its jurisdiction over such crimes in cases where the alleged offender is present in any territory under its jurisdiction and it does not extradite the alleged offender to any of the States referred to in paragraphs 1 or 2 or surrender the alleged offender to an international criminal court or tribunal whose jurisdiction it has recognized.
 
 4. This Convention does not exclude any criminal jurisdiction exercised in accordance with domestic law.
 
@@ -262,13 +262,13 @@ For the purposes of this Convention, the crimes to which this Convention applies
 
 ##### Article 13. Preliminary measures
 
-1. Upon being satisfied, after an examination of information available to it, that the circumstances so warrant, any State Party in whose territory a person alleged to have committed a crime to which it applies this Convention in accordance with [article 2](https://wetten.overheid.nl/BWBV0007040) is present shall take the person into custody or take other legal measures to ensure the person's presence, in accordance with its domestic law. The custody and other legal measures may be continued only for such time as is necessary to enable any criminal, extradition or surrender proceedings to be instituted.
+1. Upon being satisfied, after an examination of information available to it, that the circumstances so warrant, any State Party in whose territory a person, alleged to have committed a crime to which it applies this Convention in accordance with [article 2](https://wetten.overheid.nl/BWBV0007040), is present shall take the person into custody or take other legal measures to ensure the person's presence, in accordance with its domestic law. The custody and other legal measures may be continued only for such time as is necessary to enable any criminal, extradition or surrender proceedings to be instituted.
 
 2. Such State Party shall immediately make a preliminary inquiry into the facts.
 
 3. Any person in custody pursuant to paragraph 1 shall be assisted in communicating immediately with the nearest appropriate representative of the State of which the person is a national, or, if the person is stateless, with the representative of the State where the person habitually resides.
 
-4. When a State Party, pursuant to the provisions of this article, has taken a person into custody, it shall immediately notify the States Parties referred to in [article 8, paragraphs 1 and 2](https://wetten.overheid.nl/BWBV0007040), of the fact that such a person is in custody and of the circumstances which warrant the person's detention. The State Party which makes the preliminary inquiry contemplated in paragraph 2 shall, as appropriate, promptly report its findings to said States Parties and shall indicate whether it intends to exercise jurisdiction.
+4. When a State Party, pursuant to the provisions of this article, has taken a person into custody, it shall immediately notify the States Parties referred to in [article 8, paragraphs 1 and 2](https://wetten.overheid.nl/BWBV0007040) of the fact that such a person is in custody and of the circumstances which warrant the person's detention. The State Party which makes the preliminary inquiry contemplated in paragraph 2 shall, as appropriate, promptly report its findings to said States Parties and shall indicate whether it intends to exercise jurisdiction.
 
 ##### Article 14. Aut dedere, aut iudicare
 
@@ -290,29 +290,29 @@ For the purposes of this Convention, the crimes to which this Convention applies
 
 ##### Article 16. Use and protection of personal data
 
-1. States Parties shall ensure that personal data transferred from one State Party to another shall be used only for the purpose for which it was transferred. Personal data shall not be used for any incompatible purpose. Personal data shall not be transferred to any third State or international organization without prior approval of the State Party which initially transferred the personal data. The State Party which initially transferred the personal data may specify terms that the requesting State Party must respect in connection with any onward transfer.
+1. States Parties shall ensure that personal data transferred from one State Party to another shall be used only for the purpose for which they were transferred. Personal data shall not be used for any incompatible purpose. Personal data shall not be transferred to any third State or international organization without prior approval of the State Party which initially transferred the personal data. The State Party which initially transferred the personal data may specify terms that the requesting State Party must respect in connection with any onward transfer.
 
-2. Where the requested State Party has imposed special conditions on the use of personal data it has provided, the requesting State Party shall upon request from the requested State Party provide information on the use that has been made of the personal data.
+2. Where the requested State Party has imposed special conditions on the use of personal data it has provided, the requesting State Party shall, upon request of the requested State Party, provide information on the use that has been made of the personal data.
 
-3. Where, following disclosure to the requesting State Party, the requested State Party becomes aware of circumstances that may cause it to seek an additional condition in a particular case, a central authority of the requested State Party may consult with a central authority of the requesting State Party to determine the extent to which the personal data can be protected.
+3. Where, following disclosure of data to the requesting State Party, the requested State Party becomes aware of circumstances that may cause it to seek an additional condition in a particular case, a central authority of the requested State Party may consult with a central authority of the requesting State Party to determine the extent to which the personal data can be protected.
 
-4. States Parties shall transfer accurate personal data to each other. If it appears that incorrect personal data has been transferred or if it appears that personal data should not have been transferred by the requested or requesting State Party, the State Party concerned shall immediately be notified to this effect. The State Party concerned shall correct or delete the personal data without delay, unless it is needed for the purposes of paragraphs 8 and 9.
+4. States Parties shall transfer accurate personal data to each other. If it appears that incorrect personal data have been transferred or if it appears that personal data should not have been transferred by the requested or requesting State Party, the State Party concerned shall immediately be notified to this effect. The State Party concerned shall correct or delete the personal data without delay, unless they are needed for the purposes of paragraphs 8 and 9.
 
-5. Upon request, the person concerned shall be informed about any transferred personal data relating to that person and about the purpose of its intended use. However, this information may be withheld in order to avoid prejudicing the prevention, detection, investigation or prosecution of crimes.
+5. Upon request, the person concerned shall be informed about any transferred personal data relating to that person and about the purpose of their intended use. However, this information may be withheld in order to avoid prejudicing the prevention, detection, investigation or prosecution of crimes.
 
-6. The transferred personal data shall be erased or anonymized by the requesting State Party as soon as it is no longer required for the purpose for which it has been transferred, except where retaining the personal data is required to exercise the rights referred to in paragraphs 8 and 9.
+6. The personal data transferred shall be erased or anonymized by the requesting State Party as soon as they are no longer required for the purpose for which they were transferred, except where retaining the personal data is required in order to exercise the rights referred to in paragraphs 8 and 9.
 
-7. The receiving State Party shall ensure appropriate protection of the personal data received from accidental loss, accidental or unlawful destruction or alteration and unauthorized disclosure, unauthorized access and any other unauthorized processing.
+7. The receiving State Party shall ensure that the personal data received are appropriately protected against accidental loss, accidental or unlawful destruction or alteration and unauthorized disclosure, unauthorized access and any other unauthorized processing.
 
 8. For the purposes of this Convention, States Parties shall ensure that any person concerned by a transfer of data is entitled to obtain access to, rectification of or erasure of their personal data from the State Party which transmitted the data or the State Party which received the data. The exercise of this right may be limited if it would compromise one of the purposes mentioned in paragraph 1 or the exercise of the rights and freedoms of other persons.
 
 9. States Parties shall ensure that the persons concerned are entitled to seek an effective remedy for the violation of any obligation contained in this article.
 
-10. The requested State Party shall not be obliged to transfer personal data if the domestic law applicable to it prohibits transfer or if it has reason to assume that the legitimate interests of the person concerned would be adversely affected by such transfer.
+10. The requested State Party shall not be obliged to transfer personal data if the applicable domestic law prohibits such transfer or if it has reason to assume that the legitimate interests of the person concerned would be adversely affected by such transfer.
 
 ##### Article 17. Spontaneous exchange of information
 
-1. Without prejudice to its domestic law, a State Party may, without prior request, transmit information relating to the crimes to which it applies this Convention to another State Party where the former State Party believes that such information could assist the latter State Party in undertaking or successfully concluding inquiries and criminal proceedings, or could result in a request formulated by the latter State Party in accordance with this Convention. Without prejudice to more favorable conditions in other legal instruments, the spontaneous exchange of information shall take place through the competent authorities of the States Parties concerned.
+1. Without prejudice to its domestic law, a State Party may, without prior request, transmit information, relating to the crimes to which it applies this Convention, to another State Party, if the former State Party believes that such information could assist the latter State Party in undertaking or successfully concluding inquiries and criminal proceedings, or could result in a request formulated by the latter State Party in accordance with this Convention. Without prejudice to more favorable conditions in other legal instruments, the spontaneous exchange of information shall take place through the competent authorities of the States Parties concerned.
 
 2. The transmission of information pursuant to paragraph 1 shall be without prejudice to inquiries and criminal proceedings in the providing State Party.
 
@@ -326,7 +326,7 @@ For the purposes of this Convention, the crimes to which this Convention applies
 
 1. The ordinary costs of executing a request pursuant to this Convention shall be borne by the requested State Party, unless otherwise determined in this Convention or otherwise agreed by the States Parties concerned. If expenses of a substantial or extraordinary nature are or will be required to fulfil the request, the States Parties concerned shall consult to determine the terms and conditions under which the request shall be executed, as well as the manner in which the costs shall be borne.
 
-2. The following costs shall be borne or reimbursed by the requesting State Party, unless the requested State Party waives the reimbursement of all or some of these expenses:
+2. The following costs shall be borne or reimbursed by the requesting State Party, unless the requested State Party waives the reimbursement of all or some of these costs:
 
 - a) The costs incurred by the attendance of experts in the territory of the requested State Party;
 
@@ -346,13 +346,13 @@ For the purposes of this Convention, the crimes to which this Convention applies
 
 For the purposes of this Convention:
 
-- a) “Confiscation”, which includes forfeiture where applicable, shall mean the permanent deprivation of property by order of a court or other competent authority;
+- a) „Confiscation”, which includes forfeiture where applicable, shall mean the permanent deprivation of property by order of a court or other competent authority;
 
-- b) “Freezing” or “seizure” shall mean temporarily prohibiting the transfer, conversion, disposition or movement of property or temporarily assuming custody or control of property on the basis of an order issued by a court or other competent authority;
+- b) „Freezing” or “seizure” shall mean temporarily prohibiting the transfer, conversion, disposition or movement of property or temporarily assuming custody or control of property on the basis of an order issued by a court or other competent authority;
 
-- c) “Proceeds of crime” shall mean any property derived from or obtained, directly or indirectly, through the commission of a crime to which this Convention applies;
+- c) „Proceeds of crime” shall mean any property derived from or obtained, directly or indirectly, through the commission of a crime to which this Convention applies;
 
-- d) “Property” shall mean assets of every kind, whether corporeal or incorporeal, movable or immovable, tangible or intangible, and legal documents or instruments evidencing title to, or interest in, such assets.
+- d) „Property” shall mean assets of every kind, whether corporeal or incorporeal, movable or immovable, tangible or intangible, and legal documents or instruments evidencing title to, or interest in, such assets.
 
 ### PART II. CENTRAL AUTHORITIES AND COMMUNICATION
 
@@ -366,7 +366,7 @@ For the purposes of this Convention:
 
 4. At the request of one or more States Parties, consultations may be held among central authorities on matters related to the application of this Convention.
 
-5. Each State shall notify its designation of one or more central authorities under paragraph 1, at the time of signature or when depositing its instrument of ratification, acceptance or approval of or accession to this Convention, by means of a declaration addressed to the Depositary. Each State subsequently may, at any time and in the same manner, change the terms of its declaration.
+5. Each State shall notify its designation of one or more central authorities under paragraph 1 at the time of signature or when depositing its instrument of ratification, acceptance or approval of or accession to this Convention, by means of a declaration addressed to the Depositary. Each State subsequently may, at any time and in the same manner, change the terms of its declaration.
 
 ##### Article 21. Channel of communication and single points of contact
 
@@ -376,7 +376,7 @@ For the purposes of this Convention:
 
 3. In order to facilitate the efficient communication regarding the execution of an individual request made in accordance with this Convention, each State Party may, without prejudice to [article 20, paragraphs 1 to 4](https://wetten.overheid.nl/BWBV0007040), designate single points of contact within its competent authorities. These points of contact may liaise with each other on practical matters regarding the execution of such a request.
 
-4. Each State shall indicate its designated single points of contact in accordance with [article 85, paragraph 1](https://wetten.overheid.nl/BWBV0007040).
+4. Each State Party shall indicate its designated single points of contact in accordance with [article 85, paragraph 1](https://wetten.overheid.nl/BWBV0007040).
 
 5. The transmission of any request, information or communication based on this Convention may, where the States Parties concerned agree, be done by secure electronic means while taking into account the need to protect confidentiality and to ensure authenticity. In any case, upon request and at any time, the State Party concerned shall submit the originals or authenticated copies of the documents.
 
@@ -384,7 +384,7 @@ For the purposes of this Convention:
 
 1. Requests shall be made in a language acceptable to the requested State Party.
 
-2. Each State Party shall indicate the language or languages acceptable to that State by informing the central authorities of the States Parties, or, if the conditions in [article 85, paragraphs 2 and 3](https://wetten.overheid.nl/BWBV0007040), are met, the State designated to provide additional interim support.
+2. Each State Party shall indicate the language or languages acceptable to it by informing the central authorities of the States Parties, or, if the conditions in [article 85, paragraphs 2 and 3](https://wetten.overheid.nl/BWBV0007040) are met, the State designated to provide additional interim support.
 
 ### PART III. MUTUAL LEGAL ASSISTANCE
 
@@ -396,7 +396,7 @@ For the purposes of this Convention:
 
 ##### Article 24. Purpose of the request
 
-Mutual legal assistance to be afforded in accordance with the provisions of this Convention may include:
+Mutual legal assistance to be afforded in accordance with the provisions of this Convention may include the following purposes:
 
 - a) Taking evidence or statements from persons, including, as far as consistent with the domestic law of the requested State Party, by video conference;
 
@@ -488,11 +488,11 @@ If a State Party that makes mutual legal assistance conditional on the existence
 
 - g) The requested State Party considers that execution of the request is likely to prejudice its sovereignty, security, ordre public or other essential interests;
 
-- h) The request has been issued on behalf of an extraordinary or ad hoc court or tribunal of the requesting State Party, unless the competent authorities of the requesting State Party give assurances considered sufficient that the judgment will be rendered by a court which is generally empowered under the rules of judicial administration to pronounce on criminal matters;
+- h) The request has been issued on behalf of an extraordinary or ad hoc court or tribunal of the requesting State Party, unless the competent authorities of the requesting State Party give assurances considered sufficient that the judgment will be rendered by a court or tribunal which is generally empowered under the rules of judicial administration to pronounce on criminal matters;
 
 - i) Granting the request would be contrary to the domestic law of the requested State Party relating to mutual legal assistance;
 
-- j) There are substantial grounds to believe that the person concerned by the request would face a real risk of a sentence of life imprisonment without parole or indefinite sentence.
+- j) There are substantial grounds to believe that the person concerned by the request would face a real risk of a sentence of life imprisonment without parole or an indeterminate sentence.
 
 2. When exercising their discretion under paragraph 1, States Parties shall take into consideration international and domestic principles of human rights and fundamental freedoms, including the rights to life, liberty and security of the person.
 
@@ -504,11 +504,11 @@ If a State Party that makes mutual legal assistance conditional on the existence
 
 ##### Article 31. Limitations on transmissions and use of information and evidence
 
-1. The requesting State Party shall not transmit or use information or evidence provided by the requested State Party for investigations, prosecutions or judicial proceedings other than those stated in the request without the prior consent of the requested State Party.
+1. The requesting State Party shall not transmit or use information or evidence provided by the requested State Party for investigations, prosecutions or judicial proceedings other than those stated in the request, without the prior consent of the requested State Party.
 
-2. Nothing in this article shall prevent the requesting State Party from disclosing in its proceedings information or evidence that is exculpatory to an accused person. In such case, the requesting State Party shall notify the requested State Party prior to the disclosure and, if so requested, consult with the requested State Party. If, in an exceptional case, advance notice is not possible, the requesting State Party shall inform the requested State Party of the disclosure without delay.
+2. Nothing in this article shall prevent the requesting State Party from disclosing, in its proceedings, information or evidence that is exculpatory to an accused person. In such case, the requesting State Party shall notify the requested State Party prior to disclosure and, if so requested, consult with the requested State Party. If, in an exceptional case, advance notice is not possible, the requesting State Party shall inform the requested State Party of the disclosure without delay.
 
-3. Where the requested State Party has imposed special conditions on the use of information or evidence it has provided, the requesting State Party shall upon request from the requested State Party provide information on the use it has made of the information or evidence.
+3. Where the requested State Party has imposed special conditions on the use of information or evidence it has provided, the requesting State Party shall, upon request of the requested State Party, provide information on the use it has made of the information or evidence.
 
 4. Where, following disclosure to the requesting State Party, the requested State Party becomes aware of circumstances that may cause it to seek an additional condition in a particular case, the central authority of the requested State Party may consult with the central authority of the requesting State Party to determine the extent to which the evidence and information can be protected.
 
@@ -516,11 +516,11 @@ If a State Party that makes mutual legal assistance conditional on the existence
 
 1. A request shall be executed in accordance with the domestic law of the requested State Party and, to the extent not contrary to the domestic law of the requested State Party and where possible, in accordance with the procedures specified in the request.
 
-2. The requested State Party shall execute the request as soon as possible and shall take as full account as possible of any deadlines suggested by the requesting State Party and for which reasons are given, preferably in the request. It shall respond to reasonable requests by the requesting State Party on progress of its handling of the request. The requesting State Party shall promptly inform the requested State Party when the assistance sought is no longer required.
+2. The requested State Party shall execute the request for mutual legal assistance as soon as possible and shall take as full account as possible of any deadlines suggested by the requesting State Party and for which reasons are given, preferably in the request. It shall respond to reasonable requests by the requesting State Party on progress of its handling of the request. The requesting State Party shall promptly inform the requested State Party when the assistance sought is no longer required.
 
 3. On the express request of the requesting State Party, the requested State Party shall, as far as possible, state the date and place of execution of the request for mutual legal assistance. Officials and interested persons may be present if the requested State Party consents.
 
-4. The execution of the request may be postponed by the requested State Party on the ground that it interferes with an ongoing investigation, prosecution or judicial proceeding. Where appropriate, reasons shall be given for any postponement, including, when possible, the conditions under and the timeframe in which execution could take place.
+4. The execution of the request may be postponed by the requested State Party on the ground that it interferes with an ongoing investigation, prosecution or judicial proceeding. Where appropriate, reasons shall be given for any postponement, including, when possible, the conditions under which and the timeframe within which execution could take place.
 
 ##### Article 33. Depositions of persons in the requested State Party
 
@@ -540,13 +540,13 @@ If a State Party that makes mutual legal assistance conditional on the existence
 
 2. The requested State Party shall agree to the hearing by video conference provided that the use of the video conference is not contrary to basic principles of its domestic law and on the condition that it has the technical means to carry out the hearing by video conference. If the requested State Party has no access to the technical means to carry out the hearing by video conference, such means may be made available to it by the requesting State Party by mutual agreement.
 
-3. Requests for a hearing by video conference shall contain, in addition to the information referred to in [article 25](https://wetten.overheid.nl/BWBV0007040), the name of the judicial authority conducting the hearing or, if agreed by the requested State Party, another competent authority conducting the hearing.
+3. Requests for a hearing by video conference shall contain, in addition to the information referred to in [article 25](https://wetten.overheid.nl/BWBV0007040), the name of the judicial authority conducting the hearing or, if agreed by the requested State Party, of another competent authority conducting the hearing.
 
 4. The judicial authority of the requested State Party may summon the person concerned to appear in accordance with the forms laid down by its domestic law.
 
 5. With reference to a hearing by video conference, the following rules shall apply:
 
-- a) A judicial authority of the requested State Party shall be present during the hearing, where necessary assisted by an interpreter, and may also be responsible for ensuring both the identification of the person to be heard and respect for the basic principles of the domestic law of the requested State Party; if the judicial authority of the requested State Party is of the view that during the hearing the basic principles of the domestic law of the requested State Party are being infringed, it shall immediately take the necessary measures to ensure that the hearing continues in accordance with those principles;
+- a) A judicial authority of the requested State Party shall be present during the hearing, where necessary assisted by an interpreter, and may also be responsible for ensuring both the identification of the person to be heard and respect for the fundamental principles of the domestic law of the requested State Party; if the judicial authority of the requested State Party is of the view that during the hearing the basic principles of the domestic law of the requested State Party are being infringed, it shall immediately take the necessary measures to ensure that the hearing continues in accordance with those principles;
 
 - b) Measures for the protection of the person to be heard shall be agreed, where necessary, between the competent authorities of the requesting and the requested States Parties;
 
@@ -556,13 +556,13 @@ If a State Party that makes mutual legal assistance conditional on the existence
 
 - e) The person to be heard may claim the right not to make a deposition which would accrue to that person under the domestic law of either the requested or the requesting State Party.
 
-6. States Parties may at their discretion also apply the provisions of this article to hearings by video conference involving the accused person or the suspect on the basis of the person's consent. In this case, the decision to hold the video conference, and the manner in which the video conference shall be carried out, shall be subject to consent of both States Parties concerned, and in accordance with their domestic laws and relevant international instruments.
+6. States Parties may at their discretion also apply the provisions of this article to hearings by video conference involving the accused person or the suspect on the basis of the person's consent. In this case, the decision to hold the video conference, and the manner in which the video conference is to be carried out, shall be subject to consent of both States Parties concerned, and in accordance with their domestic laws and relevant international instruments.
 
 7. This article is without prejudice to any agreement or arrangement allowing hearing by video conference to be undertaken by other means.
 
 ##### Article 35. Appearances of persons in the requesting State Party
 
-1. If the requesting State Party considers the personal appearance of a witness or expert before its judicial authorities necessary, it shall mention this in its request for the service of a summons to appear. The requested State Party shall invite the witness or expert to appear in the territory of the requesting State Party and shall inform, without delay, the requesting State Party of the reply, if any, of the witness or expert.
+1. If the requesting State Party considers the personal appearance of a witness or expert before its judicial authorities necessary, it shall mention this in its request for the service of a summons to appear. The requested State Party shall invite the witness or expert to appear in the territory of the requesting State Party and shall inform the requesting State Party, without delay, of the reply, if any, of the witness or expert.
 
 2. In the circumstances provided for under paragraph 1, the request or the summons to appear shall indicate the approximate allowances payable as well as the travelling and subsistence expenses reimbursable.
 
@@ -586,7 +586,7 @@ If a State Party that makes mutual legal assistance conditional on the existence
 
 - c) The State Party to which the person is transferred shall not require the State Party from which the person was transferred to initiate extradition proceedings for the return of the person;
 
-- d) The person transferred shall receive credit for service of the sentence being served in the State Party from which the person was transferred for time spent in the custody of the State Party to which the person was transferred.
+- d) The person transferred shall receive credit for service of the sentence being served in the State Party from which the person was transferred for the time spent in the custody of the State Party to which the person was transferred.
 
 ##### Article 37. Safe conduct
 
@@ -594,7 +594,7 @@ If a State Party that makes mutual legal assistance conditional on the existence
 
 2. The safe conduct provided for in paragraph 1 shall cease when the witness, expert or other person:
 
-- a) Having had, for a period of 15 consecutive days or for any period agreed upon by the States Parties concerned from the date on which the person has been officially informed that the person's presence is no longer required by the judicial authorities of the requesting State Party, an opportunity of leaving, has nevertheless remained voluntarily in the territory of the requesting State Party; or
+- a) Having had, for a period of 15 consecutive days or for any period agreed upon by the States Parties concerned from the date on which the person has been officially informed that the person's presence is no longer required by the judicial authorities of the requesting State Party, an opportunity to leave, has nevertheless remained voluntarily in the territory of the requesting State Party; or
 
 - b) Having left the territory of the requesting State Party, has returned of the person's own free will.
 
@@ -606,31 +606,31 @@ If a State Party that makes mutual legal assistance conditional on the existence
 
 ##### Article 39. Special investigative techniques
 
-1. If permitted by the basic principles of its domestic legal system, each State Party shall, within its possibilities and under the conditions prescribed by its domestic law, take the necessary measures to allow for the appropriate use of controlled delivery and, where it deems appropriate, for the use of other special investigative techniques, such as electronic or other forms of surveillance and undercover operations, by its competent authorities in its territory for the purposes of effectively investigating and prosecuting crimes to which it applies this Convention.
+1. If permitted by the fundamental principles of its domestic legal system, each State Party shall, within its possibilities and under the conditions prescribed by its domestic law, take the necessary measures to allow for the appropriate use of controlled delivery and, where it deems appropriate, for the use of other special investigative techniques, such as electronic or other forms of surveillance and undercover operations, by its competent authorities in its territory for the purposes of effectively investigating and prosecuting crimes to which it applies this Convention.
 
-2. For the purposes of investigating the crimes to which they apply this Convention, States Parties are encouraged to conclude, when necessary, appropriate bilateral or multilateral agreements or arrangements for using special investigative techniques in the context of cooperation at the international level. Such agreements or arrangements shall be concluded and implemented in full compliance with the principle of sovereign equality of States and shall be carried out strictly in accordance with the terms of those agreements or arrangements.
+2. For the purposes of investigating the crimes to which they apply this Convention, States Parties are encouraged to conclude, when necessary, appropriate bilateral or multilateral agreements or arrangements for the use of special investigative techniques in the context of cooperation at the international level. Such agreements or arrangements shall be concluded and implemented in full compliance with the principle of sovereign equality of States and shall be carried out strictly in accordance with the terms of those agreements or arrangements.
 
 3. In the absence of an agreement or arrangement referred to in paragraph 2, decisions to use special investigative techniques at the international level shall be made on a case-by-case basis and may, when necessary, take into consideration financial arrangements and understandings with respect to the exercise of jurisdiction by the States Parties concerned.
 
 ##### Article 40. Covert investigations
 
-1. The requesting State Party and the requested State Party may agree to assist one another in the conduct of investigations by officers acting under covert or false identity into crimes to which the States Parties concerned apply this Convention.
+1. The requesting State Party and the requested State Party may agree to assist one another in the conduct of investigations by officers acting under a covert or false identity into crimes to which the States Parties concerned apply this Convention.
 
 2. The decision on the request is taken in each individual case by the competent authorities of the requested State Party with due regard to its domestic law and procedures. The duration of the covert investigation, the detailed conditions, and the legal status of the officers concerned during covert investigations shall be agreed between the competent authorities of the requesting and the requested State Party with due regard to their domestic law and procedures.
 
-3. Covert investigations shall take place in accordance with the domestic law and procedures of the State Party on the territory of which the covert investigation is carried out. The competent authorities of the States Parties involved shall cooperate to ensure that the covert investigation is prepared and supervised and to make arrangements for the security of the officers acting under covert or false identity.
+3. Covert investigations shall take place in accordance with the domestic law and procedures of the State Party on the territory of which the covert investigation is carried out. The competent authorities of the States Parties concerned shall cooperate to ensure that the covert investigation is prepared and supervised and to make arrangements for the security of the officers acting under a covert or false identity.
 
 4. For the purposes of paragraph 2, each State Party shall indicate the competent authorities by informing the central authorities of the States Parties, or, if the conditions in [article 85, paragraphs 2 and 3](https://wetten.overheid.nl/BWBV0007040), are met, the State designated to provide additional interim support.
 
 ##### Article 41. Joint investigation teams
 
-1. By mutual agreement, the competent authorities of two or more States Parties may take the necessary measures, in accordance with their domestic law and international law, to establish a joint investigation team for a specific purpose and a limited period, which may be extended by mutual consent, to carry out criminal investigations in one or more of the States Parties involved.
+1. By mutual agreement, the competent authorities of two or more States Parties may take the necessary measures, in accordance with their domestic law and international law, to establish a joint investigation team for a specific purpose and a limited period, which may be extended by mutual consent, to carry out criminal investigations in one or more of the States Parties concerned.
 
 2. The composition of the team shall be set out in the agreement. A joint investigation team may, in particular, be established where:
 
 - a) The investigations of a State Party into crimes to which it applies this Convention require difficult and demanding investigations having links with other States Parties;
 
-- b) A number of States Parties are conducting investigations into crimes to which they apply this Convention where the circumstances of the case necessitate coordinated, concerted action in the States Parties involved.
+- b) A number of States Parties are conducting investigations into crimes to which they apply this Convention, in which the circumstances of the case necessitate coordinated, concerted action in the States Parties concerned.
 
 3. A request for the setting up of a joint investigation team may be made by any of the States Parties concerned. The team shall be set up in one of the States Parties in which the investigations are expected to be carried out.
 
@@ -660,7 +660,7 @@ If a State Party that makes mutual legal assistance conditional on the existence
 
 11. Seconded members of the joint investigation team may, in accordance with their domestic law and within the limits of their competence, provide the team with information available in the State Party which has seconded them for the purpose of the criminal investigations conducted by the team.
 
-12. Information lawfully obtained by a member or seconded member while part of a joint investigation team which is not otherwise available to the competent authorities of the States Parties involved may be used for the following purposes:
+12. Information lawfully obtained by a member or seconded member while part of a joint investigation team which is not otherwise available to the competent authorities of the States Parties concerned may be used for the following purposes:
 
 - a) For the purposes for which the team has been established;
 
@@ -672,13 +672,13 @@ If a State Party that makes mutual legal assistance conditional on the existence
 
 13. This article shall be without prejudice to any other existing provisions or arrangements on the establishment or operation of joint investigation teams.
 
-14. To the extent that the domestic laws of the States Parties concerned or the provisions of any legal instrument applicable between them permit, arrangements may be agreed for persons other than representatives of the competent authorities of the States Parties which have established the joint investigation team to take part in the activities of the team. The rights conferred upon the members or seconded members of the team by virtue of this article shall not apply to these persons, unless the agreement expressly states otherwise.
+14. To the extent that the domestic laws of the States Parties concerned or the provisions of any legal instrument applicable between them permit, arrangements may be agreed for persons, other than representatives of the competent authorities of the States Parties which have established the joint investigation team, to take part in the activities of the team. The rights conferred upon the members or seconded members of the team by virtue of this article shall not apply to these persons, unless the agreement expressly states otherwise.
 
 ##### Article 42. Cross-border observations
 
-1. Law enforcement officers of States Parties who, within the framework of a criminal investigation, are keeping under observation in their country a person who is presumed to have taken part in a crime to which the State Parties concerned apply this Convention, or a person who it is strongly believed will lead to the identification or location of the former person, may be authorized to continue their observation in the territory of another State Party where the latter has authorized the cross-border observation in response to a request for assistance which has previously been submitted. Conditions may be attached to the authorization.
+1. Law enforcement officers of States Parties who, within the framework of a criminal investigation, are keeping under observation in their country a person who is presumed to have taken part in a crime to which the States Parties concerned apply this Convention, or a person who it is strongly believed will lead to the identification or location of the former person, may be authorized to continue their observation in the territory of another State Party where the latter has authorized the cross-border observation in response to a request for mutual legal assistance which has previously been submitted. Conditions may be attached to the authorization.
 
-2. On request, the cross-border observation may be entrusted to officers of the State Party in whose territory it is carried out.
+2. On request, the cross-border observation will be entrusted to officers of the State Party in whose territory it is carried out.
 
 3. The request for assistance referred to in paragraph 1 shall be sent to an authority designated by each State Party and having jurisdiction to grant or to forward the requested authorization.
 
@@ -712,15 +712,15 @@ During the operations referred to in [articles 39](https://wetten.overheid.nl/BW
 
 2. The State Party where the damage referred to in paragraph 1 was caused shall provide compensation for such damage under the conditions applicable to any damage caused by its own officials.
 
-3. The State Party whose officials have caused damage to any person in the territory of another State Party shall fully reimburse the latter State Party for any compensation provided to any such person.
+3. The State Party whose officials have caused damage to any person in the territory of another State Party shall fully reimburse the latter for any compensation provided to any such person.
 
-4. Without prejudice to the exercise of its rights vis-à-vis third parties and with the exception of paragraph 3, each State Party shall refrain in the case provided for in paragraph 1 from requesting reimbursement of damages caused by another State Party.
+4. Without prejudice to the exercise of its rights vis-à-vis third parties and with the exception of paragraph 3, each State Party shall, in the case provided for in paragraph 1, refrain from requesting reimbursement of damages caused by another State Party.
 
 5. The provisions of this article shall apply, unless otherwise agreed upon by the States Parties concerned.
 
 ##### Article 45. International cooperation for purposes of confiscation
 
-1. A State Party that, in relation to a crime to which it applies this Convention, has received a request for confiscation of the proceeds of crime or property, the value of which corresponds to that of such proceeds, including laundered property, or of property, equipment or other instrumentalities used or destined for use in such crimes, or other property for the purposes of providing reparations to victims in accordance with [article 83, paragraph 3](https://wetten.overheid.nl/BWBV0007040), situated in its territory, shall, to the greatest extent possible and in accordance with its domestic law, either:
+1. A State Party that, in relation to a crime to which it applies this Convention, has received a request for confiscation of the proceeds of crime or property, the value of which corresponds to that of such proceeds, including laundered property, or of the property, equipment or other instrumentalities used or destined for use in such crimes, or other property for the purposes of providing reparations to victims in accordance with [article 83, paragraph 3](https://wetten.overheid.nl/BWBV0007040), situated in its territory, shall, to the greatest extent possible and in accordance with its domestic law, either:
 
 - a) Submit the request to its competent authorities for the purpose of obtaining an order of confiscation and, if such an order is granted, give effect to it; or
 
@@ -728,11 +728,11 @@ During the operations referred to in [articles 39](https://wetten.overheid.nl/BW
 
 2. Following a request made by another State Party having jurisdiction over a crime to which it applies this Convention, the requested State Party shall, to the greatest extent possible in accordance with its domestic law, take measures to identify, trace and freeze or seize the proceeds of crime, property, equipment or other instrumentalities used or destined for use in the crimes to which it applies this Convention, for the purposes of eventual confiscation to be ordered either by the requesting State Party or, pursuant to a request under paragraph 1, by the requested State Party.
 
-3. If the proceeds of crime have been transformed or converted, in part or in full, into other property, such property shall be subject to the measures referred to in this article instead of the proceeds of crime.
+3. If the proceeds of crime have been transformed or converted, in part or in full, into other property, such property shall be liable to the measures referred to in this article instead of the proceeds of crime.
 
 4. If the proceeds of crime have been intermingled with property acquired from legitimate sources, such property shall, without prejudice to any powers relating to freezing or seizure, be liable to confiscation up to the assessed value of the intermingled proceeds of crime.
 
-5. Income or other benefits derived from the proceeds of crime, from property into which the proceeds of crime have been transformed or converted, or from property with which the proceeds of crime have been intermingled shall also be subject to the measures referred to in this article, in the same manner and to the same extent as the proceeds of crime.
+5. Income or other benefits derived from the proceeds of crime, from property into which the proceeds of crime have been transformed or converted, or from property with which the proceeds of crime have been intermingled shall also be liable to the measures referred to in this article, in the same manner and to the same extent as the proceeds of crime.
 
 6. For the purposes of this article, each State Party shall empower its courts or other competent authorities to order that bank, financial or commercial records be made available or be seized. States Parties shall not decline to act under the provisions of this paragraph on the ground of bank secrecy.
 
@@ -764,7 +764,7 @@ During the operations referred to in [articles 39](https://wetten.overheid.nl/BW
 
 2. When acting on the request made by another State Party in accordance with [article 45](https://wetten.overheid.nl/BWBV0007040), States Parties shall, to the extent permitted by domestic law and if so requested, give priority consideration to returning the confiscated proceeds of crime or property or the value of which corresponds to such proceeds or property to the requesting State Party so that it can provide compensation to the victims of the crimes to which the States Parties apply this Convention or return such proceeds of crime or property to their legitimate owners.
 
-3. When acting on the request made by another State Party in accordance with [article 45](https://wetten.overheid.nl/BWBV0007040), a State Party may give special consideration to concluding agreements or arrangements on sharing with other States Parties, on a regular or case-by-case basis, such proceeds of crime or property, or funds derived from the sale of such proceeds of crime or property, in accordance with its domestic law or administrative procedures.
+3. When acting on the request made by another State Party in accordance with [article 45](https://wetten.overheid.nl/BWBV0007040), a State Party may give special consideration to concluding agreements or arrangements on sharing, with other States Parties, on a regular or case-by-case basis, such proceeds of crime, property, or funds derived from the sale of such proceeds of crime or property, in accordance with its domestic law or administrative procedures.
 
 ##### Article 48. Transfer of proceedings
 
@@ -776,7 +776,7 @@ States Parties may consider the possibility of transferring proceedings to one a
 
 1. The provisions of this Part shall apply to the crimes to which this Convention applies where the person who is the subject of a State Party’s request for extradition is present in the territory of the requested State Party.
 
-2. Without prejudice to [article 51](https://wetten.overheid.nl/BWBV0007040), extradition shall be granted if the crime is punishable by deprivation of liberty for a maximum period of at least one year both under the domestic laws of the requested State Party and the requesting State Party. Where a person has been convicted and sentenced to prison in the requesting State Party, the duration of the remaining sentence to be served shall be for a period of at least six months.
+2. Without prejudice to [article 51](https://wetten.overheid.nl/BWBV0007040), extradition shall be granted if the crime is punishable by deprivation of liberty for a maximum period of at least one year both under the domestic laws of the requested State Party and the requesting State Party. Where a person has been convicted and sentenced to imprisonment in the requesting State Party, the duration of the remaining sentence to be served shall be for a period of at least six months.
 
 3. If the request for extradition includes several separate crimes, at least one of which is extraditable under this Convention and some of which are not covered by this Convention, the requested State Party may apply the provisions of this article also in respect of the latter crimes.
 
@@ -804,15 +804,15 @@ If a State Party that makes extradition conditional on the existence of a treaty
 
 2. Extradition may be refused if:
 
-- a) The person sought would face a real risk of a sentence of life imprisonment without parole or indefinite sentence;
+- a) The person sought would face a real risk of a sentence of life imprisonment without parole or an indeterminate sentence;
 
 - b) The person sought is to be tried before a competent international court or tribunal, recognized by the requested State Party;
 
-- c) The person sought has been finally judged by a competent international court or tribunal of which the jurisdiction is recognized by the requested State Party or by another State, for a crime based on the same criminal conduct;
+- c) The person sought has been finally judged by a competent international court or tribunal, the jurisdiction of which is recognized by the requested State Party or by another State, for a crime based on the same criminal conduct;
 
 - d) The competent authorities of the requested State Party are proceeding against the person whose extradition is sought in respect of an alleged crime based on the same criminal conduct for which extradition is requested;
 
-- e) The request has been issued on behalf of an extraordinary or ad hoc court or tribunal of the requesting State Party, unless the competent authorities of the requesting State Party give assurances considered sufficient that the judgment will be rendered by a court which is generally empowered under the rules of judicial administration to pronounce on criminal matters;
+- e) The request has been issued on behalf of an extraordinary or ad hoc court or tribunal of the requesting State Party, unless the competent authorities of the requesting State Party give assurances considered sufficient that the judgment will be rendered by a court or tribunal which is generally empowered under the rules of judicial administration to pronounce on criminal matters;
 
 - f) The requested State Party has received concurrent requests from more than one State or competent international criminal court or tribunal, and has granted one of these requests;
 
@@ -820,7 +820,7 @@ If a State Party that makes extradition conditional on the existence of a treaty
 
 - h) The surrender of the person sought is likely to have exceptionally serious consequences for that person, in particular because of the age or the state of health of the person;
 
-- i) Without prejudice to [article 11](https://wetten.overheid.nl/BWBV0007040), the crime has become time-barred by the domestic law of the requested State Party, unless this would be contrary to international law;
+- i) Without prejudice to [article 11](https://wetten.overheid.nl/BWBV0007040), the crime has become time-barred under the domestic law of the requested State Party, unless this would be contrary to international law;
 
 - j) The requested State Party considers that execution of the request is likely to prejudice its sovereignty, security, ordre public or any other essential interests.
 
@@ -828,7 +828,7 @@ If a State Party that makes extradition conditional on the existence of a treaty
 
 ##### Article 52. Rule of specialty
 
-1. A person who has been extradited shall not be proceeded against, sentenced or detained with a view to the carrying out of a sentence or detention order for any crime committed prior to extradition other than that for which the person was extradited, nor shall the person be for any other reason restricted in the person's personal freedom, except in the following cases:
+1. A person who has been extradited shall not be proceeded against, sentenced or detained with a view to the carrying out of a sentence or detention order for any crime committed prior to extradition, other than that for which the person was extradited, nor shall the person be for any other reason restricted in the person's personal freedom, except in the following cases:
 
 - a) When the State Party which extradited the person consents. A request for consent shall be submitted, accompanied by the documents mentioned in [article 56](https://wetten.overheid.nl/BWBV0007040) and any additional information required by the State Party which extradited the person. A waiver of specialty may be granted for crimes that would be subject to extradition in accordance with the provisions of this Convention, or in accordance with any other treaty applicable to the States Parties concerned, or in accordance with the principles of international law or its domestic law, when acceptable to the requested State Party;
 
@@ -928,7 +928,7 @@ The requesting State Party is encouraged, to the greatest extent possible under 
 
 ##### Article 63. Simplified extradition procedure
 
-If the extradition of a person sought is not manifestly precluded by the domestic law of the requested State Party and provided the person sought consents to extradition, in accordance with the procedure under the domestic law of the requested State Party, the requested State Party may grant extradition through a simplified procedure.
+If the extradition of a person sought is not manifestly precluded by the domestic law of the requested State Party and provided that the person sought consents to extradition, in accordance with the procedure under the domestic law of the requested State Party, the requested State Party may grant extradition through a simplified procedure.
 
 ##### Article 64. Handing over of property
 
@@ -936,7 +936,7 @@ If the extradition of a person sought is not manifestly precluded by the domesti
 
 - a) Which may be required as evidence; or
 
-- b) Which being the results of the crime and which, at the time of the arrest, is found in the possession of the person sought or is discovered subsequently.
+- b) Which, being the results of the crime and which, at the time of the arrest, is found in the possession of the person sought or is discovered subsequently.
 
 2. The property referred to in paragraph 1 may be handed over to the requesting State Party even if extradition, having been granted, cannot be carried out owing to the death, disappearance or escape of the person sought.
 
@@ -962,17 +962,17 @@ If the extradition of a person sought is not manifestly precluded by the domesti
 
 ##### Article 66. Scope of Part V and definitions related to transfer of sentenced persons
 
-1. Wherever possible and consistent with the basic principles of domestic law, a person sentenced in a State Party for a crime to which it applies this Convention may be transferred to another State Party in order to serve the sentence imposed on that person. A transfer is also possible when the sentence was imposed for a crime to which this Convention applies in combination with other crimes.
+1. Wherever possible and consistent with the fundamental principles of domestic law, a person sentenced in a State Party for a crime to which it applies this Convention may be transferred to another State Party in order to serve the sentence imposed on that person. A transfer is also possible when the sentence was imposed for a crime to which this Convention applies in combination with other crimes.
 
 2. For the purposes of this Part of the Convention:
 
-- a) “Administering State Party” means the State Party to which the sentenced person may be or has been transferred in order to serve the sentence;
+- a) „Administering State Party” means the State Party to which the sentenced person may be or has been transferred in order to serve the sentence;
 
-- b) “Judgment” means a judicial decision or order by a court imposing a sentence in respect of which an ordinary legal remedy is no longer available and therefore final;
+- b) „Judgment” means a judicial decision or order by a court imposing a sentence in respect of which an ordinary legal remedy is no longer available and therefore final;
 
-- c) “Sentence” means any punishment or measure involving deprivation of liberty ordered by a court for the commission of a crime to which this Convention applies;
+- c) „Sentence” means any punishment or measure involving deprivation of liberty ordered by a court for the commission of a crime to which this Convention applies;
 
-- d) “Sentencing State Party” means the State Party in which the sentence was imposed.
+- d) „Sentencing State Party” means the State Party in which the sentence was imposed.
 
 ##### Article 67. Conditions for transfer
 
@@ -1032,7 +1032,7 @@ If the extradition of a person sought is not manifestly precluded by the domesti
 
 - b) A copy of the relevant domestic law of the administering State Party which provides that the acts or omissions on account of which the sentence was imposed in the sentencing State Party constitute a crime according to the domestic law of the administering State Party, or would constitute a crime if committed on its territory;
 
-- c) Information on how the sentence will be enforced in the event of a transfer and, where applicable, copies of relevant provisions of its domestic law on continuation or conversion of sentences;
+- c) Information on how the sentence will be enforced in the event of a transfer and, where applicable, copies of relevant provisions of its domestic law on continued enforcement or the conversion of sentences;
 
 - d) Information on conditional or early release and the relevant provisions of its domestic law.
 
@@ -1080,7 +1080,7 @@ If the extradition of a person sought is not manifestly precluded by the domesti
 
 - b) A copy of the final expulsion or deportation order or any other order having the effect that the sentenced person will no longer be permitted to remain in the territory of the sentencing State Party once the person is released from prison.
 
-4. Any person transferred under the provisions of this article shall not be proceeded against, sentenced or detained with a view to the carrying out of a sentence or detention order, for any crime committed prior to the person’s transfer other than that for which the sentence to be enforced was imposed, nor shall the person’s personal freedom for any other reason be restricted, except in the following cases:
+4. Any person transferred under the provisions of this article shall not be proceeded against, sentenced or detained with a view to the carrying out of a sentence or detention order, for any crime committed prior to the person’s transfer other than that for which the sentence to be enforced was imposed, nor shall the person’s personal freedom be restricted, for any other reason, except in the following cases:
 
 - a) When the sentencing State Party so authorizes:
 
@@ -1110,7 +1110,7 @@ If the extradition of a person sought is not manifestly precluded by the domesti
 
 2. Each State Party may exclude the application of one of the procedures referred to in paragraph 1 with respect to other States Parties by informing the central authorities of the States Parties, or, if the conditions in [article 85, paragraphs 2 and 3](https://wetten.overheid.nl/BWBV0007040), are met, the State designated to provide additional interim support.
 
-3. The administering State Party, if requested, shall inform the sentencing State Party before the transfer of the sentenced person of which of the procedures referred to in paragraph 1 it shall follow.
+3. The administering State Party, shall, if requested, inform the sentencing State Party before the transfer of the sentenced person of which of the procedures referred to in paragraph 1 it shall follow.
 
 4. The enforcement of the sentence shall be governed by the domestic law of the administering State Party and only that State Party shall be competent to take decisions related thereto.
 
@@ -1128,7 +1128,7 @@ If the extradition of a person sought is not manifestly precluded by the domesti
 
 - a) Shall be bound by the findings as to the facts insofar as they appear explicitly or implicitly from the judgment rendered in the sentencing State Party;
 
-- b) May not convert a sanction involving deprivation of liberty to a pecuniary sanction;
+- b) May not convert a sanction involving deprivation of liberty into a pecuniary sanction;
 
 - c) Shall deduct the full period of deprivation of liberty served by the sentenced person;
 
@@ -1180,9 +1180,9 @@ The administering State Party shall provide information to the sentencing State 
 
 1. Without prejudice to broader definitions under domestic law and for the purposes of this Part of the Convention:
 
-- a) “Victims” means natural persons who have suffered harm as a result of the commission of any crime to which this Convention applies;
+- a) „Victims” means natural persons who have suffered harm as a result of the commission of any crime to which this Convention applies;
 
-- b) “Victims” may include organizations or institutions that have sustained direct harm to any of their property which is dedicated to religion, education, art, science or charitable purposes, or to their historic monuments, hospitals and other places and objects for humanitarian purposes.
+- b) „Victims” may include organizations or institutions that have sustained direct harm to any of their property which is dedicated to religion, education, art, science or charitable purposes, or to their historic monuments, hospitals and other places and objects for humanitarian purposes.
 
 2. This article shall be applied in accordance with domestic law.
 
@@ -1286,7 +1286,7 @@ The administering State Party shall provide information to the sentencing State 
 
 4. Any declaration referred to in [article 2, paragraph 2](https://wetten.overheid.nl/BWBV0007040), made after ratification, acceptance or approval or accession, but before the entry into force of this Convention, shall take effect on the date of entry into force of this Convention for the State concerned, in accordance with paragraph 1 or 2 or, if this Convention has already entered into force with regard to this State, on the first day of the month following the expiration of three months after the date of receipt of the declaration by the Depositary.
 
-5. This Convention shall apply to any request presented after the date of entry into force of this Convention or, where later, the relevant annex, for the States Parties concerned, including where the relevant acts or omissions occurred before that date. Any State may, at the time of signature, ratification, acceptance or approval of or accession to this Convention or, where applicable, at the time of notification to the Depositary that it shall also apply one or more annexes to this Convention, deposit a declaration with the Depositary reserving its right not to apply this Convention to requests relating to acts or omissions that occurred before the date indicated by that State Party, provided that this date is no later than the entry into force of this Convention or the relevant annex for that State Party.
+5. This Convention shall apply to any request presented after the date of entry into force of this Convention or, where later, the relevant annex, for the States Parties concerned, including where the relevant acts or omissions occurred before that date. Any State may, at the time of signature, ratification, acceptance or approval of or accession to this Convention or, where applicable, at the time of notification to the Depositary that it shall also apply one or more annexes to this Convention, deposit a declaration with the Depositary reserving its right not to apply this Convention to requests relating to acts or omissions that occurred before the date indicated by that State, provided that this date is no later than the entry into force of this Convention or the relevant annex for that State.
 
 ##### Article 91. Provisional application
 
@@ -1298,7 +1298,7 @@ The administering State Party shall provide information to the sentencing State 
 
 ##### Article 92. Reservations
 
-1. No reservations may be made to this Convention other than those provided for in this article.
+1. No reservations may be made to this Convention other than those expressly provided for in this article.
 
 2. A State may, at the time of signature, ratification, acceptance or approval of or accession to this Convention, formulate a reservation to [article 39](https://wetten.overheid.nl/BWBV0007040), [article 40](https://wetten.overheid.nl/BWBV0007040) or [article 42](https://wetten.overheid.nl/BWBV0007040), as well as a reservation as expressly provided for in [article 86, paragraph 3](https://wetten.overheid.nl/BWBV0007040), or [article 90, paragraph 5](https://wetten.overheid.nl/BWBV0007040).
 
@@ -1326,7 +1326,7 @@ The administering State Party shall provide information to the sentencing State 
 
 - a) Keep custody of the original texts and any other authentic texts of this Convention referred to in [article 84, paragraph 2, subparagraph (b)](https://wetten.overheid.nl/BWBV0007040);
 
-- b) Prepare certified true copies of the original texts and any other authentic texts of this Convention referred to in [article 84, paragraph 2, subparagraph (b)](https://wetten.overheid.nl/BWBV0007040), and transmit these to the States Parties, and, upon request, to the States entitled to become parties to this Convention;
+- b) Prepare certified true copies of the original texts and any other authentic texts of this Convention referred to in[article 84, paragraph 2, subparagraph (b)](https://wetten.overheid.nl/BWBV0007040), and transmit these to the States Parties, and, upon request, to the States entitled to become parties to this Convention;
 
 - c) Register this Convention with the Secretariat of the United Nations in accordance with [article 102 of the Charter of the United Nations](https://wetten.overheid.nl/jci1.3:c:BWBV0004143&artikel=102).
 

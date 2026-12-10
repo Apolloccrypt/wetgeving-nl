@@ -9,7 +9,7 @@ laatste_update: 2026-11-27
 status: geldig
 toestand: 2026-11-27
 bron: "https://wetten.overheid.nl/BWBR0053494"
-opgehaald: 2026-12-09
+opgehaald: 2026-12-10
 ---
 
 # Regeling van de Staatssecretaris van Landbouw, Visserij, Voedselzekerheid en Natuur van 27 november 2026, nr. WJZ/109195366, houdende specifieke maatregelen in de beschermings- en de bewakingszone in verband met de bestrijding van hoogpathogene aviaire influenza in Zegveld (Regeling maatregelen beschermings- en bewakingszone hoogpathogene vogelgriep Zegveld 2026)

@@ -8,7 +8,7 @@ laatste_update: 2007-05-25
 status: geldig
 toestand: 2007-05-25
 bron: "https://wetten.overheid.nl/BWBR0021880"
-opgehaald: 2026-10-09
+opgehaald: 2026-12-10
 ---
 
 # Regels vrijwillige arbeidsongeschiktheidsverzekering WAO 2007

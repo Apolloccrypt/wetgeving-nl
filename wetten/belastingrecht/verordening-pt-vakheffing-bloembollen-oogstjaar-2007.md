@@ -9,7 +9,7 @@ laatste_update: 2010-12-26
 status: geldig
 toestand: 2010-12-26
 bron: "https://wetten.overheid.nl/BWBR0022158"
-opgehaald: 2026-10-09
+opgehaald: 2026-12-10
 ---
 
 # Besluit van het bestuur van het Productschap Tuinbouw van 27 maart 2007, houdende de vaststelling van een aan telers van en handelaren in bloembollen op te leggen heffing voor het oogstjaar 2007 (Verordening PT vakheffing bloembollen oogstjaar 2007)

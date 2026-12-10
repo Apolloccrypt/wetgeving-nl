@@ -9,7 +9,7 @@ laatste_update: 2026-12-01
 status: geldig
 toestand: 2026-12-01
 bron: "https://wetten.overheid.nl/BWBR0053479"
-opgehaald: 2026-12-09
+opgehaald: 2026-12-10
 ---
 
 # Regeling van de Minister van Landbouw, Visserij, Voedselzekerheid en Natuur van 27 november 2026, nr. WJZ/109122007, houdende regels voor de verstrekking van aanvullende subsidie voor natuurbeheer 2026 (Regeling aanvullende subsidie natuurbeheer 2026)

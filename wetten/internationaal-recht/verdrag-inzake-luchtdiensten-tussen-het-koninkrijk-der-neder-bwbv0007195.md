@@ -7,7 +7,7 @@ laatste_update: 2026-11-18
 status: geldig
 toestand: 2026-11-18
 bron: "https://wetten.overheid.nl/BWBV0007195"
-opgehaald: 2026-12-09
+opgehaald: 2026-12-10
 ---
 
 # Verdrag inzake luchtdiensten tussen het Koninkrijk der Nederlanden, ten behoeve van Curaçao, en het Sultanaat Oman

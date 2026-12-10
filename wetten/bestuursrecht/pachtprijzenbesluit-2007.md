@@ -9,7 +9,7 @@ laatste_update: 2018-01-01
 status: geldig
 toestand: 2018-01-01
 bron: "https://wetten.overheid.nl/BWBR0022448"
-opgehaald: 2026-10-09
+opgehaald: 2026-12-10
 ---
 
 # Besluit van 10 juli 2007, houdende regels over de hoogst toelaatbare pachtprijs (Pachtprijzenbesluit 2007)

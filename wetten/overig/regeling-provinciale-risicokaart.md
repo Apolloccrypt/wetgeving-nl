@@ -8,7 +8,7 @@ laatste_update: 2024-01-01
 status: geldig
 toestand: 2024-01-01
 bron: "https://wetten.overheid.nl/BWBR0021728"
-opgehaald: 2026-10-08
+opgehaald: 2026-12-10
 ---
 
 # Regeling provinciale risicokaart

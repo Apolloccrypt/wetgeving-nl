@@ -8,7 +8,7 @@ laatste_update: 2007-06-29
 status: geldig
 toestand: 2007-06-29
 bron: "https://wetten.overheid.nl/BWBR0022135"
-opgehaald: 2026-10-09
+opgehaald: 2026-12-10
 ---
 
 # Omzetbelasting, artiesten

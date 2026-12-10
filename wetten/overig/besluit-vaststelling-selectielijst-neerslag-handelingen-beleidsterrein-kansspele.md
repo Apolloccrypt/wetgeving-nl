@@ -8,7 +8,7 @@ laatste_update: 2007-07-21
 status: geldig
 toestand: 2007-07-21
 bron: "https://wetten.overheid.nl/BWBR0022242"
-opgehaald: 2026-10-09
+opgehaald: 2026-12-10
 ---
 
 # Besluit vaststelling selectielijst neerslag handelingen beleidsterrein Kansspelen 1945-2000 (Minister van Economische Zaken)

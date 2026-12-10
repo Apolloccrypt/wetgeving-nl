@@ -8,7 +8,7 @@ laatste_update: 2007-11-01
 status: geldig
 toestand: 2007-11-01
 bron: "https://wetten.overheid.nl/BWBR0022670"
-opgehaald: 2026-10-09
+opgehaald: 2026-12-10
 ---
 
 # Besluit basisopleiding bewindvoerder Wsnp niet-advocaten

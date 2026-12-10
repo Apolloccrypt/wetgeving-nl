@@ -9,7 +9,7 @@ laatste_update: 2026-12-02
 status: geldig
 toestand: 2026-12-02
 bron: "https://wetten.overheid.nl/BWBR0052713"
-opgehaald: 2026-12-09
+opgehaald: 2026-12-10
 ---
 
 # Regeling van de Minister van Klimaat en Groene Groei van 11 juni 2026, nr. WJZ/106640400, tot aanwijzing windenergie op zee als een subsidiabele categorie in het kader van de stimulering van duurzame energieproductie en klimaattransitie en houdende regels voor de vergunningverlening van kavel Gamma-B in windenergiegebied IJmuiden Ver (Regeling subsidie- en vergunningverlening kavel Gamma-B in windenergiegebied IJmuiden Ver) [KetenID WGK 29161]

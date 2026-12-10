@@ -9,7 +9,7 @@ laatste_update: 2026-12-01
 status: geldig
 toestand: 2026-12-01
 bron: "https://wetten.overheid.nl/BWBR0047193"
-opgehaald: 2026-12-09
+opgehaald: 2026-12-10
 ---
 
 # Beleidsregel van de Staatssecretaris van Financiën – Fiscaliteit en Belastingdienst, mede namens de Staatssecretaris Koninkrijksrelaties en Digitalisering, van 18 september 2022, nr. 2022-18406 tot verlenging van de compensatie van de kosten voor organisaties die eHerkenning moeten gebruiken voor het doen van belastingaangifte (Beleidsregel compensatie inloggen belastingaangifte)

@@ -9,7 +9,7 @@ laatste_update: 2026-12-03
 status: geldig
 toestand: 2026-12-03
 bron: "https://wetten.overheid.nl/BWBR0003482"
-opgehaald: 2026-12-09
+opgehaald: 2026-12-10
 ---
 
 # Besluit van 25 februari 1982, houdende regelen betreffende de rechtstoestand van de militaire ambtenaren van de krijgsmacht

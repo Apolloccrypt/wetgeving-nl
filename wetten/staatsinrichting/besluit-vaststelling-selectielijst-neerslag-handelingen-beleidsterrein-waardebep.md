@@ -8,7 +8,7 @@ laatste_update: 2007-07-19
 status: geldig
 toestand: 2007-07-19
 bron: "https://wetten.overheid.nl/BWBR0022245"
-opgehaald: 2026-10-09
+opgehaald: 2026-12-10
 ---
 
 # Besluit vaststelling selectielijst neerslag handelingen beleidsterrein Waardebepaling onroerende zaken vanaf 1991 (Waarderingskamer)

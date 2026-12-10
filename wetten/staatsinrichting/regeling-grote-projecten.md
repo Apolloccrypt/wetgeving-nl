@@ -8,7 +8,7 @@ laatste_update: 2021-12-09
 status: geldig
 toestand: 2021-12-09
 bron: "https://wetten.overheid.nl/BWBR0021424"
-opgehaald: 2026-10-08
+opgehaald: 2026-12-10
 ---
 
 # Regeling Grote Projecten
