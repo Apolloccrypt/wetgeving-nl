@@ -10,7 +10,7 @@ status: vervallen
 vervallen_op: 2026-12-01
 toestand: 2022-04-01
 bron: "https://wetten.overheid.nl/BWBR0046405"
-opgehaald: 2026-12-10
+opgehaald: 2026-12-11
 ---
 
 # Regeling van de Minister voor Klimaat en Energie van 5 maart 2022, nr. WJZ/ 21196433, houdende regels inzake de vergunningverlening windenergiegebied Hollandse Kust (west) kavel VII (Regeling vergunningverlening windenergiegebied Hollandse Kust (west) kavel VII)

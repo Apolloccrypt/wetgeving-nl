@@ -9,7 +9,7 @@ laatste_update: 2026-12-04
 status: geldig
 toestand: 2026-12-04
 bron: "https://wetten.overheid.nl/BWBR0053510"
-opgehaald: 2026-12-10
+opgehaald: 2026-12-11
 ---
 
 # Besluit van de inspecteur-generaal van de Inspectie Justitie en Veiligheid van het Ministerie van Justitie en Veiligheid van 12 november 2026, houdende verlening van ondermandaat en het doorgeven van volmacht aan de onder de inspecteur-generaal ressorterende ambtenaren (Mandaatbesluit Inspectie Justitie en Veiligheid)

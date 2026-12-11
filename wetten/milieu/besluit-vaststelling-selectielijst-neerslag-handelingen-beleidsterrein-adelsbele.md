@@ -8,7 +8,7 @@ laatste_update: 2007-12-07
 status: geldig
 toestand: 2007-12-07
 bron: "https://wetten.overheid.nl/BWBR0022934"
-opgehaald: 2026-10-09
+opgehaald: 2026-12-11
 ---
 
 # Besluit vaststelling selectielijst neerslag handelingen beleidsterrein Adelsbeleid, adelsrecht en decoratiestelsel vanaf 1945 (Minister van Verkeer en Waterstaat)

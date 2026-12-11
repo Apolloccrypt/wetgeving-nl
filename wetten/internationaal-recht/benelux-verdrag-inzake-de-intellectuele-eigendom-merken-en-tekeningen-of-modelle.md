@@ -4,11 +4,11 @@ identifier: "BWBV0001716"
 categorie: "Internationaal recht"
 soort: "verdrag"
 publicatiedatum: 2006-09-01
-laatste_update: 2026-04-01
+laatste_update: 2026-06-25
 status: geldig
-toestand: 2026-04-01
+toestand: 2026-06-25
 bron: "https://wetten.overheid.nl/BWBV0001716"
-opgehaald: 2026-12-03
+opgehaald: 2026-12-11
 ---
 
 # Benelux-verdrag inzake de intellectuele eigendom (merken en tekeningen of modellen)
@@ -113,7 +113,7 @@ De Organisatie heeft tot taak:
 
 3. Hij stelt het huishoudelijke en het financiële reglement van het Bureau vast.
 
-4. Hij wijst aanvullende taken, als bedoeld in [artikel 1.3 onder c](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=I&artikel=1.3&z=2026-04-01&g=2026-04-01), op andere gebieden van het recht inzake de intellectuele eigendom aan.
+4. Hij wijst aanvullende taken, als bedoeld in [artikel 1.3 onder c](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=I&artikel=1.3&z=2026-06-25&g=2026-06-25), op andere gebieden van het recht inzake de intellectuele eigendom aan.
 
 5. Hij besluit over het vestigen van bijkantoren van het Bureau.
 
@@ -165,11 +165,11 @@ Het gezag van rechterlijke beslissingen die in een van de drie staten met toepas
 
 ##### Artikel 1.15. Benelux-Gerechtshof
 
-Het Benelux-Gerechtshof als bedoeld in [artikel 1 van het Verdrag betreffende de instelling en het statuut van een Benelux-Gerechtshof](https://wetten.overheid.nl/jci1.3:c:BWBV0004117&artikel=1), neemt kennis van de vragen van uitlegging van dit verdrag en het uitvoeringsreglement, met uitzondering van vragen van uitlegging betreffende het in [artikel 1.6, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=I&artikel=1.6&z=2026-04-01&g=2026-04-01), bedoelde [protocol inzake voorrechten en immuniteiten](https://wetten.overheid.nl/BWBV0001716).
+Het Benelux-Gerechtshof als bedoeld in [artikel 1 van het Verdrag betreffende de instelling en het statuut van een Benelux-Gerechtshof](https://wetten.overheid.nl/jci1.3:c:BWBV0004117&artikel=1), neemt kennis van de vragen van uitlegging van dit verdrag en het uitvoeringsreglement, met uitzondering van vragen van uitlegging betreffende het in [artikel 1.6, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=I&artikel=1.6&z=2026-06-25&g=2026-06-25), bedoelde [protocol inzake voorrechten en immuniteiten](https://wetten.overheid.nl/BWBV0001716).
 
 ##### Artikel 1.15bis. Beroep
 
-1. Eenieder die partij is in een procedure die heeft geleid tot een eindbeslissing van het Bureau in de uitvoering van zijn officiële taken ter toepassing van de [titels II](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&z=2026-04-01&g=2026-04-01), [III](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&z=2026-04-01&g=2026-04-01) en [IV](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=IV&z=2026-04-01&g=2026-04-01) van dit verdrag, kan daartegen beroep instellen bij het Benelux-Gerechtshof teneinde een vernietiging of herziening van deze beslissing te verkrijgen. De termijn voor het instellen van beroep bedraagt twee maanden te rekenen vanaf de kennisgeving van de eindbeslissing.
+1. Eenieder die partij is in een procedure die heeft geleid tot een eindbeslissing van het Bureau in de uitvoering van zijn officiële taken ter toepassing van de [titels II](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&z=2026-06-25&g=2026-06-25), [III](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&z=2026-06-25&g=2026-06-25) en [IV](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=IV&z=2026-06-25&g=2026-06-25) van dit verdrag, kan daartegen beroep instellen bij het Benelux-Gerechtshof teneinde een vernietiging of herziening van deze beslissing te verkrijgen. De termijn voor het instellen van beroep bedraagt twee maanden te rekenen vanaf de kennisgeving van de eindbeslissing.
 
 2. De Organisatie kan in procedures voor het Benelux-Gerechtshof die beslissingen van het Bureau betreffen, worden vertegenwoordigd door een daartoe aangewezen personeelslid.
 
@@ -291,7 +291,7 @@ Indien een grond voor weigering van inschrijving of nietigverklaring van een mer
 
 4. Wanneer de aanvraag geschiedt bij een nationale dienst zendt deze de aanvraag door aan het Bureau, hetzij onverwijld na ontvangst van de aanvraag, hetzij nadat is vastgesteld dat de aanvraag voldoet aan de gestelde eisen.
 
-5. Het Bureau publiceert, overeenkomstig de bepalingen van het uitvoeringsreglement, de aanvraag nadat aan de vereisten voor het vaststellen van een depotdatum is voldaan en de opgegeven waren of diensten conform [artikel 2.5bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=2&artikel=2.5bis&z=2026-04-01&g=2026-04-01) zijn ingedeeld.
+5. Het Bureau publiceert, overeenkomstig de bepalingen van het uitvoeringsreglement, de aanvraag nadat aan de vereisten voor het vaststellen van een depotdatum is voldaan en de opgegeven waren of diensten conform [artikel 2.5bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=2&artikel=2.5bis&z=2026-06-25&g=2026-06-25) zijn ingedeeld.
 
 ##### Artikel 2.5bis. Aanduiding en classificatie van waren en diensten
 
@@ -327,9 +327,9 @@ Indien een grond voor weigering van inschrijving of nietigverklaring van een mer
 
 ##### Artikel 2.8. Inschrijving
 
-1. Onverminderd de toepassing van de [artikelen 2.11](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=3&artikel=2.11&z=2026-04-01&g=2026-04-01), [2.14](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=4&artikel=2.14&z=2026-04-01&g=2026-04-01) en [2.16](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=4&artikel=2.16&z=2026-04-01&g=2026-04-01) wordt het aangevraagde merk, indien aan de in het uitvoeringsreglement gestelde vereisten is voldaan, voor de door de aanvrager vermelde waren of diensten ingeschreven. Het Bureau bevestigt de inschrijving aan de merkhouder.
+1. Onverminderd de toepassing van de [artikelen 2.11](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=3&artikel=2.11&z=2026-06-25&g=2026-06-25), [2.14](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=4&artikel=2.14&z=2026-06-25&g=2026-06-25) en [2.16](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=4&artikel=2.16&z=2026-06-25&g=2026-06-25) wordt het aangevraagde merk, indien aan de in het uitvoeringsreglement gestelde vereisten is voldaan, voor de door de aanvrager vermelde waren of diensten ingeschreven. Het Bureau bevestigt de inschrijving aan de merkhouder.
 
-2. De aanvrager kan, indien aan alle in [artikel 2.5](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=2&artikel=2.5&z=2026-04-01&g=2026-04-01) bedoelde vereisten is voldaan, het Bureau verzoeken, overeenkomstig de bepalingen van het uitvoeringsreglement, om onverwijld tot inschrijving van de aanvraag over te gaan. Op de aldus ingeschreven merken zijn de [artikelen 2.11](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=3&artikel=2.11&z=2026-04-01&g=2026-04-01), [2.14](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=4&artikel=2.14&z=2026-04-01&g=2026-04-01) en [2.16](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=4&artikel=2.16&z=2026-04-01&g=2026-04-01) van toepassing, met dien verstande dat het Bureau bevoegd is tot de doorhaling van de inschrijving te besluiten.
+2. De aanvrager kan, indien aan alle in [artikel 2.5](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=2&artikel=2.5&z=2026-06-25&g=2026-06-25) bedoelde vereisten is voldaan, het Bureau verzoeken, overeenkomstig de bepalingen van het uitvoeringsreglement, om onverwijld tot inschrijving van de aanvraag over te gaan. Op de aldus ingeschreven merken zijn de [artikelen 2.11](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=3&artikel=2.11&z=2026-06-25&g=2026-06-25), [2.14](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=4&artikel=2.14&z=2026-06-25&g=2026-06-25) en [2.16](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=4&artikel=2.16&z=2026-06-25&g=2026-06-25) van toepassing, met dien verstande dat het Bureau bevoegd is tot de doorhaling van de inschrijving te besluiten.
 
 ##### Artikel 2.9. Geldigheidsduur en vernieuwing
 
@@ -351,21 +351,21 @@ Indien een grond voor weigering van inschrijving of nietigverklaring van een mer
 
 1. De internationale aanvragen van merken geschieden volgens de bepalingen van de [Overeenkomst van Madrid](https://wetten.overheid.nl/BWBV0005273) en het Protocol van Madrid. De nationale taksen, bedoeld in [artikel 8, onder (1), van de Overeenkomst van Madrid](https://wetten.overheid.nl/jci1.3:c:BWBV0005273&artikel=8) en het [Protocol van Madrid](https://wetten.overheid.nl/BWBV0003002), alsmede de taksen bedoeld in [artikel 8, onder 7 (a), van het Protocol van Madrid](https://wetten.overheid.nl/jci1.3:c:BWBV0003002&artikel=8), worden bij uitvoeringsreglement bepaald.
 
-2. Onverminderd de toepassing van de [artikelen 2.5bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=2&artikel=2.5bis&z=2026-04-01&g=2026-04-01), [2.13](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=3&artikel=2.13&z=2026-04-01&g=2026-04-01) en [2.18](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=4&artikel=2.18&z=2026-04-01&g=2026-04-01) schrijft het Bureau de internationale aanvragen in ten aanzien waarvan is verzocht de bescherming uit te strekken tot het Benelux-gebied.
+2. Onverminderd de toepassing van de [artikelen 2.5bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=2&artikel=2.5bis&z=2026-06-25&g=2026-06-25), [2.13](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=3&artikel=2.13&z=2026-06-25&g=2026-06-25) en [2.18](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=4&artikel=2.18&z=2026-06-25&g=2026-06-25) schrijft het Bureau de internationale aanvragen in ten aanzien waarvan is verzocht de bescherming uit te strekken tot het Benelux-gebied.
 
-3. De aanvrager kan het Bureau verzoeken, overeenkomstig de bepalingen van het uitvoeringsreglement, om onverwijld tot inschrijving over te gaan. Op de aldus ingeschreven merken is [artikel 2.8, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=2&artikel=2.8&z=2026-04-01&g=2026-04-01), van overeenkomstige toepassing.
+3. De aanvrager kan het Bureau verzoeken, overeenkomstig de bepalingen van het uitvoeringsreglement, om onverwijld tot inschrijving over te gaan. Op de aldus ingeschreven merken is [artikel 2.8, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=2&artikel=2.8&z=2026-06-25&g=2026-06-25), van overeenkomstige toepassing.
 
 ### HOOFDSTUK 3. TOETSING OP ABSOLUTE GRONDEN
 
 ##### Artikel 2.11. Weigering op absolute gronden
 
-1. Het Bureau weigert een merk in te schrijven indien naar zijn oordeel een van de in [artikel 2.2bis, lid 1](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2bis&z=2026-04-01&g=2026-04-01), bedoelde absolute gronden van toepassing is.
+1. Het Bureau weigert een merk in te schrijven indien naar zijn oordeel een van de in [artikel 2.2bis, lid 1](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2bis&z=2026-06-25&g=2026-06-25), bedoelde absolute gronden van toepassing is.
 
 2. De weigering om tot inschrijving over te gaan moet het teken dat een merk vormt in zijn geheel betreffen.
 
 3. Het Bureau geeft van zijn voornemen de inschrijving geheel of gedeeltelijk te weigeren, onder opgave van redenen, onverwijld schriftelijk kennis aan de aanvrager en stelt hem in de gelegenheid hierop binnen een bij uitvoeringsreglement gestelde termijn te antwoorden.
 
-4. Indien de bezwaren van het Bureau tegen de inschrijving niet binnen de gestelde termijn zijn opgeheven, wordt de inschrijving van het merk geheel of gedeeltelijk geweigerd. Van de weigering geeft het Bureau onder opgave van redenen onverwijld schriftelijk kennis aan de aanvrager, onder vermelding van het in [artikel 1.15bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=I&artikel=1.15bis&z=2026-04-01&g=2026-04-01) genoemde rechtsmiddel tegen die beslissing.
+4. Indien de bezwaren van het Bureau tegen de inschrijving niet binnen de gestelde termijn zijn opgeheven, wordt de inschrijving van het merk geheel of gedeeltelijk geweigerd. Van de weigering geeft het Bureau onder opgave van redenen onverwijld schriftelijk kennis aan de aanvrager, onder vermelding van het in [artikel 1.15bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=I&artikel=1.15bis&z=2026-06-25&g=2026-06-25) genoemde rechtsmiddel tegen die beslissing.
 
 5. De weigering wordt eerst definitief nadat de beslissing niet meer vatbaar is voor enig rechtsmiddel.
 
@@ -375,23 +375,23 @@ Indien een grond voor weigering van inschrijving of nietigverklaring van een mer
 
 ##### Artikel 2.13. Weigering op absolute gronden van internationale aanvragen
 
-1. [Artikel 2.11, lid 1 en 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=3&artikel=2.11&z=2026-04-01&g=2026-04-01), is van overeenkomstige toepassing op internationale aanvragen.
+1. [Artikel 2.11, lid 1 en 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=3&artikel=2.11&z=2026-06-25&g=2026-06-25), is van overeenkomstige toepassing op internationale aanvragen.
 
-2. Het Bureau geeft van zijn voornemen de inschrijving te weigeren, onder opgave van redenen, zo spoedig mogelijk schriftelijk kennis aan het Internationaal Bureau door middel van een voorlopige gehele of gedeeltelijke weigering van bescherming van het merk en stelt de aanvrager daarbij in de gelegenheid hierop te antwoorden overeenkomstig het bepaalde bij uitvoeringsreglement. [Artikel 2.11, lid 4 en 5](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=3&artikel=2.11&z=2026-04-01&g=2026-04-01), is van overeenkomstige toepassing.
+2. Het Bureau geeft van zijn voornemen de inschrijving te weigeren, onder opgave van redenen, zo spoedig mogelijk schriftelijk kennis aan het Internationaal Bureau door middel van een voorlopige gehele of gedeeltelijke weigering van bescherming van het merk en stelt de aanvrager daarbij in de gelegenheid hierop te antwoorden overeenkomstig het bepaalde bij uitvoeringsreglement. [Artikel 2.11, lid 4 en 5](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=3&artikel=2.11&z=2026-06-25&g=2026-06-25), is van overeenkomstige toepassing.
 
 ### HOOFDSTUK 4. OPPOSITIE
 
 ##### Artikel 2.14. Instellen van de procedure
 
-1. Binnen een termijn van twee maanden, te rekenen vanaf de publicatie van de aanvraag, kan op basis van de in [artikel 2.2ter](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2ter&z=2026-04-01&g=2026-04-01) bedoelde relatieve gronden schriftelijk oppositie worden ingesteld bij het Bureau.
+1. Binnen een termijn van twee maanden, te rekenen vanaf de publicatie van de aanvraag, kan op basis van de in [artikel 2.2ter](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2ter&z=2026-06-25&g=2026-06-25) bedoelde relatieve gronden schriftelijk oppositie worden ingesteld bij het Bureau.
 
 2. Oppositie kan worden ingesteld:
 
-- a. in de in [artikel 2.2ter, lid 1 en lid 3, sub a](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2ter&z=2026-04-01&g=2026-04-01), bedoelde gevallen door de houders van oudere merken en de door deze houders gemachtigde licentiehouders;
+- a. in de in [artikel 2.2ter, lid 1 en lid 3, sub a](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2ter&z=2026-06-25&g=2026-06-25), bedoelde gevallen door de houders van oudere merken en de door deze houders gemachtigde licentiehouders;
 
-- b. in het in [artikel 2.2ter, lid 3, sub b](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2ter&z=2026-04-01&g=2026-04-01), bedoelde geval door de daar bedoelde houders van merken. In dit geval kan tevens de in [artikel 2.20ter, lid 1, sub b](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.20ter&z=2026-04-01&g=2026-04-01), bedoelde overdracht worden gevorderd;
+- b. in het in [artikel 2.2ter, lid 3, sub b](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2ter&z=2026-06-25&g=2026-06-25), bedoelde geval door de daar bedoelde houders van merken. In dit geval kan tevens de in [artikel 2.20ter, lid 1, sub b](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.20ter&z=2026-06-25&g=2026-06-25), bedoelde overdracht worden gevorderd;
 
-- c. in het in [artikel 2.2ter, lid 3, sub c](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2ter&z=2026-04-01&g=2026-04-01), bedoelde geval door degenen die krachtens het toepasselijke recht de in deze bepaling bedoelde rechten mogen uitoefenen.
+- c. in het in [artikel 2.2ter, lid 3, sub c](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2ter&z=2026-06-25&g=2026-06-25), bedoelde geval door degenen die krachtens het toepasselijke recht de in deze bepaling bedoelde rechten mogen uitoefenen.
 
 3. Een oppositie kan worden ingediend op grond van een of meer oudere rechten en op basis van een deel of het geheel van de waren of diensten waarvoor het oudere recht is beschermd of aangevraagd, en kan worden gericht tegen een deel of het geheel van de waren of diensten waarvoor het betwiste merk wordt aangevraagd.
 
@@ -407,21 +407,21 @@ Indien een grond voor weigering van inschrijving of nietigverklaring van een mer
 
 2. De oppositieprocedure wordt opgeschort:
 
-- a. indien de oppositie berust op [artikel 2.14, lid 2, sub a](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=4&artikel=2.14&z=2026-04-01&g=2026-04-01), wanneer het oudere merk:
+- a. indien de oppositie berust op [artikel 2.14, lid 2, sub a](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=4&artikel=2.14&z=2026-06-25&g=2026-06-25), wanneer het oudere merk:
 
    - i. nog niet is ingeschreven;
 
-   - ii. onverwijld is ingeschreven overeenkomstig [artikel 2.8, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=2&artikel=2.8&z=2026-04-01&g=2026-04-01), en het voorwerp is van een weigeringsprocedure op absolute gronden of een oppositie;
+   - ii. onverwijld is ingeschreven overeenkomstig [artikel 2.8, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=2&artikel=2.8&z=2026-06-25&g=2026-06-25), en het voorwerp is van een weigeringsprocedure op absolute gronden of een oppositie;
 
    - iii. het voorwerp is van een vordering tot nietigverklaring of vervallenverklaring;
 
-- b. indien de oppositie berust op [artikel 2.14, lid 2, sub c](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=4&artikel=2.14&z=2026-04-01&g=2026-04-01), wanneer ze is gebaseerd op een aanvraag voor een oorsprongsbenaming of een geografische aanduiding, totdat daarover een definitieve beslissing is genomen;
+- b. indien de oppositie berust op [artikel 2.14, lid 2, sub c](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=4&artikel=2.14&z=2026-06-25&g=2026-06-25), wanneer ze is gebaseerd op een aanvraag voor een oorsprongsbenaming of een geografische aanduiding, totdat daarover een definitieve beslissing is genomen;
 
 - c. wanneer het betwiste merk:
 
    - i. het voorwerp is van een weigeringsprocedure op absolute gronden;
 
-   - ii. onverwijld is ingeschreven overeenkomstig [artikel 2.8, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=2&artikel=2.8&z=2026-04-01&g=2026-04-01), en het voorwerp is van een gerechtelijke vordering tot nietigverklaring of vervallenverklaring;
+   - ii. onverwijld is ingeschreven overeenkomstig [artikel 2.8, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=2&artikel=2.8&z=2026-06-25&g=2026-06-25), en het voorwerp is van een gerechtelijke vordering tot nietigverklaring of vervallenverklaring;
 
 - d. op gezamenlijk verzoek van partijen;
 
@@ -437,17 +437,17 @@ Indien een grond voor weigering van inschrijving of nietigverklaring van een mer
 
 - d. wanneer het oudere merk of het oudere recht niet meer geldig is;
 
-- e. indien de oppositie berust op [artikel 2.14, lid 2, sub a](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=4&artikel=2.14&z=2026-04-01&g=2026-04-01), en de opposant binnen de gestelde termijn geen bewijsstukken van gebruik van zijn oudere merk als bedoeld in [artikel 2.16bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=4&artikel=2.16bis&z=2026-04-01&g=2026-04-01) heeft overgelegd.
+- e. indien de oppositie berust op [artikel 2.14, lid 2, sub a](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=4&artikel=2.14&z=2026-06-25&g=2026-06-25), en de opposant binnen de gestelde termijn geen bewijsstukken van gebruik van zijn oudere merk als bedoeld in [artikel 2.16bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=4&artikel=2.16bis&z=2026-06-25&g=2026-06-25) heeft overgelegd.
 
 In deze gevallen wordt een deel van de betaalde taksen gerestitueerd.
 
-4. Nadat het onderzoek van de oppositie is beëindigd, neemt het Bureau zo spoedig mogelijk een beslissing. Indien de oppositie gegrond bevonden wordt, weigert het Bureau het merk geheel of gedeeltelijk in te schrijven of besluit het de in [artikel 2.20ter, lid 1, sub b](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.20ter&z=2026-04-01&g=2026-04-01), bedoelde overdracht in het register aan te tekenen. In het tegengestelde geval wordt de oppositie afgewezen. Van de beslissing geeft het Bureau onverwijld schriftelijk kennis aan de partijen, onder vermelding van het in [artikel 1.15bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=I&artikel=1.15bis&z=2026-04-01&g=2026-04-01) genoemde rechtsmiddel tegen die beslissing. De beslissing van het Bureau wordt eerst definitief nadat ze niet meer vatbaar is voor enig rechtsmiddel. Het Bureau is geen partij bij een beroep tegen zijn beslissing.
+4. Nadat het onderzoek van de oppositie is beëindigd, neemt het Bureau zo spoedig mogelijk een beslissing. Indien de oppositie gegrond bevonden wordt, weigert het Bureau het merk geheel of gedeeltelijk in te schrijven of besluit het de in [artikel 2.20ter, lid 1, sub b](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.20ter&z=2026-06-25&g=2026-06-25), bedoelde overdracht in het register aan te tekenen. In het tegengestelde geval wordt de oppositie afgewezen. Van de beslissing geeft het Bureau onverwijld schriftelijk kennis aan de partijen, onder vermelding van het in [artikel 1.15bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=I&artikel=1.15bis&z=2026-06-25&g=2026-06-25) genoemde rechtsmiddel tegen die beslissing. De beslissing van het Bureau wordt eerst definitief nadat ze niet meer vatbaar is voor enig rechtsmiddel. Het Bureau is geen partij bij een beroep tegen zijn beslissing.
 
 5. De in het ongelijk gestelde partij wordt in de kosten verwezen. Deze worden vastgesteld conform het bepaalde in het uitvoeringsreglement. De kosten zijn niet verschuldigd indien de oppositie gedeeltelijk toegewezen wordt. De beslissing van het Bureau tot vaststelling van de kosten vormt executoriale titel; de gedwongen tenuitvoerlegging geschiedt volgens de bepalingen die van kracht zijn in de staat van executie.
 
 ##### Artikel 2.16bis. Niet-gebruik als verweer in een oppositieprocedure
 
-1. Wanneer in een oppositieprocedure ingevolge [artikel 2.14, lid 2, sub a](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=4&artikel=2.14&z=2026-04-01&g=2026-04-01), op de datum van indiening of voorrang van het jongere merk de periode van vijf jaar was verstreken waarbinnen het oudere merk normaal moet zijn gebruikt overeenkomstig [artikel 2.23bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.23bis&z=2026-04-01&g=2026-04-01), levert de opposant, op verzoek van verweerder, het bewijs dat het oudere merk normaal is gebruikt overeenkomstig artikel 2.23bis in de periode van vijf jaar voorafgaand aan de datum van indiening of voorrang van het jongere merk, dan wel dat er geldige redenen voor het niet-gebruik bestonden.
+1. Wanneer in een oppositieprocedure ingevolge [artikel 2.14, lid 2, sub a](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=4&artikel=2.14&z=2026-06-25&g=2026-06-25), op de datum van indiening of voorrang van het jongere merk de periode van vijf jaar was verstreken waarbinnen het oudere merk normaal moet zijn gebruikt overeenkomstig [artikel 2.23bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.23bis&z=2026-06-25&g=2026-06-25), levert de opposant, op verzoek van verweerder, het bewijs dat het oudere merk normaal is gebruikt overeenkomstig artikel 2.23bis in de periode van vijf jaar voorafgaand aan de datum van indiening of voorrang van het jongere merk, dan wel dat er geldige redenen voor het niet-gebruik bestonden.
 
 2. Indien het oudere merk slechts is gebruikt voor een deel van de waren of diensten waarvoor het is ingeschreven, wordt het voor het in lid 1 bedoelde onderzoek van de oppositie geacht voor dat deel van de waren of diensten te zijn ingeschreven.
 
@@ -467,15 +467,15 @@ In deze gevallen wordt een deel van de betaalde taksen gerestitueerd.
 
 ##### Artikel 2.19. Registratieplicht
 
-1. Behoudens de houder van een algemeen bekend merk in de zin van [artikel 6*bis* van het Verdrag van Parijs](https://wetten.overheid.nl/jci1.3:c:BWBV0004120&artikel=6bis) kan niemand, welke vordering hij ook instelt, in rechte bescherming inroepen voor een teken, dat als merk wordt beschouwd in de zin van [artikel 2.1](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.1&z=2026-04-01&g=2026-04-01), tenzij hij zich kan beroepen op een inschrijving van het door hem aangevraagde merk.
+1. Behoudens de houder van een algemeen bekend merk in de zin van [artikel 6*bis* van het Verdrag van Parijs](https://wetten.overheid.nl/jci1.3:c:BWBV0004120&artikel=6bis) kan niemand, welke vordering hij ook instelt, in rechte bescherming inroepen voor een teken, dat als merk wordt beschouwd in de zin van [artikel 2.1](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.1&z=2026-06-25&g=2026-06-25), tenzij hij zich kan beroepen op een inschrijving van het door hem aangevraagde merk.
 
 2. In voorkomend geval wordt de niet-ontvankelijkheid ambtshalve door de rechter uitgesproken.
 
-3. De bepalingen van deze titel laten onverlet het recht van gebruikers van een teken, dat niet als merk wordt beschouwd in de zin van [artikel 2.1](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.1&z=2026-04-01&g=2026-04-01), om de bepalingen van het gemene recht in te roepen voor zover dit toestaat zich te verzetten tegen onrechtmatig gebruik van dit teken.
+3. De bepalingen van deze titel laten onverlet het recht van gebruikers van een teken, dat niet als merk wordt beschouwd in de zin van [artikel 2.1](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.1&z=2026-06-25&g=2026-06-25), om de bepalingen van het gemene recht in te roepen voor zover dit toestaat zich te verzetten tegen onrechtmatig gebruik van dit teken.
 
 ##### Artikel 2.20. Rechten verbonden aan het merk
 
-1. De in [artikel 2.2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2&z=2026-04-01&g=2026-04-01) bedoelde inschrijving van een merk geeft de houder daar een uitsluitend recht op.
+1. De in [artikel 2.2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2&z=2026-06-25&g=2026-06-25) bedoelde inschrijving van een merk geeft de houder daar een uitsluitend recht op.
 
 2. Onverminderd de rechten van houders die vóór de datum van indiening of de datum van voorrang van het ingeschreven merk zijn verkregen en onverminderd de eventuele toepassing van het gemene recht betreffende de aansprakelijkheid uit onrechtmatige daad is de houder van een ingeschreven merk gerechtigd, iedere derde die niet zijn toestemming hiertoe heeft verkregen, te verhinderen gebruik te maken van een teken wanneer dit teken:
 
@@ -529,7 +529,7 @@ Wanneer door de weergave van een merk in een woordenboek, een encyclopedie of ee
 
 ##### Artikel 2.21. Schadevergoeding en andere vorderingen
 
-1. Onder dezelfde voorwaarden als in [artikel 2.20, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.20&z=2026-04-01&g=2026-04-01), kan de merkhouder op grond van zijn uitsluitend recht schadevergoeding eisen voor elke schade, die hij door het in die bepaling bedoelde gebruik lijdt.
+1. Onder dezelfde voorwaarden als in [artikel 2.20, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.20&z=2026-06-25&g=2026-06-25), kan de merkhouder op grond van zijn uitsluitend recht schadevergoeding eisen voor elke schade, die hij door het in die bepaling bedoelde gebruik lijdt.
 
 2. De rechter die de schadevergoeding vaststelt:
 
@@ -539,11 +539,11 @@ Wanneer door de weergave van een merk in een woordenboek, een encyclopedie of ee
 
 3. De rechter kan bij wijze van schadevergoeding op vordering van de merkhouder bevelen tot de afgifte aan de merkhouder, van de goederen die een inbreuk maken op een merkrecht, alsmede, in passende gevallen, van de materialen en werktuigen die voornamelijk bij de productie van die goederen zijn gebruikt. De rechter kan gelasten dat de afgifte niet plaatsvindt dan tegen een door hem vast te stellen, door de eiser te betalen vergoeding.
 
-4. Naast of in plaats van een vordering tot schadevergoeding, kan de merkhouder een vordering instellen tot het afdragen van ten gevolge van het in [artikel 2.20, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.20&z=2026-04-01&g=2026-04-01), bedoelde gebruik genoten winst alsmede tot het afleggen van rekening en verantwoording dienaangaande. Indien de rechter van oordeel is dat dit gebruik niet te kwader trouw is of dat de omstandigheden van het geval tot zulk een veroordeling geen aanleiding geven, wijst hij de vordering af.
+4. Naast of in plaats van een vordering tot schadevergoeding, kan de merkhouder een vordering instellen tot het afdragen van ten gevolge van het in [artikel 2.20, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.20&z=2026-06-25&g=2026-06-25), bedoelde gebruik genoten winst alsmede tot het afleggen van rekening en verantwoording dienaangaande. Indien de rechter van oordeel is dat dit gebruik niet te kwader trouw is of dat de omstandigheden van het geval tot zulk een veroordeling geen aanleiding geven, wijst hij de vordering af.
 
-5. De merkhouder kan de vordering tot schadevergoeding of het afdragen van winst namens de licentiehouder instellen, onverminderd de aan deze laatste in [artikel 2.32, lid 5 en 6](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=7&artikel=2.32&z=2026-04-01&g=2026-04-01), toegekende bevoegdheid.
+5. De merkhouder kan de vordering tot schadevergoeding of het afdragen van winst namens de licentiehouder instellen, onverminderd de aan deze laatste in [artikel 2.32, lid 5 en 6](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=7&artikel=2.32&z=2026-06-25&g=2026-06-25), toegekende bevoegdheid.
 
-6. De merkhouder kan een redelijke vergoeding vorderen van hem, die in het tijdvak gelegen tussen de datum van publicatie van de aanvraag en de datum van inschrijving van het merk, handelingen heeft verricht als vermeld in [artikel 2.20, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.20&z=2026-04-01&g=2026-04-01), voor zover de merkhouder daarvoor uitsluitende rechten heeft verkregen.
+6. De merkhouder kan een redelijke vergoeding vorderen van hem, die in het tijdvak gelegen tussen de datum van publicatie van de aanvraag en de datum van inschrijving van het merk, handelingen heeft verricht als vermeld in [artikel 2.20, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.20&z=2026-06-25&g=2026-06-25), voor zover de merkhouder daarvoor uitsluitende rechten heeft verkregen.
 
 ##### Artikel 2.22. Nevenvorderingen
 
@@ -585,9 +585,9 @@ Wanneer door de weergave van een merk in een woordenboek, een encyclopedie of ee
 
 ##### Artikel 2.23bis. Normaal gebruik van het merk
 
-1. Een merk waarvan de houder vijf jaar nadat de inschrijvingsprocedure is voltooid, in het Beneluxgebied geen normaal gebruik heeft gemaakt voor de waren of diensten waarvoor het is ingeschreven, of waarvan gedurende een ononderbroken periode van vijf jaar geen gebruik is gemaakt, is vatbaar voor de beperkingen en sancties van de [artikelen 2.16bis, leden 1 en 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=4&artikel=2.16bis&z=2026-04-01&g=2026-04-01), [2.23ter](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.23ter&z=2026-04-01&g=2026-04-01), [2.27, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6&artikel=2.27&z=2026-04-01&g=2026-04-01), en [2.30quinquies, leden 3 en 4](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6quater&artikel=2.30quinquies&z=2026-04-01&g=2026-04-01), tenzij er een geldige reden is voor het niet-gebruik.
+1. Een merk waarvan de houder vijf jaar nadat de inschrijvingsprocedure is voltooid, in het Beneluxgebied geen normaal gebruik heeft gemaakt voor de waren of diensten waarvoor het is ingeschreven, of waarvan gedurende een ononderbroken periode van vijf jaar geen gebruik is gemaakt, is vatbaar voor de beperkingen en sancties van de [artikelen 2.16bis, leden 1 en 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=4&artikel=2.16bis&z=2026-06-25&g=2026-06-25), [2.23ter](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.23ter&z=2026-06-25&g=2026-06-25), [2.27, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6&artikel=2.27&z=2026-06-25&g=2026-06-25), en [2.30quinquies, leden 3 en 4](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6quater&artikel=2.30quinquies&z=2026-06-25&g=2026-06-25), tenzij er een geldige reden is voor het niet-gebruik.
 
-2. In het in [artikel 2.8, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=2&artikel=2.8&z=2026-04-01&g=2026-04-01), bedoelde geval, wordt de in lid 1 bedoelde termijn van vijf jaar berekend met ingang van de datum waarop het merk niet langer voorwerp kan zijn van een weigering op absolute gronden of een oppositie of, ingeval een weigering is uitgesproken of een oppositie is ingesteld, met ingang van de datum waarop een beslissing waardoor de door het Bureau opgeworpen bezwaren op absolute gronden worden opgeheven of de oppositie wordt beëindigd, onherroepelijk is geworden of de oppositie is ingetrokken.
+2. In het in [artikel 2.8, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=2&artikel=2.8&z=2026-06-25&g=2026-06-25), bedoelde geval, wordt de in lid 1 bedoelde termijn van vijf jaar berekend met ingang van de datum waarop het merk niet langer voorwerp kan zijn van een weigering op absolute gronden of een oppositie of, ingeval een weigering is uitgesproken of een oppositie is ingesteld, met ingang van de datum waarop een beslissing waardoor de door het Bureau opgeworpen bezwaren op absolute gronden worden opgeheven of de oppositie wordt beëindigd, onherroepelijk is geworden of de oppositie is ingetrokken.
 
 3. Met betrekking tot inschrijvingen van internationale merken met werking in het Benelux-gebied wordt de in lid 1 bedoelde termijn van vijf jaar berekend met ingang van de datum waarop het merk niet langer kan worden geweigerd of daartegen niet langer oppositie kan worden ingesteld. Wanneer oppositie is ingesteld of wanneer kennis is gegeven van een weigering op absolute gronden, wordt de termijn berekend met ingang van de datum waarop een beslissing waardoor de oppositieprocedure wordt beëindigd, of een beslissing over de absolute weigeringsgronden onherroepelijk is geworden of waarop de oppositie is ingetrokken.
 
@@ -603,11 +603,11 @@ Wanneer door de weergave van een merk in een woordenboek, een encyclopedie of ee
 
 ##### Artikel 2.23ter. Niet-gebruik als verweer in een inbreukprocedure
 
-De houder van een merk kan het gebruik van een teken alleen verbieden voor zover de rechten van de houder niet op grond van [artikel 2.27, lid 2 tot en met 5](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6&artikel=2.27&z=2026-04-01&g=2026-04-01), vervallen kunnen worden verklaard op het tijdstip waarop de vordering wegens inbreuk wordt ingesteld. Indien de verweerder daarom verzoekt, levert de houder van het merk het bewijs dat gedurende de periode van vijf jaar voorafgaand aan de datum waarop de vordering wordt ingesteld, normaal gebruik van het merk is gemaakt als bedoeld in [artikel 2.23bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.23bis&z=2026-04-01&g=2026-04-01), voor de waren of diensten waarvoor het is ingeschreven, en die ter rechtvaardiging van de vordering worden aangehaald, dan wel dat er geldige redenen voor het niet-gebruik bestonden, op voorwaarde dat de procedure van inschrijving van het merk op de datum waarop de vordering wordt ingesteld, reeds ten minste vijf jaar geleden is afgerond.
+De houder van een merk kan het gebruik van een teken alleen verbieden voor zover de rechten van de houder niet op grond van [artikel 2.27, lid 2 tot en met 5](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6&artikel=2.27&z=2026-06-25&g=2026-06-25), vervallen kunnen worden verklaard op het tijdstip waarop de vordering wegens inbreuk wordt ingesteld. Indien de verweerder daarom verzoekt, levert de houder van het merk het bewijs dat gedurende de periode van vijf jaar voorafgaand aan de datum waarop de vordering wordt ingesteld, normaal gebruik van het merk is gemaakt als bedoeld in [artikel 2.23bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.23bis&z=2026-06-25&g=2026-06-25), voor de waren of diensten waarvoor het is ingeschreven, en die ter rechtvaardiging van de vordering worden aangehaald, dan wel dat er geldige redenen voor het niet-gebruik bestonden, op voorwaarde dat de procedure van inschrijving van het merk op de datum waarop de vordering wordt ingesteld, reeds ten minste vijf jaar geleden is afgerond.
 
 ##### Artikel 2.23 quater. Recht van de houder van een later ingeschreven merk om tussen te komen als verweer in een inbreukprocedure
 
-1. In een inbreukprocedure is de houder van een merk niet gerechtigd het gebruik van een later ingeschreven merk te verbieden wanneer dat jongere merk niet nietig zou worden verklaard op grond van [artikel 2.30quinques, lid 3](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6quater&artikel=2.30quinquies&z=2026-04-01&g=2026-04-01), [artikel 2.30sexies](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6quater&artikel=2.30sexies&z=2026-04-01&g=2026-04-01) of [artikel 2.30septies, lid 1](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6quater&artikel=2.30septies&z=2026-04-01&g=2026-04-01).
+1. In een inbreukprocedure is de houder van een merk niet gerechtigd het gebruik van een later ingeschreven merk te verbieden wanneer dat jongere merk niet nietig zou worden verklaard op grond van [artikel 2.30quinques, lid 3](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6quater&artikel=2.30quinquies&z=2026-06-25&g=2026-06-25), [artikel 2.30sexies](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6quater&artikel=2.30sexies&z=2026-06-25&g=2026-06-25) of [artikel 2.30septies, lid 1](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6quater&artikel=2.30septies&z=2026-06-25&g=2026-06-25).
 
 2. In een inbreukprocedure is de houder van een merk niet gerechtigd het gebruik van een later ingeschreven Uniemerk te verbieden wanneer dat jongere merk niet nietig zou worden verklaard op grond van artikel 60, lid 1, 3 of 4, artikel 61, lid 1 of 2, of artikel 64, lid 2, van de Uniemerkenverordening.
 
@@ -647,15 +647,15 @@ Het recht op het merk vervalt:
 
 - b. als gevolg van het gebruik dat ervan wordt gemaakt door de merkhouder, of met instemming van de merkhouder, voor de waren of diensten waarvoor het is ingeschreven, het publiek kan misleiden, met name wat betreft de aard, de hoedanigheid of de plaats van herkomst van deze waren of diensten.
 
-2. Een merk kan tevens vervallen worden verklaard wanneer er geen normaal gebruik van is gemaakt overeenkomstig [artikel 2.23bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.23bis&z=2026-04-01&g=2026-04-01).
+2. Een merk kan tevens vervallen worden verklaard wanneer er geen normaal gebruik van is gemaakt overeenkomstig [artikel 2.23bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.23bis&z=2026-06-25&g=2026-06-25).
 
-3. Het verval van een merkrecht op grond van lid 2, kan niet meer worden ingeroepen, wanneer het merk in de periode tussen het verstrijken van de in [artikel 2.23bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.23bis&z=2026-04-01&g=2026-04-01) bedoelde periode van vijf jaren en de instelling van de vordering tot vervallenverklaring voor het eerst of opnieuw normaal is gebruikt.
+3. Het verval van een merkrecht op grond van lid 2, kan niet meer worden ingeroepen, wanneer het merk in de periode tussen het verstrijken van de in [artikel 2.23bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.23bis&z=2026-06-25&g=2026-06-25) bedoelde periode van vijf jaren en de instelling van de vordering tot vervallenverklaring voor het eerst of opnieuw normaal is gebruikt.
 
 Begin van gebruik of hernieuwd gebruik binnen drie maanden voorafgaand aan de instelling van de vordering tot vervallenverklaring wordt echter niet in aanmerking genomen, indien de voorbereiding van het begin van gebruik of van hernieuwd gebruik pas wordt getroffen nadat de merkhouder er kennis van heeft genomen dat een vordering tot vervallenverklaring zou kunnen worden ingesteld.
 
-4. De houder van het merkrecht ten aanzien waarvan het verval ingevolge lid 3 niet meer kan worden ingeroepen, kan zich niet ingevolge [2.20, lid 1, sub a, b en c](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.20&z=2026-04-01&g=2026-04-01), verzetten tegen gebruik van een merk waarvan de aanvraag is verricht tijdens de periode waarin het oudere merkrecht vervallen kon worden verklaard op grond van lid 2.
+4. De houder van het merkrecht ten aanzien waarvan het verval ingevolge lid 3 niet meer kan worden ingeroepen, kan zich niet ingevolge [2.20, lid 1, sub a, b en c](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.20&z=2026-06-25&g=2026-06-25), verzetten tegen gebruik van een merk waarvan de aanvraag is verricht tijdens de periode waarin het oudere merkrecht vervallen kon worden verklaard op grond van lid 2.
 
-5. De houder van het merkrecht ten aanzien waarvan het verval ingevolge lid 3 niet meer kan worden ingeroepen, kan niet overeenkomstig het in [artikel 2.28, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6bis&artikel=2.28&z=2026-04-01&g=2026-04-01), bepaalde de nietigheid inroepen van de inschrijving van een merk, waarvan de aanvraag is verricht tijdens de periode waarin het oudere merkrecht vervallen kon worden verklaard op grond van lid 2.
+5. De houder van het merkrecht ten aanzien waarvan het verval ingevolge lid 3 niet meer kan worden ingeroepen, kan niet overeenkomstig het in [artikel 2.28, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6bis&artikel=2.28&z=2026-06-25&g=2026-06-25), bepaalde de nietigheid inroepen van de inschrijving van een merk, waarvan de aanvraag is verricht tijdens de periode waarin het oudere merkrecht vervallen kon worden verklaard op grond van lid 2.
 
 ### Hoofdstuk 6bis. Procedure tot nietigverklaring of vervallenverklaring bij de rechter
 
@@ -663,7 +663,7 @@ Begin van gebruik of hernieuwd gebruik binnen drie maanden voorafgaand aan de in
 
 1. De nietigheid op absolute gronden kan worden ingeroepen door iedere belanghebbende, met inbegrip van het Openbaar Ministerie.
 
-2. De nietigheid op relatieve gronden kan worden ingeroepen door iedere belanghebbende, wanneer de houder van het oudere merk als bedoeld in [artikel 2.2ter, lid 1 en 3, sub a of b](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2ter&z=2026-04-01&g=2026-04-01), of degene die krachtens het toepasselijke recht de in artikel 2.2ter, lid 3, sub c, bedoelde rechten mag uitoefenen aan het geding deelneemt.
+2. De nietigheid op relatieve gronden kan worden ingeroepen door iedere belanghebbende, wanneer de houder van het oudere merk als bedoeld in [artikel 2.2ter, lid 1 en 3, sub a of b](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2ter&z=2026-06-25&g=2026-06-25), of degene die krachtens het toepasselijke recht de in artikel 2.2ter, lid 3, sub c, bedoelde rechten mag uitoefenen aan het geding deelneemt.
 
 3. Wordt het geding tot nietigverklaring overeenkomstig lid 1 door het Openbaar Ministerie aanhangig gemaakt, dan zijn alleen de rechter te Brussel, ’s-Gravenhage en te Luxemburg bevoegd.
 
@@ -685,15 +685,15 @@ Het aanhangig maken van het geding door het Openbaar Ministerie schorst ieder an
 
 1. Een vordering tot nietigverklaring of vervallenverklaring van de inschrijving van een merk kan bij het Bureau worden ingesteld:
 
-- a. op basis van de in [artikel 2.2bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2bis&z=2026-04-01&g=2026-04-01) bedoelde absolute nietigheidsgronden en de in [artikel 2.27](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6&artikel=2.27&z=2026-04-01&g=2026-04-01) bedoelde vervalgronden door iedere natuurlijke of rechtspersoon en iedere groepering of entiteit die is opgericht ter behartiging van de belangen van fabrikanten, producenten, dienstverrichters, handelaren of consumenten, en die overeenkomstig het ter zake geldende recht bevoegd is in eigen naam in rechte op te treden;
+- a. op basis van de in [artikel 2.2bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2bis&z=2026-06-25&g=2026-06-25) bedoelde absolute nietigheidsgronden en de in [artikel 2.27](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6&artikel=2.27&z=2026-06-25&g=2026-06-25) bedoelde vervalgronden door iedere natuurlijke of rechtspersoon en iedere groepering of entiteit die is opgericht ter behartiging van de belangen van fabrikanten, producenten, dienstverrichters, handelaren of consumenten, en die overeenkomstig het ter zake geldende recht bevoegd is in eigen naam in rechte op te treden;
 
-- b. op basis van de in [artikel 2.2ter](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2ter&z=2026-04-01&g=2026-04-01) bedoelde relatieve nietigheidsgronden:
+- b. op basis van de in [artikel 2.2ter](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2ter&z=2026-06-25&g=2026-06-25) bedoelde relatieve nietigheidsgronden:
 
-   - i. in de in [artikel 2.2ter, lid 1 en 3, sub a](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2ter&z=2026-04-01&g=2026-04-01), bedoelde gevallen door de houders van oudere merken en de door deze houders gemachtigde licentiehouders;
+   - i. in de in [artikel 2.2ter, lid 1 en 3, sub a](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2ter&z=2026-06-25&g=2026-06-25), bedoelde gevallen door de houders van oudere merken en de door deze houders gemachtigde licentiehouders;
 
-   - ii. in het in [artikel 2.2ter, lid 3, sub b](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2ter&z=2026-04-01&g=2026-04-01), bedoelde geval door de daar bedoelde houders van merken; in dit geval kan tevens de in [artikel 2.20ter, lid 1, sub b](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.20ter&z=2026-04-01&g=2026-04-01), bedoelde overdracht worden gevorderd;
+   - ii. in het in [artikel 2.2ter, lid 3, sub b](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2ter&z=2026-06-25&g=2026-06-25), bedoelde geval door de daar bedoelde houders van merken; in dit geval kan tevens de in [artikel 2.20ter, lid 1, sub b](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.20ter&z=2026-06-25&g=2026-06-25), bedoelde overdracht worden gevorderd;
 
-   - iii. in het in [artikel 2.2ter, lid 3, sub c](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2ter&z=2026-04-01&g=2026-04-01), bedoelde geval door degenen die krachtens het toepasselijke recht de in deze bepaling bedoelde rechten mogen uitoefenen.
+   - iii. in het in [artikel 2.2ter, lid 3, sub c](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2ter&z=2026-06-25&g=2026-06-25), bedoelde geval door degenen die krachtens het toepasselijke recht de in deze bepaling bedoelde rechten mogen uitoefenen.
 
 2. De vordering tot nietigverklaring of vervallenverklaring wordt pas geacht te zijn ingesteld, nadat de verschuldigde taksen zijn betaald.
 
@@ -703,21 +703,21 @@ Het aanhangig maken van het geding door het Openbaar Ministerie schorst ieder an
 
 2. De procedure wordt opgeschort:
 
-- a. indien de vordering is gebaseerd op [artikel 2.30bis, lid 1, sub b, onder i](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6ter&artikel=2.30bis&z=2026-04-01&g=2026-04-01), wanneer het oudere merk:
+- a. indien de vordering is gebaseerd op [artikel 2.30bis, lid 1, sub b, onder i](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6ter&artikel=2.30bis&z=2026-06-25&g=2026-06-25), wanneer het oudere merk:
 
    - i. nog niet is ingeschreven;
 
-   - ii. onverwijld is ingeschreven overeenkomstig [artikel 2.8, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=2&artikel=2.8&z=2026-04-01&g=2026-04-01), en het voorwerp is van een weigeringsprocedure op absolute gronden of een oppositie;
+   - ii. onverwijld is ingeschreven overeenkomstig [artikel 2.8, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=2&artikel=2.8&z=2026-06-25&g=2026-06-25), en het voorwerp is van een weigeringsprocedure op absolute gronden of een oppositie;
 
    - iii. het voorwerp is van een vordering tot nietigverklaring of vervallenverklaring;
 
-- b. indien de vordering is gebaseerd op [artikel 2.30bis, lid 1, sub b, onder iii](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6ter&artikel=2.30bis&z=2026-04-01&g=2026-04-01), wanneer ze is gebaseerd op een aanvraag voor een oorsprongsbenaming of een geografische aanduiding, totdat daarover een definitieve beslissing is genomen;
+- b. indien de vordering is gebaseerd op [artikel 2.30bis, lid 1, sub b, onder iii](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6ter&artikel=2.30bis&z=2026-06-25&g=2026-06-25), wanneer ze is gebaseerd op een aanvraag voor een oorsprongsbenaming of een geografische aanduiding, totdat daarover een definitieve beslissing is genomen;
 
 - c. wanneer het betwiste merk:
 
    - i. nog niet is ingeschreven;
 
-   - ii. onverwijld is ingeschreven overeenkomstig [artikel 2.8, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=2&artikel=2.8&z=2026-04-01&g=2026-04-01); en het voorwerp is van een weigeringsprocedure op absolute gronden of een oppositie;
+   - ii. onverwijld is ingeschreven overeenkomstig [artikel 2.8, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=2&artikel=2.8&z=2026-06-25&g=2026-06-25); en het voorwerp is van een weigeringsprocedure op absolute gronden of een oppositie;
 
    - iii. het voorwerp is van een gerechtelijke vordering tot nietigverklaring of vervallenverklaring;
 
@@ -733,33 +733,33 @@ Het aanhangig maken van het geding door het Openbaar Ministerie schorst ieder an
 
 - c. wanneer aan de vordering de grondslag is ontvallen hetzij omdat zij is ingetrokken, hetzij omdat de inschrijving waartegen de vordering is ingesteld is vervallen;
 
-- d. wanneer de vordering is gebaseerd op [artikel 2.30bis, lid 1, sub b](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6ter&artikel=2.30bis&z=2026-04-01&g=2026-04-01), en het oudere merk of het oudere recht niet meer geldig is;
+- d. wanneer de vordering is gebaseerd op [artikel 2.30bis, lid 1, sub b](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6ter&artikel=2.30bis&z=2026-06-25&g=2026-06-25), en het oudere merk of het oudere recht niet meer geldig is;
 
-- e. wanneer de vordering is gebaseerd op [artikel 2.30bis, lid 1, sub b, onder i](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6ter&artikel=2.30bis&z=2026-04-01&g=2026-04-01), en de indiener binnen de gestelde termijn geen bewijsstukken van gebruik van zijn oudere merk als bedoeld in [artikel 2.30quinquies](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6quater&artikel=2.30quinquies&z=2026-04-01&g=2026-04-01) heeft overgelegd.
+- e. wanneer de vordering is gebaseerd op [artikel 2.30bis, lid 1, sub b, onder i](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6ter&artikel=2.30bis&z=2026-06-25&g=2026-06-25), en de indiener binnen de gestelde termijn geen bewijsstukken van gebruik van zijn oudere merk als bedoeld in [artikel 2.30quinquies](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6quater&artikel=2.30quinquies&z=2026-06-25&g=2026-06-25) heeft overgelegd.
 
 In deze gevallen wordt een deel van de betaalde taksen gerestitueerd.
 
-4. Nadat het onderzoek van de vordering tot nietigverklaring of vervallenverklaring is beëindigd, neemt het Bureau zo spoedig mogelijk een beslissing. Indien de vordering gegrond bevonden wordt, haalt het Bureau de inschrijving geheel of gedeeltelijk door of besluit het de in [artikel 2.20ter, lid 1, sub b](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.20ter&z=2026-04-01&g=2026-04-01), bedoelde overdracht in het register aan te tekenen. In het tegengestelde geval wordt de vordering afgewezen. Van de beslissing geeft het Bureau onverwijld schriftelijk kennis aan partijen, onder vermelding van het in [artikel 1.15bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=I&artikel=1.15bis&z=2026-04-01&g=2026-04-01) genoemde rechtsmiddel tegen die beslissing. De beslissing van het Bureau wordt eerst definitief nadat ze niet meer vatbaar is voor enig rechtsmiddel. Het Bureau is geen partij bij een beroep tegen zijn beslissing.
+4. Nadat het onderzoek van de vordering tot nietigverklaring of vervallenverklaring is beëindigd, neemt het Bureau zo spoedig mogelijk een beslissing. Indien de vordering gegrond bevonden wordt, haalt het Bureau de inschrijving geheel of gedeeltelijk door of besluit het de in [artikel 2.20ter, lid 1, sub b](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.20ter&z=2026-06-25&g=2026-06-25), bedoelde overdracht in het register aan te tekenen. In het tegengestelde geval wordt de vordering afgewezen. Van de beslissing geeft het Bureau onverwijld schriftelijk kennis aan partijen, onder vermelding van het in [artikel 1.15bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=I&artikel=1.15bis&z=2026-06-25&g=2026-06-25) genoemde rechtsmiddel tegen die beslissing. De beslissing van het Bureau wordt eerst definitief nadat ze niet meer vatbaar is voor enig rechtsmiddel. Het Bureau is geen partij bij een beroep tegen zijn beslissing.
 
 5. De in het ongelijk gestelde partij wordt in de kosten verwezen. Deze worden vastgesteld conform het bepaalde in het uitvoeringsreglement. De kosten zijn niet verschuldigd indien de vordering gedeeltelijk toegewezen wordt. De beslissing van het Bureau tot vaststelling van de kosten vormt executoriale titel; de gedwongen tenuitvoerlegging geschiedt volgens de bepalingen die van kracht zijn in de staat van executie.
 
 ##### Artikel 2.30quater. Vordering tot nietigverklaring of vervallenverklaring van internationale aanvragen
 
-1. Tegen een internationale aanvraag waarvan is verzocht de bescherming uit te strekken tot het Benelux-gebied kan een vordering tot nietigverklaring of vervallenverklaring worden ingesteld bij het Bureau. De [artikelen 2.30bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6ter&artikel=2.30bis&z=2026-04-01&g=2026-04-01) en [2.30ter](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6ter&artikel=2.30ter&z=2026-04-01&g=2026-04-01) zijn van overeenkomstige toepassing.
+1. Tegen een internationale aanvraag waarvan is verzocht de bescherming uit te strekken tot het Benelux-gebied kan een vordering tot nietigverklaring of vervallenverklaring worden ingesteld bij het Bureau. De [artikelen 2.30bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6ter&artikel=2.30bis&z=2026-06-25&g=2026-06-25) en [2.30ter](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6ter&artikel=2.30ter&z=2026-06-25&g=2026-06-25) zijn van overeenkomstige toepassing.
 
-2. Het Bureau geeft onverwijld schriftelijk kennis aan het Internationaal Bureau van de ingediende vordering, onder vermelding van het bepaalde in de [artikelen 2.30bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6ter&artikel=2.30bis&z=2026-04-01&g=2026-04-01) en [2.30ter](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6ter&artikel=2.30ter&z=2026-04-01&g=2026-04-01), evenals de daarop betrekking hebbende bepalingen uit het uitvoeringsreglement.
+2. Het Bureau geeft onverwijld schriftelijk kennis aan het Internationaal Bureau van de ingediende vordering, onder vermelding van het bepaalde in de [artikelen 2.30bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6ter&artikel=2.30bis&z=2026-06-25&g=2026-06-25) en [2.30ter](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6ter&artikel=2.30ter&z=2026-06-25&g=2026-06-25), evenals de daarop betrekking hebbende bepalingen uit het uitvoeringsreglement.
 
 ### Hoofdstuk 6quater. Verweermiddelen en reikwijdte van nietigheid en verval
 
 ##### Artikel 2.30quinquies. Niet-gebruik als verweer in een procedure tot nietigverklaring
 
-1. Wanneer in een procedure tot nietigverklaring op basis van een ingeschreven merk met een vroegere datum van indiening of van voorrang de houder van het jongere merk daarom verzoekt, levert de houder van het oudere merk het bewijs dat in de periode van vijf jaar voorafgaand aan de datum van indiening van de vordering om nietigverklaring het oudere merk normaal is gebruikt overeenkomstig [artikel 2.23bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.23bis&z=2026-04-01&g=2026-04-01) voor de waren of diensten waarvoor het is ingeschreven en die ter rechtvaardiging van de vordering worden aangehaald, dan wel dat er geldige redenen voor het niet gebruik bestonden, op voorwaarde dat het inschrijvingsproces van het oudere merk op de datum van indiening van een vordering tot nietigverklaring minstens vijf jaar geleden is voltooid.
+1. Wanneer in een procedure tot nietigverklaring op basis van een ingeschreven merk met een vroegere datum van indiening of van voorrang de houder van het jongere merk daarom verzoekt, levert de houder van het oudere merk het bewijs dat in de periode van vijf jaar voorafgaand aan de datum van indiening van de vordering om nietigverklaring het oudere merk normaal is gebruikt overeenkomstig [artikel 2.23bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.23bis&z=2026-06-25&g=2026-06-25) voor de waren of diensten waarvoor het is ingeschreven en die ter rechtvaardiging van de vordering worden aangehaald, dan wel dat er geldige redenen voor het niet gebruik bestonden, op voorwaarde dat het inschrijvingsproces van het oudere merk op de datum van indiening van een vordering tot nietigverklaring minstens vijf jaar geleden is voltooid.
 
-2. Wanneer de periode van vijf jaar waarin het oudere merk normaal moest zijn gebruikt overeenkomstig [artikel 2.23bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.23bis&z=2026-04-01&g=2026-04-01), op de datum van indiening of voorrang van het jongere merk is verstreken, bewijst de houder van het oudere merk naast het op grond van lid 1 vereiste bewijs dat het merk in de periode van vijf jaar voorafgaand aan de datum van indiening of voorrang normaal was gebruikt dan wel dat er geldige redenen voor het niet-gebruik bestonden.
+2. Wanneer de periode van vijf jaar waarin het oudere merk normaal moest zijn gebruikt overeenkomstig [artikel 2.23bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.23bis&z=2026-06-25&g=2026-06-25), op de datum van indiening of voorrang van het jongere merk is verstreken, bewijst de houder van het oudere merk naast het op grond van lid 1 vereiste bewijs dat het merk in de periode van vijf jaar voorafgaand aan de datum van indiening of voorrang normaal was gebruikt dan wel dat er geldige redenen voor het niet-gebruik bestonden.
 
 3. Bij gebreke van de in de leden 1 en 2 bedoelde bewijzen wordt een vordering tot nietigverklaring op basis van een ouder merk afgewezen.
 
-4. Indien het oudere merk overeenkomstig [artikel 2.23bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.23bis&z=2026-04-01&g=2026-04-01) slechts is gebruikt voor een deel van de waren of diensten waarvoor het is ingeschreven, wordt het voor het onderzoek van de vordering tot nietigverklaring geacht alleen voor dat deel van de waren of diensten te zijn ingeschreven.
+4. Indien het oudere merk overeenkomstig [artikel 2.23bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.23bis&z=2026-06-25&g=2026-06-25) slechts is gebruikt voor een deel van de waren of diensten waarvoor het is ingeschreven, wordt het voor het onderzoek van de vordering tot nietigverklaring geacht alleen voor dat deel van de waren of diensten te zijn ingeschreven.
 
 5. De leden 1 tot en met 4 zijn ook van toepassing wanneer het oudere merk een Uniemerk is. In dat geval wordt het normale gebruik overeenkomstig artikel 18 van de Uniemerkenverordening vastgesteld.
 
@@ -767,15 +767,15 @@ In deze gevallen wordt een deel van de betaalde taksen gerestitueerd.
 
 Een vordering tot nietigverklaring op basis van een ouder merk moet op de datum van de vordering tot nietigverklaring worden afgewezen indien zij op de datum van indiening of voorrang van het jongere merk niet zou zijn geslaagd om een van de volgende redenen:
 
-- a. het oudere merk, dat nietig kan worden verklaard krachtens [artikel 2.2bis, lid 1, sub b, c of d](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2bis&z=2026-04-01&g=2026-04-01), had nog geen onderscheidend vermogen verkregen als bedoeld in artikel 2.2bis, lid 3;
+- a. het oudere merk, dat nietig kan worden verklaard krachtens [artikel 2.2bis, lid 1, sub b, c of d](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2bis&z=2026-06-25&g=2026-06-25), had nog geen onderscheidend vermogen verkregen als bedoeld in artikel 2.2bis, lid 3;
 
-- b. de vordering tot nietigverklaring is gebaseerd op [artikel 2.2ter, lid 1, sub b](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2ter&z=2026-04-01&g=2026-04-01), en het oudere merk had nog niet voldoende onderscheidend vermogen verkregen om de conclusie te staven dat er verwarring kon ontstaan in de zin van artikel 2.2ter, lid 1, sub b;
+- b. de vordering tot nietigverklaring is gebaseerd op [artikel 2.2ter, lid 1, sub b](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2ter&z=2026-06-25&g=2026-06-25), en het oudere merk had nog niet voldoende onderscheidend vermogen verkregen om de conclusie te staven dat er verwarring kon ontstaan in de zin van artikel 2.2ter, lid 1, sub b;
 
-- c. de vordering tot nietigverklaring is gebaseerd op [artikel 2.2ter, lid 3, sub a](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2ter&z=2026-04-01&g=2026-04-01), en het oudere merk was nog niet voldoende bekend in de zin van artikel 2.2ter, lid 3, sub a.
+- c. de vordering tot nietigverklaring is gebaseerd op [artikel 2.2ter, lid 3, sub a](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2ter&z=2026-06-25&g=2026-06-25), en het oudere merk was nog niet voldoende bekend in de zin van artikel 2.2ter, lid 3, sub a.
 
 ##### Artikel 2.30septies. Voorkoming van nietigverklaring wegens gedogen
 
-1. De houder van een ouder merk als bedoeld in [artikel 2.2ter, lid 2 of lid 3, sub a](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2ter&z=2026-04-01&g=2026-04-01), die het gebruik van een ingeschreven jonger merk bewust heeft gedoogd gedurende vijf opeenvolgende jaren, kan niet langer op grond van het oudere merk vorderen dat het jongere merk nietig wordt verklaard voor de waren of diensten waarvoor dat jongere merk is gebruikt, tenzij het jongere merk te kwader trouw is gedeponeerd.
+1. De houder van een ouder merk als bedoeld in [artikel 2.2ter, lid 2 of lid 3, sub a](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2ter&z=2026-06-25&g=2026-06-25), die het gebruik van een ingeschreven jonger merk bewust heeft gedoogd gedurende vijf opeenvolgende jaren, kan niet langer op grond van het oudere merk vorderen dat het jongere merk nietig wordt verklaard voor de waren of diensten waarvoor dat jongere merk is gebruikt, tenzij het jongere merk te kwader trouw is gedeponeerd.
 
 2. In het in lid 1 bedoelde geval kan de houder van een later ingeschreven merk geen bezwaar maken tegen het gebruik van het oudere recht, ofschoon dat recht niet langer aan het jongere merk kan worden tegengeworpen.
 
@@ -829,11 +829,11 @@ Wanneer de anciënniteit van een ingevolge dit verdrag ingeschreven merk, waarva
 
 4. Onverminderd het bepaalde in de licentieovereenkomst kan de licentiehouder een vordering wegens inbreuk op een merk alleen instellen met toestemming van de houder van dat merk. De houder van een exclusieve licentie kan deze vordering echter instellen indien de merkhouder, na daartoe te zijn aangemaand, niet zelf binnen een redelijke termijn een vordering wegens inbreuk instelt.
 
-5. De licentiehouder is bevoegd in een door de merkhouder ingestelde vordering als bedoeld in [artikel 2.21, lid 1 tot en met 4](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.21&z=2026-04-01&g=2026-04-01), tussen te komen om rechtstreeks door hem geleden schade vergoed te krijgen of zich een evenredig deel van de door de gedaagde genoten winst te doen toewijzen.
+5. De licentiehouder is bevoegd in een door de merkhouder ingestelde vordering als bedoeld in [artikel 2.21, lid 1 tot en met 4](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.21&z=2026-06-25&g=2026-06-25), tussen te komen om rechtstreeks door hem geleden schade vergoed te krijgen of zich een evenredig deel van de door de gedaagde genoten winst te doen toewijzen.
 
 6. Een zelfstandige vordering als bedoeld in het vorige lid kan de licentiehouder slechts instellen, indien hij de bevoegdheid daartoe van de merkhouder heeft bedongen.
 
-7. De licentiehouder heeft het recht de in [artikel 2.22, lid 1](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.22&z=2026-04-01&g=2026-04-01), bedoelde bevoegdheden uit te oefenen, voor zover deze strekken tot bescherming van de rechten waarvan hem de uitoefening is toegestaan, indien hij daartoe toestemming van de merkhouder heeft verkregen.
+7. De licentiehouder heeft het recht de in [artikel 2.22, lid 1](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.22&z=2026-06-25&g=2026-06-25), bedoelde bevoegdheden uit te oefenen, voor zover deze strekken tot bescherming van de rechten waarvan hem de uitoefening is toegestaan, indien hij daartoe toestemming van de merkhouder heeft verkregen.
 
 ##### Artikel 2.32bis. Zakelijke rechten en gedwongen tenuitvoerlegging
 
@@ -843,7 +843,7 @@ Wanneer de anciënniteit van een ingevolge dit verdrag ingeschreven merk, waarva
 
 ##### Artikel 2.33. Derdenwerking
 
-De overdracht of andere overgang of de licentie kan niet aan derden worden tegengeworpen dan na inschrijving van het depot van een uittreksel der akte, waaruit van die overgang of die licentie blijkt, of van een daarop betrekking hebbende, door de betrokken partijen ondertekende verklaring, mits dit depot is verricht met inachtneming van de bij uitvoeringsreglement gestelde vormvereisten en tegen betaling van de verschuldigde taksen. Het in de vorige volzin bepaalde is van overeenkomstige toepassing op de in [artikel 2.32bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=7&artikel=2.32bis&z=2026-04-01&g=2026-04-01) bedoelde zakelijke rechten en gedwongen tenuitvoerlegging.
+De overdracht of andere overgang of de licentie kan niet aan derden worden tegengeworpen dan na inschrijving van het depot van een uittreksel der akte, waaruit van die overgang of die licentie blijkt, of van een daarop betrekking hebbende, door de betrokken partijen ondertekende verklaring, mits dit depot is verricht met inachtneming van de bij uitvoeringsreglement gestelde vormvereisten en tegen betaling van de verschuldigde taksen. Het in de vorige volzin bepaalde is van overeenkomstige toepassing op de in [artikel 2.32bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=7&artikel=2.32bis&z=2026-06-25&g=2026-06-25) bedoelde zakelijke rechten en gedwongen tenuitvoerlegging.
 
 ##### Artikel 2.33bis. Aanvragen om een merk als vermogensbestanddeel
 
@@ -855,7 +855,7 @@ De [artikelen 2.31 tot en met 2.33](https://wetten.overheid.nl/BWBR0015683) zijn
 
 1. Een collectief merk is een merk dat bij de aanvraag als zodanig wordt aangewezen en op grond waarvan de waren of diensten van de leden van de vereniging die merkhouder is, onderscheiden kunnen worden van de waren of diensten van andere ondernemingen. Verenigingen van fabrikanten, producenten, dienstverrichters of handelaren die overeenkomstig het toepasselijke recht bevoegd zijn om in eigen naam drager te zijn van rechten en verplichtingen, overeenkomsten aan te gaan of andere rechtshandelingen te verrichten, en in rechte op te treden, alsmede publiekrechtelijke rechtspersonen, kunnen collectieve merken aanvragen.
 
-2. In afwijking van [artikel 2.2bis, lid 1, sub c](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2bis&z=2026-04-01&g=2026-04-01), kunnen tekens of benamingen die in de handel kunnen dienen tot aanduiding van de plaats van herkomst van de waren of diensten, collectieve merken vormen. Een dergelijk collectief merk verleent de merkhouder niet het recht om een derde te verbieden om in het economisch verkeer deze tekens of aanduidingen te gebruiken, mits die derde ze volgens de eerlijke gebruiken in nijverheid en handel gebruikt. Met name kan een dergelijk merk niet worden ingeroepen tegen een derde die gerechtigd is een geografische benaming te gebruiken.
+2. In afwijking van [artikel 2.2bis, lid 1, sub c](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2bis&z=2026-06-25&g=2026-06-25), kunnen tekens of benamingen die in de handel kunnen dienen tot aanduiding van de plaats van herkomst van de waren of diensten, collectieve merken vormen. Een dergelijk collectief merk verleent de merkhouder niet het recht om een derde te verbieden om in het economisch verkeer deze tekens of aanduidingen te gebruiken, mits die derde ze volgens de eerlijke gebruiken in nijverheid en handel gebruikt. Met name kan een dergelijk merk niet worden ingeroepen tegen een derde die gerechtigd is een geografische benaming te gebruiken.
 
 3. Collectieve merken zijn onderworpen aan alle bepalingen van dit verdrag die betrekking hebben op merken, tenzij in dit hoofdstuk anders is bepaald.
 
@@ -865,11 +865,11 @@ De [artikelen 2.31 tot en met 2.33](https://wetten.overheid.nl/BWBR0015683) zijn
 
 2. Indien het evenwel gaat om een internationale aanvraag kan de aanvrager dit reglement nog indienen gedurende een termijn van zes maanden te rekenen vanaf de in [artikel 3, sub (4), van de Overeenkomst](https://wetten.overheid.nl/jci1.3:c:BWBV0005273&artikel=3) en het [Protocol van Madrid](https://wetten.overheid.nl/BWBV0003002) bedoelde kennisgeving van de internationale inschrijving.
 
-3. Het reglement bepaalt ten minste welke personen het merk mogen gebruiken, onder welke voorwaarden iemand tot de vereniging behoort en onder welke voorwaarden, met inbegrip van sancties, het merk kan worden gebruikt. Het reglement van een in [artikel 2.34bis, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8&artikel=2.34bis&z=2026-04-01&g=2026-04-01), bedoeld merk stelt het lidmaatschap van de vereniging die houder is van dat merk, open voor eenieder wiens waren of diensten uit het betrokken geografische gebied afkomstig zijn, mits hij aan alle andere voorwaarden van het reglement voldoet.
+3. Het reglement bepaalt ten minste welke personen het merk mogen gebruiken, onder welke voorwaarden iemand tot de vereniging behoort en onder welke voorwaarden, met inbegrip van sancties, het merk kan worden gebruikt. Het reglement van een in [artikel 2.34bis, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8&artikel=2.34bis&z=2026-06-25&g=2026-06-25), bedoeld merk stelt het lidmaatschap van de vereniging die houder is van dat merk, open voor eenieder wiens waren of diensten uit het betrokken geografische gebied afkomstig zijn, mits hij aan alle andere voorwaarden van het reglement voldoet.
 
 ##### Artikel 2.34quater. Afwijzing van een aanvraag
 
-1. Naast de in [artikel 2.2bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2bis&z=2026-04-01&g=2026-04-01) bepaalde weigeringsgronden, met uitzondering van artikel 2.2bis, lid 1, sub c, met betrekking tot tekens of benamingen die in de handel tot aanduiding van de plaats van herkomst van de waren of diensten kunnen dienen, wordt een aanvraag om een collectief merk afgewezen indien niet is voldaan aan de bepalingen van [artikel 2.34bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8&artikel=2.34bis&z=2026-04-01&g=2026-04-01) of [2.34ter](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8&artikel=2.34ter&z=2026-04-01&g=2026-04-01) of indien het reglement voor dat collectief merk strijdig is met de openbare orde of de goede zeden.
+1. Naast de in [artikel 2.2bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2bis&z=2026-06-25&g=2026-06-25) bepaalde weigeringsgronden, met uitzondering van artikel 2.2bis, lid 1, sub c, met betrekking tot tekens of benamingen die in de handel tot aanduiding van de plaats van herkomst van de waren of diensten kunnen dienen, wordt een aanvraag om een collectief merk afgewezen indien niet is voldaan aan de bepalingen van [artikel 2.34bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8&artikel=2.34bis&z=2026-06-25&g=2026-06-25) of [2.34ter](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8&artikel=2.34ter&z=2026-06-25&g=2026-06-25) of indien het reglement voor dat collectief merk strijdig is met de openbare orde of de goede zeden.
 
 2. Een aanvraag om een collectief merk wordt eveneens afgewezen wanneer het publiek kan worden misleid inzake de aard of betekenis van het merk, met name wanneer het de indruk kan wekken iets anders te zijn dan een collectief merk.
 
@@ -877,35 +877,35 @@ De [artikelen 2.31 tot en met 2.33](https://wetten.overheid.nl/BWBR0015683) zijn
 
 ##### Artikel 2.34quinquies. Gebruik van collectieve merken
 
-Aan de vereisten van [artikel 2.23bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.23bis&z=2026-04-01&g=2026-04-01) wordt voldaan wanneer van een collectief merk overeenkomstig dat artikel normaal gebruik wordt gemaakt door iemand die daartoe bevoegd is.
+Aan de vereisten van [artikel 2.23bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.23bis&z=2026-06-25&g=2026-06-25) wordt voldaan wanneer van een collectief merk overeenkomstig dat artikel normaal gebruik wordt gemaakt door iemand die daartoe bevoegd is.
 
 ##### Artikel 2.34sexies. Wijzigingen van het reglement inzake het gebruik van het collectieve merk
 
 1. De houder van het collectieve merk legt het Bureau elke wijziging van het reglement voor.
 
-2. Wijzigingen van het reglement worden in het register vermeld tenzij het gewijzigde reglement niet voldoet aan [artikel 2.34ter](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8&artikel=2.34ter&z=2026-04-01&g=2026-04-01) of een in [artikel 2.34quater](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8&artikel=2.34quater&z=2026-04-01&g=2026-04-01) vermelde weigeringsgrond doet ontstaan.
+2. Wijzigingen van het reglement worden in het register vermeld tenzij het gewijzigde reglement niet voldoet aan [artikel 2.34ter](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8&artikel=2.34ter&z=2026-06-25&g=2026-06-25) of een in [artikel 2.34quater](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8&artikel=2.34quater&z=2026-06-25&g=2026-06-25) vermelde weigeringsgrond doet ontstaan.
 
 3. Voor de toepassing van dit verdrag worden wijzigingen van het reglement pas van kracht vanaf de datum waarop die wijzigingen in het register worden vermeld.
 
 ##### Artikel 2.34septies. Personen die bevoegd zijn een vordering wegens inbreuk in te stellen
 
-1. [Artikel 2.32, leden 4 en 5](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=7&artikel=2.32&z=2026-04-01&g=2026-04-01), is van toepassing op eenieder die bevoegd is een collectief merk te gebruiken.
+1. [Artikel 2.32, leden 4 en 5](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=7&artikel=2.32&z=2026-06-25&g=2026-06-25), is van toepassing op eenieder die bevoegd is een collectief merk te gebruiken.
 
 2. De houder van een collectief merk kan vergoeding eisen namens de personen die bevoegd zijn het merk te gebruiken, indien deze personen schade hebben geleden door onrechtmatig gebruik van het merk.
 
 ##### Artikel 2.34octies. Aanvullende gronden voor vervallenverklaring
 
-In aanvulling op de in [artikel 2.27](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6&artikel=2.27&z=2026-04-01&g=2026-04-01) vermelde gronden worden de rechten van de houder van een collectief merk vervallen verklaard op de volgende gronden:
+In aanvulling op de in [artikel 2.27](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6&artikel=2.27&z=2026-06-25&g=2026-06-25) vermelde gronden worden de rechten van de houder van een collectief merk vervallen verklaard op de volgende gronden:
 
 - a. de merkhouder neemt geen redelijke maatregelen om te voorkomen dat het merk wordt gebruikt op een wijze die niet verenigbaar is met de voorwaarden van het reglement, met inbegrip van in het register vermelde wijzigingen daarvan;
 
-- b. het publiek kan worden misleid in de zin van [artikel 2.34quater, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8&artikel=2.34quater&z=2026-04-01&g=2026-04-01), door de wijze waarop bevoegde personen het merk hebben gebruikt;
+- b. het publiek kan worden misleid in de zin van [artikel 2.34quater, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8&artikel=2.34quater&z=2026-06-25&g=2026-06-25), door de wijze waarop bevoegde personen het merk hebben gebruikt;
 
-- c. een wijziging van het reglement is, in strijd met [artikel 2.34sexies, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8&artikel=2.34sexies&z=2026-04-01&g=2026-04-01), in het register vermeld, tenzij de merkhouder door een nieuwe wijziging van het reglement voldoet aan de in dat artikel gestelde eisen.
+- c. een wijziging van het reglement is, in strijd met [artikel 2.34sexies, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8&artikel=2.34sexies&z=2026-06-25&g=2026-06-25), in het register vermeld, tenzij de merkhouder door een nieuwe wijziging van het reglement voldoet aan de in dat artikel gestelde eisen.
 
 ##### Artikel 2.34nonies. Aanvullende gronden voor nietigverklaring
 
-In aanvulling op de gronden voor nietigverklaring in [artikel 2.2bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2bis&z=2026-04-01&g=2026-04-01), met uitzondering van artikel 2.2bis, lid 1, sub c, betreffende tekens of benamingen die in de handel kunnen dienen tot aanduiding van de plaats van herkomst van de waren of diensten, en in [artikel 2.2ter](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2ter&z=2026-04-01&g=2026-04-01), wordt een collectief merk nietig verklaard indien het in strijd met [artikel 2.34quater](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8&artikel=2.34quater&z=2026-04-01&g=2026-04-01) is ingeschreven, tenzij de merkhouder door een wijziging van het reglement voldoet aan de in artikel 2.34quater gestelde eisen.
+In aanvulling op de gronden voor nietigverklaring in [artikel 2.2bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2bis&z=2026-06-25&g=2026-06-25), met uitzondering van artikel 2.2bis, lid 1, sub c, betreffende tekens of benamingen die in de handel kunnen dienen tot aanduiding van de plaats van herkomst van de waren of diensten, en in [artikel 2.2ter](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2ter&z=2026-06-25&g=2026-06-25), wordt een collectief merk nietig verklaard indien het in strijd met [artikel 2.34quater](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8&artikel=2.34quater&z=2026-06-25&g=2026-06-25) is ingeschreven, tenzij de merkhouder door een wijziging van het reglement voldoet aan de in artikel 2.34quater gestelde eisen.
 
 ### Hoofdstuk 8bis. Certificeringsmerken
 
@@ -927,7 +927,7 @@ In aanvulling op de gronden voor nietigverklaring in [artikel 2.2bis](https://we
 
 ##### Artikel 2.35quater. Afwijzing van de aanvraag
 
-1. Naast de in [artikel 2.2bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2bis&z=2026-04-01&g=2026-04-01) bepaalde weigeringsgronden wordt de aanvraag voor een certificeringsmerk afgewezen wanneer niet aan de in de [artikelen 2.35bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8bis&artikel=2.35bis&z=2026-04-01&g=2026-04-01) en [2.35ter](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8bis&artikel=2.35ter&z=2026-04-01&g=2026-04-01) gestelde voorwaarden is voldaan of wanneer het gebruiksreglement strijdig is met de openbare orde of de goede zeden.
+1. Naast de in [artikel 2.2bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2bis&z=2026-06-25&g=2026-06-25) bepaalde weigeringsgronden wordt de aanvraag voor een certificeringsmerk afgewezen wanneer niet aan de in de [artikelen 2.35bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8bis&artikel=2.35bis&z=2026-06-25&g=2026-06-25) en [2.35ter](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8bis&artikel=2.35ter&z=2026-06-25&g=2026-06-25) gestelde voorwaarden is voldaan of wanneer het gebruiksreglement strijdig is met de openbare orde of de goede zeden.
 
 2. Een aanvraag voor een certificeringsmerk wordt eveneens afgewezen wanneer het publiek kan worden misleid over de aard of betekenis van het merk, in het bijzonder wanneer het de indruk kan wekken iets anders te zijn dan een certificeringsmerk.
 
@@ -935,19 +935,19 @@ In aanvulling op de gronden voor nietigverklaring in [artikel 2.2bis](https://we
 
 ##### Artikel 2.35quinquies. Gebruik van het certificeringsmerk
 
-Aan de vereisten van [artikel 2.23bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.23bis&z=2026-04-01&g=2026-04-01) wordt voldaan wanneer van een certificeringsmerk overeenkomstig dat artikel normaal gebruik wordt gemaakt door iemand die daartoe overeenkomstig het in [artikel 2.35ter](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8bis&artikel=2.35ter&z=2026-04-01&g=2026-04-01) bedoelde gebruiksreglement bevoegd is.
+Aan de vereisten van [artikel 2.23bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=5&artikel=2.23bis&z=2026-06-25&g=2026-06-25) wordt voldaan wanneer van een certificeringsmerk overeenkomstig dat artikel normaal gebruik wordt gemaakt door iemand die daartoe overeenkomstig het in [artikel 2.35ter](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8bis&artikel=2.35ter&z=2026-06-25&g=2026-06-25) bedoelde gebruiksreglement bevoegd is.
 
 ##### Artikel 2.35sexies. Wijziging van het reglement voor gebruik van het merk
 
 1. De houder van het certificeringsmerk legt elke wijziging van het gebruiksreglement voor aan het Bureau.
 
-2. Wijzigingen van het reglement worden in het register vermeld tenzij het gewijzigde reglement niet voldoet aan [artikel 2.35ter](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8bis&artikel=2.35ter&z=2026-04-01&g=2026-04-01) of een in [artikel 2.35quater](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8bis&artikel=2.35quater&z=2026-04-01&g=2026-04-01) vermelde weigeringsgrond doet ontstaan.
+2. Wijzigingen van het reglement worden in het register vermeld tenzij het gewijzigde reglement niet voldoet aan [artikel 2.35ter](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8bis&artikel=2.35ter&z=2026-06-25&g=2026-06-25) of een in [artikel 2.35quater](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8bis&artikel=2.35quater&z=2026-06-25&g=2026-06-25) vermelde weigeringsgrond doet ontstaan.
 
 3. Voor de toepassing van dit verdrag worden wijzigingen van het gebruiksreglement pas van kracht vanaf de datum waarop de wijziging in het register wordt vermeld.
 
 ##### Artikel 2.35septies. Overgang
 
-In afwijking van [artikel 2.31, lid 1](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=7&artikel=2.31&z=2026-04-01&g=2026-04-01), kan een certificeringsmerk alleen overgaan op een persoon die voldoet aan de vereisten van [artikel 2.35bis, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8bis&artikel=2.35bis&z=2026-04-01&g=2026-04-01).
+In afwijking van [artikel 2.31, lid 1](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=7&artikel=2.31&z=2026-06-25&g=2026-06-25), kan een certificeringsmerk alleen overgaan op een persoon die voldoet aan de vereisten van [artikel 2.35bis, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8bis&artikel=2.35bis&z=2026-06-25&g=2026-06-25).
 
 ##### Artikel 2.35octies. Personen die een vordering wegens inbreuk kunnen instellen
 
@@ -957,19 +957,19 @@ In afwijking van [artikel 2.31, lid 1](https://wetten.overheid.nl/jci1.3:c:BWBV0
 
 ##### Artikel 2.35nonies. Aanvullende gronden voor vervallenverklaring
 
-In aanvulling op de in [artikel 2.27](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6&artikel=2.27&z=2026-04-01&g=2026-04-01) vermelde gronden worden de rechten van de houder van een certificeringsmerk vervallen verklaard op de volgende gronden:
+In aanvulling op de in [artikel 2.27](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6&artikel=2.27&z=2026-06-25&g=2026-06-25) vermelde gronden worden de rechten van de houder van een certificeringsmerk vervallen verklaard op de volgende gronden:
 
-- a. de houder voldoet niet langer aan de vereisten van [artikel 2.35bis, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8bis&artikel=2.35bis&z=2026-04-01&g=2026-04-01);
+- a. de houder voldoet niet langer aan de vereisten van [artikel 2.35bis, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8bis&artikel=2.35bis&z=2026-06-25&g=2026-06-25);
 
 - b. de houder neemt geen redelijke maatregelen om te voorkomen dat het merk wordt gebruikt op een wijze die niet verenigbaar is met de voorwaarden van het gebruiksreglement, met inbegrip van in het register vermelde wijzigingen daarvan;
 
-- c. het publiek kan worden misleid in de zin van [artikel 2.35quater, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8bis&artikel=2.35quater&z=2026-04-01&g=2026-04-01), door de wijze waarop de merkhouder het merk heeft gebruikt;
+- c. het publiek kan worden misleid in de zin van [artikel 2.35quater, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8bis&artikel=2.35quater&z=2026-06-25&g=2026-06-25), door de wijze waarop de merkhouder het merk heeft gebruikt;
 
-- d. een wijziging van het gebruiksreglement is, in strijd met [artikel 2.35sexies, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8bis&artikel=2.35sexies&z=2026-04-01&g=2026-04-01), in het register vermeld, tenzij de merkhouder door een nieuwe wijziging van het gebruiksreglement voldoet aan de in dat artikel gestelde eisen.
+- d. een wijziging van het gebruiksreglement is, in strijd met [artikel 2.35sexies, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8bis&artikel=2.35sexies&z=2026-06-25&g=2026-06-25), in het register vermeld, tenzij de merkhouder door een nieuwe wijziging van het gebruiksreglement voldoet aan de in dat artikel gestelde eisen.
 
 ##### Artikel 2.35decies. Aanvullende gronden voor nietigverklaring
 
-In aanvulling op de in de [artikelen 2.2bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2bis&z=2026-04-01&g=2026-04-01)[artikel 2.2ter](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2ter&z=2026-04-01&g=2026-04-01) bedoelde gronden voor nietigverklaring wordt een certificeringsmerk dat in strijd met [artikel 2.35quater](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8bis&artikel=2.35quater&z=2026-04-01&g=2026-04-01) is ingeschreven nietig verklaard, tenzij de merkhouder door een wijziging van het gebruiksreglement voldoet aan de vereisten van artikel 2.35quater.
+In aanvulling op de in de [artikelen 2.2bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2bis&z=2026-06-25&g=2026-06-25)[artikel 2.2ter](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=1&artikel=2.2ter&z=2026-06-25&g=2026-06-25) bedoelde gronden voor nietigverklaring wordt een certificeringsmerk dat in strijd met [artikel 2.35quater](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=8bis&artikel=2.35quater&z=2026-06-25&g=2026-06-25) is ingeschreven nietig verklaard, tenzij de merkhouder door een wijziging van het gebruiksreglement voldoet aan de vereisten van artikel 2.35quater.
 
 ### TITEL III. TEKENINGEN OF MODELLEN
 
@@ -993,7 +993,7 @@ In aanvulling op de in de [artikelen 2.2bis](https://wetten.overheid.nl/jci1.3:c
 
 - b. de uiterlijke kenmerken van een voortbrengsel die noodzakelijkerwijs in precies dezelfde vorm en afmetingen gereproduceerd moeten worden om het voortbrengsel waarin de tekening of het model verwerkt is of waarop het toegepast is, mechanisch met een ander voortbrengsel te kunnen verbinden of om het in, rond of tegen een ander voortbrengsel te kunnen plaatsen, zodat elk van beide voortbrengselen zijn functie kan vervullen.
 
-2. In afwijking van lid 1, sub b, worden de uiterlijke kenmerken van een voortbrengsel die tot doel hebben binnen een modulair systeem de meervoudige samenvoeging of verbinding van onderling verwisselbare voortbrengselen mogelijk te maken, beschermd door een modelrecht onder de in [artikel 3.1, lid 1](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=1&artikel=3.1&z=2026-04-01&g=2026-04-01), gestelde voorwaarden.
+2. In afwijking van lid 1, sub b, worden de uiterlijke kenmerken van een voortbrengsel die tot doel hebben binnen een modulair systeem de meervoudige samenvoeging of verbinding van onderling verwisselbare voortbrengselen mogelijk te maken, beschermd door een modelrecht onder de in [artikel 3.1, lid 1](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=1&artikel=3.1&z=2026-06-25&g=2026-06-25), gestelde voorwaarden.
 
 ##### Artikel 3.3. Nieuwheid en eigen karakter
 
@@ -1027,11 +1027,11 @@ In aanvulling op de in de [artikelen 2.2bis](https://wetten.overheid.nl/jci1.3:c
 
 1. Onverminderd het recht van voorrang wordt het uitsluitend recht op een tekening of model verkregen door de inschrijving van het depot, verricht binnen het Benelux-gebied bij het Bureau (Benelux-depot), of verricht bij het Internationaal Bureau (internationaal depot).
 
-2. Indien bij samenloop van depots het eerste depot niet wordt gevolgd door de publicatie als bedoeld in [artikel 3.11, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=2&artikel=3.11&z=2026-04-01&g=2026-04-01), van dit verdrag of in [artikel 6, onder 3 van de Overeenkomst van 's-Gravenhage](https://wetten.overheid.nl/jci1.3:c:BWBV0002034&artikel=6), verkrijgt het latere depot de rang van eerste depot.
+2. Indien bij samenloop van depots het eerste depot niet wordt gevolgd door de publicatie als bedoeld in [artikel 3.11, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=2&artikel=3.11&z=2026-06-25&g=2026-06-25), van dit verdrag of in [artikel 6, onder 3 van de Overeenkomst van 's-Gravenhage](https://wetten.overheid.nl/jci1.3:c:BWBV0002034&artikel=6), verkrijgt het latere depot de rang van eerste depot.
 
 ##### Artikel 3.6. Restricties
 
-Binnen de in [artikelen 3.23](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=4&artikel=3.23&z=2026-04-01&g=2026-04-01) en [3.24, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=4&artikel=3.24&z=2026-04-01&g=2026-04-01), gestelde grenzen wordt geen recht op een tekening of model verkregen door de inschrijving indien:
+Binnen de in [artikelen 3.23](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=4&artikel=3.23&z=2026-06-25&g=2026-06-25) en [3.24, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=4&artikel=3.24&z=2026-06-25&g=2026-06-25), gestelde grenzen wordt geen recht op een tekening of model verkregen door de inschrijving indien:
 
 - a. de tekening of het model in strijd is met een oudere tekening die of ouder model dat na de datum van depot of na de datum van voorrang voor het publiek beschikbaar is gesteld en vanaf een aan deze datum voorafgaand tijdstip beschermd wordt door een uitsluitend recht dat voortvloeit uit een Gemeenschapsmodel, de inschrijving van een Benelux-depot dan wel door een internationaal depot;
 
@@ -1047,9 +1047,9 @@ Binnen de in [artikelen 3.23](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&ti
 
 ##### Artikel 3.7. Opeising van een depot
 
-1. Binnen een termijn van vijf jaren, te rekenen vanaf de datum van publicatie van de inschrijving van het depot, kan de ontwerper van de tekening of het model, dan wel degene die volgens [artikel 3.8](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=1&artikel=3.8&z=2026-04-01&g=2026-04-01) als ontwerper wordt beschouwd, het recht op het Benelux-depot of de voor het Benelux-gebied uit het internationaal depot van die tekening of dat model voortvloeiende rechten opeisen, indien het depot zonder zijn toestemming door een derde is verricht; om dezelfde redenen kan hij te allen tijde de nietigheid inroepen van de inschrijving van dat depot of van die rechten. De vordering tot opeising moet bij het Bureau worden ingeschreven op verzoek van de eiser, met inachtneming van de bij uitvoeringsreglement gestelde vormvereisten en tegen betaling van de verschuldigde taksen.
+1. Binnen een termijn van vijf jaren, te rekenen vanaf de datum van publicatie van de inschrijving van het depot, kan de ontwerper van de tekening of het model, dan wel degene die volgens [artikel 3.8](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=1&artikel=3.8&z=2026-06-25&g=2026-06-25) als ontwerper wordt beschouwd, het recht op het Benelux-depot of de voor het Benelux-gebied uit het internationaal depot van die tekening of dat model voortvloeiende rechten opeisen, indien het depot zonder zijn toestemming door een derde is verricht; om dezelfde redenen kan hij te allen tijde de nietigheid inroepen van de inschrijving van dat depot of van die rechten. De vordering tot opeising moet bij het Bureau worden ingeschreven op verzoek van de eiser, met inachtneming van de bij uitvoeringsreglement gestelde vormvereisten en tegen betaling van de verschuldigde taksen.
 
-2. Indien de in lid 1 bedoelde deposant gehele of gedeeltelijke doorhaling heeft verzocht van de inschrijving van het Benelux-depot of afstand heeft gedaan van de rechten, die voor het Benelux-gebied uit het internationaal depot voortvloeien, heeft deze doorhaling of afstand geen werking ten aanzien van de ontwerper of van degene die volgens [artikel 3.8](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=1&artikel=3.8&z=2026-04-01&g=2026-04-01) als ontwerper wordt beschouwd onder voorbehoud van lid 3, mits het depot werd opgeëist binnen één jaar na de datum van publicatie van de doorhaling of afstand en vóór het verstrijken van de in lid 1 genoemde termijn van vijf jaren.
+2. Indien de in lid 1 bedoelde deposant gehele of gedeeltelijke doorhaling heeft verzocht van de inschrijving van het Benelux-depot of afstand heeft gedaan van de rechten, die voor het Benelux-gebied uit het internationaal depot voortvloeien, heeft deze doorhaling of afstand geen werking ten aanzien van de ontwerper of van degene die volgens [artikel 3.8](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=1&artikel=3.8&z=2026-06-25&g=2026-06-25) als ontwerper wordt beschouwd onder voorbehoud van lid 3, mits het depot werd opgeëist binnen één jaar na de datum van publicatie van de doorhaling of afstand en vóór het verstrijken van de in lid 1 genoemde termijn van vijf jaren.
 
 3. Indien in het tijdvak gelegen tussen de doorhaling of afstand bedoeld in lid 2, en de inschrijving van de vordering tot opeising, een derde te goeder trouw een voortbrengsel heeft geëxploiteerd dat hetzelfde uiterlijk vertoont of bij de geïnformeerde gebruiker geen andere algemene indruk wekt, wordt dit voortbrengsel als rechtmatig in het verkeer gebracht beschouwd.
 
@@ -1071,7 +1071,7 @@ Binnen de in [artikelen 3.23](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&ti
 
 4. Wanneer het depot geschiedt bij een nationale dienst, zendt deze het Benelux-depot door aan het Bureau, hetzij onverwijld na ontvangst van het depot, hetzij nadat is vastgesteld dat het depot voldoet aan de in lid 1 tot en met 3 gestelde vereisten.
 
-5. Onverminderd de toepassing op Benelux-depots van [artikel 3.13](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=2&artikel=3.13&z=2026-04-01&g=2026-04-01), kan het depot van een tekening of model geen aanleiding geven tot enig onderzoek naar de inhoud van het depot, waarvan de uitkomst de deposant door het Bureau zou kunnen worden tegengeworpen.
+5. Onverminderd de toepassing op Benelux-depots van [artikel 3.13](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=2&artikel=3.13&z=2026-06-25&g=2026-06-25), kan het depot van een tekening of model geen aanleiding geven tot enig onderzoek naar de inhoud van het depot, waarvan de uitkomst de deposant door het Bureau zou kunnen worden tegengeworpen.
 
 ##### Artikel 3.10. Beroep op voorrang
 
@@ -1083,7 +1083,7 @@ Binnen de in [artikelen 3.23](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&ti
 
 1. Het Bureau schrijft onverwijld de Benelux-depots in, evenals de internationale depots die gepubliceerd zijn in het „Bulletin International des dessins ou modèles – International Design Gazette" ten aanzien waarvan de deposanten verzocht hebben dat zij hun werking zullen uitstrekken over het Benelux-gebied.
 
-2. Onverminderd het bepaalde in [artikelen 3.12](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=2&artikel=3.12&z=2026-04-01&g=2026-04-01) en [3.13](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=2&artikel=3.13&z=2026-04-01&g=2026-04-01), publiceert het Bureau overeenkomstig het uitvoeringsreglement zo spoedig mogelijk de inschrijvingen van Benelux-depots.
+2. Onverminderd het bepaalde in [artikelen 3.12](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=2&artikel=3.12&z=2026-06-25&g=2026-06-25) en [3.13](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=2&artikel=3.13&z=2026-06-25&g=2026-06-25), publiceert het Bureau overeenkomstig het uitvoeringsreglement zo spoedig mogelijk de inschrijvingen van Benelux-depots.
 
 3. Indien de kenmerkende eigenschappen van de tekening of het model in de publicatie niet voldoende tot hun recht komen, kan de deposant, binnen de daartoe vastgestelde termijn, het Bureau verzoeken kosteloos een tweede publicatie te verrichten.
 
@@ -1097,17 +1097,17 @@ Binnen de in [artikelen 3.23](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&ti
 
 ##### Artikel 3.13. Strijd met openbare orde en goede zeden
 
-1. Indien het Bureau oordeelt, dat op de tekening of het model [artikel 3.6, sub e](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=1&artikel=3.6&z=2026-04-01&g=2026-04-01), van toepassing is schort hij de publicatie op.
+1. Indien het Bureau oordeelt, dat op de tekening of het model [artikel 3.6, sub e](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=1&artikel=3.6&z=2026-06-25&g=2026-06-25), van toepassing is schort hij de publicatie op.
 
 2. Het Bureau stelt de deposant daarvan in kennis en verzoekt hem zijn depot binnen een termijn van twee maanden in te trekken.
 
-3. Indien de belanghebbende na het verstrijken van deze termijn zijn depot niet heeft ingetrokken, weigert het Bureau de publicatie. Van de weigering tot publicatie geeft het Bureau onder opgave van redenen onverwijld schriftelijk kennis aan de deposant, onder vermelding van het in [artikel 1.15bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=I&artikel=1.15bis&z=2026-04-01&g=2026-04-01) genoemde rechtsmiddel tegen die beslissing.
+3. Indien de belanghebbende na het verstrijken van deze termijn zijn depot niet heeft ingetrokken, weigert het Bureau de publicatie. Van de weigering tot publicatie geeft het Bureau onder opgave van redenen onverwijld schriftelijk kennis aan de deposant, onder vermelding van het in [artikel 1.15bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=I&artikel=1.15bis&z=2026-06-25&g=2026-06-25) genoemde rechtsmiddel tegen die beslissing.
 
 4. De weigering tot publicatie wordt eerst definitief nadat de beslissing van het Bureau niet meer vatbaar is voor enig rechtsmiddel. Dit heeft de nietigheid van het depot tot gevolg.
 
 ##### Artikel 3.14. Geldigheidsduur en vernieuwing
 
-1. De inschrijving van een Benelux-depot heeft een geldigheidsduur van vijf jaren te rekenen van de datum van het depot. Onverminderd het bepaalde in [artikel 3.24, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=4&artikel=3.24&z=2026-04-01&g=2026-04-01), kan de gedeponeerde tekening of het gedeponeerde model noch gedurende de inschrijving, noch ter gelegenheid van de vernieuwing daarvan worden gewijzigd.
+1. De inschrijving van een Benelux-depot heeft een geldigheidsduur van vijf jaren te rekenen van de datum van het depot. Onverminderd het bepaalde in [artikel 3.24, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=4&artikel=3.24&z=2026-06-25&g=2026-06-25), kan de gedeponeerde tekening of het gedeponeerde model noch gedurende de inschrijving, noch ter gelegenheid van de vernieuwing daarvan worden gewijzigd.
 
 2. De inschrijving kan voor vier achtereenvolgende termijnen van vijf jaren worden vernieuwd tot een maximale geldigheidsduur van 25 jaar.
 
@@ -1135,7 +1135,7 @@ De internationale depots geschieden volgens de bepalingen van de [Overeenkomst v
 
 ##### Artikel 3.17. Schadevergoeding en andere vorderingen
 
-1. De houder kan op grond van het uitsluitend recht slechts schadevergoeding vorderen voor de in [artikel 3.16](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=3&artikel=3.16&z=2026-04-01&g=2026-04-01) opgesomde handelingen, indien deze hebben plaatsgevonden na de in [artikel 3.11](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=2&artikel=3.11&z=2026-04-01&g=2026-04-01) bedoelde publicatie, waarin de kenmerkende eigenschappen van de tekening of het model op voldoende wijze werden weergegeven.
+1. De houder kan op grond van het uitsluitend recht slechts schadevergoeding vorderen voor de in [artikel 3.16](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=3&artikel=3.16&z=2026-06-25&g=2026-06-25) opgesomde handelingen, indien deze hebben plaatsgevonden na de in [artikel 3.11](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=2&artikel=3.11&z=2026-06-25&g=2026-06-25) bedoelde publicatie, waarin de kenmerkende eigenschappen van de tekening of het model op voldoende wijze werden weergegeven.
 
 2. De rechter die de schadevergoeding vaststelt:
 
@@ -1145,11 +1145,11 @@ De internationale depots geschieden volgens de bepalingen van de [Overeenkomst v
 
 3. De rechter kan bij wijze van schadevergoeding op vordering van de houder van het uitsluitend recht op een tekening of model bevelen tot de afgifte aan deze houder, van de goederen die een inbreuk maken op een tekening- of modelrecht, alsmede, in passende gevallen, van de materialen en werktuigen die voornamelijk bij de productie van die goederen zijn gebruikt. De rechter kan gelasten dat de afgifte niet plaatsvindt dan tegen een door hem vast te stellen, door de eiser te betalen vergoeding.
 
-4. Naast of in plaats van een vordering tot schadevergoeding, kan de houder van een uitsluitend recht op een tekening of model een vordering instellen tot het afdragen van ten gevolge van het in [artikel 3.16](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=3&artikel=3.16&z=2026-04-01&g=2026-04-01), bedoelde gebruik genoten winst alsmede tot het afleggen van rekening en verantwoording dienaangaande. Indien de rechter van oordeel is dat dit gebruik niet te kwader trouw is of dat de omstandigheden van het geval tot zulk een veroordeling geen aanleiding geven, wijst hij de vordering af.
+4. Naast of in plaats van een vordering tot schadevergoeding, kan de houder van een uitsluitend recht op een tekening of model een vordering instellen tot het afdragen van ten gevolge van het in [artikel 3.16](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=3&artikel=3.16&z=2026-06-25&g=2026-06-25), bedoelde gebruik genoten winst alsmede tot het afleggen van rekening en verantwoording dienaangaande. Indien de rechter van oordeel is dat dit gebruik niet te kwader trouw is of dat de omstandigheden van het geval tot zulk een veroordeling geen aanleiding geven, wijst hij de vordering af.
 
-5. De houder van het uitsluitend recht op een tekening of model kan de vordering tot schadevergoeding of het afdragen van winst namens de licentiehouder instellen, onverminderd de aan deze laatste in [artikel 3.26, lid 4](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=5&artikel=3.26&z=2026-04-01&g=2026-04-01), toegekende bevoegdheid.
+5. De houder van het uitsluitend recht op een tekening of model kan de vordering tot schadevergoeding of het afdragen van winst namens de licentiehouder instellen, onverminderd de aan deze laatste in [artikel 3.26, lid 4](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=5&artikel=3.26&z=2026-06-25&g=2026-06-25), toegekende bevoegdheid.
 
-6. Vanaf de datum van depot kan een redelijke vergoeding gevorderd worden van degene die met wetenschap van het depot handelingen heeft verricht als bedoeld in [artikel 3.16](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=3&artikel=3.16&z=2026-04-01&g=2026-04-01), voor zover de houder daarvoor uitsluitende rechten heeft gekregen.
+6. Vanaf de datum van depot kan een redelijke vergoeding gevorderd worden van degene die met wetenschap van het depot handelingen heeft verricht als bedoeld in [artikel 3.16](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=3&artikel=3.16&z=2026-06-25&g=2026-06-25), voor zover de houder daarvoor uitsluitende rechten heeft gekregen.
 
 ##### Artikel 3.18. Nevenvorderingen
 
@@ -1193,7 +1193,7 @@ De internationale depots geschieden volgens de bepalingen van de [Overeenkomst v
 
 3. Het uitsluitend recht op een tekening of model dat een onderdeel vormt van een samengesteld voortbrengsel houdt niet het recht in zich te verzetten tegen het gebruik van de tekening of het model voor reparatie van dit samengestelde voortbrengsel met de bedoeling het zijn oorspronkelijke uiterlijk terug te geven.
 
-4. Het uitsluitend recht op een tekening of model houdt niet in het recht zich te verzetten tegen de in [artikel 3.16](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=3&artikel=3.16&z=2026-04-01&g=2026-04-01) bedoelde handelingen die betrekking hebben op voortbrengselen die in één der lidstaten van de Europese Gemeenschap of van de Europese Economische Ruimte in het verkeer zijn gebracht door de houder of met diens toestemming, of tegen handelingen als bedoeld in [artikel 3.20](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=3&artikel=3.20&z=2026-04-01&g=2026-04-01).
+4. Het uitsluitend recht op een tekening of model houdt niet in het recht zich te verzetten tegen de in [artikel 3.16](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=3&artikel=3.16&z=2026-06-25&g=2026-06-25) bedoelde handelingen die betrekking hebben op voortbrengselen die in één der lidstaten van de Europese Gemeenschap of van de Europese Economische Ruimte in het verkeer zijn gebracht door de houder of met diens toestemming, of tegen handelingen als bedoeld in [artikel 3.20](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=3&artikel=3.20&z=2026-06-25&g=2026-06-25).
 
 5. De vorderingen kunnen geen betrekking hebben op voortbrengselen die vóór de datum van het depot in het Benelux-gebied in het verkeer werden gebracht.
 
@@ -1205,7 +1205,7 @@ De internationale depots geschieden volgens de bepalingen van de [Overeenkomst v
 
 3. Dit recht wordt echter niet toegekend aan de derde, die de tekening of het model zonder toestemming van de ontwerper heeft nagemaakt.
 
-4. Op grond van het recht van voorgebruik kan de houder daarvan de vervaardiging van bedoelde voortbrengselen voortzetten of, in het geval bedoeld in lid 2, een aanvang maken met deze vervaardiging en, niettegenstaande het uit de inschrijving voortvloeiende recht, alle andere in [artikel 3.16](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=3&artikel=3.16&z=2026-04-01&g=2026-04-01) bedoelde handelingen verrichten, met uitzondering van invoer.
+4. Op grond van het recht van voorgebruik kan de houder daarvan de vervaardiging van bedoelde voortbrengselen voortzetten of, in het geval bedoeld in lid 2, een aanvang maken met deze vervaardiging en, niettegenstaande het uit de inschrijving voortvloeiende recht, alle andere in [artikel 3.16](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=3&artikel=3.16&z=2026-06-25&g=2026-06-25) bedoelde handelingen verrichten, met uitzondering van invoer.
 
 5. Het recht van voorgebruik kan slechts overgaan tezamen met het bedrijf waarin de handelingen, die hebben geleid tot het ontstaan van dat recht, hebben plaatsgevonden.
 
@@ -1225,7 +1225,7 @@ De internationale depots geschieden volgens de bepalingen van de [Overeenkomst v
 
 ##### Artikel 3.22. Verval van het recht
 
-Behoudens het bepaalde in [artikel 3.7, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=1&artikel=3.7&z=2026-04-01&g=2026-04-01), vervalt het uitsluitend recht op een tekening of model:
+Behoudens het bepaalde in [artikel 3.7, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=1&artikel=3.7&z=2026-06-25&g=2026-06-25), vervalt het uitsluitend recht op een tekening of model:
 
 - a. door vrijwillige doorhaling of door het verstrijken van de geldigheidsduur van de inschrijving van het Benelux-depot;
 
@@ -1235,21 +1235,21 @@ Behoudens het bepaalde in [artikel 3.7, lid 2](https://wetten.overheid.nl/jci1.3
 
 1. Iedere belanghebbende met inbegrip van het Openbaar Ministerie kan de nietigheid inroepen van de inschrijving van een tekening of model indien:
 
-- a. de tekening of het model geen tekening of model is in de zin van [artikel 3.1, lid 2 en 3](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=1&artikel=3.1&z=2026-04-01&g=2026-04-01);
+- a. de tekening of het model geen tekening of model is in de zin van [artikel 3.1, lid 2 en 3](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=1&artikel=3.1&z=2026-06-25&g=2026-06-25);
 
-- b. de tekening of het model niet voldoet aan de voorwaarden gesteld in [artikel 3.1, lid 1](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=1&artikel=3.1&z=2026-04-01&g=2026-04-01), en de [artikelen 3.3](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=1&artikel=3.3&z=2026-04-01&g=2026-04-01) en [3.4](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=1&artikel=3.4&z=2026-04-01&g=2026-04-01);
+- b. de tekening of het model niet voldoet aan de voorwaarden gesteld in [artikel 3.1, lid 1](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=1&artikel=3.1&z=2026-06-25&g=2026-06-25), en de [artikelen 3.3](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=1&artikel=3.3&z=2026-06-25&g=2026-06-25) en [3.4](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=1&artikel=3.4&z=2026-06-25&g=2026-06-25);
 
-- c. de tekening of het model onder de toepassing van [artikel 3.2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=1&artikel=3.2&z=2026-04-01&g=2026-04-01) valt;
+- c. de tekening of het model onder de toepassing van [artikel 3.2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=1&artikel=3.2&z=2026-06-25&g=2026-06-25) valt;
 
-- d. door die inschrijving krachtens [artikel 3.6, sub e of f](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=1&artikel=3.6&z=2026-04-01&g=2026-04-01), geen recht op een tekening of model wordt verkregen.
+- d. door die inschrijving krachtens [artikel 3.6, sub e of f](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=1&artikel=3.6&z=2026-06-25&g=2026-06-25), geen recht op een tekening of model wordt verkregen.
 
-2. Enkel de deposant of houder van een uitsluitend recht op een tekening of model dat voortvloeit uit een inschrijving van een Gemeenschapsmodel, een Benelux-inschrijving, of een internationaal depot, kan de nietigheid inroepen van de inschrijving van een met zijn recht strijdig jonger depot van een tekening of model, indien krachtens [artikel 3.6, sub a](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=1&artikel=3.6&z=2026-04-01&g=2026-04-01), door de inschrijving geen recht op de tekening of het model wordt verkregen.
+2. Enkel de deposant of houder van een uitsluitend recht op een tekening of model dat voortvloeit uit een inschrijving van een Gemeenschapsmodel, een Benelux-inschrijving, of een internationaal depot, kan de nietigheid inroepen van de inschrijving van een met zijn recht strijdig jonger depot van een tekening of model, indien krachtens [artikel 3.6, sub a](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=1&artikel=3.6&z=2026-06-25&g=2026-06-25), door de inschrijving geen recht op de tekening of het model wordt verkregen.
 
-3. Enkel de houder van een ouder merkrecht of de houder van een ouder auteursrecht kan de nietigheid van de inschrijving van het Benelux-depot of de voor het Benelux-gebied uit het internationaal depot van die tekening of dat model voortvloeiende rechten inroepen, indien krachtens [artikel 3.6, sub b, respectievelijk sub c](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=1&artikel=3.6&z=2026-04-01&g=2026-04-01), geen recht op de tekening of het model wordt verkregen.
+3. Enkel de houder van een ouder merkrecht of de houder van een ouder auteursrecht kan de nietigheid van de inschrijving van het Benelux-depot of de voor het Benelux-gebied uit het internationaal depot van die tekening of dat model voortvloeiende rechten inroepen, indien krachtens [artikel 3.6, sub b, respectievelijk sub c](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=1&artikel=3.6&z=2026-06-25&g=2026-06-25), geen recht op de tekening of het model wordt verkregen.
 
-4. Enkel de belanghebbende kan de nietigheid van de inschrijving van de tekening of het model inroepen, indien krachtens [artikel 3.6, sub d](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=1&artikel=3.6&z=2026-04-01&g=2026-04-01), geen recht op de tekening of het model wordt verkregen.
+4. Enkel de belanghebbende kan de nietigheid van de inschrijving van de tekening of het model inroepen, indien krachtens [artikel 3.6, sub d](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=1&artikel=3.6&z=2026-06-25&g=2026-06-25), geen recht op de tekening of het model wordt verkregen.
 
-5. Enkel de ontwerper van een tekening of model als bedoeld in [artikel 3.7, lid 1](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=1&artikel=3.7&z=2026-04-01&g=2026-04-01), kan onder de voorwaarden genoemd in dat artikel de nietigheid inroepen van de inschrijving van een depot van de tekening of het model, dat zonder zijn toestemming is verricht door een derde.
+5. Enkel de ontwerper van een tekening of model als bedoeld in [artikel 3.7, lid 1](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=1&artikel=3.7&z=2026-06-25&g=2026-06-25), kan onder de voorwaarden genoemd in dat artikel de nietigheid inroepen van de inschrijving van een depot van de tekening of het model, dat zonder zijn toestemming is verricht door een derde.
 
 6. De inschrijving van het depot van een tekening of model kan ook na verval of afstand nietig worden verklaard.
 
@@ -1259,7 +1259,7 @@ Behoudens het bepaalde in [artikel 3.7, lid 2](https://wetten.overheid.nl/jci1.3
 
 1. Behoudens het bepaalde in lid 2, hebben de nietigverklaring, de vrijwillige doorhaling en de afstand steeds betrekking op de gehele tekening of het gehele model.
 
-2. Wanneer de inschrijving van het depot van een tekening of model op grond van [artikel 3.6, sub b, c, d of e](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=1&artikel=3.6&z=2026-04-01&g=2026-04-01), en [artikel 3.23, lid 1, sub b en c](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=4&artikel=3.23&z=2026-04-01&g=2026-04-01), nietig kan worden verklaard, kan het depot worden gehandhaafd in gewijzigde vorm, indien de tekening of het model in die vorm aan de beschermingsvoorwaarden voldoet en de identiteit ervan behouden blijft.
+2. Wanneer de inschrijving van het depot van een tekening of model op grond van [artikel 3.6, sub b, c, d of e](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=1&artikel=3.6&z=2026-06-25&g=2026-06-25), en [artikel 3.23, lid 1, sub b en c](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=4&artikel=3.23&z=2026-06-25&g=2026-06-25), nietig kan worden verklaard, kan het depot worden gehandhaafd in gewijzigde vorm, indien de tekening of het model in die vorm aan de beschermingsvoorwaarden voldoet en de identiteit ervan behouden blijft.
 
 3. De handhaving bedoeld in lid 2, kan erin bestaan dat een verklaring van de houder dat hij gedeeltelijk afziet van aanspraken op het recht, of een rechterlijke beslissing waarbij het recht gedeeltelijk nietig is verklaard en die niet meer vatbaar is voor verzet noch voor hoger beroep noch voor voorziening in cassatie, wordt ingeschreven.
 
@@ -1283,9 +1283,9 @@ Behoudens het bepaalde in [artikel 3.7, lid 2](https://wetten.overheid.nl/jci1.3
 
 3. De doorhaling van de inschrijving van de licentie in het register vindt slechts plaats op gezamenlijk verzoek van de houder van de tekening of het model en de licentiehouder.
 
-4. De licentiehouder is bevoegd in een door de houder van het uitsluitend recht op een tekening of model ingestelde vordering als bedoeld in [artikel 3.17, lid 1 tot en met 4](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=3&artikel=3.17&z=2026-04-01&g=2026-04-01), tussen te komen om rechtstreeks de door hem geleden schade vergoed te krijgen of zich een evenredig deel van de door de gedaagde genoten winst te doen toewijzen. Een zelfstandige vordering als bedoeld in artikel 3.17, lid 1 tot en met 4, kan de licentiehouder slechts instellen indien hij de bevoegdheid daartoe van de houder van het uitsluitend recht heeft bedongen.
+4. De licentiehouder is bevoegd in een door de houder van het uitsluitend recht op een tekening of model ingestelde vordering als bedoeld in [artikel 3.17, lid 1 tot en met 4](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=3&artikel=3.17&z=2026-06-25&g=2026-06-25), tussen te komen om rechtstreeks de door hem geleden schade vergoed te krijgen of zich een evenredig deel van de door de gedaagde genoten winst te doen toewijzen. Een zelfstandige vordering als bedoeld in artikel 3.17, lid 1 tot en met 4, kan de licentiehouder slechts instellen indien hij de bevoegdheid daartoe van de houder van het uitsluitend recht heeft bedongen.
 
-5. De licentiehouder heeft het recht de in [artikel 3.18, lid 1](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=3&artikel=3.18&z=2026-04-01&g=2026-04-01), bedoelde bevoegdheden uit te oefenen voor zover deze strekken tot bescherming van de rechten waarvan hem de uitoefening is toegestaan, indien hij daartoe toestemming van de houder van het uitsluitend recht op een tekening of model heeft verkregen.
+5. De licentiehouder heeft het recht de in [artikel 3.18, lid 1](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=3&artikel=3.18&z=2026-06-25&g=2026-06-25), bedoelde bevoegdheden uit te oefenen voor zover deze strekken tot bescherming van de rechten waarvan hem de uitoefening is toegestaan, indien hij daartoe toestemming van de houder van het uitsluitend recht op een tekening of model heeft verkregen.
 
 ##### Artikel 3.27. Derdenwerking
 
@@ -1299,11 +1299,11 @@ De overdracht of andere overgang of de licentie kan niet aan derden worden tegen
 
 2. De deposant van een tekening of model wordt vermoed tevens de houder te zijn van het desbetreffende auteursrecht; dit vermoeden geldt echter niet ten aanzien van de werkelijke ontwerper of zijn rechtverkrijgende.
 
-3. Onverminderd de toepassing van [artikel 3.25](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=5&artikel=3.25&z=2026-04-01&g=2026-04-01) houdt overdracht van het auteursrecht inzake een tekening of model tevens overdracht in van het recht op de tekening of het model en omgekeerd.
+3. Onverminderd de toepassing van [artikel 3.25](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=5&artikel=3.25&z=2026-06-25&g=2026-06-25) houdt overdracht van het auteursrecht inzake een tekening of model tevens overdracht in van het recht op de tekening of het model en omgekeerd.
 
 ##### Artikel 3.29. Auteursrecht van werk- en opdrachtgevers
 
-Wanneer een tekening of model onder de omstandigheden als bedoeld in [artikel 3.8](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=1&artikel=3.8&z=2026-04-01&g=2026-04-01) werd ontworpen, komt het auteursrecht inzake bedoelde tekening of model toe aan degene die overeenkomstig het in dat artikel bepaalde als de ontwerper wordt beschouwd.
+Wanneer een tekening of model onder de omstandigheden als bedoeld in [artikel 3.8](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=III&hoofdstuk=1&artikel=3.8&z=2026-06-25&g=2026-06-25) werd ontworpen, komt het auteursrecht inzake bedoelde tekening of model toe aan degene die overeenkomstig het in dat artikel bepaalde als de ontwerper wordt beschouwd.
 
 ### TITEL IV. OVERIGE BEPALINGEN
 
@@ -1345,7 +1345,7 @@ Het Bureau is, behalve met de in de voorgaande titels opgedragen taken, belast m
 
 ##### Artikel 4.5. Geschillenbeslechting
 
-1. Onverminderd het bepaalde in de [artikelen 2.14](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=4&artikel=2.14&z=2026-04-01&g=2026-04-01) en [2.30bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6ter&artikel=2.30bis&z=2026-04-01&g=2026-04-01), is alleen de rechter bevoegd uitspraak te doen in gedingen, welke op dit verdrag zijn gegrond.
+1. Onverminderd het bepaalde in de [artikelen 2.14](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=4&artikel=2.14&z=2026-06-25&g=2026-06-25) en [2.30bis](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=II&hoofdstuk=6ter&artikel=2.30bis&z=2026-06-25&g=2026-06-25), is alleen de rechter bevoegd uitspraak te doen in gedingen, welke op dit verdrag zijn gegrond.
 
 2. De niet-ontvankelijkheid die voortvloeit uit het ontbreken van de inschrijving van een depot van het merk of de tekening of het model, wordt opgeheven door inschrijving of vernieuwing van de inschrijving van het merk of de tekening of het model tijdens het geding.
 
@@ -1413,7 +1413,7 @@ Artikel III van het protocol van 11 december 2001 houdende wijziging van de eenv
 
 ##### Artikel 5.5. Eerste uitvoeringsreglement
 
-In afwijking van het bepaalde in [artikel 1.9, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=I&artikel=1.9&z=2026-04-01&g=2026-04-01), zijn de Raad van Bestuur van het Benelux-Merkenbureau en de Raad van Bestuur van het Benelux-Bureau voor Tekeningen of Modellen bevoegd het eerste uitvoeringsreglement gezamenlijk vast te stellen.
+In afwijking van het bepaalde in [artikel 1.9, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=I&artikel=1.9&z=2026-06-25&g=2026-06-25), zijn de Raad van Bestuur van het Benelux-Merkenbureau en de Raad van Bestuur van het Benelux-Bureau voor Tekeningen of Modellen bevoegd het eerste uitvoeringsreglement gezamenlijk vast te stellen.
 
 ### TITEL VI. SLOTBEPALINGEN
 
@@ -1427,7 +1427,7 @@ Dit verdrag zal worden bekrachtigd. De akten van bekrachtiging zullen worden ned
 
 2. *Vervallen.*
 
-3. [Artikel 5.5](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=V&artikel=5.5&z=2026-04-01&g=2026-04-01) wordt voorlopig toegepast.
+3. [Artikel 5.5](https://wetten.overheid.nl/jci1.3:c:BWBV0001716&titeldeel=V&artikel=5.5&z=2026-06-25&g=2026-06-25) wordt voorlopig toegepast.
 
 ##### Artikel 6.3. Duur van het verdrag
 

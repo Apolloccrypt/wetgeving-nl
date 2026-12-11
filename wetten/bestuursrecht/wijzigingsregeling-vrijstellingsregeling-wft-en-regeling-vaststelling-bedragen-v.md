@@ -8,7 +8,7 @@ laatste_update: 2008-07-01
 status: geldig
 toestand: 2008-07-01
 bron: "https://wetten.overheid.nl/BWBR0024044"
-opgehaald: 2026-10-10
+opgehaald: 2026-12-11
 ---
 
 # Wijzigingsregeling Vrijstellingsregeling Wft en Regeling vaststelling bedragen voor eenmalige toezichthandelingen

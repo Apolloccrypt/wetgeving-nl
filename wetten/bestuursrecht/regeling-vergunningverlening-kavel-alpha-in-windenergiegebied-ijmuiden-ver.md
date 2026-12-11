@@ -10,7 +10,7 @@ status: vervallen
 vervallen_op: 2026-12-01
 toestand: 2024-01-01
 bron: "https://wetten.overheid.nl/BWBR0049179"
-opgehaald: 2026-12-10
+opgehaald: 2026-12-11
 ---
 
 # Regeling van de Minister voor Klimaat en Energie van 12 december 2023, nr. WJZ/ 41336172, houdende regels inzake de vergunningverlening kavel Alpha in windenergiegebied IJmuiden Ver (Regeling vergunningverlening kavel Alpha in windenergiegebied IJmuiden Ver)

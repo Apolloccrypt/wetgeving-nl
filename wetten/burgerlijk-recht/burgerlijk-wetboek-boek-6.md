@@ -9,7 +9,7 @@ laatste_update: 2026-12-09
 status: geldig
 toestand: 2026-12-09
 bron: "https://wetten.overheid.nl/BWBR0005289"
-opgehaald: 2026-12-10
+opgehaald: 2026-12-11
 ---
 
 # Burgerlijk Wetboek Boek 6, Verbintenissenrecht

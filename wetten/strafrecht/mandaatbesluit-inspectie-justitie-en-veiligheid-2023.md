@@ -10,7 +10,7 @@ status: vervallen
 vervallen_op: 2026-12-03
 toestand: 2026-10-01
 bron: "https://wetten.overheid.nl/BWBR0048431"
-opgehaald: 2026-12-10
+opgehaald: 2026-12-11
 ---
 
 # Besluit van de inspecteur-generaal van de Inspectie Justitie en Veiligheid van het Ministerie van Justitie en Veiligheid van 11 juli 2023, houdende verlening van ondermandaat en het doorgeven van volmacht en machtiging aan onder de inspecteur-generaal ressorterende ambtenaren (Mandaatbesluit Inspectie Justitie en Veiligheid 2023)

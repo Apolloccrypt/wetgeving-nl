@@ -8,7 +8,7 @@ laatste_update: 2008-02-23
 status: geldig
 toestand: 2008-02-23
 bron: "https://wetten.overheid.nl/BWBR0023496"
-opgehaald: 2026-10-10
+opgehaald: 2026-12-11
 ---
 
 # Besluit instelling Commissie evaluatie stelsel van speciale eenheden

@@ -9,7 +9,7 @@ laatste_update: 2026-11-27
 status: geldig
 toestand: 2026-11-27
 bron: "https://wetten.overheid.nl/BWBR0053470"
-opgehaald: 2026-12-10
+opgehaald: 2026-12-11
 ---
 
 # Regeling van de Staatssecretaris van Landbouw, Visserij, Voedselzekerheid en Natuur van 21 november 2026, nr. WJZ/109149247, houdende specifieke maatregelen in de beschermings- en de bewakingszone in verband met de bestrijding van hoogpathogene aviaire influenza in Collendoorn (Regeling maatregelen beschermings- en bewakingszone hoogpathogene vogelgriep Collendoorn 2026)

@@ -9,7 +9,7 @@ laatste_update: 2013-01-01
 status: geldig
 toestand: 2013-01-01
 bron: "https://wetten.overheid.nl/BWBR0024047"
-opgehaald: 2026-10-10
+opgehaald: 2026-12-11
 ---
 
 # Regeling van de Minister van Verkeer en Waterstaat houdende nadere regels ten aanzien van het fietsenregister (Regeling fietsenregister)

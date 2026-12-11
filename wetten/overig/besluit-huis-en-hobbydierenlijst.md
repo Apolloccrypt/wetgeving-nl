@@ -9,7 +9,7 @@ laatste_update: 2026-12-04
 status: geldig
 toestand: 2026-12-04
 bron: "https://wetten.overheid.nl/BWBR0049611"
-opgehaald: 2026-12-10
+opgehaald: 2026-12-11
 ---
 
 # Besluit van de Minister van Landbouw, Natuur en Voedselkwaliteit van 17 april 2024, nr. WJZ/ 52639951, tot aanwijzing van diersoorten die gehouden mogen worden (Besluit huis- en hobbydierenlijst)

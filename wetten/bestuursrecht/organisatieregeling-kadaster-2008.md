@@ -8,7 +8,7 @@ laatste_update: 2022-03-31
 status: geldig
 toestand: 2022-03-31
 bron: "https://wetten.overheid.nl/BWBR0023645"
-opgehaald: 2026-10-10
+opgehaald: 2026-12-11
 ---
 
 # Organisatieregeling Kadaster 2008

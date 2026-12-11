@@ -8,7 +8,7 @@ laatste_update: 2008-01-01
 status: geldig
 toestand: 2008-01-01
 bron: "https://wetten.overheid.nl/BWBR0023052"
-opgehaald: 2026-10-09
+opgehaald: 2026-12-11
 ---
 
 # Besluit premievaststelling vrijwillige werkloosheidsverzekering 2008

@@ -8,7 +8,7 @@ laatste_update: 2007-12-08
 status: geldig
 toestand: 2007-12-08
 bron: "https://wetten.overheid.nl/BWBR0022971"
-opgehaald: 2026-10-09
+opgehaald: 2026-12-11
 ---
 
 # Besluit Tarieven Ctgb 2007

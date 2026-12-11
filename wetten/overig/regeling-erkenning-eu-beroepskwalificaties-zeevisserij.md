@@ -9,7 +9,7 @@ laatste_update: 2025-07-01
 status: geldig
 toestand: 2025-07-01
 bron: "https://wetten.overheid.nl/BWBR0024144"
-opgehaald: 2026-10-10
+opgehaald: 2026-12-11
 ---
 
 # Regeling houdende regels met betrekking tot de erkenning van EG-beroepskwalificaties voor de zeevisserij (Regeling erkenning EG-beroepskwalificaties zeevisserij)

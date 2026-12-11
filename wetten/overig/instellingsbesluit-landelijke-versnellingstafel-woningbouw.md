@@ -9,7 +9,7 @@ laatste_update: 2026-12-01
 status: geldig
 toestand: 2026-12-01
 bron: "https://wetten.overheid.nl/BWBR0048175"
-opgehaald: 2026-12-10
+opgehaald: 2026-12-11
 ---
 
 # Besluit van de Minister voor Volkshuisvesting en Ruimtelijke Ordening van 16 mei 2023, nr. 2023-0000254706, houdende instelling van de landelijke versnellingstafel woningbouw (Instellingsbesluit landelijke versnellingstafel woningbouw)

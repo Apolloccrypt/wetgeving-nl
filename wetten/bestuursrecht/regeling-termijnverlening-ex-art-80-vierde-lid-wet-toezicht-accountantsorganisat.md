@@ -8,7 +8,7 @@ laatste_update: 2008-04-01
 status: geldig
 toestand: 2008-04-01
 bron: "https://wetten.overheid.nl/BWBR0023546"
-opgehaald: 2026-10-10
+opgehaald: 2026-12-11
 ---
 
 # Regeling termijnverlening ex Art. 80, vierde lid, Wet toezicht accountantsorganisaties

@@ -4,11 +4,11 @@ identifier: "BWBR0039792"
 categorie: "Overig"
 soort: "ministeriele-regeling"
 publicatiedatum: 2017-07-17
-laatste_update: 2026-08-11
+laatste_update: 2026-12-05
 status: geldig
-toestand: 2026-08-11
+toestand: 2026-12-05
 bron: "https://wetten.overheid.nl/BWBR0039792"
-opgehaald: 2026-10-13
+opgehaald: 2026-12-11
 ---
 
 # Regeling vergoedingen militairen DSI
@@ -23,7 +23,7 @@ In deze regeling wordt verstaan onder:
 
    - 2) door de commandant van het Korps Mariniers aan te wijzen militairen, met een maximum van 142, van de Maritime Special Operations Forces indien deze voor operationele inzet beschikbaar zijn;
 
-   - 3) door de commandant van de Brigade Speciale Beveiligingsopdrachten Koninklijke Marechaussee aan te wijzen militairen, met een maximum van 38, van de afdeling operaties 2 en deel uitmaakt van het Arrestatie en Ondersteuningsteam, indien deze voor operationele inzet beschikbaar zijn;
+   - 3) door de commandant van de Brigade Speciale Beveiligingsopdrachten Koninklijke Marechaussee aan te wijzen militairen, met een maximum van 38, van de afdeling opsporing en deel uitmaakt van het Arrestatie en Ondersteuningsteam, indien deze voor operationele inzet beschikbaar zijn;
 
 - *VROB:* Regeling vergoeding voor overwerk, onregelmatigheid, beschikbaarheid en bereikbaarheid.
 
@@ -31,13 +31,13 @@ In deze regeling wordt verstaan onder:
 
 1. In afwijking van artikel 7 van de VROB wordt de militair voor consignatie een vergoeding toegekend.
 
-2. In afwijking van [artikel 12 van de Regeling dienstreizen defensie](https://wetten.overheid.nl/jci1.3:c:BWBR0039787&artikel=12) wordt de militair een tegemoetkoming voor verblijfskosten toegekend voor zover samenhangend met de operationele inzet als bedoeld in [artikel 1](https://wetten.overheid.nl/jci1.3:c:BWBR0039792&artikel=1&z=2026-08-11&g=2026-08-11).
+2. In afwijking van [artikel 12 van de Regeling dienstreizen defensie](https://wetten.overheid.nl/jci1.3:c:BWBR0039787&artikel=12) wordt de militair een tegemoetkoming voor verblijfskosten toegekend voor zover samenhangend met de operationele inzet als bedoeld in [artikel 1](https://wetten.overheid.nl/jci1.3:c:BWBR0039792&artikel=1&z=2026-12-05&g=2026-12-05).
 
 3. De in het eerste lid en tweede lid bedoelde vergoedingen bedragen tezamen € 1.339,41 bruto per maand.
 
 ##### Artikel 3. Tegemoetkoming kosten bovenmaatse kleding
 
-In afwijking van [artikel 14 van de Regeling uitrusting defensie](https://wetten.overheid.nl/jci1.3:c:BWBR0039887&artikel=14) wordt de militair bedoeld in [artikel 1](https://wetten.overheid.nl/jci1.3:c:BWBR0039792&artikel=1&z=2026-08-11&g=2026-08-11) voor de aanschaf van burgerkleding, waarvan de maat met het oog op de functie-uitoefening afwijkt van de gebruikelijke maat van de militair een tegemoetkoming van € 1.807,96 bruto per kalenderjaar toegekend.
+In afwijking van [artikel 14 van de Regeling uitrusting defensie](https://wetten.overheid.nl/jci1.3:c:BWBR0039887&artikel=14) wordt de militair bedoeld in [artikel 1](https://wetten.overheid.nl/jci1.3:c:BWBR0039792&artikel=1&z=2026-12-05&g=2026-12-05) voor de aanschaf van burgerkleding, waarvan de maat met het oog op de functie-uitoefening afwijkt van de gebruikelijke maat van de militair een tegemoetkoming van € 1.807,96 bruto per kalenderjaar toegekend.
 
 ##### Artikel 4. Toelage DSI
 
@@ -49,9 +49,9 @@ Aan de militair wordt per maand een toelage toegekend van 15% over het maximum v
 
 2. In afwijking van artikel 6, eerste lid, van de VROB wordt aan de militair voor het verrichten van meerdaagse activiteiten die een aaneengesloten periode van een etmaal of langer dan een etmaal beslaan geen vergoeding toegekend.
 
-3. Het rooster van de militair bedoeld in [artikel 1](https://wetten.overheid.nl/jci1.3:c:BWBR0039792&artikel=1&z=2026-08-11&g=2026-08-11) is gebaseerd op een arbeidsduur van gemiddeld 36 uren per week, zonder dat hiervoor een korting op het salaris wordt toegepast.
+3. Het rooster van de militair bedoeld in [artikel 1](https://wetten.overheid.nl/jci1.3:c:BWBR0039792&artikel=1&z=2026-12-05&g=2026-12-05) is gebaseerd op een arbeidsduur van gemiddeld 36 uren per week, zonder dat hiervoor een korting op het salaris wordt toegepast.
 
-4. De militair bedoeld in [artikel 1 onder 3](https://wetten.overheid.nl/jci1.3:c:BWBR0039792&artikel=1&z=2026-08-11&g=2026-08-11) heeft geen aanspraak op vergoedingen zoals opgenomen in de [Regeling vergoeding extra werkdruk Brigade Speciale Beveiligingsopdrachten](https://wetten.overheid.nl/jci1.3:c:BWBR0039958).
+4. De militair bedoeld in [artikel 1 onder 3](https://wetten.overheid.nl/jci1.3:c:BWBR0039792&artikel=1&z=2026-12-05&g=2026-12-05) heeft geen aanspraak op vergoedingen zoals opgenomen in de [Regeling vergoeding extra werkdruk Brigade Speciale Beveiligingsopdrachten](https://wetten.overheid.nl/jci1.3:c:BWBR0039958).
 
 ##### Artikel 6. Inwerkingtreding
 

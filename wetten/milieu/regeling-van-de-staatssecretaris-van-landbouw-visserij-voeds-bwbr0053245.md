@@ -10,7 +10,7 @@ status: vervallen
 vervallen_op: 2026-11-26
 toestand: 2026-11-18
 bron: "https://wetten.overheid.nl/BWBR0053245"
-opgehaald: 2026-12-10
+opgehaald: 2026-12-11
 ---
 
 # Regeling van de Staatssecretaris van Landbouw, Visserij, Voedselzekerheid en Natuur van 26 oktober 2026, nr. WJZ/108753673, houdende specifieke maatregelen in de beschermings- en de bewakingszone in verband met de bestrijding van hoogpathogene aviaire influenza in Lutjegast (Regeling maatregelen beschermings- en bewakingszone hoogpathogene vogelgriep Lutjegast 2026)

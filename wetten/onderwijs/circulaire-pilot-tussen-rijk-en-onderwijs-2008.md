@@ -9,7 +9,7 @@ laatste_update: 2008-06-09
 status: geldig
 toestand: 2008-06-09
 bron: "https://wetten.overheid.nl/BWBR0023956"
-opgehaald: 2026-10-10
+opgehaald: 2026-12-11
 ---
 
 # Circulaire pilot Tussen Rijk en Onderwijs

@@ -5,11 +5,12 @@ identifier: "BWBR0052831"
 categorie: "Bestuursrecht"
 soort: "zbo"
 publicatiedatum: 2026-10-01
-laatste_update: 2026-10-01
-status: geldig
-toestand: 2026-10-01
+laatste_update: 2026-10-02
+status: vervallen
+vervallen_op: 2026-12-04
+toestand: 2026-10-02
 bron: "https://wetten.overheid.nl/BWBR0052831"
-opgehaald: 2026-12-06
+opgehaald: 2026-12-11
 ---
 
 # Beleidsregel van de Dienst Wegverkeer Dienst Wegverkeer (RDW) van 1 oktober 2026 inzake bestuurlijke boete voertuig op de weg zonder handelaarskenteken
@@ -42,7 +43,7 @@ In deze beleidsregel wordt verstaan onder:
 
 1. Het is niet toegestaan om voertuigen uit de bedrijfsvoorraad, importeursvoorraad of voertuigen die zijn afgemeld voor demontage te parkeren dan wel te rijden op de openbare weg dan wel een openbaar terrein.
 
-2. [Artikel 2](https://wetten.overheid.nl/jci1.3:c:BWBR0052831&artikel=2&z=2026-10-01&g=2026-10-01) is niet van toepassing als het voertuig zich bevindt op:
+2. [Artikel 2](https://wetten.overheid.nl/jci1.3:c:BWBR0052831&artikel=2&z=2026-10-01&g=2026-10-02) is niet van toepassing als het voertuig zich bevindt op:
 
 - a) een weg die, dan wel een terrein dat niet vrij toegankelijk is voor het publiek;
 
@@ -64,7 +65,7 @@ In deze beleidsregel wordt verstaan onder:
 
 ##### Artikel 5. Zienswijze, matiging en afzien van boeteoplegging
 
-1. De erkenninghouder krijgt een voornemen tot het opleggen van een bestuurlijke boete uitgereikt en krijgt daarbij de gelegenheid om gemotiveerd aan te geven dat de boete zoals verwoord in [artikel 4, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0052831&artikel=4&z=2026-10-01&g=2026-10-01) van de Beleidsregel gegeven de omstandigheden niet passend is of dat in het geheel van boeteoplegging moet worden afgezien.
+1. De erkenninghouder krijgt een voornemen tot het opleggen van een bestuurlijke boete uitgereikt en krijgt daarbij de gelegenheid om gemotiveerd aan te geven dat de boete zoals verwoord in [artikel 4, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0052831&artikel=4&z=2026-10-01&g=2026-10-02) van de Beleidsregel gegeven de omstandigheden niet passend is of dat in het geheel van boeteoplegging moet worden afgezien.
 
 2. In het geval de erkenninghouder kan aantonen dat de Staat en de samenleving geen nadeel hebben van de overtreding, zal de boete gematigd worden met 50%.
 

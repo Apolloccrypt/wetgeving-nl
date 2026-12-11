@@ -9,7 +9,7 @@ laatste_update: 2026-12-02
 status: geldig
 toestand: 2026-12-02
 bron: "https://wetten.overheid.nl/BWBR0053507"
-opgehaald: 2026-12-10
+opgehaald: 2026-12-11
 ---
 
 # Regeling van de Minister van Klimaat en Groene Groei van 21 november 2026, nr. WJZ/109019094, houdende intrekking en wijziging van diverse ministeriële regelingen die betrekking hebben op windenergie op zee [KetenID WGK29743]

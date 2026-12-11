@@ -9,7 +9,7 @@ laatste_update: 2026-01-01
 status: geldig
 toestand: 2026-01-01
 bron: "https://wetten.overheid.nl/BWBR0023025"
-opgehaald: 2026-10-09
+opgehaald: 2026-12-11
 ---
 
 # Besluit van 29 november 2007, houdende regels met betrekking tot de waterschappen (Waterschapsbesluit)

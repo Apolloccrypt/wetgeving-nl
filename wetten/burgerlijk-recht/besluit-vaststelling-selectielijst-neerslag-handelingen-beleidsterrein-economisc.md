@@ -8,7 +8,7 @@ laatste_update: 2008-01-10
 status: geldig
 toestand: 2008-01-10
 bron: "https://wetten.overheid.nl/BWBR0023258"
-opgehaald: 2026-10-09
+opgehaald: 2026-12-11
 ---
 
 # Besluit vaststelling selectielijst neerslag handelingen beleidsterrein Economische Mededinging en Industrieel Eigendom vanaf 1946 (Minister van Sociale Zaken en Werkgelegenheid)

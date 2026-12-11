@@ -9,7 +9,7 @@ laatste_update: 2026-11-23
 status: geldig
 toestand: 2026-11-23
 bron: "https://wetten.overheid.nl/BWBR0053480"
-opgehaald: 2026-12-10
+opgehaald: 2026-12-11
 ---
 
 # Regeling van de Staatssecretaris van Landbouw, Visserij, Voedselzekerheid en Natuur van 23 november 2026, nr. WJZ/109151356, houdende specifieke maatregelen in de beschermings- en de bewakingszone in verband met de bestrijding van hoogpathogene aviaire influenza in De Kwakel (Regeling maatregelen beschermings- en bewakingszone hoogpathogene vogelgriep De Kwakel 2026)
