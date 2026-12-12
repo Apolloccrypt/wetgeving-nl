@@ -9,7 +9,7 @@ laatste_update: 2008-11-16
 status: geldig
 toestand: 2008-11-16
 bron: "https://wetten.overheid.nl/BWBR0025141"
-opgehaald: 2026-10-11
+opgehaald: 2026-12-12
 ---
 
 # Besluit van het bestuur van het Productschap Tuinbouw, d.d. 1 juli 2008 houdende de vaststelling van de aan ondernemers die bloemkwekerijproducten naar Japan exporteren op te leggen heffing voor het jaar 2009 (Verordening PT heffing export bloemkwekerijproducten Japan 2009)

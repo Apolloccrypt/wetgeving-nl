@@ -9,7 +9,7 @@ laatste_update: 2021-07-01
 status: geldig
 toestand: 2021-07-01
 bron: "https://wetten.overheid.nl/BWBR0025257"
-opgehaald: 2026-10-11
+opgehaald: 2026-12-12
 ---
 
 # Besluit van 21 januari 2009 tot uitvoering van de Bekendmakingswet (Bekendmakingsbesluit)

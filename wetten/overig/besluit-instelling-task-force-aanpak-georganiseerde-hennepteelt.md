@@ -8,7 +8,7 @@ laatste_update: 2008-09-05
 status: geldig
 toestand: 2008-09-05
 bron: "https://wetten.overheid.nl/BWBR0024441"
-opgehaald: 2026-10-10
+opgehaald: 2026-12-12
 ---
 
 # Besluit instelling Task Force Aanpak Georganiseerde Hennepteelt

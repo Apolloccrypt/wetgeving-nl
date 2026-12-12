@@ -8,7 +8,7 @@ laatste_update: 2009-01-01
 status: geldig
 toestand: 2009-01-01
 bron: "https://wetten.overheid.nl/BWBR0024851"
-opgehaald: 2026-10-11
+opgehaald: 2026-12-12
 ---
 
 # Besluit premievaststelling vrijwillige werkloosheidsverzekering 2009

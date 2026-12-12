@@ -10,7 +10,7 @@ status: vervallen
 vervallen_op: 2026-12-04
 toestand: 2026-10-02
 bron: "https://wetten.overheid.nl/BWBR0052831"
-opgehaald: 2026-12-11
+opgehaald: 2026-12-12
 ---
 
 # Beleidsregel van de Dienst Wegverkeer Dienst Wegverkeer (RDW) van 1 oktober 2026 inzake bestuurlijke boete voertuig op de weg zonder handelaarskenteken

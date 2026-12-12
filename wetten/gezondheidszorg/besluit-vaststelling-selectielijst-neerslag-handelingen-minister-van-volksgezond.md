@@ -8,7 +8,7 @@ laatste_update: 2009-03-06
 status: geldig
 toestand: 2009-03-06
 bron: "https://wetten.overheid.nl/BWBR0025392"
-opgehaald: 2026-10-11
+opgehaald: 2026-12-12
 ---
 
 # Besluit vaststelling selectielijst neerslag handelingen minister van Volksgezondheid, Welzijn en Sport en de onder hem ressorterende actoren beleidsterrein Telecommunicatie en Post vanaf 1945

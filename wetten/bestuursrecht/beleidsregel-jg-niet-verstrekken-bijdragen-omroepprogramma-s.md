@@ -9,7 +9,7 @@ laatste_update: 2009-03-22
 status: geldig
 toestand: 2009-03-22
 bron: "https://wetten.overheid.nl/BWBR0025496"
-opgehaald: 2026-10-11
+opgehaald: 2026-12-12
 ---
 
 # Beleidsregel van de minister voor Jeugd en Gezin inzake het niet verstrekken van financiële bijdragen ten behoeve van programma’s van omroepinstellingen

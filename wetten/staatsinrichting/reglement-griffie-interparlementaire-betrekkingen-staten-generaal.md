@@ -9,7 +9,7 @@ laatste_update: 2020-01-28
 status: geldig
 toestand: 2020-01-28
 bron: "https://wetten.overheid.nl/BWBR0024419"
-opgehaald: 2026-10-10
+opgehaald: 2026-12-12
 ---
 
 # Reglement voor de Griffie interparlementaire betrekkingen der Staten-Generaal

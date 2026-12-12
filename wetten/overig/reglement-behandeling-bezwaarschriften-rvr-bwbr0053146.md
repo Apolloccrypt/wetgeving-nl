@@ -8,7 +8,7 @@ laatste_update: 2026-09-30
 status: geldig
 toestand: 2026-09-30
 bron: "https://wetten.overheid.nl/BWBR0053146"
-opgehaald: 2026-10-10
+opgehaald: 2026-12-12
 ---
 
 # Reglement behandeling bezwaarschriften RvR

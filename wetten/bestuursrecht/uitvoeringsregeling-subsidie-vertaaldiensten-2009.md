@@ -8,7 +8,7 @@ laatste_update: 2009-04-01
 status: geldig
 toestand: 2009-04-01
 bron: "https://wetten.overheid.nl/BWBR0025599"
-opgehaald: 2026-10-11
+opgehaald: 2026-12-12
 ---
 
 # Uitvoeringsregeling subsidie vertaaldiensten 2009

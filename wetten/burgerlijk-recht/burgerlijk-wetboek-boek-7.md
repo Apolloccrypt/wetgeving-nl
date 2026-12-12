@@ -9,7 +9,7 @@ laatste_update: 2026-12-09
 status: geldig
 toestand: 2026-12-09
 bron: "https://wetten.overheid.nl/BWBR0005290"
-opgehaald: 2026-12-11
+opgehaald: 2026-12-12
 ---
 
 # Burgerlijk Wetboek Boek 7, Bijzondere overeenkomsten

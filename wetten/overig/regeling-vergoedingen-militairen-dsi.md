@@ -8,7 +8,7 @@ laatste_update: 2026-12-05
 status: geldig
 toestand: 2026-12-05
 bron: "https://wetten.overheid.nl/BWBR0039792"
-opgehaald: 2026-12-11
+opgehaald: 2026-12-12
 ---
 
 # Regeling vergoedingen militairen DSI
