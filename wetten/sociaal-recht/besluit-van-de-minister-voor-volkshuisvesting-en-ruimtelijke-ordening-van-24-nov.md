@@ -9,7 +9,7 @@ laatste_update: 2026-12-04
 status: geldig
 toestand: 2026-12-04
 bron: "https://wetten.overheid.nl/BWBR0053513"
-opgehaald: 2026-12-12
+opgehaald: 2026-12-13
 ---
 
 # Besluit van de Minister voor Volkshuisvesting en Ruimtelijke Ordening van 24 november 2026, nr. 2026-0000612503 tot verhoging van het uitkeringsplafond de negende tranche van de Woningbouwimpuls

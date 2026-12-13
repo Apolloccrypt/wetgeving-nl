@@ -8,7 +8,7 @@ laatste_update: 2009-12-17
 status: geldig
 toestand: 2009-12-17
 bron: "https://wetten.overheid.nl/BWBR0026826"
-opgehaald: 2026-10-12
+opgehaald: 2026-12-13
 ---
 
 # Wijzigingsbesluit Beleidsregels grote rivieren

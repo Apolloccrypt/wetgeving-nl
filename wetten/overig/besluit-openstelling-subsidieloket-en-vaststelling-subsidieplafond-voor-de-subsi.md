@@ -8,7 +8,7 @@ laatste_update: 2026-12-05
 status: geldig
 toestand: 2026-12-05
 bron: "https://wetten.overheid.nl/BWBR0053430"
-opgehaald: 2026-12-12
+opgehaald: 2026-12-13
 ---
 
 # Besluit openstelling subsidieloket en vaststelling subsidieplafond voor de subsidie reiskosten buitenlandse voorstellingen of concerten (via snelloket) binnen de Deelregeling internationaliseringssubsidies Fonds Podiumkunsten

@@ -9,7 +9,7 @@ laatste_update: 2009-08-26
 status: geldig
 toestand: 2009-08-26
 bron: "https://wetten.overheid.nl/BWBR0026273"
-opgehaald: 2026-10-11
+opgehaald: 2026-12-13
 ---
 
 # Wet van 18 juli 2009, houdende Regeling voor niet-indexering van kinderbijslagbedragen per 1 juli 2009

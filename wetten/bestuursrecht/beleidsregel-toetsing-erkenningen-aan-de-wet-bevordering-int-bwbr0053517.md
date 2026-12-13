@@ -8,7 +8,7 @@ laatste_update: 2026-12-05
 status: geldig
 toestand: 2026-12-05
 bron: "https://wetten.overheid.nl/BWBR0053517"
-opgehaald: 2026-12-12
+opgehaald: 2026-12-13
 ---
 
 # Beleidsregel toetsing erkenningen aan de Wet bevordering integriteitsbeoordelingen door het openbaar bestuur (Bibob) door de Dienst Wegverkeer

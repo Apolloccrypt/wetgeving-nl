@@ -8,7 +8,7 @@ laatste_update: 2009-12-15
 status: geldig
 toestand: 2009-12-15
 bron: "https://wetten.overheid.nl/BWBR0026808"
-opgehaald: 2026-10-12
+opgehaald: 2026-12-13
 ---
 
 # Douane, verzamelzendingen bij uitvoer

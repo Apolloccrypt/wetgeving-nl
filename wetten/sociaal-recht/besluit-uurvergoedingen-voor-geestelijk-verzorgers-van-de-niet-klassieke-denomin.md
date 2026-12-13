@@ -8,7 +8,7 @@ laatste_update: 2020-01-01
 status: geldig
 toestand: 2020-01-01
 bron: "https://wetten.overheid.nl/BWBR0026030"
-opgehaald: 2026-10-11
+opgehaald: 2026-12-13
 ---
 
 # Besluit uurvergoedingen voor geestelijk verzorgers van de niet klassieke denominaties

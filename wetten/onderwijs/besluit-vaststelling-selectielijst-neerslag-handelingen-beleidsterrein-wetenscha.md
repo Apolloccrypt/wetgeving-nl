@@ -8,7 +8,7 @@ laatste_update: 2009-08-28
 status: geldig
 toestand: 2009-08-28
 bron: "https://wetten.overheid.nl/BWBR0026296"
-opgehaald: 2026-10-11
+opgehaald: 2026-12-13
 ---
 
 # Besluit vaststelling selectielijst neerslag handelingen beleidsterrein Wetenschappelijk onderwijs vanaf 1985 (Vrije Universiteit)

@@ -8,7 +8,7 @@ laatste_update: 2010-01-01
 status: geldig
 toestand: 2010-01-01
 bron: "https://wetten.overheid.nl/BWBR0027020"
-opgehaald: 2026-10-12
+opgehaald: 2026-12-13
 ---
 
 # Wijziging van de vergoeding leden algemeen bestuur en van de bezoldiging leden dagelijks bestuur van waterschappen

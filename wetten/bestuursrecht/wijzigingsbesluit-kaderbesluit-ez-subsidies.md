@@ -9,7 +9,7 @@ laatste_update: 2010-01-01
 status: geldig
 toestand: 2010-01-01
 bron: "https://wetten.overheid.nl/BWBR0026535"
-opgehaald: 2026-10-12
+opgehaald: 2026-12-13
 ---
 
 # Besluit van 8 oktober 2009 tot wijziging van het Kaderbesluit EZ-subsidies

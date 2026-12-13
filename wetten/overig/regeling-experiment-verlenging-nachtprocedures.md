@@ -8,7 +8,7 @@ laatste_update: 2010-11-01
 status: geldig
 toestand: 2010-11-01
 bron: "https://wetten.overheid.nl/BWBR0026598"
-opgehaald: 2026-10-12
+opgehaald: 2026-12-13
 ---
 
 # Regeling experiment verlenging nachtprocedures

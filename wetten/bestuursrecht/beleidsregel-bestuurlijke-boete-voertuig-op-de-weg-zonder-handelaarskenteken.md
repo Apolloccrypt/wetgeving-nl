@@ -8,7 +8,7 @@ laatste_update: 2026-12-05
 status: geldig
 toestand: 2026-12-05
 bron: "https://wetten.overheid.nl/BWBR0053514"
-opgehaald: 2026-12-12
+opgehaald: 2026-12-13
 ---
 
 # Beleidsregel bestuurlijke boete voertuig op de weg zonder handelaarskenteken

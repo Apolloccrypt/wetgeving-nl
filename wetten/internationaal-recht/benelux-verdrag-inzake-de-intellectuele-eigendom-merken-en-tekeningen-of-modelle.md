@@ -8,7 +8,7 @@ laatste_update: 2026-06-25
 status: geldig
 toestand: 2026-06-25
 bron: "https://wetten.overheid.nl/BWBV0001716"
-opgehaald: 2026-12-12
+opgehaald: 2026-12-13
 ---
 
 # Benelux-verdrag inzake de intellectuele eigendom (merken en tekeningen of modellen)

@@ -9,7 +9,7 @@ laatste_update: 2024-07-01
 status: geldig
 toestand: 2024-07-01
 bron: "https://wetten.overheid.nl/BWBR0026302"
-opgehaald: 2026-10-11
+opgehaald: 2026-12-13
 ---
 
 # Besluit van 6 augustus 2009, houdende vaststelling van het Besluit identiteitsvaststelling verdachten en veroordeelden

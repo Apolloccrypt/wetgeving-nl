@@ -8,7 +8,7 @@ laatste_update: 2011-09-21
 status: geldig
 toestand: 2011-09-21
 bron: "https://wetten.overheid.nl/BWBR0026602"
-opgehaald: 2026-10-12
+opgehaald: 2026-12-13
 ---
 
 # Beleidsregels vereveningsbijdrage zorgverzekering 2010

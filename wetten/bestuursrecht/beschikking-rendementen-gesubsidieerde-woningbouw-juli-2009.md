@@ -8,7 +8,7 @@ laatste_update: 2009-10-01
 status: geldig
 toestand: 2009-10-01
 bron: "https://wetten.overheid.nl/BWBR0026258"
-opgehaald: 2026-10-11
+opgehaald: 2026-12-13
 ---
 
 # Beschikking rendementen gesubsidieerde woningbouw, juli 2009

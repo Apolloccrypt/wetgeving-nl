@@ -9,7 +9,7 @@ laatste_update: 2010-01-01
 status: geldig
 toestand: 2010-01-01
 bron: "https://wetten.overheid.nl/BWBR0026898"
-opgehaald: 2026-10-12
+opgehaald: 2026-12-13
 ---
 
 # Wijzigingen in de financiële arbeidsvoorwaarden per 1 januari 2010 voor de ambtenaren werkzaam in de sector Rijk

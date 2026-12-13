@@ -9,7 +9,7 @@ laatste_update: 2009-07-01
 status: geldig
 toestand: 2009-07-01
 bron: "https://wetten.overheid.nl/BWBR0026032"
-opgehaald: 2026-10-11
+opgehaald: 2026-12-13
 ---
 
 # Besluit houdende 29 juni, nr. 09.001709, overgang van de zorg voor het Gemeenschappelijk Ontwikkelingsbedrijf

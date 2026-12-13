@@ -9,7 +9,7 @@ laatste_update: 2010-10-01
 status: geldig
 toestand: 2010-10-01
 bron: "https://wetten.overheid.nl/BWBR0026272"
-opgehaald: 2026-10-11
+opgehaald: 2026-12-13
 ---
 
 # Wet van 18 juli 2009 tot samenvoeging van de gemeenten Reiderland, Scheemda en Winschoten
