@@ -8,7 +8,7 @@ laatste_update: 2010-04-10
 status: geldig
 toestand: 2010-04-10
 bron: "https://wetten.overheid.nl/BWBR0027477"
-opgehaald: 2026-10-12
+opgehaald: 2026-12-14
 ---
 
 # Regeling beperkende bepalingen openbaarheid van naar het Nationaal Archief overgebrachte archiefbescheiden Pensioenraad 1913–1944

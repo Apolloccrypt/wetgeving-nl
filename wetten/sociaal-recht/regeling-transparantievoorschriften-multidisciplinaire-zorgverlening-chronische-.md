@@ -8,7 +8,7 @@ laatste_update: 2010-07-22
 status: geldig
 toestand: 2010-07-22
 bron: "https://wetten.overheid.nl/BWBR0027942"
-opgehaald: 2026-10-13
+opgehaald: 2026-12-14
 ---
 
 # Regeling Transparantievoorschriften multidisciplinaire zorgverlening chronische aandoeningen (DM type 2, CVR, COPD)

@@ -8,7 +8,7 @@ laatste_update: 2010-10-10
 status: geldig
 toestand: 2010-10-10
 bron: "https://wetten.overheid.nl/BWBR0028244"
-opgehaald: 2026-10-13
+opgehaald: 2026-12-14
 ---
 
 # Wet hazardspelen BES II

@@ -8,7 +8,7 @@ laatste_update: 2011-01-01
 status: geldig
 toestand: 2011-01-01
 bron: "https://wetten.overheid.nl/BWBR0028139"
-opgehaald: 2026-10-13
+opgehaald: 2026-12-14
 ---
 
 # Besluit gedifferentieerde premie Werkhervattingskas 2011

@@ -8,7 +8,7 @@ laatste_update: 2025-07-01
 status: geldig
 toestand: 2025-07-01
 bron: "https://wetten.overheid.nl/BWBR0027703"
-opgehaald: 2026-10-12
+opgehaald: 2026-12-14
 ---
 
 # Regeling teboekgestelde schepen 1994

@@ -9,7 +9,7 @@ laatste_update: 2010-07-29
 status: geldig
 toestand: 2010-07-29
 bron: "https://wetten.overheid.nl/BWBR0027971"
-opgehaald: 2026-10-13
+opgehaald: 2026-12-14
 ---
 
 # Regeling van de hoofdofficier van justitie te Den Bosch houdende het verlenen van mandaat, volmacht en machtiging aan de directeur bedrijfsvoering

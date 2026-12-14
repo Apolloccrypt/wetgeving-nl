@@ -8,7 +8,7 @@ laatste_update: 2010-07-30
 status: geldig
 toestand: 2010-07-30
 bron: "https://wetten.overheid.nl/BWBR0027556"
-opgehaald: 2026-10-12
+opgehaald: 2026-12-14
 ---
 
 # Beleidsregel veiligheid zeeschepen

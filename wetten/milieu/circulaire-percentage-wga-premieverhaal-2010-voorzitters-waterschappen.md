@@ -9,7 +9,7 @@ laatste_update: 2010-01-01
 status: geldig
 toestand: 2010-01-01
 bron: "https://wetten.overheid.nl/BWBR0027251"
-opgehaald: 2026-10-12
+opgehaald: 2026-12-14
 ---
 
 # Circulaire Percentage WGA-premieverhaal 2010

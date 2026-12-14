@@ -8,7 +8,7 @@ laatste_update: 2011-02-01
 status: geldig
 toestand: 2011-02-01
 bron: "https://wetten.overheid.nl/BWBR0027683"
-opgehaald: 2026-10-12
+opgehaald: 2026-12-14
 ---
 
 # Reglement Participatiefonds voor de Expertisecentra voor het schooljaar 2010–2011

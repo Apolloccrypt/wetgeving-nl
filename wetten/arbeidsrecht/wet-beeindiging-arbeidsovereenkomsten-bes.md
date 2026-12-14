@@ -8,7 +8,7 @@ laatste_update: 2012-01-01
 status: geldig
 toestand: 2012-01-01
 bron: "https://wetten.overheid.nl/BWBR0028174"
-opgehaald: 2026-10-13
+opgehaald: 2026-12-14
 ---
 
 # Wet beëindiging arbeidsovereenkomsten BES

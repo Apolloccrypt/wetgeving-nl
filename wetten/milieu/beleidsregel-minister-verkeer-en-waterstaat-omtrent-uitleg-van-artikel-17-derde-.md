@@ -9,7 +9,7 @@ laatste_update: 2010-07-02
 status: geldig
 toestand: 2010-07-02
 bron: "https://wetten.overheid.nl/BWBR0027834"
-opgehaald: 2026-10-13
+opgehaald: 2026-12-14
 ---
 
 # Beleidsregel van de Minister van Verkeer en Waterstaat omtrent de uitleg van artikel 17, derde lid, van de Spoorwegwet

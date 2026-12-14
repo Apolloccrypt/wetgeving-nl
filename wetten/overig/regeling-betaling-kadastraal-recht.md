@@ -8,7 +8,7 @@ laatste_update: 2006-11-24
 status: geldig
 toestand: 2006-11-24
 bron: "https://wetten.overheid.nl/BWBR0027518"
-opgehaald: 2026-10-12
+opgehaald: 2026-12-14
 ---
 
 # Regeling betaling kadastraal recht

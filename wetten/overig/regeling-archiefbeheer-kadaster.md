@@ -8,7 +8,7 @@ laatste_update: 2021-02-06
 status: geldig
 toestand: 2021-02-06
 bron: "https://wetten.overheid.nl/BWBR0027605"
-opgehaald: 2026-10-12
+opgehaald: 2026-12-14
 ---
 
 # Regeling archiefbeheer Kadaster

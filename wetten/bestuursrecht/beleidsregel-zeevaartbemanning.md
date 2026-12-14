@@ -8,7 +8,7 @@ laatste_update: 2010-05-16
 status: geldig
 toestand: 2010-05-16
 bron: "https://wetten.overheid.nl/BWBR0027643"
-opgehaald: 2026-10-12
+opgehaald: 2026-12-14
 ---
 
 # Beleidsregel zeevaartbemanning

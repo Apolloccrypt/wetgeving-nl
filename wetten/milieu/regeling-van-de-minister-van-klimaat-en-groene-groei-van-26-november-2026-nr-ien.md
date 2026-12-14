@@ -9,7 +9,7 @@ laatste_update: 2026-12-05
 status: geldig
 toestand: 2026-12-05
 bron: "https://wetten.overheid.nl/BWBR0053512"
-opgehaald: 2026-12-13
+opgehaald: 2026-12-14
 ---
 
 # Regeling van de Minister van Klimaat en Groene Groei van 26 november 2026, nr. IENW/BSK-2026/219802, tot wijziging van de Regeling EG-verordening overbrenging van afvalstoffen in verband met de uitvoering van Verordening (EU) 2024/1157 van het Europees Parlement en de Raad van 11 april 2024 betreffende de overbrenging van afvalstoffen (Regeling uitvoering EU-verordening overbrenging van afvalstoffen) [KetenID WGK 029508]

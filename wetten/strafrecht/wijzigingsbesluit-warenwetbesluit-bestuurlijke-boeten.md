@@ -9,7 +9,7 @@ laatste_update: 2010-11-09
 status: geldig
 toestand: 2010-11-09
 bron: "https://wetten.overheid.nl/BWBR0028217"
-opgehaald: 2026-10-13
+opgehaald: 2026-12-14
 ---
 
 # Besluit van 31 augustus 2010, houdende wijziging van het Warenwetbesluit bestuurlijke boeten

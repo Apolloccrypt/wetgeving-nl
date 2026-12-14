@@ -8,7 +8,7 @@ laatste_update: 2026-07-16
 status: geldig
 toestand: 2026-07-16
 bron: "https://wetten.overheid.nl/BWBR0027695"
-opgehaald: 2026-10-12
+opgehaald: 2026-12-14
 ---
 
 # Kadasterregeling 1994

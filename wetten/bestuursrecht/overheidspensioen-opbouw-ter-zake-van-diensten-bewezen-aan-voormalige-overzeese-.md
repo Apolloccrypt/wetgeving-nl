@@ -8,7 +8,7 @@ laatste_update: 1996-06-28
 status: geldig
 toestand: 1996-06-28
 bron: "https://wetten.overheid.nl/BWBR0028086"
-opgehaald: 2026-10-13
+opgehaald: 2026-12-14
 ---
 
 # Overheidspensioen, opbouw ter zake van diensten bewezen aan voormalige overzeese gebiedsdelen

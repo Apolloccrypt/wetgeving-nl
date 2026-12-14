@@ -9,7 +9,7 @@ laatste_update: 2010-07-01
 status: geldig
 toestand: 2010-07-01
 bron: "https://wetten.overheid.nl/BWBR0027727"
-opgehaald: 2026-10-12
+opgehaald: 2026-12-14
 ---
 
 # Wet van 20 mei 2010 tot wijziging van de Vreemdelingenwet 2000 in verband met het aanpassen van de asielprocedure

@@ -8,7 +8,7 @@ laatste_update: 2026-01-01
 status: geldig
 toestand: 2026-01-01
 bron: "https://wetten.overheid.nl/BWBR0027898"
-opgehaald: 2026-10-13
+opgehaald: 2026-12-14
 ---
 
 # Schenk- en erfbelasting, verkrijging door aanstaande of voormalige echtgenoot of partner, wijziging huwelijkse voorwaarden, pleegkind

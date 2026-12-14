@@ -8,7 +8,7 @@ laatste_update: 2001-08-01
 status: geldig
 toestand: 2001-08-01
 bron: "https://wetten.overheid.nl/BWBR0027107"
-opgehaald: 2026-10-12
+opgehaald: 2026-12-14
 ---
 
 # Wijzigingsregeling Regeling medische uitrusting aan boord van vissersvaartuigen

@@ -9,7 +9,7 @@ laatste_update: 2010-04-01
 status: geldig
 toestand: 2010-04-01
 bron: "https://wetten.overheid.nl/BWBR0027142"
-opgehaald: 2026-10-12
+opgehaald: 2026-12-14
 ---
 
 # Wet van 23 december 2009 tot wijziging van de Uitvoeringswet huurprijzen woonruimte (instelling van een landelijke huurcommissie)

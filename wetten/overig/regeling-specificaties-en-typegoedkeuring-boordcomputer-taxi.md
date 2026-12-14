@@ -8,7 +8,7 @@ laatste_update: 2020-12-19
 status: geldig
 toestand: 2020-12-19
 bron: "https://wetten.overheid.nl/BWBR0027945"
-opgehaald: 2026-10-13
+opgehaald: 2026-12-14
 ---
 
 # Regeling specificaties en typegoedkeuring boordcomputer taxi

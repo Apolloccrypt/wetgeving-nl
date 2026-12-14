@@ -8,7 +8,7 @@ laatste_update: 2010-02-18
 status: geldig
 toestand: 2010-02-18
 bron: "https://wetten.overheid.nl/BWBR0027230"
-opgehaald: 2026-10-12
+opgehaald: 2026-12-14
 ---
 
 # Instellingsbesluit Consultatief Orgaan Fries 2010

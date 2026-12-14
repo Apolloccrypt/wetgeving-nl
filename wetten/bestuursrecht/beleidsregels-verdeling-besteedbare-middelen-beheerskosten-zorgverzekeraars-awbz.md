@@ -8,7 +8,7 @@ laatste_update: 2011-01-26
 status: geldig
 toestand: 2011-01-26
 bron: "https://wetten.overheid.nl/BWBR0027146"
-opgehaald: 2026-10-12
+opgehaald: 2026-12-14
 ---
 
 # Beleidsregels verdeling besteedbare middelen beheerskosten zorgverzekeraars AWBZ 2010

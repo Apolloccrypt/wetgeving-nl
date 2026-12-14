@@ -8,7 +8,7 @@ laatste_update: 2004-01-01
 status: geldig
 toestand: 2004-01-01
 bron: "https://wetten.overheid.nl/BWBR0027603"
-opgehaald: 2026-10-12
+opgehaald: 2026-12-14
 ---
 
 # Regeling vaststelling legitimatiebewijs Kadasterwet

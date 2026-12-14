@@ -8,7 +8,7 @@ laatste_update: 2021-07-01
 status: geldig
 toestand: 2021-07-01
 bron: "https://wetten.overheid.nl/BWBR0028218"
-opgehaald: 2026-10-13
+opgehaald: 2026-12-14
 ---
 
 # Wet grondslagen ruimtelijke ontwikkelingsplanning BES

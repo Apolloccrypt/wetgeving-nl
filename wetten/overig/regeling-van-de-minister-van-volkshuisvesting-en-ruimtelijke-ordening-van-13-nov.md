@@ -9,7 +9,7 @@ laatste_update: 2026-12-08
 status: geldig
 toestand: 2026-12-08
 bron: "https://wetten.overheid.nl/BWBR0053506"
-opgehaald: 2026-12-13
+opgehaald: 2026-12-14
 ---
 
 # Regeling van de Minister van Volkshuisvesting en Ruimtelijke Ordening van 13 november 2026, nr. 2026-0000033343 houdende de instelling van de adviescommissie Duurzaam corporatiestelsel

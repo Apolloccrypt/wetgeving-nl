@@ -8,7 +8,7 @@ laatste_update: 2026-10-03
 status: geldig
 toestand: 2026-10-03
 bron: "https://wetten.overheid.nl/BWBR0053163"
-opgehaald: 2026-10-12
+opgehaald: 2026-12-14
 ---
 
 # Beleidsregel naamgeving gewasbeschermingsmiddelen

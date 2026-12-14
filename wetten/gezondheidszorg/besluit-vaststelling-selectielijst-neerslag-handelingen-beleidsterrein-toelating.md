@@ -8,7 +8,7 @@ laatste_update: 2010-02-11
 status: geldig
 toestand: 2010-02-11
 bron: "https://wetten.overheid.nl/BWBR0027155"
-opgehaald: 2026-10-12
+opgehaald: 2026-12-14
 ---
 
 # Besluit vaststelling selectielijst neerslag handelingen beleidsterrein Toelating Vreemdelingen vanaf 1945 (Minister van Volksgezondheid, Welzijn en Sport)
