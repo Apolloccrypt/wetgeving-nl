@@ -9,7 +9,7 @@ laatste_update: 2011-04-09
 status: geldig
 toestand: 2011-04-09
 bron: "https://wetten.overheid.nl/BWBR0029822"
-opgehaald: 2026-10-15
+opgehaald: 2026-12-16
 ---
 
 # Wijzigingsregeling Regeling wapens en munitie krijgsmachtpersoneel 1997

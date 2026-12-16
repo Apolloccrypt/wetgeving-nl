@@ -8,7 +8,7 @@ laatste_update: 2024-01-01
 status: geldig
 toestand: 2024-01-01
 bron: "https://wetten.overheid.nl/BWBR0029315"
-opgehaald: 2026-10-14
+opgehaald: 2026-12-16
 ---
 
 # Regeling ex-patriates 1998 BES

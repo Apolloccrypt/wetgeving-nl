@@ -8,7 +8,7 @@ laatste_update: 2010-12-23
 status: geldig
 toestand: 2010-12-23
 bron: "https://wetten.overheid.nl/BWBR0029201"
-opgehaald: 2026-10-14
+opgehaald: 2026-12-16
 ---
 
 # Regeling ter uitvoering van voorschriften onderwijsbevoegdheid niet-Antilliaanse diploma’s BES

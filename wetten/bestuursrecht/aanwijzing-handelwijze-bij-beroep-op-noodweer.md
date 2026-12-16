@@ -8,7 +8,7 @@ laatste_update: 2011-01-01
 status: geldig
 toestand: 2011-01-01
 bron: "https://wetten.overheid.nl/BWBR0029133"
-opgehaald: 2026-10-14
+opgehaald: 2026-12-16
 ---
 
 # Aanwijzing handelwijze bij beroep op noodweer

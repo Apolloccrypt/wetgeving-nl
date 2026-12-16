@@ -8,7 +8,7 @@ laatste_update: 2011-02-17
 status: geldig
 toestand: 2011-02-17
 bron: "https://wetten.overheid.nl/BWBR0029574"
-opgehaald: 2026-10-14
+opgehaald: 2026-12-16
 ---
 
 # Besluit vaststelling factoren L en r boekjaar 2011

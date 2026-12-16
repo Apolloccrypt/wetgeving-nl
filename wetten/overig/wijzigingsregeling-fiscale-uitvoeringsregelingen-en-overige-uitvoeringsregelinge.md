@@ -9,7 +9,7 @@ laatste_update: 2012-01-01
 status: geldig
 toestand: 2012-01-01
 bron: "https://wetten.overheid.nl/BWBR0030122"
-opgehaald: 2026-10-15
+opgehaald: 2026-12-16
 ---
 
 # Wijziging van enige fiscale uitvoeringsregelingen en van enige overige uitvoeringsregelingen

@@ -9,7 +9,7 @@ laatste_update: 2011-07-01
 status: geldig
 toestand: 2011-07-01
 bron: "https://wetten.overheid.nl/BWBR0029804"
-opgehaald: 2026-10-15
+opgehaald: 2026-12-16
 ---
 
 # Wijziging diverse subsidie-gerelateerde regelingen en besluiten van het Ministerie van Infrastructuur en Milieu

@@ -8,7 +8,7 @@ laatste_update: 2011-02-15
 status: geldig
 toestand: 2011-02-15
 bron: "https://wetten.overheid.nl/BWBR0029573"
-opgehaald: 2026-10-14
+opgehaald: 2026-12-16
 ---
 
 # Beleidsregel verhandelbaarheid

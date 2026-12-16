@@ -5,9 +5,9 @@ identifier: "BWBR0028909"
 categorie: "Arbeidsrecht"
 soort: "beleidsregel"
 publicatiedatum: 2010-10-01
-laatste_update: 2024-06-26
+laatste_update: 2026-12-10
 status: geldig
-toestand: 2024-06-26
+toestand: 2026-12-10
 bron: "https://wetten.overheid.nl/BWBR0028909"
 opgehaald: 2026-12-16
 ---
@@ -30,9 +30,9 @@ Indien cao-partijen in hun cao een dispensatiebepaling hebben opgenomen en daarv
 
 ### 3.1. Algemeen
 
-Een verzoek tot avv van cao-bepalingen en een verzoek tot verlenging van de duur van een avv-besluit moet schriftelijk (elektronisch) bij de Minister van Sociale Zaken en Werkgelegenheid worden ingediend en wordt namens deze behandeld door de directie Uitvoeringstaken Arbeidsvoorwaardenwetgeving van het Ministerie van Sociale Zaken en Werkgelegenheid. Een verzoek kan worden aangevraagd door één of meer werkgevers of door één of meer verenigingen van werkgevers of werknemers die partij zijn bij de cao ([art 4 lid 1 Wet AVV](https://wetten.overheid.nl/jci1.3:c:BWBR0001987&artikel=4)). Een verzoek tot verlenging van de duur van een besluit tot avv kan worden aangevraagd door alle werkgevers of verenigingen van werkgevers en van werknemers die partij zijn bij de collectieve arbeidsovereenkomst ([art. 4a lid 1 Wet AVV](https://wetten.overheid.nl/jci1.3:c:BWBR0001987&artikel=4a)).
+Een verzoek tot avv van cao-bepalingen en een verzoek tot verlenging van de duur van een avv-besluit moet schriftelijk (elektronisch) bij de Minister van Sociale Zaken en Werkgelegenheid worden ingediend en wordt namens deze behandeld door de directie Cao van het Ministerie van Sociale Zaken en Werkgelegenheid. Een verzoek kan worden aangevraagd door één of meer werkgevers of door één of meer verenigingen van werkgevers of werknemers die partij zijn bij de cao ([art 4 lid 1 Wet AVV](https://wetten.overheid.nl/jci1.3:c:BWBR0001987&artikel=4)). Een verzoek tot verlenging van de duur van een besluit tot avv kan worden aangevraagd door alle werkgevers of verenigingen van werkgevers en van werknemers die partij zijn bij de collectieve arbeidsovereenkomst ([art. 4a lid 1 Wet AVV](https://wetten.overheid.nl/jci1.3:c:BWBR0001987&artikel=4a)).
 
-De minister heeft op grond van [artikel 4, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0001987&artikel=4), juncto [artikel 4a, derde lid, Wet AVV](https://wetten.overheid.nl/jci1.3:c:BWBR0001987&artikel=4a) regels vastgesteld betreffende het aanvragen van avv en het aanvragen van verlenging daarvan. De eisen voor de aanvragen zijn vastgelegd in het [Besluit aanmelding van collectieve arbeidsovereenkomsten en het verzoek om algemeenverbindendverklaring](https://wetten.overheid.nl/jci1.3:c:BWBR0010051). Een aanvraag wordt eerst in behandeling genomen, indien deze voldoet aan de in dit besluit genoemde vereisten. De directie Uitvoeringstaken Arbeidsvoorwaardenwetgeving zal de aanvrager zo nodig zo spoedig mogelijk verwittigen van onvolledigheid van de toegezonden bescheiden, en van eventueel gewenste aanvullende informatie zoals bedoeld in [artikel 2;3 van dit besluit](https://wetten.overheid.nl/jci1.3:c:BWBR0010051&artikel=2:3).
+De minister heeft op grond van [artikel 4, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0001987&artikel=4), juncto [artikel 4a, derde lid, Wet AVV](https://wetten.overheid.nl/jci1.3:c:BWBR0001987&artikel=4a) regels vastgesteld betreffende het aanvragen van avv en het aanvragen van verlenging daarvan. De eisen voor de aanvragen zijn vastgelegd in het [Besluit aanmelding van collectieve arbeidsovereenkomsten en het verzoek om algemeenverbindendverklaring](https://wetten.overheid.nl/jci1.3:c:BWBR0010051). Een aanvraag wordt eerst in behandeling genomen, indien deze voldoet aan de in dit besluit genoemde vereisten. De directie Cao zal de aanvrager zo nodig zo spoedig mogelijk verwittigen van onvolledigheid van de toegezonden bescheiden, en van eventueel gewenste aanvullende informatie zoals bedoeld in [artikel 2;3 van dit besluit](https://wetten.overheid.nl/jci1.3:c:BWBR0010051&artikel=2:3).
 
 De inhoudelijke toetsing van verzoeken tot avv van cao-bepalingen vindt plaats op grond van de [Wet AVV](https://wetten.overheid.nl/jci1.3:c:BWBR0001987), het recht en het avv-beleid zoals verwoord in respectievelijk [paragraaf 4](https://wetten.overheid.nl/BWBR0028909), [5](https://wetten.overheid.nl/BWBR0028909) en [6](https://wetten.overheid.nl/BWBR0028909) van dit toetsingskader. Bepalingen worden getoetst op basis van de ingediende tekst en in principe niet op de mogelijke toepassingspraktijk. De toetsing aan het recht betreft toetsing op kennelijke strijdigheid met het recht. Ambtelijke correctie op voor avv voorgedragen cao-bepalingen door bijvoorbeeld het schrappen van (onderdelen van) artikelen of het plaatsen van voetnoten vindt in principe niet plaats.
 
@@ -40,7 +40,7 @@ De inhoudelijke toetsing van verzoeken tot avv van cao-bepalingen vindt plaats o
 
 Tegen een verzoek van cao-bepalingen tot avv kunnen binnen een termijn van drie weken, genoemd in de bekendmaking van het verzoek in de Staatscourant door belanghebbenden bedenkingen worden ingebracht ([artikel 4, derde lid, Wet AVV](https://wetten.overheid.nl/jci1.3:c:BWBR0001987&artikel=4)). Buiten de periode van tervisielegging ingediende bedenkingen worden niet in behandeling genomen. Bedenkingen tegen een in de Staatscourant bekendgemaakt verzoek om verlenging van een besluit tot avv worden niet gehonoreerd.
 
-Bedenkingen kunnen zonodig door de directie Uitvoeringstaken Arbeidsvoorwaardenwetgeving aan cao-partijen worden voorgelegd met het verzoek om een reactie binnen een termijn van drie weken. Eerst na een reactie van partijen kan de bedenkingenprocedure weer worden voortgezet.
+Bedenkingen kunnen zonodig door de directie Cao aan cao-partijen worden voorgelegd met het verzoek om een reactie binnen een termijn van drie weken. Eerst na een reactie van partijen kan de bedenkingenprocedure weer worden voortgezet.
 
 De bedenkingen, de reactie van cao-partijen en het voorgenomen besluit van de Minister of eventueel specifieke vragen van de Minister worden aan de Stichting van de Arbeid voorgelegd met een verzoek om een reactie, tenzij de bedenkingen in het licht van staand beleid evident kansloos zijn. Voorbeelden van bedenkingen dieals evident kansloos zullen worden aangemerkt zijn bedenkingen:
 
@@ -278,7 +278,7 @@ Bepalingen betreffende fondsvorming die niet aan de navolgende vormvereisten vol
 
    - 8. Het bestuur belasten met het beheer van het fondsvermogen.
 
-- e. Daarnaast moeten de ondertekende versies van de jaarrekening, het bestuursverslag en de controleverklaring en een tweede niet-ondertekend exemplaar van alleen de jaarrekening (bedoeld voor publicatie) binnen uiterlijk 6 maanden na afloop van het boekjaar waarop het verslag betrekking heeft worden toegezonden aan de directie Uitvoeringstaken Arbeidsvoorwaardenwetgeving; de jaarrekening, het bestuursverslag en de controleverklaring liggen voor een ieder ter inzage bij het Ministerie van SZW.
+- e. Daarnaast moeten de ondertekende versies van de jaarrekening, het bestuursverslag en de controleverklaring en een tweede niet-ondertekend exemplaar van alleen de jaarrekening (bedoeld voor publicatie) binnen uiterlijk 6 maanden na afloop van het boekjaar waarop het verslag betrekking heeft worden toegezonden aan de directie Cao; de jaarrekening, het bestuursverslag en de controleverklaring liggen voor een ieder ter inzage bij het Ministerie van SZW.
 
 - f. Met het oog op een correcte premieheffing tijdens eventuele avv-loze periodes is de incasso-administratie gescheiden in direct aan het cao-fonds gebonden (georganiseerde) werkgevers en niet of anders georganiseerde werkgevers. Van deze scheiding in de administratie wordt eenmalig mededeling gedaan bij gelegenheid van de indiening van het avv-verzoek.
 
@@ -296,85 +296,123 @@ Bedenkingen in verband met onvoldoende toegang tot het cao-overleg zijn doorgaan
 
 ### 7. Dispensatie
 
-Avv heeft tot doel de totstandkoming en de inhoud van collectieve afspraken over arbeidsvoorwaarden te ondersteunen, met als beoogd effect te voorkomen dat niet gebonden werkgevers en werknemers door onderbieding concurreren op arbeidsvoorwaarden. De minister heeft de bevoegdheid om uitzonderingen te maken op de algemeenverbindendverklaring ([artikel 2, eerste lid, Wet AVV](https://wetten.overheid.nl/jci1.3:c:BWBR0001987&artikel=2)). Nadere regels over deze bevoegdheid zijn neergelegd in het [Besluit aanmelding van collectieve arbeidsovereenkomsten en het verzoeken om algemeenverbindendverklaring](https://wetten.overheid.nl/jci1.3:c:BWBR0010051). Deze bevoegdheid is, blijkens de memorie van toelichting (Bijlage Handelingen II 1936/37, 274 nr. 3), behalve ter voorkoming van samenloop van collectieve regelingen met name gegeven om rekening te houden met de situatie dat de verbindendverklaring in het algemeen wel gemotiveerd is, doch voor bepaalde ondernemingen op gegronde bezwaren zou stuiten omdat de situatie van de onderneming(en) verschilt van de ondernemingen die onder de avv’de cao vallen. Uitzondering van avv maakt in die gevallen maatwerk in de collectieve arbeidsvoorwaardenvorming in een afzonderlijke onderneming of subsector mogelijk.
+Doelstelling
 
-Belangrijke uitgangspunten in het cao- en avv-beleid zijn de eigen verantwoordelijkheid van cao-partijen voor de afbakening van de werkingssfeer en dat dispensatie zoveel mogelijk door cao-partijen zelf wordt geregeld, teneinde voor de desbetreffende sector maatwerk te realiseren. De daarvoor beschikbare mogelijkheden zijn:
+Avv heeft tot doel de totstandkoming en de inhoud van collectieve afspraken over arbeidsvoorwaarden te ondersteunen, met als beoogd effect te voorkomen dat niet gebonden werkgevers en werknemers door onderbieding concurreren op arbeidsvoorwaarden. De minister heeft de bevoegdheid om uitzonderingen te maken op de algemeenverbindendverklaring ([artikel 2, eerste lid, Wet AVV](https://wetten.overheid.nl/jci1.3:c:BWBR0001987&artikel=2)). Nadere regels over deze bevoegdheid zijn neergelegd in het [Besluit aanmelding van collectieve arbeidsovereenkomsten en het verzoeken om algemeenverbindendverklaring](https://wetten.overheid.nl/jci1.3:c:BWBR0010051). Deze bevoegdheid is, blijkens de memorie van toelichting (Bijlage Handelingen II 1936/37, 274 nr. 3), behalve ter voorkoming van samenloop van collectieve regelingen met name gegeven om rekening te houden met de situatie dat de verbindendverklaring in het algemeen wel gemotiveerd is, doch voor bepaalde ondernemingen op gegronde bezwaren zou stuiten omdat de situatie van de onderneming(en) dermate verschilt van de ondernemingen die onder de avv’de cao vallen, dat in redelijkheid niet van deze ondernemingen verwacht kan worden dat zij de avv’de cao toepassen. Uitzondering van avv maakt in die gevallen maatwerk in de collectieve arbeidsvoorwaardenvorming voor een afzonderlijke onderneming of een duidelijk omlijnde groep ondernemingen mogelijk.
 
-- – uitzondering van bedrijven of subsectoren bij het avv-verzoek;
+Eigen verantwoordelijkheid cao-partijen
 
-- – uitzondering door middel van het definiëren van de werkingssfeer van de cao;
+Belangrijke uitgangspunten in het cao- en avv-beleid zijn de eigen verantwoordelijkheid van cao-partijen voor de afbakening van de werkingssfeer en dat dispensatie zoveel mogelijk door cao-partijen zelf wordt geregeld, teneinde voor de desbetreffende onderneming(en) maatwerk te realiseren. De daarvoor beschikbare mogelijkheden zijn:
 
-- – dispensatiebepalingen in de cao.
+- • uitzondering van onderneming(en) bij het avv-verzoek;
+
+- • uitzondering door middel van het definiëren van de werkingssfeer van de cao;
+
+- • dispensatiebepalingen in de cao.
 
 In de cao opgenomen dispensatiebepalingen komen alleen voor algemeenverbindendverklaring in aanmerking als deze ten minste de volgende elementen bevatten:
 
-- – een duidelijke aanduiding tot wie de verzoeker zich moet wenden met een verzoek om dispensatie;
+- • een duidelijke aanduiding tot wie de verzoeker zich moet wenden met een verzoek om dispensatie;
 
-- – duidelijke beoordelingscriteria en voorwaarden waaraan het dispensatieverzoek moet voldoen;
+- • duidelijke beoordelingscriteria en voorwaarden waaraan het dispensatieverzoek moet voldoen;
 
-- – een beschrijving van de procedure waarbij concrete termijnen zijn vermeld.
+- • een beschrijving van de procedure waarbij concrete termijnen zijn vermeld.
 
 Bij deze beschrijving van de procedure wordt tevens vermeld dat de beslissing op het dispensatieverzoek te allen tijde schriftelijk en gemotiveerd wordt genomen.
 
-Voor zover werkgevers niet al door maatregelen van de cao-partijen zelf van de werking van de cao zijn uitgesloten, kan de minister toepassing geven aan zijn bevoegdheid uit hoofde van [art. 2 Wet AVV](https://wetten.overheid.nl/jci1.3:c:BWBR0001987&artikel=2) tot het verlenen van dispensatie van algemeenverbindendverklaring.
+Vereisten dispensatieverzoek bij de minister
 
-Het verlenen van dispensatie geschiedt in lijn met de doelstelling van de [Wet AVV](https://wetten.overheid.nl/jci1.3:c:BWBR0001987). Een verzoek om dispensatie wordt alleen in behandeling genomen wanneer deze is voorzien van een motivering waaruit blijkt dat de beoogde dispensatie aansluit bij deze doelstelling.
+Voor zover werkgevers niet al door maatregelen van de cao-partijen zelf van de werking van de cao zijn uitgesloten, kan de minister toepassing geven aan zijn bevoegdheid uit hoofde van [artikel 2 Wet AVV](https://wetten.overheid.nl/jci1.3:c:BWBR0001987&artikel=2) tot het verlenen van dispensatie van algemeenverbindendverklaring.
 
-In de motivering komen in ieder geval de volgende elementen aan bod:
+Onderneming of duidelijk omlijnde groep ondernemingen
 
-- – Dispensatie van avv wordt alleen verleend indien vanwege zwaarwegende argumenten toepassing van de bedrijfstak-cao door middel van avv redelijkerwijze niet kan worden gevergd. Van zwaarwegende argumenten is met name sprake als de specifieke bedrijfskenmerken op essentiële punten verschillen van de ondernemingen die tot de werkingssfeer van de avv-cao gerekend kunnen worden. Weging van de afzonderlijke arbeidsvoorwaardenpakketten vindt in het kader van een dispensatieverzoek niet plaats.
+Dispensatie kan enkel worden aangevraagd voor een zelfstandige onderneming of voor een duidelijk omlijnde groep ondernemingen.
 
-- – Onafhankelijkheid (ten opzichte van elkaar) van de partijen die de eigen rechtsgeldige cao zijn overeengekomen en om dispensatie verzoeken. De verenigingen van werkgevers en werknemers moeten onafhankelijk van elkaar zijn, dat wil zeggen dat ze vrij moeten zijn van inmenging van de één in de zaken van de ander bij de oprichting, de uitoefening van werkzaamheden en het beheer van hun organisaties (ILO-verdrag nr. 98). Informatie omtrent de onafhankelijkheid dient alleen te worden overlegd voor zover deze niet reeds bij de Minister bekend is (vanuit een eerder dispensatieverzoek). Wijzigingen of aanvullende relevante informatie t.o.v. een eerder dispensatieverzoek dienen bij ieder nieuw dispensatieverzoek kenbaar te worden gemaakt.
+Eigen cao
+
+Een voorwaarde om voor dispensatie in aanmerking te kunnen komen is dat de onderneming(en) waarop het dispensatieverzoek betrekking heeft, gebonden is/zijn aan een eigen rechtsgeldige cao (zie [paragraaf 4.2](https://wetten.overheid.nl/BWBR0028909)).
+
+Onafhankelijkheid
+
+Daarbij gaat het om onafhankelijkheid (ten opzichte van elkaar) van de partijen die de eigen rechtsgeldige cao zijn overeengekomen en om dispensatie verzoeken. De verenigingen van werkgevers en werknemers moeten onafhankelijk van elkaar zijn, dat wil zeggen dat ze vrij moeten zijn van inmenging van de één in de zaken van de ander bij de oprichting, de uitoefening van werkzaamheden en het beheer van hun organisaties (ILO-verdrag nr. 98). Informatie omtrent de onafhankelijkheid dient alleen te worden overlegd voor zover deze niet reeds bij de minister bekend is (vanuit een eerder dispensatieverzoek). Wijzigingen of aanvullende relevante informatie t.o.v. een eerder dispensatieverzoek dienen bij ieder nieuw dispensatieverzoek kenbaar te worden gemaakt.
 
 Een indicatie voor de onafhankelijkheid is gegeven wanneer:
 
-- – partijen die avv verzoeken bij het avv-verzoek of in de zienswijze op het dispensatieverzoek aangeven in te stemmen met een dispensatieverzoek, of wanneer;
+- • partijen die avv verzoeken bij het avv-verzoek of in de zienswijze op het dispensatieverzoek aangeven in te stemmen met een dispensatieverzoek, of wanneer;
 
-- – een van de werknemersverenigingen die direct is betrokken bij de cao waarvoor avv wordt verzocht ook direct betrokken is bij de cao waarvoor dispensatie wordt verzocht.
+- • een van de werknemersverenigingen die direct is betrokken bij de cao waarvoor avv wordt verzocht ook direct betrokken is bij de cao waarvoor dispensatie wordt verzocht.
 
 De elementen die bij de onafhankelijkheid aan de orde kunnen komen, zijn:
 
-- – de historie van de werknemersvereniging en werkgever(svereniging);
+- • de historie van de werknemersvereniging en werkgever(svereniging);
 
-- – de lidmaatschapsbasis van de werknemers- en werkgeversvereniging;
+- • de lidmaatschapsbasis van de werknemers- en werkgeversvereniging;
 
-- – de organisatie en structuur van de werknemers- en werkgeversvereniging;
+- • de organisatie en structuur van de werknemers- en werkgeversvereniging;
 
-- – de financiën van (met name) de werknemersvereniging;
+- • de financiën van (met name) de werknemersvereniging;
 
-- – de faciliteiten die door de werkgever(s) geboden worden aan bestuurders/leden van de werknemersvereniging;
+- • de faciliteiten die door de werkgever(s) geboden worden aan bestuurders/leden van de werknemersvereniging;
 
-- – de voorgeschiedenis van de cao(-onderhandelingen).
+- • de voorgeschiedenis van de cao(-onderhandelingen).
+
+Motivering
+
+Het verlenen van dispensatie geschiedt in lijn met de doelstelling van de [Wet AVV](https://wetten.overheid.nl/jci1.3:c:BWBR0001987). Een verzoek om dispensatie wordt alleen in behandeling genomen wanneer deze is voorzien van een motivering waaruit blijkt dat de beoogde dispensatie aansluit bij deze doelstelling. De minister wijst een verzoek om dispensatie af indien toewijzing daarvan zich niet verdraagt met de doelstellingen van de Wet AVV. Hiervan is in ieder geval sprake indien het kennelijk oogmerk van het dispensatieverzoek uitsluitend is gelegen in het ontwijken van de werking van de avv, zonder dat daarvoor een zelfstandige motivering wordt gegeven die dispensatie rechtvaardigt.
+
+Dispensatie van avv wordt alleen verleend indien vanwege zwaarwegende argumenten toepassing van de bedrijfstak-cao door middel van avv redelijkerwijze niet kan worden gevergd. Van zwaarwegende argumenten is met name sprake als de specifieke bedrijfskenmerken op essentiële punten verschillen van de ondernemingen die tot de werkingssfeer van de avv-cao gerekend kunnen worden. Weging van de afzonderlijke arbeidsvoorwaardenpakketten vindt in het kader van een dispensatieverzoek niet plaats.
+
+Het is uitdrukkelijk de verantwoordelijkheid van een dispensatieverzoeker om aan te geven en te onderbouwen welke zwaarwegende argumenten en specifieke bedrijfskenmerken maken dat naleving van de algemeen verbindend verklaarde cao-bepalingen redelijkerwijze niet gevergd kan worden. Voor zover de aangeleverde informatie naar het oordeel van de minister ontoereikend is om zonder meer tot besluitvorming over te kunnen gaan, kan de minister besluiten de bij het dispensatieverzoek betrokken partijen te verzoeken noodzakelijk geachte aanvullende informatie te verstrekken dan wel zelf nadere inlichtingen in te winnen.
+
+- 1. Zwaarwegende argumenten en specifieke bedrijfskenmerken De zwaarwegende argumenten bestaan in de regel uit specifieke bedrijfskenmerken. Het criterium ‘specifieke bedrijfskenmerken’ ziet op objectieve en concreet vast te stellen kenmerken van de onderneming(en), die een vaststaand en bestendig karakter hebben, in beginsel niet fluctueren en niet hoofdzakelijk afhankelijk zijn van tijdelijke omstandigheden of wisselende keuzes. De kenmerken moeten bovendien zodanig onderscheidend zijn dat de onderneming(en) op essentiële punten verschillen van de ondernemingen die onder de avv-cao vallen. Daarbij zijn in de regel de volgende aspecten van belang: Indien dispensatie wordt aangevraagd moet aannemelijk worden gemaakt dat iedere afzonderlijke onderneming, dan wel iedere onderneming binnen de duidelijk omlijnde groep ondernemingen, die specifieke bedrijfskenmerken heeft. Onder andere in de volgende situaties is geen sprake van zwaarwegende argumenten of specifieke bedrijfskenmerken:
+
+   - • de aard van de activiteiten in relatie tot de structurele bedrijfsvoering en het gehanteerde bedrijfsmodel;
+
+   - • de inrichting van het productie- of dienstverleningsproces;
+
+   - • de organisatie van het werk.
+
+   - • Indien de onderneming(en) waarvoor dispensatie wordt gevraagd, dezelfde of vergelijkbare activiteiten verricht(en) als de ondernemingen die tot de werkingssfeer van de avv-cao gerekend worden, levert dit op zichzelf geen bedrijfsspecifiek kenmerk op.
+
+   - • Argumenten die zien op de gevolgen van het weigeren van de dispensatie, zoals te maken kosten in verband met het moeten voldoen aan de avv-cao, worden niet aangemerkt als specifieke bedrijfskenmerken noch als zwaarwegende argumenten.
+
+   - • De wijze waarop arbeidsvoorwaarden sectoraal worden vormgegeven of de wens deze als dispensatieverzoeker al dan niet toe te hoeven passen, is als zodanig niet onderscheidend en wordt niet aangemerkt als een specifiek bedrijfskenmerk.
+
+   - • Algemene kenmerken van ondernemingen, zoals hun omvang, voldoen niet aan de maatstaf van een specifiek bedrijfskenmerk.
+
+- 2. Redelijkerwijs-criterium Indien aannemelijk is gemaakt dat sprake is van zwaarwegende argumenten, komt vervolgens de vraag aan de orde of toepassing van de avv’de cao redelijkerwijs niet van de dispensatieverzoeker kan worden gevergd. Het ‘redelijkerwijs’-criterium speelt geen rol bij de feitelijke beoordeling of sprake is van specifieke bedrijfskenmerken die op essentiële punten verschillen van de ondernemingen die tot de werkingssfeer van de algemeen verbindend verklaarde cao’s gerekend kunnen worden. Dispensatieverzoeker dient aannemelijk te maken dat de zwaarwegende argumenten van dien aard zijn dat toepassing van de avv-cao redelijkerwijs niet van hem kan worden gevergd. Indien daarbij elementen aan de orde zijn die zien op de gevolgen van de toepassing van de avv-cao, kunnen deze uitsluitend een rol spelen voor zover zij rechtstreeks voortvloeien uit de aangevoerde zwaarwegende argumenten.
+
+Procedure dispensatieverzoek
 
 Bij een dispensatieverzoek wordt de volgende procedure gevolgd:
 
 - 1) Het verzoek om dispensatie moet worden ingediend binnen de periode van de tervisielegging van de toepasselijke werkingssfeerbepalingen.
 
-- 2) Een verzoek om dispensatie kan worden gehonoreerd, indien sprake is van gebondenheid aan een eigen rechtsgeldige cao (zie [paragraaf 4.2](https://wetten.overheid.nl/BWBR0028909)). Tevens dient het verzoek om dispensatie schriftelijk (elektronisch) te worden gemotiveerd conform het hiervoor gestelde. Indien de verstrekte gegevens en bescheiden niet voldoende zijn worden de verzoekers van dispensatie in de gelegenheid gesteld binnen een daartoe aangegeven termijn het verzoek aan te vullen.
+- 2) Het verzoek om dispensatie dient schriftelijk (elektronisch) te worden gemotiveerd en onderbouwd. Indien de verstrekte gegevens en bescheiden niet voldoende zijn, kan de dispensatieverzoeker in de gelegenheid worden gesteld binnen een daartoe aangegeven termijn het verzoek aan te vullen.
 
-- 3) Indien het dispensatieverzoek voldoet aan de onder 1. en 2. gestelde eisen, stelt de minister de partijen die om avv hebben verzocht in de gelegenheid binnen een termijn van 3 weken schriftelijk (elektronisch) te reageren op het verzoek om dispensatie.
+- 3) Indien het dispensatieverzoek voldoet aan de onder 1 en 2 gestelde eisen, stelt de minister de partijen die om avv hebben verzocht in de gelegenheid binnen een termijn van 3 weken schriftelijk (elektronisch) te reageren op het verzoek om dispensatie.
 
 - 4) De minister willigt het dispensatieverzoek in principe in wanneer partijen die om avv hebben verzocht ten aanzien van het dispensatieverzoek geen bezwarende zienswijze hebben ingediend, dan wel niet binnen de gestelde termijn een zienswijze hebben ingediend.
 
-- 5) Indien wel (tijdig) een bezwarende zienswijze ten aanzien van het dispensatieverzoek is ingediend, stelt de minister de dispensatieverzoekers in de gelegenheid binnen een termijn van 2 weken schriftelijk (elektronisch) op deze zienswijze te reageren.
+- 5) Indien een bezwarende zienswijze ten aanzien van het dispensatieverzoek is ingediend, stelt de minister de dispensatieverzoeker in de gelegenheid binnen een termijn van 2 weken schriftelijk (elektronisch) op deze zienswijze te reageren.
 
-- 6) De minister wijst een verzoek om dispensatie af indien dispensatie zich niet verdraagt met de doelstellingen van de [Wet AVV](https://wetten.overheid.nl/jci1.3:c:BWBR0001987). Hiervan is in elk geval sprake als het kennelijke oogmerk van het dispensatieverzoek enkel het ontwijken van de werking van de avv is.
+Afwijzen dispensatieverzoek zonder inhoudelijke toets
 
-In het kader van de dispensatieprocedure kan de minister alle belanghebbende partijen verzoeken om die inlichtingen te verschaffen die hij nodig acht om op een dispensatieverzoek te kunnen beschikken.
+Een verzoek om dispensatie wordt niet gehonoreerd indien één van de volgende situaties zich voordoet:
 
-Een verzoek om dispensatie wordt nietgehonoreerdindien één van de volgende situaties zich voordoet:
+- a) dispensatieverzoeker valt (blijkens mededeling van de om avv verzoekende partijen) niet onder de werkingssfeer van de bedrijfstak-cao;
 
-- a) de onderneming of subsector valt (blijkens mededeling van de om avv verzoekende partijen) niet onder de werkingssfeer van de bedrijfstak-cao;
+- b) dispensatieverzoeker is op grond van een in de bedrijfstak-cao opgenomen, en verbindend te verklaren, (dispensatie)bepaling van die cao uitgezonderd;
 
-- b) de onderneming of subsector is op grond van een in de bedrijfstak-cao opgenomen, en verbindend te verklaren, (dispensatie)bepaling van die cao uitgezonderd;
+- c) dispensatieverzoeker is van het verzoek tot avv uitgezonderd.
 
-- c) de onderneming of subsector is van het verzoek tot avv uitgezonderd.
+Gelet op het belang dat als zodanig met avv is gemoeid, zijn de in het kader van de dispensatieprocedure gestelde termijnen kort. Als door de dispensatieverzoeker binnen de gestelde termijnen niet of niet voldoende wordt gereageerd, wordt het verzoek om dispensatie niet gehonoreerd.
 
-Verzoeken om dispensatie in verband met gebondenheid aan een eigen rechtsgeldige subsector-cao waarvan bepalingen algemeen verbindend zijn verklaard c.q. ten aanzien van welke bepalingen om avv is verzocht, worden aangehouden totdat de overlap van de werkingssfeer tussen beide cao’s is opgelost.
+Verzoeken om dispensatie van een besluit tot verlenging van een avv-besluit worden niet gehonoreerd.
 
-Gelet op het belang dat als zodanig met AVV is gemoeid, zijn de in het kader van de dispensatieprocedure gestelde termijnen kort. Als door de verzoeker binnen de gestelde termijnen niet of niet voldoende wordt gereageerd, wordt het verzoek om dispensatie niet gehonoreerd. Verzoeken om dispensatie van een besluit tot verlenging van een avv-besluit worden niet gehonoreerd.
+Duur verleende dispensatie
 
-Door de minister van een besluit tot avv verleende dispensaties blijven voor de duur van de verlenging van dat besluit tot avv automatisch gelden.
+Door de minister van een besluit tot avv verleende dispensaties blijven voor de duur van dat besluit tot avv automatisch gelden (inclusief een eventuele verlenging daarvan).
 
 ### 8. Citeertitel
 

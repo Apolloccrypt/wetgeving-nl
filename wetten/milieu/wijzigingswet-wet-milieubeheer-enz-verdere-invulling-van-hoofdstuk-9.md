@@ -9,7 +9,7 @@ laatste_update: 2012-01-01
 status: geldig
 toestand: 2012-01-01
 bron: "https://wetten.overheid.nl/BWBR0030069"
-opgehaald: 2026-10-15
+opgehaald: 2026-12-16
 ---
 
 # Wet van 12 mei 2011 tot wijziging van de Wet milieubeheer en diverse aanverwante wetten (Verdere invulling van hoofdstuk 9)

@@ -8,7 +8,7 @@ laatste_update: 2011-05-28
 status: geldig
 toestand: 2011-05-28
 bron: "https://wetten.overheid.nl/BWBR0029992"
-opgehaald: 2026-10-15
+opgehaald: 2026-12-16
 ---
 
 # Besluit vaststelling selectielijst Nederlands Instituut Fysieke Veiligheid, periode vanaf 1996

@@ -9,7 +9,7 @@ laatste_update: 2011-01-01
 status: geldig
 toestand: 2011-01-01
 bron: "https://wetten.overheid.nl/BWBR0029209"
-opgehaald: 2026-10-14
+opgehaald: 2026-12-16
 ---
 
 # Besluit van 15 december 2010 tot vaststelling van het tijdstip van inwerkingtreding van de Wet geldstelsel BES en tot vaststelling van de termijn voor kosteloze omwisseling van Nederlands-Antilliaanse munten en bankbiljetten

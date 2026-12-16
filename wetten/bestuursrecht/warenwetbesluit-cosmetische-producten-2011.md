@@ -9,7 +9,7 @@ laatste_update: 2014-03-01
 status: geldig
 toestand: 2014-03-01
 bron: "https://wetten.overheid.nl/BWBR0029746"
-opgehaald: 2026-10-15
+opgehaald: 2026-12-16
 ---
 
 # Besluit van 7 maart 2011, houdende vaststelling van het Warenwetbesluit cosmetische producten 2011

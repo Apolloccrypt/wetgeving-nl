@@ -8,7 +8,7 @@ laatste_update: 2011-01-01
 status: geldig
 toestand: 2011-01-01
 bron: "https://wetten.overheid.nl/BWBR0029337"
-opgehaald: 2026-10-14
+opgehaald: 2026-12-16
 ---
 
 # Bijstellingsregeling accijns, motorrijtuigenbelasting en belastingen op milieugrondslag 2011

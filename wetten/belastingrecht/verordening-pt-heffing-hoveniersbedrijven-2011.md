@@ -9,7 +9,7 @@ laatste_update: 2012-06-03
 status: geldig
 toestand: 2012-06-03
 bron: "https://wetten.overheid.nl/BWBR0029923"
-opgehaald: 2026-10-15
+opgehaald: 2026-12-16
 ---
 
 # Besluit van het bestuur van het Productschap Tuinbouw van 10 november 2010, houdende de vaststelling van een heffing ten behoeve van hoveniersbedrijven (Verordening PT heffing hoveniersbedrijven 2011)

@@ -9,7 +9,7 @@ laatste_update: 2026-07-01
 status: geldig
 toestand: 2026-07-01
 bron: "https://wetten.overheid.nl/BWBR0030068"
-opgehaald: 2026-10-15
+opgehaald: 2026-12-16
 ---
 
 # Burgerlijk Wetboek Boek 10, Internationaal Privaatrecht

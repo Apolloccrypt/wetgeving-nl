@@ -9,7 +9,7 @@ laatste_update: 2011-05-01
 status: geldig
 toestand: 2011-05-01
 bron: "https://wetten.overheid.nl/BWBR0030047"
-opgehaald: 2026-10-15
+opgehaald: 2026-12-16
 ---
 
 # Beschikking van de Staatssecretaris van Veiligheid en Justitie van 28 april 2011, nr. 5686299/11/DSP, tot afgifte van de Beschikking instantloterij

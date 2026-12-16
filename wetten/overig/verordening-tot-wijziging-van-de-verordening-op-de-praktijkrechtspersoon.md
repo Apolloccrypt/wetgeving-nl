@@ -8,7 +8,7 @@ laatste_update: 2011-01-01
 status: geldig
 toestand: 2011-01-01
 bron: "https://wetten.overheid.nl/BWBR0029087"
-opgehaald: 2026-10-14
+opgehaald: 2026-12-16
 ---
 
 # Verordening tot wijziging van de Verordening op de praktijkrechtspersoon

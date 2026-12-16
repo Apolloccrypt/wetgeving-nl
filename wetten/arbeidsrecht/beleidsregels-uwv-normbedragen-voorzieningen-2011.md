@@ -8,7 +8,7 @@ laatste_update: 2011-03-05
 status: geldig
 toestand: 2011-03-05
 bron: "https://wetten.overheid.nl/BWBR0029682"
-opgehaald: 2026-10-14
+opgehaald: 2026-12-16
 ---
 
 # Beleidsregels UWV normbedragen voorzieningen 2011

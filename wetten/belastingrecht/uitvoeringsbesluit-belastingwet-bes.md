@@ -9,7 +9,7 @@ laatste_update: 2025-01-01
 status: geldig
 toestand: 2025-01-01
 bron: "https://wetten.overheid.nl/BWBR0029323"
-opgehaald: 2026-10-14
+opgehaald: 2026-12-16
 ---
 
 # Besluit van 23 december 2010 tot vaststelling van het Uitvoeringsbesluit Belastingwet BES (Uitvoeringsbesluit Belastingwet BES)

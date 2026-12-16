@@ -9,7 +9,7 @@ laatste_update: 2023-09-28
 status: geldig
 toestand: 2023-09-28
 bron: "https://wetten.overheid.nl/BWBR0029348"
-opgehaald: 2026-10-14
+opgehaald: 2026-12-16
 ---
 
 # Regeling van de Minister van Binnenlandse Zaken en Koninkrijksrelaties van 15 december 2010, nr. 5678824/10, tot vaststelling van de Regeling naturalisatietoets Curaçao 2011

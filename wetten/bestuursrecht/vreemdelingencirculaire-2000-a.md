@@ -8,7 +8,7 @@ laatste_update: 2026-10-28
 status: geldig
 toestand: 2026-10-28
 bron: "https://wetten.overheid.nl/BWBR0012287"
-opgehaald: 2026-11-07
+opgehaald: 2026-12-16
 ---
 
 # Vreemdelingencirculaire 2000 (A)
@@ -2953,9 +2953,9 @@ Nadat een terugkeerbesluit is uitgevaardigd, dient de toegang tot adequate opvan
 
 Voor het vertrek van het hoofd van een gezin uit Nederland geldt dat de tot het gezin behorende vreemdelingen die Nederland moeten verlaten, zoveel mogelijk met het hoofd van het gezin vertrekken. Als gezamenlijk vertrek van het gezin niet mogelijk is, mag gescheiden vertrek plaatsvinden nadat de situatie van het gezin is beoordeeld en getoetst door de DTenV.
 
-### 6.3. Geen uitzetting ondanks de vertrekplicht
+### 6.3. Geen uitzetting ondanks de vertrekplicht of onrechtmatig verblijf
 
-In de volgende gevallen vindt in ieder geval geen uitzetting van vreemdelingen plaats ondanks het feit dat de vertrekplicht van kracht is:
+In de volgende gevallen vindt in ieder geval geen uitzetting van vreemdelingen plaats ondanks het feit dat er sprake is van een vertrekplicht of onrechtmatig verblijf:
 
 - a. als door een buitenlandse autoriteit de opsporing (en aanhouding ter fine van uitlevering) van een vreemdeling is of wordt gevraagd;
 

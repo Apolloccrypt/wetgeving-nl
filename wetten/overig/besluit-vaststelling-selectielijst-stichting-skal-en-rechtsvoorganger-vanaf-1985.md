@@ -8,7 +8,7 @@ laatste_update: 2011-07-09
 status: geldig
 toestand: 2011-07-09
 bron: "https://wetten.overheid.nl/BWBR0030226"
-opgehaald: 2026-10-15
+opgehaald: 2026-12-16
 ---
 
 # Besluit vaststelling selectielijst Stichting Skal en rechtsvoorganger vanaf 1985
