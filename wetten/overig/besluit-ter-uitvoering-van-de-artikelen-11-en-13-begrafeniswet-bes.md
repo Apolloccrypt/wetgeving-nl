@@ -8,7 +8,7 @@ laatste_update: 2010-10-10
 status: geldig
 toestand: 2010-10-10
 bron: "https://wetten.overheid.nl/BWBR0028410"
-opgehaald: 2026-10-13
+opgehaald: 2026-12-16
 ---
 
 # Besluit ter uitvoering van de artikelen 11 en 13 Begrafeniswet BES

@@ -8,7 +8,7 @@ laatste_update: 2026-06-04
 status: geldig
 toestand: 2026-06-04
 bron: "https://wetten.overheid.nl/BWBR0028455"
-opgehaald: 2026-10-13
+opgehaald: 2026-12-16
 ---
 
 # Wet administratieve rechtspraak BES

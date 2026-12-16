@@ -5,11 +5,11 @@ identifier: "BWBR0046932"
 categorie: "Bestuursrecht"
 soort: "ministeriele-regeling"
 publicatiedatum: 2022-07-19
-laatste_update: 2026-06-25
+laatste_update: 2026-12-09
 status: geldig
-toestand: 2026-06-25
+toestand: 2026-12-09
 bron: "https://wetten.overheid.nl/BWBR0046932"
-opgehaald: 2026-11-01
+opgehaald: 2026-12-16
 ---
 
 # Regeling van de Minister voor Volkshuisvesting en Ruimtelijke Ordening houdende regels voor het verstrekken van specifieke uitkeringen aan gemeenten voor de realisatie van woonruimten voor aandachtsgroepen (Meerjarige regeling specifieke uitkeringen aandachtsgroepen)
@@ -150,7 +150,7 @@ In deze regeling wordt verstaan onder:
 
 2. Een aanvraag bevat:
 
-- a. een beschrijving van het project en de locatie waarvoor de specifieke uitkering wordt aangevraagd en van de wijze waarop het project voldoet aan de voorwaarden, gesteld in [artikel 2](https://wetten.overheid.nl/jci1.3:c:BWBR0046932&artikel=2&z=2026-06-25&g=2026-06-25);
+- a. een beschrijving van het project en de locatie waarvoor de specifieke uitkering wordt aangevraagd en van de wijze waarop het project voldoet aan de voorwaarden, gesteld in [artikel 2](https://wetten.overheid.nl/jci1.3:c:BWBR0046932&artikel=2&z=2026-12-09&g=2026-12-09);
 
 - b. een beschrijving van de wijze waarop het project wordt uitgevoerd en welke partijen daarbij betrokken zijn, waarbij middels processtappen inzichtelijk wordt gemaakt hoe het project uitgevoerd zal worden;
 
@@ -164,9 +164,9 @@ In deze regeling wordt verstaan onder:
 
 3. Een aanvraag wordt ingediend met gebruikmaking van het aanvraagformulier dat door de minister ter beschikking is gesteld op de website van de Rijksdienst voor Ondernemend Nederland.
 
-4. Indien een aanvraag onvolledig is en niet al bij voorbaat duidelijk is dat deze na herstel zou moeten worden afgewezen omdat het plafond, bedoeld in [artikel 3, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0046932&artikel=3&z=2026-06-25&g=2026-06-25), anders wordt overschreden, biedt de minister de mogelijkheid om dit verzuim binnen een redelijke termijn te herstellen.
+4. Indien een aanvraag onvolledig is en niet al bij voorbaat duidelijk is dat deze na herstel zou moeten worden afgewezen omdat het plafond, bedoeld in [artikel 3, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0046932&artikel=3&z=2026-12-09&g=2026-12-09), anders wordt overschreden, biedt de minister de mogelijkheid om dit verzuim binnen een redelijke termijn te herstellen.
 
-5. De minister kan, indien de binnengekomen aanvragen cumulatief het plafond, bedoeld in [artikel 3, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0046932&artikel=3&z=2026-06-25&g=2026-06-25), reeds overschrijden, de aanvraagperiode, bedoeld in het eerste lid, vroegtijdig beëindigen, zulks in afwijking van de in de [bijlage](https://wetten.overheid.nl/BWBR0046932) genoemde aanvraagperiode.
+5. De minister kan, indien de binnengekomen aanvragen cumulatief het plafond, bedoeld in [artikel 3, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0046932&artikel=3&z=2026-12-09&g=2026-12-09), reeds overschrijden, de aanvraagperiode, bedoeld in het eerste lid, vroegtijdig beëindigen, zulks in afwijking van de in de [bijlage](https://wetten.overheid.nl/BWBR0046932) genoemde aanvraagperiode.
 
 6. De minister kan, in aanvulling op het gestelde in het tweede lid, aanvullende bescheiden vragen voor het indienen van een aanvraag die hij nodig acht voor het beoordelen van de aanvraag of het monitoren van de effecten van deze regeling.
 
@@ -180,7 +180,7 @@ In deze regeling wordt verstaan onder:
 
 - b. een aanvraag voor zelfstandige woonruimten voor aandachtsgroepen waarbij per ten hoogste twintig zelfstandige woonruimten ten minste een gemeenschappelijke ruimte aanwezig is.
 
-3. Indien het plafond, bedoeld in [artikel 3](https://wetten.overheid.nl/jci1.3:c:BWBR0046932&artikel=3&z=2026-06-25&g=2026-06-25), is bereikt en meerdere aanvragen op basis van de criteria, bedoeld in het tweede lid, in aanmerking komen voor de subsidie, stelt de minister de onderlinge rangschikking van die aanvragen vast door middel van loting.
+3. Indien het plafond, bedoeld in [artikel 3](https://wetten.overheid.nl/jci1.3:c:BWBR0046932&artikel=3&z=2026-12-09&g=2026-12-09), is bereikt en meerdere aanvragen op basis van de criteria, bedoeld in het tweede lid, in aanmerking komen voor de subsidie, stelt de minister de onderlinge rangschikking van die aanvragen vast door middel van loting.
 
 ##### Artikel 6. Verplichtingen
 
@@ -206,13 +206,13 @@ In deze regeling wordt verstaan onder:
 
 - a. de aanvraag niet voldoet aan de in deze regeling gestelde regels;
 
-- b. het bedrag van de aangevraagde uitkering dusdanig hoog is dat de toekenning ervan leidt tot een overschrijding van het plafond, bedoeld in [artikel 3, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0046932&artikel=3&z=2026-06-25&g=2026-06-25);
+- b. het bedrag van de aangevraagde uitkering dusdanig hoog is dat de toekenning ervan leidt tot een overschrijding van het plafond, bedoeld in [artikel 3, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0046932&artikel=3&z=2026-12-09&g=2026-12-09);
 
-- c. toewijzing van de aanvraag wegens onvoorziene omstandigheden niet ten goede zou komen aan projecten als bedoeld in [artikel 2, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0046932&artikel=2&z=2026-06-25&g=2026-06-25); of
+- c. toewijzing van de aanvraag wegens onvoorziene omstandigheden niet ten goede zou komen aan projecten als bedoeld in [artikel 2, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0046932&artikel=2&z=2026-12-09&g=2026-12-09); of
 
 - d. toewijzing van de aanvragen volgens de rangschikking zou leiden tot een bovenmatige concentratie van de toewijzingen in een of enkele regio’s.
 
-2. De minister kan een aanvraag voor een specifieke uitkering gedeeltelijk afwijzen, voor zover de volledige toekenning zou leiden tot een overschrijding van het plafond, bedoeld in [artikel 3, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0046932&artikel=3&z=2026-06-25&g=2026-06-25).
+2. De minister kan een aanvraag voor een specifieke uitkering gedeeltelijk afwijzen, voor zover de volledige toekenning zou leiden tot een overschrijding van het plafond, bedoeld in [artikel 3, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0046932&artikel=3&z=2026-12-09&g=2026-12-09).
 
 3. De minister kan een aanvraag voor een specifieke uitkering afwijzen indien de aanvraag ziet op activiteiten waarvoor op grond van andere regelingen reeds een specifieke uitkering is verstrekt.
 
@@ -232,7 +232,7 @@ In deze regeling wordt verstaan onder:
 
 ##### Artikel 9. Bevoorschotting en uitbetaling
 
-De minister verleent bij het besluit tot verlening van de specifieke uitkering, bedoeld in [artikel 8, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0046932&artikel=8&z=2026-06-25&g=2026-06-25), een voorschot van 100% en betaalt dat voorschot in één keer uit.
+De minister verleent bij het besluit tot verlening van de specifieke uitkering, bedoeld in [artikel 8, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0046932&artikel=8&z=2026-12-09&g=2026-12-09), een voorschot van 100% en betaalt dat voorschot in één keer uit.
 
 ##### Artikel 10. Verantwoording, vaststelling, wijziging en terugvordering
 
@@ -240,7 +240,7 @@ De minister verleent bij het besluit tot verlening van de specifieke uitkering, 
 
 2. Het college kan een wijzigingsaanvraag indienen voor een vervangend project wanneer één of meerdere projecten waarvoor de uitkering is verstrekt niet kan worden uitgevoerd. Het vervangende project dient minimaal dezelfde hoeveelheid woonruimten te realiseren als met het niet uitgevoerde project beoogd was.
 
-3. [Artikel 4](https://wetten.overheid.nl/jci1.3:c:BWBR0046932&artikel=4&z=2026-06-25&g=2026-06-25), [6](https://wetten.overheid.nl/jci1.3:c:BWBR0046932&artikel=6&z=2026-06-25&g=2026-06-25), [7](https://wetten.overheid.nl/jci1.3:c:BWBR0046932&artikel=7&z=2026-06-25&g=2026-06-25), [8](https://wetten.overheid.nl/jci1.3:c:BWBR0046932&artikel=8&z=2026-06-25&g=2026-06-25) en [9](https://wetten.overheid.nl/jci1.3:c:BWBR0046932&artikel=9&z=2026-06-25&g=2026-06-25) en het verder bepaalde in dit artikel is op deze wijzigingsaanvraag van overeenkomstige toepassing.
+3. [Artikel 4](https://wetten.overheid.nl/jci1.3:c:BWBR0046932&artikel=4&z=2026-12-09&g=2026-12-09), [6](https://wetten.overheid.nl/jci1.3:c:BWBR0046932&artikel=6&z=2026-12-09&g=2026-12-09), [7](https://wetten.overheid.nl/jci1.3:c:BWBR0046932&artikel=7&z=2026-12-09&g=2026-12-09), [8](https://wetten.overheid.nl/jci1.3:c:BWBR0046932&artikel=8&z=2026-12-09&g=2026-12-09) en [9](https://wetten.overheid.nl/jci1.3:c:BWBR0046932&artikel=9&z=2026-12-09&g=2026-12-09) en het verder bepaalde in dit artikel is op deze wijzigingsaanvraag van overeenkomstige toepassing.
 
 4. Indien uit de verantwoordingsinformatie blijkt dat de uitkering niet volledig of onrechtmatig is besteed, kan de minister de uitkering ter hoogte van het niet of onrechtmatig bestede deel terugvorderen. De minister doet binnen een jaar na ontvangst van de verantwoordingsinformatie mededeling van de terugvordering aan de ontvanger.
 

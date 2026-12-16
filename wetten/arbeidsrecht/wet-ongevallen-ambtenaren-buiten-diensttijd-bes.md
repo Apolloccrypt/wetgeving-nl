@@ -8,7 +8,7 @@ laatste_update: 2011-08-30
 status: geldig
 toestand: 2011-08-30
 bron: "https://wetten.overheid.nl/BWBR0028505"
-opgehaald: 2026-10-13
+opgehaald: 2026-12-16
 ---
 
 # Wet ongevallen ambtenaren buiten diensttijd BES

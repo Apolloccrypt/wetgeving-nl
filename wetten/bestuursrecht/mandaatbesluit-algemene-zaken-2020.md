@@ -5,11 +5,11 @@ identifier: "BWBR0043000"
 categorie: "Overig"
 soort: "ministeriele-regeling"
 publicatiedatum: 2020-01-01
-laatste_update: 2025-04-29
+laatste_update: 2026-12-10
 status: geldig
-toestand: 2025-04-29
+toestand: 2026-12-10
 bron: "https://wetten.overheid.nl/BWBR0043000"
-opgehaald: 2026-10-28
+opgehaald: 2026-12-16
 ---
 
 # Besluit van de Minister-President, Minister van Algemene Zaken, van 1 januari 2020, nr. 4091295, houdende mandaat, volmacht en machtiging voor het Ministerie van Algemene Zaken
@@ -89,7 +89,7 @@ In dit besluit en de daarop berustende bepalingen wordt verstaan onder:
 
 - h. autoriteiten in binnen- en buitenland, in rang gelijk aan of hoger dan de Minister.
 
-2. De secretaris-generaal kan de stukken bedoeld in het eerste lid, onderdelen a tot en met h, afdoen en ondertekenen indien daarover afspraken zijn gemaakt tussen de Minister en de secretaris-generaal. In dat geval ondertekent de secretaris-generaal de stukken op de in [artikel 16, vierde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0043000&paragraaf=6&artikel=16&z=2025-04-29&g=2025-04-29), voorgeschreven wijze.
+2. De secretaris-generaal kan de stukken bedoeld in het eerste lid, onderdelen a tot en met h, afdoen en ondertekenen indien daarover afspraken zijn gemaakt tussen de Minister en de secretaris-generaal. In dat geval ondertekent de secretaris-generaal de stukken op de in [artikel 16, vierde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0043000&paragraaf=6&artikel=16&z=2026-12-10&g=2026-12-10), voorgeschreven wijze.
 
 ##### Artikel 5. Mandaat secretaris-generaal
 
@@ -159,7 +159,7 @@ In dit besluit en de daarop berustende bepalingen wordt verstaan onder:
 
 ##### Artikel 9. Algemene instructie over de verlening van ondermandaat aan diensthoofden
 
-De secretaris-generaal maakt gebruik van de hem in [artikel 8, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0043000&paragraaf=4&artikel=8&z=2025-04-29&g=2025-04-29), van de in dit Mandaatbesluit bedoelde bevoegdheid tot het verlenen van ondermandaat en neemt daarbij het bepaalde in de hierna volgende [artikelen 10 tot en met 14](https://wetten.overheid.nl/jci1.3:c:BWBR0043000&paragraaf=4.1&artikel=10&z=2025-04-29&g=2025-04-29) in acht.
+De secretaris-generaal maakt gebruik van de hem in [artikel 8, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0043000&paragraaf=4&artikel=8&z=2026-12-10&g=2026-12-10), van de in dit Mandaatbesluit bedoelde bevoegdheid tot het verlenen van ondermandaat en neemt daarbij het bepaalde in de hierna volgende [artikelen 10 tot en met 14](https://wetten.overheid.nl/jci1.3:c:BWBR0043000&paragraaf=4.1&artikel=10&z=2026-12-10&g=2026-12-10) in acht.
 
 ##### Artikel 10. Diensthoofden
 
@@ -203,7 +203,7 @@ De secretaris-generaal maakt gebruik van de hem in [artikel 8, eerste lid](https
 
 ##### Artikel 13. Advies Hoofd Afdeling Personeel & Organisatie
 
-Op grond van het krachtens [artikel 10](https://wetten.overheid.nl/jci1.3:c:BWBR0043000&paragraaf=4.1&artikel=10&z=2025-04-29&g=2025-04-29) verleende mandaat, neemt een diensthoofd, plaatsvervangend diensthoofd of medewerker eerst een besluit na daartoe verkregen advies van het Hoofd Afdeling Personeel & Organisatie ten aanzien van de volgende aangelegenheden:
+Op grond van het krachtens [artikel 10](https://wetten.overheid.nl/jci1.3:c:BWBR0043000&paragraaf=4.1&artikel=10&z=2026-12-10&g=2026-12-10) verleende mandaat, neemt een diensthoofd, plaatsvervangend diensthoofd of medewerker eerst een besluit na daartoe verkregen advies van het Hoofd Afdeling Personeel & Organisatie ten aanzien van de volgende aangelegenheden:
 
 - a. aangelegenheden waarbij wordt afgeweken van de hoofdlijnen van het vastgestelde personeelsbeleid;
 
@@ -215,7 +215,7 @@ Op grond van het krachtens [artikel 10](https://wetten.overheid.nl/jci1.3:c:BWBR
 
 2. Het diensthoofd kan, voor zover niet anders is bepaald, bij het verlenen van ondermandaat tevens de bevoegdheid toekennen tot het verlenen van ondermandaat aan een rechtstreeks onder de gemandateerde ressorterende medewerker of in bijzondere gevallen aan een andere medewerker.
 
-3. Het verlenen van ondermandaat door het diensthoofd voor het aangaan van financiële materiële verplichtingen en het doen van uitgaven is enkel mogelijk aan de in [bijlage 1](https://wetten.overheid.nl/jci1.3:c:BWBR0043000&bijlage=1&z=2025-04-29&g=2025-04-29) van dit besluit genoemde, onder hem ressorterende medewerkers, met inachtneming van het aldaar genoemde maximumgrensbedrag per financiële materiële verplichting.
+3. Het verlenen van ondermandaat door het diensthoofd voor het aangaan van financiële materiële verplichtingen en het doen van uitgaven is enkel mogelijk aan de in [bijlage 1](https://wetten.overheid.nl/jci1.3:c:BWBR0043000&bijlage=1&z=2026-12-10&g=2026-12-10) van dit besluit genoemde, onder hem ressorterende medewerkers, met inachtneming van het aldaar genoemde maximumgrensbedrag per financiële materiële verplichting.
 
 #### § 5. Beheer van dit besluit
 
@@ -261,7 +261,7 @@ namens deze,
 
 3. Het eerste en tweede lid zijn niet van toepassing op digitale besluiten die worden genomen via het P-Direktportaal.
 
-4. Buiten de in [artikel 4, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBR0043000&paragraaf=3&artikel=4&z=2025-04-29&g=2025-04-29) bedoelde gevallen kan, indien door afwezigheid of ontstentenis een door de minister genomen besluit niet door hem kan worden
+4. Buiten de in [artikel 4, lid 2](https://wetten.overheid.nl/jci1.3:c:BWBR0043000&paragraaf=3&artikel=4&z=2026-12-10&g=2026-12-10) bedoelde gevallen kan, indien door afwezigheid of ontstentenis een door de minister genomen besluit niet door hem kan worden
 
 ondertekend, een dergelijk besluit namens de minister worden ondertekend door de secretaris-generaal, tenzij de aard van de bevoegdheid of een wettelijk voorschrift zich daartegen verzet. In een dergelijk geval geschiedt het ondertekenen als volgt:
 

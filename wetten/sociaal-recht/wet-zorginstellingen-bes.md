@@ -8,7 +8,7 @@ laatste_update: 2018-08-01
 status: geldig
 toestand: 2018-08-01
 bron: "https://wetten.overheid.nl/BWBR0028734"
-opgehaald: 2026-10-14
+opgehaald: 2026-12-16
 ---
 
 # Wet zorginstellingen BES

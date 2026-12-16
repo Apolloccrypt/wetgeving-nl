@@ -8,7 +8,7 @@ laatste_update: 2010-10-14
 status: geldig
 toestand: 2010-10-14
 bron: "https://wetten.overheid.nl/BWBR0028894"
-opgehaald: 2026-10-14
+opgehaald: 2026-12-16
 ---
 
 # Inkomstenbelasting, loonbelasting, omzetbelasting, schenk- en erfbelasting, belastingen van rechtsverkeer, instelling en taakopdracht Coördinatiegroep Constructiebestrijding

@@ -8,7 +8,7 @@ laatste_update: 2025-07-01
 status: geldig
 toestand: 2025-07-01
 bron: "https://wetten.overheid.nl/BWBR0028550"
-opgehaald: 2026-10-13
+opgehaald: 2026-12-16
 ---
 
 # Wet maritiem beheer BES

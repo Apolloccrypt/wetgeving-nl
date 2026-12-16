@@ -8,7 +8,7 @@ laatste_update: 2010-10-10
 status: geldig
 toestand: 2010-10-10
 bron: "https://wetten.overheid.nl/BWBR0028327"
-opgehaald: 2026-10-13
+opgehaald: 2026-12-16
 ---
 
 # Besluit ter uitvoering van artikel 16, tweede lid van de Faillissementswet BES

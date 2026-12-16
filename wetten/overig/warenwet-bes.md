@@ -8,7 +8,7 @@ laatste_update: 2023-01-01
 status: geldig
 toestand: 2023-01-01
 bron: "https://wetten.overheid.nl/BWBR0028619"
-opgehaald: 2026-10-13
+opgehaald: 2026-12-16
 ---
 
 # Warenwet BES

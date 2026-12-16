@@ -8,7 +8,7 @@ laatste_update: 2011-10-04
 status: geldig
 toestand: 2011-10-04
 bron: "https://wetten.overheid.nl/BWBR0028452"
-opgehaald: 2026-10-13
+opgehaald: 2026-12-16
 ---
 
 # Besluit verpakte geneesmiddelen BES

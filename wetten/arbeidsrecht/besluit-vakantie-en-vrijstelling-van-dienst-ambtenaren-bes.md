@@ -8,7 +8,7 @@ laatste_update: 2026-04-10
 status: geldig
 toestand: 2026-04-10
 bron: "https://wetten.overheid.nl/BWBR0028606"
-opgehaald: 2026-10-13
+opgehaald: 2026-12-16
 ---
 
 # Besluit vakantie en vrijstelling van dienst ambtenaren BES

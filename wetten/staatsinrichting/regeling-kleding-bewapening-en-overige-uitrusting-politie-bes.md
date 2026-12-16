@@ -8,7 +8,7 @@ laatste_update: 2019-01-01
 status: geldig
 toestand: 2019-01-01
 bron: "https://wetten.overheid.nl/BWBR0028831"
-opgehaald: 2026-10-14
+opgehaald: 2026-12-16
 ---
 
 # Regeling kleding, bewapening en overige uitrusting politie BES

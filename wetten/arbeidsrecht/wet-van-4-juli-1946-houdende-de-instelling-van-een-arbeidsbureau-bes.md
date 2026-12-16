@@ -8,7 +8,7 @@ laatste_update: 2013-07-01
 status: geldig
 toestand: 2013-07-01
 bron: "https://wetten.overheid.nl/BWBR0028536"
-opgehaald: 2026-10-13
+opgehaald: 2026-12-16
 ---
 
 # Wet van 4 juli 1946 houdende de instelling van een arbeidsbureau BES

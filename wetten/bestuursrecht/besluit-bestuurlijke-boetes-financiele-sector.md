@@ -9,7 +9,7 @@ laatste_update: 2026-10-30
 status: geldig
 toestand: 2026-10-30
 bron: "https://wetten.overheid.nl/BWBR0026204"
-opgehaald: 2026-11-09
+opgehaald: 2026-12-16
 ---
 
 # Besluit van 11 juni 2009, houdende regels voor het vaststellen van de op grond van de Wet op het financieel toezicht en enige andere wetten op te leggen bestuurlijke boetes (Besluit bestuurlijke boetes financiële sector)
@@ -172,14 +172,8 @@ Overtreding van een voorschrift, gesteld in een hierna genoemd artikel van de [W
 | 4:62j, derde lid | 2 |  |
 | 4:71a, tweede, derde, vierde en vijfde lid | 2 |  |
 | 4:76b, tweede lid | 2 |  |
-| 4:90c | 2 |  |
 | 4:91c, vierde lid | 2 |  |
-| 4:91ea, vijfde lid | 2 |  |
-| 4:91f | 2 |  |
-| 4:91g | 2 |  |
-| 5:25i, eerste lid | 2 |  |
 | 5:25p, zesde en zevende lid | 1 |  |
-| 5:32aa | 2 |  |
 | 5:32g, vierde lid | 2 |  |
 | 5:88, vijfde lid | 3 |  |
 | 5:89e, eerste lid | 2 |  |
@@ -743,6 +737,7 @@ Overtreding van een voorschrift, gesteld in een hierna genoemd artikel van de [W
 | 4:90, eerste lid | 2 |  |
 | 4:90a, eerste tot en met derde lid | 2 |  |
 | 4:90b, eerste tot en met negende lid | 2 |  |
+| 4:90c | 2 |  |
 | 4:90d, eerste, tweede en vierde lid | 2 |  |
 | 4:91a, eerste, derde tot en met zevende, negende en tiende lid | 2 |  |
 | 4:91aa | 2 |  |
@@ -752,6 +747,9 @@ Overtreding van een voorschrift, gesteld in een hierna genoemd artikel van de [W
 | 4:91d, eerste en tweede lid | 2 |  |
 | 4:91da, eerste tot en met achtste lid | 2 |  |
 | 4:91ea, tweede lid | 2 |  |
+| 4:91ea, vijfde lid | 2 |  |
+| 4:91f | 2 |  |
+| 4:91g | 2 |  |
 | 4:91g, eerste tot en met het vierde lid | 2 |  |
 | 4:91i | 2 |  |
 | 4:91j, eerste, tweede en vijfde lid | 2 |  |
@@ -787,6 +785,7 @@ Overtreding van een voorschrift, gesteld in een hierna genoemd artikel van de [W
 | 5:25d, eerste en derde lid | 3 (€ 10.000.000) |  |
 | 5:25e | 3 (€ 10.000.000) |  |
 | 5:25h, eerste en tweede lid | 3 (€ 10.000.000) |  |
+| 5:25i, eerste lid | 2 |  |
 | 5:25m, eerste, tweede, vijfde, zesde en zevende lid | 2 |  |
 | 5:25m, tiende lid | 1 |  |
 | 5:25p, eerste tot en met vijfde lid | 1 |  |
@@ -811,6 +810,7 @@ Overtreding van een voorschrift, gesteld in een hierna genoemd artikel van de [W
 | 5:32, eerste tot en met derde lid | 3 |  |
 | 5:32, vierde lid | 2 |  |
 | 5:32a, eerste tot en met het derde lid | 2 |  |
+| 5:32aa | 2 |  |
 | 5:32b, eerste tot en met het derde en vijfde lid | 2 |  |
 | 5:32c | 2 |  |
 | 5:32d, eerste lid | 3 |  |
@@ -835,7 +835,6 @@ Overtreding van een voorschrift, gesteld in een hierna genoemd artikel van de [W
 | 5:41, eerste en tweede lid | 3 (€ 10.000.000) |  |
 | 5:42 | 2 | P |
 | 5:43, eerste en tweede lid | 2 | P |
-| 5:48, derde tot en met achtste lid | 2 | P |
 | 5:50 | 1 |  |
 | 5:51, eerste lid | 1 |  |
 | 5:56, eerste, derde en zevende lid | 3 |  |

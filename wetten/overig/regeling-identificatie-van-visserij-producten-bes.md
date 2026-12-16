@@ -8,7 +8,7 @@ laatste_update: 2010-10-10
 status: geldig
 toestand: 2010-10-10
 bron: "https://wetten.overheid.nl/BWBR0028770"
-opgehaald: 2026-10-14
+opgehaald: 2026-12-16
 ---
 
 # Regeling identificatie van visserij producten BES

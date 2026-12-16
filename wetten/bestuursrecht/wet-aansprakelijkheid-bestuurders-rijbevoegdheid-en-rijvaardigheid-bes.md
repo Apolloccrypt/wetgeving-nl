@@ -8,7 +8,7 @@ laatste_update: 2011-01-01
 status: geldig
 toestand: 2011-01-01
 bron: "https://wetten.overheid.nl/BWBR0028317"
-opgehaald: 2026-10-13
+opgehaald: 2026-12-16
 ---
 
 # Wet aansprakelijkheid bestuurders, rijbevoegdheid en rijvaardigheid BES

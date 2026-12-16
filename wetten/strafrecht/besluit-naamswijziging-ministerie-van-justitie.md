@@ -9,7 +9,7 @@ laatste_update: 2010-12-01
 status: geldig
 toestand: 2010-12-01
 bron: "https://wetten.overheid.nl/BWBR0028858"
-opgehaald: 2026-10-14
+opgehaald: 2026-12-16
 ---
 
 # Besluit houdende naamswijziging van het ministerie van Justitie

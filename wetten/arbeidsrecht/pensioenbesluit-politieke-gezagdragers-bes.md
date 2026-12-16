@@ -8,7 +8,7 @@ laatste_update: 2015-04-01
 status: geldig
 toestand: 2015-04-01
 bron: "https://wetten.overheid.nl/BWBR0028554"
-opgehaald: 2026-10-13
+opgehaald: 2026-12-16
 ---
 
 # Pensioenbesluit politieke gezagdragers BES

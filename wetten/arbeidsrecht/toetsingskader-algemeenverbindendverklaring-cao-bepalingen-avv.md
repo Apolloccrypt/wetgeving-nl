@@ -9,7 +9,7 @@ laatste_update: 2024-06-26
 status: geldig
 toestand: 2024-06-26
 bron: "https://wetten.overheid.nl/BWBR0028909"
-opgehaald: 2026-10-14
+opgehaald: 2026-12-16
 ---
 
 # Toetsingskader Algemeen Verbindend Verklaring CAO-bepalingen (AVV)

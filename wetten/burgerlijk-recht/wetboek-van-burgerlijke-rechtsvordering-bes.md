@@ -8,7 +8,7 @@ laatste_update: 2015-07-01
 status: geldig
 toestand: 2015-07-01
 bron: "https://wetten.overheid.nl/BWBR0028496"
-opgehaald: 2026-10-13
+opgehaald: 2026-12-16
 ---
 
 # Wetboek van Burgerlijke Rechtsvordering BES
@@ -83,11 +83,11 @@ Alle exploten worden gedaan op de volgende wijze:
 
 - 9°. ten aanzien van degene die met degene ten verzoeke van wie het exploot wordt gedaan, de woning deelt, aan hem in persoon; indien betekening in persoon niet kan geschieden, handelt de deurwaarder overeenkomstig [artikel 2](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=1&titeldeel=1&afdeling=1&artikel=2&z=2015-07-01&g=2015-07-01);
 
-- 10°. ten aanzien van de eigenaar en de leden, dan wel de boekhouder van een rederij van een schip dat in het in [artikel 193 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=193) genoemde register teboekstaat, indien het exploot het schip of een in of krachtens [Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034) geregeld onderwerp betreft, aan de in [artikel 194, zesde lid, van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=194) genoemde woonplaats;
+- 10°. ten aanzien van de eigenaar en de leden, dan wel de boekhouder van een rederij van een schip dat in het in [artikel 193 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=193) genoemde register teboekstaat, indien het exploot het schip of een in of krachtens [Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753) geregeld onderwerp betreft, aan de in [artikel 194, zesde lid, van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=194) genoemde woonplaats;
 
-- 11°. ten aanzien van de opvarenden van een schip, die geen bekende woonplaats hier te lande hebben, en die noch aan boord van dat schip, noch elders worden aangetroffen, indien het exploot het schip of een in of krachtens [Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034) geregeld onderwerp betreft, aan boord aan de kapitein van dat schip;
+- 11°. ten aanzien van de opvarenden van een schip, die geen bekende woonplaats hier te lande hebben, en die noch aan boord van dat schip, noch elders worden aangetroffen, indien het exploot het schip of een in of krachtens [Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753) geregeld onderwerp betreft, aan boord aan de kapitein van dat schip;
 
-- 11a°. ten aanzien van de eigenaar van een luchtvaartuig dat in het in [artikel 1302 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=1302) genoemde register teboekstaat, indien het exploot het luchtvaartuig of een in of krachtens [Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034) geregeld onderwerp betreft, aan de in [artikel 1303, zesde lid, van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=1303) genoemde woonplaats.
+- 11a°. ten aanzien van de eigenaar van een luchtvaartuig dat in het in [artikel 1302 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=1302) genoemde register teboekstaat, indien het exploot het luchtvaartuig of een in of krachtens [Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753) geregeld onderwerp betreft, aan de in [artikel 1303, zesde lid, van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=1303) genoemde woonplaats.
 
 ##### Artikel 5a
 
@@ -157,7 +157,7 @@ De aanzeggingen en oproepingen om tegenwoordig te zijn bij een akte van procedur
 
 ##### Artikel 15
 
-1. Op een zondag of een algemeen erkende feestdag, onderscheidenlijk een met de zondag gelijkgestelde dag kan geen exploot geschieden. Evenmin kan zulks op andere dagen geschieden vóór vijf uur 's morgens of na negen uur ’s avonds.
+1. Op een zondag of een algemeen erkende feestdag, onderscheidenlijk een met de zondag gelijkgestelde dag kan geen exploot geschieden. Evenmin kan zulks op andere dagen geschieden vóór vijf uur 's morgens of na negen uur ’s avonds.
 
 2. Indien de laatste dag van de termijn waarbinnen het exploot kan worden gedaan, op een zondag of een algemeen erkende feestdag, onderscheidenlijk een met de zondag gelijkgestelde dag valt, mag het exploot worden gedaan op de eerstvolgende dag die geen zondag of algemeen erkende feestdag, onderscheidenlijk een met de zondag gelijkgestelde dag is.
 
@@ -195,7 +195,7 @@ De rechter kan bepalen dat geen griffier aanwezig zal zijn ter terechtzitting. I
 
 ##### Artikel 19
 
-De behandeling geschiedt ter openbare terechtzitting, maar de rechter kan gehele of gedeeltelijke behandeling met gesloten deuren bevelen in het belang van de goede zeden, van de openbare orde of ’s lands veiligheid, indien de belangen van minderjarigen of de bescherming van het privéleven van procespartijen dit eisen, of indien zulks strikt noodzakelijk wordt geacht onder bijzondere omstandigheden, waarin behandeling ter openbare terechtzitting het belang van de rechtspraak zou schaden.
+De behandeling geschiedt ter openbare terechtzitting, maar de rechter kan gehele of gedeeltelijke behandeling met gesloten deuren bevelen in het belang van de goede zeden, van de openbare orde of ’s lands veiligheid, indien de belangen van minderjarigen of de bescherming van het privéleven van procespartijen dit eisen, of indien zulks strikt noodzakelijk wordt geacht onder bijzondere omstandigheden, waarin behandeling ter openbare terechtzitting het belang van de rechtspraak zou schaden.
 
 ##### Artikel 20
 
@@ -373,7 +373,7 @@ Ingeval het openbaar ministerie niet als partij optreedt, wordt het gehoord, ind
 
 1. Onverminderd [artikel 18d](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=1&titeldeel=1&afdeling=2&artikel=18d&z=2015-07-01&g=2015-07-01), maakt de griffier op aanwijzing van de rechter van de behandeling van een zaak een afzonderlijk doorlopend proces-verbaal op, waarin de namen en de woon- of verblijfplaatsen van partijen en van haar gemachtigden of raadslieden, alsmede het volgnummer van de zaak in het algemeen register en de datum van iedere terechtzitting, worden vermeld.
 
-2. In dat proces-verbaal wordt, behoudens het bepaalde omtrent zaken die niet aan hoger beroep onderworpen zijn, al het ter terechtzitting voorgevallene vermeld. De fungerend voorzitter of de rechter in eerste aanleg en de griffier ondertekenen dit proces-verbaal binnen tweemaal 24 uren na iedere terechtzitting of verrichting.
+2. In dat proces-verbaal wordt, behoudens het bepaalde omtrent zaken die niet aan hoger beroep onderworpen zijn, al het ter terechtzitting voorgevallene vermeld. De fungerend voorzitter of de rechter in eerste aanleg en de griffier ondertekenen dit proces-verbaal binnen tweemaal 24 uren na iedere terechtzitting of verrichting.
 
 3. Indien hetzij de rechter in eerste aanleg, hetzij de griffier zich in de onmogelijkheid bevindt om het proces-verbaal te ondertekenen, maakt degene die niet in dat geval verkeert, daarvan melding in dat stuk.
 
@@ -755,7 +755,7 @@ Indien een rechter in eerste aanleg ten aanzien van een van de gezamenlijk in he
 
 1. Hebben partijen bij overeenkomst een rechter in eerste aanleg aangewezen voor de kennisneming van geschillen die zijn ontstaan of zullen ontstaan naar aanleiding van een bepaalde rechtsbetrekking die tot hun vrije bepaling staat, dan is die rechter bevoegd van de zaak kennis te nemen. Iedere andere rechter in eerste aanleg voor wie de zaak is gebracht, verklaart zich onbevoegd, mits de gedaagde zich op de onbevoegdheid beroept.
 
-2. Beloopt de vordering evenwel minder dan NAF. 10.000, USD 5.600, onderscheidenlijk Afl. 10.000, of betreft het een zaak als bedoeld in [artikel 97](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=1&titeldeel=2&afdeling=1&paragraaf=1&artikel=97&z=2015-07-01&g=2015-07-01), dan heeft een overeenkomst als bedoeld in het eerste lid geen gevolg, tenzij:
+2. Beloopt de vordering evenwel minder dan NAF. 10.000, USD 5.600, onderscheidenlijk Afl. 10.000, of betreft het een zaak als bedoeld in [artikel 97](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=1&titeldeel=2&afdeling=1&paragraaf=1&artikel=97&z=2015-07-01&g=2015-07-01), dan heeft een overeenkomst als bedoeld in het eerste lid geen gevolg, tenzij:
 
 - a. zij is aangegaan na het ontstaan van het geschil, of
 
@@ -887,7 +887,7 @@ Indien de beslissing niet dadelijk kan plaatshebben, stelt de rechter in eerste 
 
 ##### Artikel 121a
 
-1. Indien de rechter in eerste aanleg inlichtingen wil inwinnen overeenkomstig artikel 3 van de op 7 juni 1968 te Londen gesloten Europese Overeenkomst nopens het verstrekken van inlichtingen over buitenlands recht (Trb. 1968, 142), doet hij aan partijen schriftelijk opgave van de te stellen vragen en te verzenden stukken.
+1. Indien de rechter in eerste aanleg inlichtingen wil inwinnen overeenkomstig artikel 3 van de op 7 juni 1968 te Londen gesloten Europese Overeenkomst nopens het verstrekken van inlichtingen over buitenlands recht (Trb. 1968, 142), doet hij aan partijen schriftelijk opgave van de te stellen vragen en te verzenden stukken.
 
 2. Partijen kunnen binnen een door de rechter te bepalen termijn schriftelijk hun mening omtrent de te stellen vragen en de te verzenden stukken geven.
 
@@ -1547,7 +1547,7 @@ Indien geen van partijen er, na in de gelegenheid te zijn gesteld zich daarover 
 
 2. Indien de afstand door een gemachtigde wordt gedaan, legt deze een hem daartoe door de eiser verstrekte bijzondere volmacht over. Voor de toestemming geldt hetzelfde.
 
-3. Door afstand van instantie worden partijen van rechtswege hersteld in de toestand als ware het geding niet in deze instantie aanhangig geweest, onverminderd het bepaalde in [artikel 316, tweede lid, van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005291&artikel=316).
+3. Door afstand van instantie worden partijen van rechtswege hersteld in de toestand als ware het geding niet in deze instantie aanhangig geweest, onverminderd het bepaalde in [artikel 316, tweede lid, van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028745&artikel=316).
 
 4. Ter zake van de betaling van de kosten vaardigt de rechter op verlangen van de gedaagde een bevelschrift uit. Het bevelschrift is uitvoerbaar bij voorraad.
 
@@ -1575,7 +1575,7 @@ De kosten van de vervallen instantie worden van rechtswege gecompenseerd. De rec
 
 ##### Artikel 212
 
-1. Door verval van instantie worden partijen van rechtswege hersteld in de toestand als ware het geding niet in deze instantie aanhangig geweest, onverminderd het bepaalde in [artikel 316, tweede lid, van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005291&artikel=316).
+1. Door verval van instantie worden partijen van rechtswege hersteld in de toestand als ware het geding niet in deze instantie aanhangig geweest, onverminderd het bepaalde in [artikel 316, tweede lid, van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028745&artikel=316).
 
 2. Wordt de vordering opnieuw ingesteld, dan kan wederom gebruik worden gemaakt van in de vervallen instantie gedane gerechtelijke erkentenissen en bijgebracht bewijs.
 
@@ -2199,9 +2199,9 @@ Hetgeen omtrent de executie van een goed is bepaald, is van overeenkomstige toep
 
 ##### Artikel 438a
 
-1. In zaken betreffende een executie waarin volgens de [titels 2](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=2&z=2015-07-01&g=2015-07-01) en [3 van dit Boek](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=3&z=2015-07-01&g=2015-07-01) of [titel 9 van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005291&titeldeel=9) een beschikking wordt gegeven, is bevoegd de rechter in eerste aanleg in wiens rechtsgebied de te executeren zaken zich geheel of grotendeels bevinden of de executie zal geschieden.
+1. In zaken betreffende een executie waarin volgens de [titels 2](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=2&z=2015-07-01&g=2015-07-01) en [3 van dit Boek](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=3&z=2015-07-01&g=2015-07-01) of [titel 9 van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028745&titeldeel=9) een beschikking wordt gegeven, is bevoegd de rechter in eerste aanleg in wiens rechtsgebied de te executeren zaken zich geheel of grotendeels bevinden of de executie zal geschieden.
 
-2. De indiening van verzoekschriften krachtens de [artikelen 459, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=2&afdeling=1&artikel=459&z=2015-07-01&g=2015-07-01), [461b](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=2&afdeling=1&artikel=461b&z=2015-07-01&g=2015-07-01), [462, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=2&afdeling=1&artikel=462&z=2015-07-01&g=2015-07-01), [463, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=2&afdeling=1&artikel=463&z=2015-07-01&g=2015-07-01), [463a](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=2&afdeling=1&artikel=463a&z=2015-07-01&g=2015-07-01), [465](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=2&afdeling=1&artikel=465&z=2015-07-01&g=2015-07-01), [481, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=2&afdeling=3&artikel=481&z=2015-07-01&g=2015-07-01), [496, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=2&afdeling=4&artikel=496&z=2015-07-01&g=2015-07-01), en [506, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=3&afdeling=1&artikel=506&z=2015-07-01&g=2015-07-01), kan ook door een deurwaarder geschieden. Hetzelfde geldt voor een verzoekschrift krachtens [artikel 234, derde lid, van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005291&artikel=234), indien de executie door een pandhouder geschiedt, of krachtens [artikel 251 van dat Boek](https://wetten.overheid.nl/jci1.3:c:BWBR0005291&artikel=251). Indien een deurwaarder het verzoekschrift indient, geldt zijn kantoor als gekozen woonplaats van de verzoeker.
+2. De indiening van verzoekschriften krachtens de [artikelen 459, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=2&afdeling=1&artikel=459&z=2015-07-01&g=2015-07-01), [461b](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=2&afdeling=1&artikel=461b&z=2015-07-01&g=2015-07-01), [462, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=2&afdeling=1&artikel=462&z=2015-07-01&g=2015-07-01), [463, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=2&afdeling=1&artikel=463&z=2015-07-01&g=2015-07-01), [463a](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=2&afdeling=1&artikel=463a&z=2015-07-01&g=2015-07-01), [465](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=2&afdeling=1&artikel=465&z=2015-07-01&g=2015-07-01), [481, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=2&afdeling=3&artikel=481&z=2015-07-01&g=2015-07-01), [496, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=2&afdeling=4&artikel=496&z=2015-07-01&g=2015-07-01), en [506, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=3&afdeling=1&artikel=506&z=2015-07-01&g=2015-07-01), kan ook door een deurwaarder geschieden. Hetzelfde geldt voor een verzoekschrift krachtens [artikel 234, derde lid, van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028745&artikel=234), indien de executie door een pandhouder geschiedt, of krachtens [artikel 251 van dat Boek](https://wetten.overheid.nl/jci1.3:c:BWBR0028745&artikel=251). Indien een deurwaarder het verzoekschrift indient, geldt zijn kantoor als gekozen woonplaats van de verzoeker.
 
 ##### Artikel 438b
 
@@ -2337,7 +2337,7 @@ Dag en uur van de verkoop van de in beslag genomen zaken worden aan de geëxecut
 
 1. Op de in beslag genomen zaken kan tot het tijdstip van de verkoop opnieuw beslag worden gelegd. De beslaglegger is verplicht een zodanig beslag onverwijld te betekenen aan de deurwaarder die het eerdere beslag heeft gelegd, en, zo deze er is, aan de gerechtelijke bewaarder, met vermelding van de aard van de vordering en van het beloop van het bedrag waarvoor het nieuwe beslag is gelegd, of indien de vordering nog niet is vereffend, van het geschatte bedrag.
 
-2. Is het eerdere beslag gelegd op de grondslag van het Wetboek van Strafvordering, dan is de beslaglegger verplicht het door hem later gelegde beslag onverwijld te betekenen aan het parket van het openbaar ministerie bij het gerecht in feitelijke aanleg waarvoor de strafzaak op grond waarvan het eerdere beslag is gelegd, wordt of het laatst werd vervolgd.
+2. Is het eerdere beslag gelegd op de grondslag van het [Wetboek van Strafvordering](https://wetten.overheid.nl/jci1.3:c:BWBR0028681), dan is de beslaglegger verplicht het door hem later gelegde beslag onverwijld te betekenen aan het parket van het openbaar ministerie bij het gerecht in feitelijke aanleg waarvoor de strafzaak op grond waarvan het eerdere beslag is gelegd, wordt of het laatst werd vervolgd.
 
 3. Indien onder een beslag vorderingen tot vergoeding vallen die voor in beslag genomen zaken in de plaats zijn getreden, worden deze ook door volgende beslagen op die zaken getroffen. Is een in beslag genomen zaak verloren gegaan, dan kan op die vorderingen tot op het tijdstip van de inning daarvan beslag worden gelegd, met inachtneming van dezelfde formaliteiten als wanneer deze zaak zich nog onder de schuldenaar zou hebben bevonden.
 
@@ -2375,7 +2375,7 @@ Dag en uur van de verkoop van de in beslag genomen zaken worden aan de geëxecut
 
 ##### Artikel 461c
 
-De schuldeiser die vóór het beslag ten aanzien van in beslag genomen zaken het beding, bedoeld in [artikel 254 van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005291&artikel=254), heeft gemaakt en van de in het tweede lid van dat artikel bedoelde bevoegdheid tot gezamenlijke executie gebruik wil maken, kan de executie overeenkomstig [artikel 461a](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=2&afdeling=1&artikel=461a&z=2015-07-01&g=2015-07-01) overnemen. De [artikelen 544 tot en met 548](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=3&afdeling=4&artikel=544&z=2015-07-01&g=2015-07-01) zijn op de executie van deze zaken van toepassing.
+De schuldeiser die vóór het beslag ten aanzien van in beslag genomen zaken het beding, bedoeld in [artikel 254 van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028745&artikel=254), heeft gemaakt en van de in het tweede lid van dat artikel bedoelde bevoegdheid tot gezamenlijke executie gebruik wil maken, kan de executie overeenkomstig [artikel 461a](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=2&afdeling=1&artikel=461a&z=2015-07-01&g=2015-07-01) overnemen. De [artikelen 544 tot en met 548](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=3&afdeling=4&artikel=544&z=2015-07-01&g=2015-07-01) zijn op de executie van deze zaken van toepassing.
 
 ##### Artikel 461d
 
@@ -2419,7 +2419,7 @@ Tegen een beschikking krachtens [artikel 462, tweede lid](https://wetten.overhei
 
 1. De verkoop wordt daarenboven bekendgemaakt in een dagblad, verschijnend ter plaatse waar de verkoping zal geschieden.
 
-2. Deze bekendmaking wordt echter niet vereist, indien het bedrag van de in beslag genomen zaken klaarblijkelijk minder dan NAF. 10.000, USD 5.600, onderscheidenlijk Afl. 10.000 bedraagt. Bij algemene maatregel van bestuur kan dit bedrag worden aangepast aan de geldontwaarding.
+2. Deze bekendmaking wordt echter niet vereist, indien het bedrag van de in beslag genomen zaken klaarblijkelijk minder dan NAF. 10.000, USD 5.600, onderscheidenlijk Afl. 10.000 bedraagt. Bij algemene maatregel van bestuur kan dit bedrag worden aangepast aan de geldontwaarding.
 
 ##### Artikel 467
 
@@ -2677,7 +2677,7 @@ De executant is verplicht om binnen acht dagen na het leggen van het beslag het 
 
 ##### Artikel 479b
 
-Het beslag tot verhaal van een uitkering tot levensonderhoud, verschuldigd krachtens [Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0002656) of bij wijze van voorlopige voorziening in verband met een scheidingsgeding, daaronder begrepen het verschuldigde voor verzorging en opvoeding van een minderjarige, alsmede het beslag tot verhaal van een uitkering, verschuldigd krachtens [artikel 85, tweede lid, van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=85) door een echtgenoot, worden, indien de beslagen gelegd worden op loon of andere periodieke uitkeringen die de geëxecuteerde van een derde te vorderen heeft, gelegd en vervolgd op de wijze en met de gevolgen in de [afdeling 2](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=2&afdeling=2&z=2015-07-01&g=2015-07-01) bepaald, voor zover daarvan in deze afdeling niet is afgeweken.
+Het beslag tot verhaal van een uitkering tot levensonderhoud, verschuldigd krachtens [Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028743) of bij wijze van voorlopige voorziening in verband met een scheidingsgeding, daaronder begrepen het verschuldigde voor verzorging en opvoeding van een minderjarige, alsmede het beslag tot verhaal van een uitkering, verschuldigd krachtens [artikel 85, tweede lid, van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=85) door een echtgenoot, worden, indien de beslagen gelegd worden op loon of andere periodieke uitkeringen die de geëxecuteerde van een derde te vorderen heeft, gelegd en vervolgd op de wijze en met de gevolgen in de [afdeling 2](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=2&afdeling=2&z=2015-07-01&g=2015-07-01) bepaald, voor zover daarvan in deze afdeling niet is afgeweken.
 
 ##### Artikel 479c
 
@@ -2693,7 +2693,7 @@ De geëxecuteerde kan te allen tijde overeenkomstig [artikel 438](https://wetten
 
 2. Verzet tegen het beslag door de geëxecuteerde schorst de verplichting tot betaling, behoudens de bevoegdheid van de rechter in eerste aanleg de voorlopige voortzetting van de betaling te bevelen.
 
-3. De derde die meer aan de executant heeft betaald dan waarop deze recht heeft, is jegens de geëxecuteerde bevrijd, voor zover dat voortvloeit uit [artikel 34 van Boek 6 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005289&artikel=34).
+3. De derde die meer aan de executant heeft betaald dan waarop deze recht heeft, is jegens de geëxecuteerde bevrijd, voor zover dat voortvloeit uit [artikel 34 van Boek 6 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028749&artikel=34).
 
 ##### Artikel 479f
 
@@ -2745,7 +2745,7 @@ Het beslag op de rechten die voor de geëxecuteerde als verzekeringnemer voortvl
 
 ##### Artikel 479m
 
-1. Nadat de verzekeraar verklaring heeft gedaan als bedoeld in [artikel 476a](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=2&afdeling=2&artikel=476a&z=2015-07-01&g=2015-07-01), is de executant bevoegd tot het uitoefenen van:
+1. Nadat de verzekeraar verklaring heeft gedaan als bedoeld in [artikel 476a](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=2&afdeling=2&artikel=476a&z=2015-07-01&g=2015-07-01), is de executant bevoegd tot het uitoefenen van:
 
 - a. het recht op het doen afkopen van de levensverzekering;
 
@@ -2935,7 +2935,7 @@ Betreft het recht op afgifte een of meer naar de soort bepaalde zaken, dan neemt
 
 ##### Artikel 496
 
-1. Betreft het een executie tot afgifte op vordering van een pandhouder als bedoeld in [artikel 237, derde lid, van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005291&artikel=237), dan geeft de deurwaarder de zaak af aan de pandhouder of derde in wiens macht de zaak moet worden gebracht.
+1. Betreft het een executie tot afgifte op vordering van een pandhouder als bedoeld in [artikel 237, derde lid, van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028745&artikel=237), dan geeft de deurwaarder de zaak af aan de pandhouder of derde in wiens macht de zaak moet worden gebracht.
 
 2. Is het pandrecht uit hoofde waarvan de afgifte geëist wordt, niet bij een authentieke akte gevestigd, dan kan de deurwaarder de zaak slechts onder zich nemen of in beslag nemen met verlof van de rechter in eerste aanleg binnen wiens rechtsgebied de zaak zich bevindt. Het verlof wordt verzocht bij een verzoekschrift waarbij de pandakte wordt overgelegd. De rechter in eerste aanleg beslist na summier onderzoek. Het verlof en het verzoekschrift worden, met het in [artikel 491, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=2&afdeling=4&artikel=491&z=2015-07-01&g=2015-07-01), bedoelde proces-verbaal, aan de pandgever betekend. Tegen het verlof staat geen hogere voorziening open.
 
@@ -3001,7 +3001,7 @@ Indien de schuldeiser een jaar na het bevel heeft laten verlopen, zal hij gehoud
 
 ##### Artikel 505
 
-1. Het proces-verbaal van inbeslagneming wordt in de in [titel 1, afdeling 2, van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005291&titeldeel=1) bedoelde openbare registers ingeschreven. Een afschrift van het proces-verbaal wordt op straffe van nietigheid van het beslag niet later dan drie dagen na de inschrijving aan de geëxecuteerde betekend.
+1. Het proces-verbaal van inbeslagneming wordt in de in [titel 1, afdeling 2, van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028745&afdeling=2) bedoelde openbare registers ingeschreven. Een afschrift van het proces-verbaal wordt op straffe van nietigheid van het beslag niet later dan drie dagen na de inschrijving aan de geëxecuteerde betekend.
 
 2. Een vervreemding, bezwaring, onderbewindstelling of verhuring, totstandgekomen na de inschrijving van het proces-verbaal, kan niet tegen de beslaglegger worden ingeroepen.
 
@@ -3017,13 +3017,13 @@ Indien de schuldeiser een jaar na het bevel heeft laten verlopen, zal hij gehoud
 
 ##### Artikel 507
 
-1. Vruchten en beplantingen die ten tijde van de inschrijving zich nog op of in de zaak bevinden of te velde staan en vóór de verkoop worden geoogst, vallen mede onder het beslag, tenzij daarop rechten of beslagen van derden rusten, daaronder begrepen het pandrecht, bedoeld in [artikel 237, vierde lid, van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005291&artikel=237).
+1. Vruchten en beplantingen die ten tijde van de inschrijving zich nog op of in de zaak bevinden of te velde staan en vóór de verkoop worden geoogst, vallen mede onder het beslag, tenzij daarop rechten of beslagen van derden rusten, daaronder begrepen het pandrecht, bedoeld in [artikel 237, vierde lid, van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028745&artikel=237).
 
 2. [Artikel 451](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=2&afdeling=1&artikel=451&z=2015-07-01&g=2015-07-01) is, mede ter zake van de inoogsting, van toepassing.
 
 3. Na de betekening van het ingeschreven beslag aan de huurder valt de aan de geëxecuteerde nog verschuldigde huur onder het beslag en moet zij worden betaald aan de notaris ten overstaan van wie de executie zal plaatsvinden, mits dit bij de betekening uitdrukkelijk aan de huurder, met opgave van de plaats van betaling, wordt meegedeeld en behoudens de rechten van derden, die de executant moet eerbiedigen. Hetgeen aan de notaris wordt betaald, wordt gerekend tot de in [artikel 551](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=3&afdeling=5&artikel=551&z=2015-07-01&g=2015-07-01) bedoelde opbrengst van de zaak. De artikelen [475i](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=2&afdeling=2&artikel=475i&z=2015-07-01&g=2015-07-01), [476](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=2&afdeling=2&artikel=476&z=2015-07-01&g=2015-07-01) en [478](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=2&afdeling=2&artikel=478&z=2015-07-01&g=2015-07-01) zijn van overeenkomstige toepassing.
 
-4. Het derde lid is van overeenkomstige toepassing op hetgeen aan de geëxecuteerde verschuldigd is als canon uit hoofde van een erfpacht, als solarium uit hoofde van een opstalrecht of als retributie uit hoofde van een erfdienstbaarheid, of als tegenprestatie ter zake van een kwalitatieve verplichting als bedoeld in [artikel 252, vierde lid, van Boek 6 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005289&artikel=252).
+4. Het derde lid is van overeenkomstige toepassing op hetgeen aan de geëxecuteerde verschuldigd is als canon uit hoofde van een erfpacht, als solarium uit hoofde van een opstalrecht of als retributie uit hoofde van een erfdienstbaarheid, of als tegenprestatie ter zake van een kwalitatieve verplichting als bedoeld in [artikel 252, vierde lid, van Boek 6 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028749&artikel=252).
 
 ##### Artikel 507a
 
@@ -3033,7 +3033,7 @@ Indien de schuldeiser een jaar na het bevel heeft laten verlopen, zal hij gehoud
 
 ##### Artikel 508
 
-Rusten op de in beslag genomen zaak een of meer hypotheken, dan doet de beslaglegger het door hem gelegde beslag uiterlijk binnen vier dagen na de inschrijving in de desbetreffende openbare registers aan de hypotheekhouders betekenen; de betekening mag geschieden aan de door deze overeenkomstig [artikel 260, eerste lid, derde volzin, van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005291&artikel=260) gekozen woonplaats.
+Rusten op de in beslag genomen zaak een of meer hypotheken, dan doet de beslaglegger het door hem gelegde beslag uiterlijk binnen vier dagen na de inschrijving in de desbetreffende openbare registers aan de hypotheekhouders betekenen; de betekening mag geschieden aan de door deze overeenkomstig [artikel 260, eerste lid, derde volzin, van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028745&artikel=260) gekozen woonplaats.
 
 ##### Artikel 509
 
@@ -3059,11 +3059,11 @@ Rusten op de in beslag genomen zaak een of meer hypotheken, dan doet de beslagle
 
 ##### Artikel 513a
 
-De inschrijving van het beslag kan worden doorgehaald met toepassing van de [artikelen 28](https://wetten.overheid.nl/jci1.3:c:BWBR0005291&artikel=28) en [29 van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005291&artikel=29), met dien verstande dat de bewaarder mede tot doorhaling wordt gemachtigd door:
+De inschrijving van het beslag kan worden doorgehaald met toepassing van de [artikelen 28](https://wetten.overheid.nl/jci1.3:c:BWBR0028745&artikel=28) en [29 van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028745&artikel=29), met dien verstande dat de bewaarder mede tot doorhaling wordt gemachtigd door:
 
 - a. een ingeschreven schriftelijke verklaring van de deurwaarder dat hij in opdracht van de executant het beslag opheft, of dat het beslag is vervallen;
 
-- b. een overeenkomstig [artikel 17, eerste lid, onderdeel e, van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005291&artikel=17) ingeschreven rechterlijke uitspraak die tot opheffing van het beslag strekt.
+- b. een overeenkomstig [artikel 17, eerste lid, onderdeel e, van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028745&artikel=17) ingeschreven rechterlijke uitspraak die tot opheffing van het beslag strekt.
 
 #### Afdeling 2. Executoriale verkoop van onroerende zaken
 
@@ -3137,9 +3137,9 @@ De koper is gehouden de koopprijs te voldoen in handen van de notaris. Deze vold
 
 ##### Artikel 526
 
-1. [Artikel 273 van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005291&artikel=273) is van toepassing.
+1. [Artikel 273 van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028745&artikel=273) is van toepassing.
 
-2. Op de in [artikel 273 van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005291&artikel=273) aangegeven wijze vervallen ook beperkte rechten die wel tegen de verkoper ingeroepen kunnen worden, indien de zaak vrij van deze rechten is verkocht overeenkomstig [artikel 517, tweede](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=3&afdeling=2&artikel=517&z=2015-07-01&g=2015-07-01)lid.
+2. Op de in [artikel 273 van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028745&artikel=273) aangegeven wijze vervallen ook beperkte rechten die wel tegen de verkoper ingeroepen kunnen worden, indien de zaak vrij van deze rechten is verkocht overeenkomstig [artikel 517, tweede](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=3&afdeling=2&artikel=517&z=2015-07-01&g=2015-07-01)lid.
 
 ##### Artikel 527
 
@@ -3197,7 +3197,7 @@ De [artikelen 514, tweede lid, tweede volzin, en derde lid](https://wetten.overh
 
 ##### Artikel 547
 
-1. De in [artikel 515](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=3&afdeling=2&artikel=515&z=2015-07-01&g=2015-07-01) bedoelde termijn loopt vanaf de dag van de in [artikel 544](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=3&afdeling=4&artikel=544&z=2015-07-01&g=2015-07-01) bedoelde aanzegging aan de hypotheekgever.
+1. De in [artikel 515](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=3&afdeling=2&artikel=515&z=2015-07-01&g=2015-07-01) bedoelde termijn loopt vanaf de dag van de in [artikel 544](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=3&afdeling=4&artikel=544&z=2015-07-01&g=2015-07-01) bedoelde aanzegging aan de hypotheekgever.
 
 2. In de in [artikel 516](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=3&afdeling=2&artikel=516&z=2015-07-01&g=2015-07-01) bedoelde aanplakking en aankondiging dient tevens te zijn opgenomen dat tot twee weken vóór de voor de verkoop bepaalde dag ondershands op de te executeren zaken kan worden geboden bij een aan de notaris gericht geschrift.
 
@@ -3205,7 +3205,7 @@ De [artikelen 514, tweede lid, tweede volzin, en derde lid](https://wetten.overh
 
 ##### Artikel 548
 
-1. Tot één week vóór de voor de verkoop bepaalde dag kan bij de rechter in eerste aanleg het in [artikel 268, tweede lid, van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005291&artikel=268) bedoelde verzoek dat de verkoop ondershands zal geschieden, worden ingediend.
+1. Tot één week vóór de voor de verkoop bepaalde dag kan bij de rechter in eerste aanleg het in [artikel 268, tweede lid, van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028745&artikel=268) bedoelde verzoek dat de verkoop ondershands zal geschieden, worden ingediend.
 
 2. Dit verzoek kan uitsluitend worden gedaan, indien tevens een volledige koopakte wordt overgelegd, zij het dat, indien het verzoek niet door de executant wordt gedaan, de akte niet door of namens hem ondertekend behoeft te zijn. Tevens dienen in afschrift te worden overgelegd de biedingen die bij de notaris zijn binnengekomen, dan wel een verklaring van de notaris dat hij zulke biedingen niet heeft ontvangen.
 
@@ -3223,7 +3223,7 @@ De [artikelen 514, tweede lid, tweede volzin, en derde lid](https://wetten.overh
 
 3. Wanneer de schuldeisers die op de zaak of op de koopprijs beslag hebben gelegd, de beperkt gerechtigden wier recht door de executie vervalt, en de geëxecuteerde het vóór de betaaldag van de koopsom omtrent de verdeling van de te storten som eens zijn geworden, blijft de storting achterwege en keert de notaris aan ieder het hem toekomende uit.
 
-4. In geval van executie door een hypotheekhouder is niet dit artikel, maar [artikel 270 van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005291&artikel=270) van toepassing.
+4. In geval van executie door een hypotheekhouder is niet dit artikel, maar [artikel 270 van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028745&artikel=270) van toepassing.
 
 5. Van dit artikel kan in de koopvoorwaarden niet worden afgeweken.
 
@@ -3235,9 +3235,9 @@ De [artikelen 514, tweede lid, tweede volzin, en derde lid](https://wetten.overh
 
 ##### Artikel 552
 
-1. Een gerechtelijke rangregeling als bedoeld in [artikel 551a](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=3&afdeling=5&artikel=551a&z=2015-07-01&g=2015-07-01) en in [artikel 271 van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005291&artikel=271), wordt verzocht aan de rechter in eerste aanleg binnen wiens rechtsgebied zich de geëxecuteerde zaken geheel of grotendeels bevinden.
+1. Een gerechtelijke rangregeling als bedoeld in [artikel 551a](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=3&afdeling=5&artikel=551a&z=2015-07-01&g=2015-07-01) en in [artikel 271 van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028745&artikel=271), wordt verzocht aan de rechter in eerste aanleg binnen wiens rechtsgebied zich de geëxecuteerde zaken geheel of grotendeels bevinden.
 
-2. Bij het verzoekschrift wordt gevoegd een door de bewaarder van de openbare registers af te geven getuigschrift, waarin de inschrijvingen en de boekingen in het register van voorlopige aantekeningen worden vermeld die voor de aanwijzing van de in [artikel 551](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=3&afdeling=5&artikel=551&z=2015-07-01&g=2015-07-01) bedoelde belanghebbenden van belang zijn, alsmede een door de notaris af te geven staat van de schuldeisers die beslag hebben gelegd op de opbrengst van de executie of hun vordering ontlenen aan [artikel 264, derde lid, van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005291&artikel=264).
+2. Bij het verzoekschrift wordt gevoegd een door de bewaarder van de openbare registers af te geven getuigschrift, waarin de inschrijvingen en de boekingen in het register van voorlopige aantekeningen worden vermeld die voor de aanwijzing van de in [artikel 551](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=3&afdeling=5&artikel=551&z=2015-07-01&g=2015-07-01) bedoelde belanghebbenden van belang zijn, alsmede een door de notaris af te geven staat van de schuldeisers die beslag hebben gelegd op de opbrengst van de executie of hun vordering ontlenen aan [artikel 264, derde lid, van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028745&artikel=264).
 
 3. Tegen een benoeming krachtens het eerste lid staat geen hogere voorziening open.
 
@@ -3245,7 +3245,7 @@ De [artikelen 514, tweede lid, tweede volzin, en derde lid](https://wetten.overh
 
 ##### Artikel 553
 
-1. Indien bij een executoriale verkoop meer onroerende zaken of daarop rustende rechten te zamen, dan wel een of meer onroerende zaken of daarop rustende rechten te zamen met daarbij behorende roerende zaken, als omschreven in [artikel 254 van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005291&artikel=254), voor één prijs zijn verkocht en er deelnemers aan de rangregeling zijn wier recht of voorrang niet alle verkochte zaken of rechten betreft, deelt ieder van hen alleen mee of alleen met voorrang mee in het gedeelte van de netto-opbrengst dat naar schatting kan worden toegerekend aan de zaken of rechten waarop zijn recht of voorrang betrekking had.
+1. Indien bij een executoriale verkoop meer onroerende zaken of daarop rustende rechten te zamen, dan wel een of meer onroerende zaken of daarop rustende rechten te zamen met daarbij behorende roerende zaken, als omschreven in [artikel 254 van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028745&artikel=254), voor één prijs zijn verkocht en er deelnemers aan de rangregeling zijn wier recht of voorrang niet alle verkochte zaken of rechten betreft, deelt ieder van hen alleen mee of alleen met voorrang mee in het gedeelte van de netto-opbrengst dat naar schatting kan worden toegerekend aan de zaken of rechten waarop zijn recht of voorrang betrekking had.
 
 2. In de in [artikel 483](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=2&afdeling=3&artikel=483&z=2015-07-01&g=2015-07-01) bedoelde staat van verdeling zal de rechter-commissaris aan de hand van de overgelegde stukken en zo nodig na verhoor van deskundigen een verdeling overeenkomstig het eerste lid voorstellen.
 
@@ -3267,7 +3267,7 @@ Indien de deuren gesloten zijn, of de opening geweigerd wordt, gelijk mede indie
 
 ##### Artikel 558
 
-Is de executant overeenkomstig [artikel 299 van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005291&artikel=299) gemachtigd ten aanzien van een onroerende zaak zelf datgene te verrichten waartoe nakoming van een jegens hem bestaande verplichting zou hebben geleid, en is daartoe gehele of gedeeltelijke al of niet tijdelijke ontruiming nodig, dan is deze afdeling mede van toepassing.
+Is de executant overeenkomstig [artikel 299 van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028745&artikel=299) gemachtigd ten aanzien van een onroerende zaak zelf datgene te verrichten waartoe nakoming van een jegens hem bestaande verplichting zou hebben geleid, en is daartoe gehele of gedeeltelijke al of niet tijdelijke ontruiming nodig, dan is deze afdeling mede van toepassing.
 
 ### Titel 4. De gerechtelijke tenuitvoerlegging van schepen en luchtvaartuigen
 
@@ -3321,7 +3321,7 @@ In deze titel wordt onder schepen mede verstaan: schepen in aanbouw.
 
 ##### Artikel 566
 
-1. Het proces-verbaal van inbeslagneming van schepen die teboekstaan in het in [artikel 193 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=193) bedoelde register, wordt ingeschreven in de in [titel 1, afdeling 2, van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005291&titeldeel=1) bedoelde openbare registers.
+1. Het proces-verbaal van inbeslagneming van schepen die teboekstaan in het in [artikel 193 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=193) bedoelde register, wordt ingeschreven in de in [titel 1, afdeling 2, van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028745&afdeling=2) bedoelde openbare registers.
 
 2. Een vervreemding, bezwaring, onderbewindstelling, verhuring of vervrachting, totstandgekomen na de inschrijving van het proces-verbaal, kan niet tegen de beslaglegger worden ingeroepen.
 
@@ -3331,7 +3331,7 @@ In deze titel wordt onder schepen mede verstaan: schepen in aanbouw.
 
 ##### Artikel 567
 
-Een inbeslagneming van schepen die niet teboekstaan in het in [artikel 193 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=193) bedoelde register, heeft tot gevolg dat een vervreemding, bezwaring, onderbewindstelling, verhuring of vervrachting, totstandgekomen na de in [artikel 565, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=4&afdeling=1&artikel=565&z=2015-07-01&g=2015-07-01), bedoelde betekening, niet tegen de beslaglegger kan worden ingeroepen.
+Een inbeslagneming van schepen die niet teboekstaan in het in [artikel 193 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=193) bedoelde register, heeft tot gevolg dat een vervreemding, bezwaring, onderbewindstelling, verhuring of vervrachting, totstandgekomen na de in [artikel 565, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=4&afdeling=1&artikel=565&z=2015-07-01&g=2015-07-01), bedoelde betekening, niet tegen de beslaglegger kan worden ingeroepen.
 
 ##### Artikel 568
 
@@ -3407,7 +3407,7 @@ De rechter in eerste aanleg kan de termijn van 30 dagen, gesteld in [artikel 575
 
 ##### Artikel 576
 
-1. De verkoop geschiedt als die van andere roerende zaken, indien het beslag gelegd is op schepen waarvan de bruto-inhoud minder dan 20 kubieke meters of de brutotonnage minder dan 6 bedraagt of, in geval van een schip in aanbouw, zal bedragen, en die niet in het in [artikel 193 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=193) bedoelde register teboekstaan.
+1. De verkoop geschiedt als die van andere roerende zaken, indien het beslag gelegd is op schepen waarvan de bruto-inhoud minder dan 20 kubieke meters of de brutotonnage minder dan 6 bedraagt of, in geval van een schip in aanbouw, zal bedragen, en die niet in het in [artikel 193 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=193) bedoelde register teboekstaan.
 
 2. De bekendmaking geschiedt door aankondiging in een dagblad, verspreid ter plaatse waar het schip zich bevindt, en door aanplakking naar plaatselijk gebruik en in elk geval op een in het oog vallende plaats van het schip.
 
@@ -3421,11 +3421,11 @@ De rechter in eerste aanleg kan de termijn van 30 dagen, gesteld in [artikel 575
 
 1. Door betaling van de koopprijs, onderscheidenlijk zekerheidstelling of inbewaringgeving overeenkomstig [artikel 577, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=4&afdeling=1&artikel=577&z=2015-07-01&g=2015-07-01), wordt het schip bevrijd van de daarop bij voorrang verhaalbare vorderingen en vervallen de daarop gelegde beslagen, alsook de beperkte rechten die niet tegen de verkoper ingeroepen kunnen worden, of ter zake waarvan [artikel 517, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=3&afdeling=2&artikel=517&z=2015-07-01&g=2015-07-01), is toegepast.
 
-2. Ter zake van schepen die teboekstaan in het in [artikel 193 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=193) bedoelde register is [artikel 273, tweede en derde lid, van Boek 3, van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005291&artikel=273), van overeenkomstige toepassing, met dien verstande dat bevoegd is de rechter in eerste aanleg binnen wiens rechtsgebied de verkoop heeft plaatsgevonden.
+2. Ter zake van schepen die teboekstaan in het in [artikel 193 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=193) bedoelde register is [artikel 273, tweede en derde lid, van Boek 3, van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028745&artikel=273), van overeenkomstige toepassing, met dien verstande dat bevoegd is de rechter in eerste aanleg binnen wiens rechtsgebied de verkoop heeft plaatsgevonden.
 
 ##### Artikel 579
 
-Bij de executie door een hypotheekhouder van een schip dat teboekstaat in het in [artikel 193 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=193) bedoelde register, zijn de [artikelen 544](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=3&afdeling=4&artikel=544&z=2015-07-01&g=2015-07-01) en [545](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=3&afdeling=4&artikel=545&z=2015-07-01&g=2015-07-01) van overeenkomstige toepassing. De executie geschiedt voorts met toepassing van de [artikelen 571, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=4&afdeling=1&artikel=571&z=2015-07-01&g=2015-07-01), en [572](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=4&afdeling=1&artikel=572&z=2015-07-01&g=2015-07-01).
+Bij de executie door een hypotheekhouder van een schip dat teboekstaat in het in [artikel 193 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=193) bedoelde register, zijn de [artikelen 544](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=3&afdeling=4&artikel=544&z=2015-07-01&g=2015-07-01) en [545](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=3&afdeling=4&artikel=545&z=2015-07-01&g=2015-07-01) van overeenkomstige toepassing. De executie geschiedt voorts met toepassing van de [artikelen 571, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=4&afdeling=1&artikel=571&z=2015-07-01&g=2015-07-01), en [572](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=4&afdeling=1&artikel=572&z=2015-07-01&g=2015-07-01).
 
 ##### Artikel 580
 
@@ -3449,11 +3449,11 @@ Op de verdeling van de opbrengst zijn de [artikelen 551 tot en met 552](https://
 
 ##### Artikel 584a
 
-1. De in [artikel 1300 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=1300) opgenomen begripsomschrijvingen gelden ook voor deze afdeling.
+1. De in [artikel 1300 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=1300) opgenomen begripsomschrijvingen gelden ook voor deze afdeling.
 
 2. In deze afdeling wordt voorts verstaan onder:
 
-- a. het Verdrag van Chicago: het op 7 december 1944 te Chicago tot stand gekomen Verdrag inzake de internationale burgerluchtvaart (Stb. 1947, H 165, P.B. 1947, 133);
+- a. het Verdrag van Chicago: het op 7 december 1944 te Chicago tot stand gekomen Verdrag inzake de internationale burgerluchtvaart (Stb. 1947, H 165, P.B. 1947, 133);
 
 - b. nationaliteitsregister: een register als bedoeld in artikel 17 van het Verdrag van Chicago.
 
@@ -3487,7 +3487,7 @@ Op de verdeling van de opbrengst zijn de [artikelen 551 tot en met 552](https://
 
 ##### Artikel 584d
 
-1. Indien beslag is gelegd op een in het register teboekstaand luchtvaartuig, wordt het proces-verbaal van inbeslagneming in de in [titel 1, afdeling 2, van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005291&titeldeel=1) bedoelde openbare registers ingeschreven.
+1. Indien beslag is gelegd op een in het register teboekstaand luchtvaartuig, wordt het proces-verbaal van inbeslagneming in de in [titel 1, afdeling 2, van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028745&afdeling=2) bedoelde openbare registers ingeschreven.
 
 2. Indien beslag is gelegd op een in een verdragsregister teboekstaand luchtvaartuig, zendt de deurwaarder een door hem gewaarmerkt afschrift van het proces-verbaal ten spoedigste rechtstreeks aangetekend en zo mogelijk per luchtpost naar de in artikel III, eerste lid, van het Verdrag van Genève bedoelde dienst, alsmede aan de bewaarder van het nationaliteitsregister waar het luchtvaartuig is ingeschreven.
 
@@ -3531,7 +3531,7 @@ De kennisgevingen uit hoofde van [artikel 584f, derde lid](https://wetten.overhe
 
 ##### Artikel 584h
 
-Op verzoek van de executant kan de president van het Hof van Justitie ook na het verstrijken van de krachtens [artikel 584f, tweede lid, onderdeel c](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=4&afdeling=2&artikel=584f&z=2015-07-01&g=2015-07-01), gestelde termijn, nader plaats, dag en uur van de verkoop en de toewijzing vaststellen, alsmede een nadere dag vóór welke de in artikel 584f bedoelde vorderingen bij de rechter-commissaris moeten zijn kenbaar gemaakt. De president neemt bij deze nadere vaststelling, die slechts éénmaal kan worden verricht, de termijnen, vermeld in artikel 584f, in acht en stelt overigens díe voorwaarden, die hem dienstig voorkomen. De executant vervult de formaliteiten, vermeld in artikel 584f, derde en vierde lid, en in [artikel 584g](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=4&afdeling=2&artikel=584g&z=2015-07-01&g=2015-07-01).
+Op verzoek van de executant kan de president van het Hof van Justitie ook na het verstrijken van de krachtens [artikel 584f, tweede lid, onderdeel c](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=4&afdeling=2&artikel=584f&z=2015-07-01&g=2015-07-01), gestelde termijn, nader plaats, dag en uur van de verkoop en de toewijzing vaststellen, alsmede een nadere dag vóór welke de in artikel 584f bedoelde vorderingen bij de rechter-commissaris moeten zijn kenbaar gemaakt. De president neemt bij deze nadere vaststelling, die slechts éénmaal kan worden verricht, de termijnen, vermeld in artikel 584f, in acht en stelt overigens díe voorwaarden, die hem dienstig voorkomen. De executant vervult de formaliteiten, vermeld in artikel 584f, derde en vierde lid, en in [artikel 584g](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=4&afdeling=2&artikel=584g&z=2015-07-01&g=2015-07-01).
 
 ##### Artikel 584i
 
@@ -3585,7 +3585,7 @@ Op verzoek van de executant kan de president van het Hof van Justitie ook na het
 
 ##### Artikel 584p
 
-1. Tenzij in de veilingvoorwaarden anders is bepaald, vervallen door de levering aan de koper en de voldoening van de koopprijs alle op een in het register teboekstaand luchtvaartuig rustende rechten, voor zover deze niet rang nemen boven het recht van de executant, alsmede de rechten die niet op de lijst van de rechter-commissaris voorkomen. De ingeschreven overeenkomsten, bedoeld in de [artikelen 1308](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=1308) en [1309 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=1309), worden ontbonden, voor zover de daaruit voortvloeiende rechten rang nemen na de vordering van de executant. Aldus waardeloos geworden inschrijvingen van hypotheken en beslagen worden ambtshalve doorgehaald.
+1. Tenzij in de veilingvoorwaarden anders is bepaald, vervallen door de levering aan de koper en de voldoening van de koopprijs alle op een in het register teboekstaand luchtvaartuig rustende rechten, voor zover deze niet rang nemen boven het recht van de executant, alsmede de rechten die niet op de lijst van de rechter-commissaris voorkomen. De ingeschreven overeenkomsten, bedoeld in de [artikelen 1308](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=1308) en [1309 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=1309), worden ontbonden, voor zover de daaruit voortvloeiende rechten rang nemen na de vordering van de executant. Aldus waardeloos geworden inschrijvingen van hypotheken en beslagen worden ambtshalve doorgehaald.
 
 2. Tenzij in de veilingvoorwaarden anders is bepaald, vervallen door de eigendomsverkrijging overeenkomstig [artikel 584o, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=4&afdeling=2&artikel=584o&z=2015-07-01&g=2015-07-01), alle in het eerste lid bedoelde rechten die op een in het verdragsregister teboekstaand luchtvaartuig rusten.
 
@@ -3611,7 +3611,7 @@ De rechter kan op verlangen van de schuldeiser de tenuitvoerlegging bij lijfsdwa
 
 - a. vonnissen en beschikkingen, voor zover zij een veroordeling tot iets anders dan het betalen van geld inhouden;
 
-- b. vonnissen, beschikkingen en authentieke akten waarbij een uitkering tot levensonderhoud, krachtens [Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0002656) verschuldigd, daaronder begrepen het verschuldigde voor verzorging en opvoeding van een minderjarige en voor levensonderhoud en studie van een meerderjarige die de leeftijd van een en twintig jaren niet heeft bereikt, is bevolen of toegezegd, alsmede beschikkingen waarbij een uitkering krachtens [artikel 85, tweede lid, van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=85) door de ene echtgenoot aan de andere verschuldigd, is bevolen.
+- b. vonnissen, beschikkingen en authentieke akten waarbij een uitkering tot levensonderhoud, krachtens [Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028743) verschuldigd, daaronder begrepen het verschuldigde voor verzorging en opvoeding van een minderjarige en voor levensonderhoud en studie van een meerderjarige die de leeftijd van een en twintig jaren niet heeft bereikt, is bevolen of toegezegd, alsmede beschikkingen waarbij een uitkering krachtens [artikel 85, tweede lid, van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=85) door de ene echtgenoot aan de andere verschuldigd, is bevolen.
 
 ##### Artikel 586
 
@@ -3819,13 +3819,13 @@ De schuldenaar wordt veroordeeld de vastgestelde schade te voldoen. Op verlangen
 
 ##### Artikel 621
 
-Bevoegd tot het kennisnemen van een betwisting als bedoeld in [artikel 168 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=168), en van verzoeken tot verkoop als bedoeld in [titel 3, afdeling 1, van Boek 8 van dat wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&titeldeel=3), is de rechter in eerste aanleg van de woonplaats, genoemd in [artikel 194, zesde lid, van Boek 8 van dat wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=194). Verkoop van het schip geschiedt slechts na verhoor of behoorlijke oproeping van de leden van de rederij en de boekhouder, zo die er is.
+Bevoegd tot het kennisnemen van een betwisting als bedoeld in [artikel 168 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=168), en van verzoeken tot verkoop als bedoeld in [titel 3, afdeling 1, van Boek 8 van dat wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&afdeling=1), is de rechter in eerste aanleg van de woonplaats, genoemd in [artikel 194, zesde lid, van Boek 8 van dat wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=194). Verkoop van het schip geschiedt slechts na verhoor of behoorlijke oproeping van de leden van de rederij en de boekhouder, zo die er is.
 
 ##### Artikel 622
 
-1. Indien binnen een maand nadat de boekhouder aan de leden van de rederij kennis heeft gegeven van zijn verlangen als bedoeld in [artikel 170 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=170), tussen hem en alle leden van de rederij geen eenstemmigheid is verkregen omtrent de benoeming van de in dat artikel bedoelde deskundigen, zullen deze, in oneven getale, op verzoek van de boekhouder, dan wel een lid van de rederij, worden benoemd door de rechter in eerste aanleg van de woonplaats, bedoeld in [artikel 194, zesde lid, van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=194).
+1. Indien binnen een maand nadat de boekhouder aan de leden van de rederij kennis heeft gegeven van zijn verlangen als bedoeld in [artikel 170 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=170), tussen hem en alle leden van de rederij geen eenstemmigheid is verkregen omtrent de benoeming van de in dat artikel bedoelde deskundigen, zullen deze, in oneven getale, op verzoek van de boekhouder, dan wel een lid van de rederij, worden benoemd door de rechter in eerste aanleg van de woonplaats, bedoeld in [artikel 194, zesde lid, van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=194).
 
-2. Indien binnen een maand nadat een lid van de rederij aan de andere leden daarvan kennis heeft gegeven van zijn verlangen als bedoeld in [artikel 174 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=174), tussen hem en die andere leden geen eenstemmigheid is verkregen omtrent de benoeming van de in dat artikel bedoelde deskundigen, worden deze, in oneven getale, op verzoek van het eerstgenoemde lid van de rederij, benoemd door de in het eerste lid bedoelde rechter.
+2. Indien binnen een maand nadat een lid van de rederij aan de andere leden daarvan kennis heeft gegeven van zijn verlangen als bedoeld in [artikel 174 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=174), tussen hem en die andere leden geen eenstemmigheid is verkregen omtrent de benoeming van de in dat artikel bedoelde deskundigen, worden deze, in oneven getale, op verzoek van het eerstgenoemde lid van de rederij, benoemd door de in het eerste lid bedoelde rechter.
 
 ##### Artikel 623
 
@@ -3833,7 +3833,7 @@ Een vonnis, verkregen tegen de rederij of tegen de boekhouder als zodanig, kan o
 
 ##### Artikel 624
 
-1. Bevoegd tot kennisneming van verzoeken tot goedkeuring als bedoeld in [artikel 1303, vierde lid, van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=1303), en tot machtiging tot doorhaling als bedoeld in de [artikelen 195](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=195) of [1304 van Boek 8 van dat wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=1304), zijn de rechter in eerste aanleg van de woonplaats, bedoeld in de [artikelen 194, zesde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=194), of [1303, zesde lid, van Boek 8 van dat wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=1303), alsmede de rechter in eerste aanleg van de plaats waar het in de [artikelen 193](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=193) of [1302 van Boek 8 van dat wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=1302) genoemde register wordt gehouden.
+1. Bevoegd tot kennisneming van verzoeken tot goedkeuring als bedoeld in [artikel 1303, vierde lid, van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=1303), en tot machtiging tot doorhaling als bedoeld in de [artikelen 195](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=195) of [1304 van Boek 8 van dat wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=1304), zijn de rechter in eerste aanleg van de woonplaats, bedoeld in de [artikelen 194, zesde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=194), of [1303, zesde lid, van Boek 8 van dat wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=1303), alsmede de rechter in eerste aanleg van de plaats waar het in de [artikelen 193](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=193) of [1302 van Boek 8 van dat wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=1302) genoemde register wordt gehouden.
 
 2. Machtiging wordt slechts verleend na verhoor of behoorlijke oproeping van degenen van wier recht of beslag uit een inschrijving blijkt of ten gunste van wie voorlopige aantekeningen bestaan. Deze machtiging wordt door de griffier van het gerecht in eerste aanleg op het verzoekschrift aangetekend.
 
@@ -3845,7 +3845,7 @@ Een vonnis, verkregen tegen de rederij of tegen de boekhouder als zodanig, kan o
 
 ##### Artikel 627
 
-De aanwijzing van een derde als bedoeld in [artikel 481, tweede lid, van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=481) of in enig desbetreffend partijbeding, geschiedt ten verzoeke van de meest gerede partij door de rechter in eerste aanleg van de plaats waar het cognossement aan de vervoerder moet worden afgegeven.
+De aanwijzing van een derde als bedoeld in [artikel 481, tweede lid, van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=481) of in enig desbetreffend partijbeding, geschiedt ten verzoeke van de meest gerede partij door de rechter in eerste aanleg van de plaats waar het cognossement aan de vervoerder moet worden afgegeven.
 
 ##### Artikel 628
 
@@ -3863,7 +3863,7 @@ Op een verzoek van de vervoerder tot toestemming om ten vervoer ontvangen zaken 
 
 ##### Artikel 631
 
-Geschillen naar aanleiding van het stellen, aanvullen of vervangen van zekerheid als bedoeld in de [artikelen 30](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=30), [69](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=69) en [489 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=489), worden op verzoek van de meest gerede partij beslist door de rechter in eerste aanleg binnen wiens rechtsgebied de aflevering plaatsvindt of moet plaatsvinden.
+Geschillen naar aanleiding van het stellen, aanvullen of vervangen van zekerheid als bedoeld in de [artikelen 30](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=30), [69](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=69) en [489 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=489), worden op verzoek van de meest gerede partij beslist door de rechter in eerste aanleg binnen wiens rechtsgebied de aflevering plaatsvindt of moet plaatsvinden.
 
 ##### Artikel 632
 
@@ -3873,19 +3873,19 @@ Geschillen naar aanleiding van het stellen, aanvullen of vervangen van zekerheid
 
 ##### Artikel 633
 
-1. Op een verzoek tot gerechtelijk onderzoek als bedoeld in de [artikelen 494](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=494) en [495 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=495), wordt beslist door de rechter in eerste aanleg binnen wiens rechtsgebied de zaken zich bevinden. Deze wijst daarbij hetzij één, hetzij drie deskundigen aan en bepaalt op welke wijze deze de wederpartij van de verzoeker zullen oproepen bij het onderzoek aanwezig te zijn.
+1. Op een verzoek tot gerechtelijk onderzoek als bedoeld in de [artikelen 494](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=494) en [495 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=495), wordt beslist door de rechter in eerste aanleg binnen wiens rechtsgebied de zaken zich bevinden. Deze wijst daarbij hetzij één, hetzij drie deskundigen aan en bepaalt op welke wijze deze de wederpartij van de verzoeker zullen oproepen bij het onderzoek aanwezig te zijn.
 
-2. Op een verzoek van de in het eerste lid bedoelde verzoeker tot het geheel of gedeeltelijk ten laste van zijn wederpartij brengen van de kosten van het onderzoek of van een begroting als bedoeld in [artikel 494 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=494), dan wel van de door dat onderzoek geleden schade, wordt beslist door de in dat lid bedoelde rechter.
+2. Op een verzoek van de in het eerste lid bedoelde verzoeker tot het geheel of gedeeltelijk ten laste van zijn wederpartij brengen van de kosten van het onderzoek of van een begroting als bedoeld in [artikel 494 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=494), dan wel van de door dat onderzoek geleden schade, wordt beslist door de in dat lid bedoelde rechter.
 
 ##### Artikel 635
 
-1. Onverminderd [artikel 637](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=3&titeldeel=1&afdeling=1&artikel=637&z=2015-07-01&g=2015-07-01) kan de eiser in zaken van aanvaring of van een voorval als bedoeld in [artikel 541 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=541) van Aruba, te zijner keuze zijn verzoekschrift richten aan:
+1. Onverminderd [artikel 637](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=3&titeldeel=1&afdeling=1&artikel=637&z=2015-07-01&g=2015-07-01) kan de eiser in zaken van aanvaring of van een voorval als bedoeld in [artikel 541 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=541) van Aruba, te zijner keuze zijn verzoekschrift richten aan:
 
 - a. de rechter in eerste aanleg van de woonplaats van de verweerder of, indien er meer verweerders zijn, van een van hen;
 
 - b. de rechter in eerste aanleg binnen wiens rechtsgebied de aanvaring of het voorval heeft plaatsgehad;
 
-- c. de rechter in eerste aanleg van de plaats waar het schip van de verweerder in het in [artikel 193 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=193) van Aruba genoemde register teboekstaat;
+- c. de rechter in eerste aanleg van de plaats waar het schip van de verweerder in het in [artikel 193 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=193) van Aruba genoemde register teboekstaat;
 
 - d. de rechter in eerste aanleg binnen wiens rechtsgebied op het schip beslag is gelegd.
 
@@ -3897,7 +3897,7 @@ Geschillen naar aanleiding van het stellen, aanvullen of vervangen van zekerheid
 
 2. Het beslag kan niet worden gelegd op zaken die zich onder beheer van de strandvonder bevinden.
 
-3. Tenzij het een schip betreft dat teboekstaat in het in [artikel 193 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=193) bedoelde register, wordt het beslag gelegd met toepassing van de regels betreffende conservatoir beslag op roerende zaken in handen van de schuldenaar. De [artikelen 711, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=3&titeldeel=4&afdeling=2&artikel=711&z=2015-07-01&g=2015-07-01), [461d](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=2&afdeling=1&artikel=461d&z=2015-07-01&g=2015-07-01) en [708, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=3&titeldeel=4&afdeling=1&artikel=708&z=2015-07-01&g=2015-07-01), zijn op dit beslag niet van toepassing.
+3. Tenzij het een schip betreft dat teboekstaat in het in [artikel 193 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=193) bedoelde register, wordt het beslag gelegd met toepassing van de regels betreffende conservatoir beslag op roerende zaken in handen van de schuldenaar. De [artikelen 711, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=3&titeldeel=4&afdeling=2&artikel=711&z=2015-07-01&g=2015-07-01), [461d](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=2&titeldeel=2&afdeling=1&artikel=461d&z=2015-07-01&g=2015-07-01) en [708, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=3&titeldeel=4&afdeling=1&artikel=708&z=2015-07-01&g=2015-07-01), zijn op dit beslag niet van toepassing.
 
 ##### Artikel 637
 
@@ -3911,7 +3911,7 @@ Geschillen naar aanleiding van het stellen, aanvullen of vervangen van zekerheid
 
 2. Indien volgens het eerste lid geen rechter hier te lande bevoegd is, geschiedt de oproeping voor de rechter in eerste aanleg van de verblijfplaats van de verweerder of, indien er meer verweerders zijn, van een van hen, dan wel de rechter in eerste aanleg van de woonplaats van de eiser of, indien er meer eisers zijn, van een van hen.
 
-3. Bevoegd ten aanzien van verzoeken als bedoeld in [titel 6, afdeling 2, van Boek 8](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&titeldeel=6) en van geschillen met betrekking tot de zekerheid als bedoeld in [artikel 571 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=571) van Aruba is de rechter, bedoeld in het eerste of tweede lid.
+3. Bevoegd ten aanzien van verzoeken als bedoeld in [titel 6, afdeling 2, van Boek 8](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&afdeling=2) en van geschillen met betrekking tot de zekerheid als bedoeld in [artikel 571 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=571) van Aruba is de rechter, bedoeld in het eerste of tweede lid.
 
 ##### Artikel 638
 
@@ -3963,7 +3963,7 @@ Tegen een beslissing van de rechter, gegeven in de gevallen van de [artikelen 62
 
 ##### Artikel 642a
 
-1. Degene die op grond van [artikel 750](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=750) of [751 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=751) een beroep wil doen op beperking van zijn aansprakelijkheid, verzoekt het gerecht in eerste aanleg het bedrag of de bedragen waartoe zijn aansprakelijkheid is beperkt, het bedrag van het fonds of van de fondsen, vast te stellen en te bevelen dat tot een procedure ter verdeling van een te stellen fonds zal worden overgegaan.
+1. Degene die op grond van [artikel 750](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=750) of [751 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=751) een beroep wil doen op beperking van zijn aansprakelijkheid, verzoekt het gerecht in eerste aanleg het bedrag of de bedragen waartoe zijn aansprakelijkheid is beperkt, het bedrag van het fonds of van de fondsen, vast te stellen en te bevelen dat tot een procedure ter verdeling van een te stellen fonds zal worden overgegaan.
 
 2. Het verzoek vermeldt:
 
@@ -3991,11 +3991,11 @@ Indien naar aanleiding van hetzelfde voorval meer dan één op eenzelfde schip b
 
 ##### Artikel 642c
 
-1. Bij de behandeling van het in [artikel 642a](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=3&titeldeel=1&afdeling=2&artikel=642a&z=2015-07-01&g=2015-07-01) bedoelde verzoek kan geen beroep worden gedaan op [artikel 754 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=754).
+1. Bij de behandeling van het in [artikel 642a](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=3&titeldeel=1&afdeling=2&artikel=642a&z=2015-07-01&g=2015-07-01) bedoelde verzoek kan geen beroep worden gedaan op [artikel 754 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=754).
 
-2. Bij toewijzing van het verzoek bepaalt het gerecht in eerste aanleg met inachtneming van de [artikelen 755](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=755) en [756 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=756) het in rekeneenheden uitgedrukte beloop van het fonds of de fondsen. Hij beveelt de verzoeker op een door hem te bepalen dag, die niet later ligt dan één maand na de dag van de beschikking, fonds te stellen:
+2. Bij toewijzing van het verzoek bepaalt het gerecht in eerste aanleg met inachtneming van de [artikelen 755](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=755) en [756 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=756) het in rekeneenheden uitgedrukte beloop van het fonds of de fondsen. Hij beveelt de verzoeker op een door hem te bepalen dag, die niet later ligt dan één maand na de dag van de beschikking, fonds te stellen:
 
-- a. door het bedrag van het fonds, berekend met inachtneming van de [artikelen 755](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=755), [756](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=756) en [759 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=759), vermeerderd met de wettelijke rente ingevolge [artikel 757](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=757), alsmede vermeerderd met een bedrag ter bestrijding van de kosten van de procedure, ter griffie van het gerecht in eerste aanleg te storten, of
+- a. door het bedrag van het fonds, berekend met inachtneming van de [artikelen 755](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=755), [756](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=756) en [759 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=759), vermeerderd met de wettelijke rente ingevolge [artikel 757](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=757), alsmede vermeerderd met een bedrag ter bestrijding van de kosten van de procedure, ter griffie van het gerecht in eerste aanleg te storten, of
 
 - b. door op andere door hem bepaalde wijze zekerheid te stellen ten belope van het in onderdeel a bedoelde bedrag, alsnog vermeerderd met de wettelijke rente daarover van de aanvang van de dag, volgende op de dag van laatstbedoelde zekerheidstelling, tot de aanvang van de dag waarop de griffier de in [artikel 642v](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=3&titeldeel=1&afdeling=2&artikel=642v&z=2015-07-01&g=2015-07-01) bedoelde oproep doet uitgaan.
 
@@ -4007,25 +4007,25 @@ Indien naar aanleiding van hetzelfde voorval meer dan één op eenzelfde schip b
 
 6. De verzoeker die aan het bevel van het gerecht in eerste aanleg heeft voldaan, richt zich onverwijld tot haar met het verzoek zulks te verklaren. Indien het gerecht deze verklaring weigert, kan het de verzoeker een hernieuwd bevel tot het stellen van fonds geven op een door haar te bepalen dag, die niet later kan liggen dan één maand na de dag van de beschikking. De verzoeker die aan dit hernieuwde bevel van het gerecht heeft voldaan, richt zich wederom tot haar met het verzoek zulks te verklaren. De tweede volzin is alsdan niet van toepassing.
 
-7. De verzoeker ten aanzien van wie het gerecht in eerste aanleg geen verklaring heeft gegeven, kan zijn aansprakelijkheid niet meer op grond van [artikel 750](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=750) of [751 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=751) beperken.
+7. De verzoeker ten aanzien van wie het gerecht in eerste aanleg geen verklaring heeft gegeven, kan zijn aansprakelijkheid niet meer op grond van [artikel 750](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=750) of [751 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=751) beperken.
 
-8. Op de voldoening aan een bevel tot storting of andere zekerheidstelling als bedoeld in dit artikel, zijn de [artikelen 45 tot en met 48 van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005291&artikel=45) en de artikelen 38 tot en met 45 van de Faillissementswet BES niet van toepassing.
+8. Op de voldoening aan een bevel tot storting of andere zekerheidstelling als bedoeld in dit artikel, zijn de [artikelen 45 tot en met 48 van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028745&artikel=45) en de [artikelen 38 tot en met 45 van de Faillissementswet BES](https://wetten.overheid.nl/jci1.3:c:BWBR0028917&artikel=38) niet van toepassing.
 
 ##### Artikel 642d
 
 Indien ter zake van één en hetzelfde voorval een fonds is gesteld door een van de personen of zijn verzekeraar, genoemd in:
 
-- a. [artikel 758, eerste lid, onderdeel a, van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=758),
+- a. [artikel 758, eerste lid, onderdeel a, van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=758),
 
-- b. [artikel 758, eerste lid, onderdeel b, van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=758),
+- b. [artikel 758, eerste lid, onderdeel b, van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=758),
 
-- c. [artikel 758, eerste lid, onderdeel c, van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=758), of
+- c. [artikel 758, eerste lid, onderdeel c, van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=758), of
 
-- d. [artikel 758, tweede lid, van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=758), wordt dit fonds aangemerkt als door alle in hetzelfde onderdeel genoemde personen te zijn gesteld, en zulks ten aanzien van de vorderingen waarvoor het fonds werd gesteld.
+- d. [artikel 758, tweede lid, van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=758), wordt dit fonds aangemerkt als door alle in hetzelfde onderdeel genoemde personen te zijn gesteld, en zulks ten aanzien van de vorderingen waarvoor het fonds werd gesteld.
 
 ##### Artikel 642e
 
-1. Indien na toewijzing van een op [artikel 750](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=750) of [artikel 751 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=751) gegrond verzoek geen van de schuldeisers binnen de in [artikel 642g](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=3&titeldeel=1&afdeling=2&artikel=642g&z=2015-07-01&g=2015-07-01) genoemde termijn betwist heeft dat de schuldenaar zijn aansprakelijkheid kan beperken, dan wel omtrent een zodanige betwisting onherroepelijk afwijzend is beslist en een fonds is gesteld ten aanzien waarvan het gerecht in eerste aanleg een verklaring als bedoeld in [artikel 642c, zesde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=3&titeldeel=1&afdeling=2&artikel=642c&z=2015-07-01&g=2015-07-01), heeft afgegeven, en dat werkelijk ten bate van de schuldeiser beschikbaar is, alsmede de schuldeiser zijn vordering op het fonds in rechte geldend kan maken, kan het gerecht op verzoek van degene ten behoeve van wie het fonds is gesteld, de opheffing van beslagen die zijn gelegd, ter zake van de vorderingen waarvoor het fonds is gesteld, dan wel de teruggave van de ter zake daarvan gegeven zekerheid, bevelen.
+1. Indien na toewijzing van een op [artikel 750](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=750) of [artikel 751 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=751) gegrond verzoek geen van de schuldeisers binnen de in [artikel 642g](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=3&titeldeel=1&afdeling=2&artikel=642g&z=2015-07-01&g=2015-07-01) genoemde termijn betwist heeft dat de schuldenaar zijn aansprakelijkheid kan beperken, dan wel omtrent een zodanige betwisting onherroepelijk afwijzend is beslist en een fonds is gesteld ten aanzien waarvan het gerecht in eerste aanleg een verklaring als bedoeld in [artikel 642c, zesde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=3&titeldeel=1&afdeling=2&artikel=642c&z=2015-07-01&g=2015-07-01), heeft afgegeven, en dat werkelijk ten bate van de schuldeiser beschikbaar is, alsmede de schuldeiser zijn vordering op het fonds in rechte geldend kan maken, kan het gerecht op verzoek van degene ten behoeve van wie het fonds is gesteld, de opheffing van beslagen die zijn gelegd, ter zake van de vorderingen waarvoor het fonds is gesteld, dan wel de teruggave van de ter zake daarvan gegeven zekerheid, bevelen.
 
 2. Indien aan de in het eerste lid gestelde vereisten is voldaan, geeft het gerecht in eerste aanleg op een verzoek als bedoeld in dat lid, een bevel als bedoeld in dat lid, wanneer het fonds is gesteld:
 
@@ -4153,7 +4153,7 @@ Op de ingevolge [artikel 642g](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&b
 
 1. Vorderingen waarvan de waarde in buitenlandse valuta is uitgedrukt, worden geverifieerd voor hun geschatte waarde in het hier te lande uitgegeven geld.
 
-2. Indien de schuldenaar gebruik maakte van de hem in [artikel 750](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=750) of [751 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=751) gegeven bevoegdheid, zijn de volgende regels van toepassing:
+2. Indien de schuldenaar gebruik maakte van de hem in [artikel 750](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=750) of [751 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=751) gegeven bevoegdheid, zijn de volgende regels van toepassing:
 
 - a. het personenfonds wordt aangewend ter voldoening van vorderingen betreffende personenschade;
 
@@ -4161,7 +4161,7 @@ Op de ingevolge [artikel 642g](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&b
 
 - c. het zakenfonds wordt aangewend ter voldoening van vorderingen betreffende zaakschade en van vorderingen betreffende personenschade, voor zover deze nog onvoldaan zijn na toepassing van onderdeel a, met dien verstande dat vorderingen met betrekking tot beschadiging van kunstwerken van havens, dokken, waterwegen en van hulpmiddelen bij de navigatie vóór alle andere vorderingen betreffende zaakschade worden voldaan;
 
-- d. het wrakkenfonds wordt aangewend ter voldoening van vorderingen als bedoeld in [artikel 752, eerste lid, onderdelen d en e, van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=752);
+- d. het wrakkenfonds wordt aangewend ter voldoening van vorderingen als bedoeld in [artikel 752, eerste lid, onderdelen d en e, van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=752);
 
 - e. indien een volgens de onderdelen a tot en met d te verdelen bedrag niet voldoende is ter voldoening van de vorderingen waartoe het volgens die onderdelen wordt aangewend, worden die vorderingen naar evenredigheid gekort.
 
@@ -4219,7 +4219,7 @@ Behoudens de toepassing van de [artikelen 60 tot en met 63](https://wetten.overh
 
 ##### Artikel 658
 
-1. Zaken die behoren tot een nalatenschap of een gemeenschap waarop [titel 7, afdeling 2, van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005291&titeldeel=7) van toepassing is, kunnen worden verzegeld met verlof van de rechter in eerste aanleg in wiens rechtsgebied de verzegeling moet plaatsvinden. De verzegeling geschiedt door een bij dit verlof aan te wijzen notaris met diens zegel. Tegen het verlof staat geen hogere voorziening open.
+1. Zaken die behoren tot een nalatenschap of een gemeenschap waarop [titel 7, afdeling 2, van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028745&afdeling=2) van toepassing is, kunnen worden verzegeld met verlof van de rechter in eerste aanleg in wiens rechtsgebied de verzegeling moet plaatsvinden. De verzegeling geschiedt door een bij dit verlof aan te wijzen notaris met diens zegel. Tegen het verlof staat geen hogere voorziening open.
 
 2. De notaris kan een bewaarder van de gelegde zegels aanstellen.
 
@@ -4373,7 +4373,7 @@ Geschillen die in verband met een verzegeling, ontzegeling of boedelbeschrijving
 
 1. Het vonnis waarbij een vordering tot verdeling van een gemeenschap wordt toegewezen, zonder dat de rechter de vaststelling van de verdeling aan zich houdt, houdt in een bevel tot verdeling ten overstaan van een notaris, alsmede, zo partijen het over de keuze niet eens zijn, de benoeming van deze notaris. De rechter die een notaris benoemt, kan de zaak wat betreft hetgeen overigens ter zake van de verdeling is gevorderd, aanhouden totdat is gebleken of de notaris partijen kan verenigen. De griffier van het gerecht dat de benoeming deed, zendt de notaris onverwijld een expeditie van de uitspraak.
 
-2. Op verlangen van elk der partijen kan het vonnis tevens de benoeming inhouden van een onzijdig persoon als bedoeld in [artikel 181 van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005291&artikel=181).
+2. Op verlangen van elk der partijen kan het vonnis tevens de benoeming inhouden van een onzijdig persoon als bedoeld in [artikel 181 van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028745&artikel=181).
 
 3. De notaris bepaalt dag en uur waarop partijen voor hem moeten verschijnen, en roept hen tegen het vastgestelde tijdstip op. Indien zij niet allen verschijnen, kan hij partijen eenmaal of meermalen tegen een nieuwe dag oproepen.
 
@@ -4385,7 +4385,7 @@ Geschillen die in verband met een verzegeling, ontzegeling of boedelbeschrijving
 
 2. Zolang geen volledige overeenstemming is bereikt, kan de meest gerede partij vorderen dat de rechter de wijze van verdeling gelast of zelf de verdeling vaststelt, dan wel wat overigens ter zake van hetgeen partijen verdeeld houdt, nodig is.
 
-3. Zolang hem geen afschrift van het proces-verbaal wordt overgelegd, kan de rechter op verlangen van elk der partijen de zaak aanhouden ten einde de notaris opnieuw gelegenheid te geven tot toepassing van [artikel 677, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=3&titeldeel=2&afdeling=5&artikel=677&z=2015-07-01&g=2015-07-01).
+3. Zolang hem geen afschrift van het proces-verbaal wordt overgelegd, kan de rechter op verlangen van elk der partijen de zaak aanhouden ten einde de notaris opnieuw gelegenheid te geven tot toepassing van [artikel 677, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=3&titeldeel=2&afdeling=5&artikel=677&z=2015-07-01&g=2015-07-01).
 
 ##### Artikel 679
 
@@ -4395,7 +4395,7 @@ Geschillen die in verband met een verzegeling, ontzegeling of boedelbeschrijving
 
 ##### Artikel 680
 
-1. Indien een vordering tot verdeling, tot het gelasten van de wijze van verdeling of tot vaststelling van een verdeling niet de gehele voor verdeling vatbare gemeenschap betreft, kan ieder van de opgeroepenen overeenkomstig de hem in de [artikelen 179](https://wetten.overheid.nl/jci1.3:c:BWBR0005291&artikel=179) en [185 van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005291&artikel=185) toegekende bevoegdheden eisen dat de verdeling van de gehele voor verdeling vatbare gemeenschap wordt bevolen of door de rechter zelf wordt vastgesteld.
+1. Indien een vordering tot verdeling, tot het gelasten van de wijze van verdeling of tot vaststelling van een verdeling niet de gehele voor verdeling vatbare gemeenschap betreft, kan ieder van de opgeroepenen overeenkomstig de hem in de [artikelen 179](https://wetten.overheid.nl/jci1.3:c:BWBR0028745&artikel=179) en [185 van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028745&artikel=185) toegekende bevoegdheden eisen dat de verdeling van de gehele voor verdeling vatbare gemeenschap wordt bevolen of door de rechter zelf wordt vastgesteld.
 
 2. Indien de vordering strekt tot het verkrijgen van een bevel tot verdeling of tot de wijze van verdeling van de gehele voor verdeling vatbare gemeenschap, kan ieder van de opgeroepenen vaststelling van de verdeling door de rechter zelf vorderen.
 
@@ -4465,7 +4465,7 @@ De bepalingen omtrent conservatoir beslag op een goed zijn van overeenkomstige t
 
 1. Op verzoek van degene die verlof vraagt tot het leggen van conservatoir beslag op roerende zaken die geen registergoederen zijn, of die op zodanige zaken reeds beslag heeft gelegd, kan de rechter in eerste aanleg die het verlof geeft of heeft gegeven of in wiens rechtsgebied zich een of meer van de betrokken zaken bevinden, bevelen dat zij tevens ter gerechtelijke bewaring zullen worden afgegeven aan een door de rechter aan te wijzen bewaarder.
 
-2. Een overeenkomstig verzoek kan worden gedaan door een pandhouder als bedoeld in [artikel 237 van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005291&artikel=237), wanneer op de verpande zaak conservatoir of executoriaal beslag is gelegd.
+2. Een overeenkomstig verzoek kan worden gedaan door een pandhouder als bedoeld in [artikel 237 van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028745&artikel=237), wanneer op de verpande zaak conservatoir of executoriaal beslag is gelegd.
 
 3. De rechter in eerste aanleg wijst het verzoek niet toe dan na de beslagene en eventuele andere belanghebbenden gelegenheid te hebben gegeven te worden gehoord, tenzij bijzondere omstandigheden eisen dat het bevel terstond wordt gegeven. Tegen het bevel staat geen hogere voorziening open.
 
@@ -4481,7 +4481,7 @@ De bepalingen omtrent conservatoir beslag op een goed zijn van overeenkomstige t
 
 4. De bewindvoerder doet de onder het bewind staande goederen toekomen aan degene die daarop krachtens een in kracht van gewijsde gegane of uitvoerbaar bij voorraad verklaarde uitspraak recht heeft, tenzij de rechter anders heeft bepaald.
 
-5. De rechter kan voor het bewind zodanige voorschriften geven als hij dienstig acht. Op het bewind zijn, voor zover deze voorschriften niet anders bepalen, de [artikelen 433, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=433), [435](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=435), [436, eerste tot en met derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=436), [437](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=437), [438, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=438), [439](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=439), [441, eerste lid, eerste volzin](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=441), en [442 tot en met 448 van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=442) van toepassing. Het kan door een gezamenlijk besluit van partijen of op verzoek van een der partijen door de rechter in eerste aanleg worden opgeheven.
+5. De rechter kan voor het bewind zodanige voorschriften geven als hij dienstig acht. Op het bewind zijn, voor zover deze voorschriften niet anders bepalen, de [artikelen 433, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=433), [435](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=435), [436, eerste tot en met derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=436), [437](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=437), [438, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=438), [439](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=439), [441, eerste lid, eerste volzin](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=441), en [442 tot en met 448 van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=442) van toepassing. Het kan door een gezamenlijk besluit van partijen of op verzoek van een der partijen door de rechter in eerste aanleg worden opgeheven.
 
 ##### Artikel 710a
 
@@ -4599,15 +4599,15 @@ Indien de eis in de hoofdzaak niet binnen de overeenkomstig [artikel 700, derde 
 
 ##### Artikel 728b
 
-Indien het beslag is gelegd op een schip dat teboekstaat in het in [artikel 193 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=193) bedoelde register, en de eis in de hoofdzaak niet binnen de overeenkomstig [artikel 700, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=3&titeldeel=4&afdeling=1&artikel=700&z=2015-07-01&g=2015-07-01), bepaalde termijn is ingesteld, is de beslaglegger verplicht de inschrijving van het beslag in de openbare registers onverwijld te doen doorhalen op straffe van schadevergoeding.
+Indien het beslag is gelegd op een schip dat teboekstaat in het in [artikel 193 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=193) bedoelde register, en de eis in de hoofdzaak niet binnen de overeenkomstig [artikel 700, derde lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=3&titeldeel=4&afdeling=1&artikel=700&z=2015-07-01&g=2015-07-01), bepaalde termijn is ingesteld, is de beslaglegger verplicht de inschrijving van het beslag in de openbare registers onverwijld te doen doorhalen op straffe van schadevergoeding.
 
 #### Afdeling 6b. Conservatoir beslag op luchtvaartuigen
 
 ##### Artikel 729
 
-1. Deze afdeling geldt uitsluitend voor in het in [artikel 1302 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=1302) bedoelde register teboekstaande luchtvaartuigen en voor luchtvaartuigen van de nationaliteit van een vreemde staat ten aanzien waarvan het op 29 mei 1933 te Rome gesloten verdrag tot het vaststellen van enige eenvormige bepalingen inzake conservatoir beslag op luchtvaartuigen (Stb. 1938, 12) van kracht is.
+1. Deze afdeling geldt uitsluitend voor in het in [artikel 1302 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=1302) bedoelde register teboekstaande luchtvaartuigen en voor luchtvaartuigen van de nationaliteit van een vreemde staat ten aanzien waarvan het op 29 mei 1933 te Rome gesloten verdrag tot het vaststellen van enige eenvormige bepalingen inzake conservatoir beslag op luchtvaartuigen (Stb. 1938, 12) van kracht is.
 
-2. De in [artikel 1300 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005034&artikel=1300) opgenomen begripsomschrijvingen gelden ook voor deze afdeling.
+2. De in [artikel 1300 van Boek 8 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028753&artikel=1300) opgenomen begripsomschrijvingen gelden ook voor deze afdeling.
 
 ##### Artikel 729a
 
@@ -4693,7 +4693,7 @@ Betreft het recht op afgifte te velde staande vruchten of beplantingen van een o
 
 ##### Artikel 737
 
-1. Een beslag als bedoeld in deze afdeling, kan mede worden gelegd door een schuldeiser die door een rechterlijke uitspraak tot vernietiging op grond van [artikel 45 van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0005291&artikel=45) de bevoegdheid kan verkrijgen zich op het goed te verhalen.
+1. Een beslag als bedoeld in deze afdeling, kan mede worden gelegd door een schuldeiser die door een rechterlijke uitspraak tot vernietiging op grond van [artikel 45 van Boek 3 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028745&artikel=45) de bevoegdheid kan verkrijgen zich op het goed te verhalen.
 
 2. Is de vernietiging uitgesproken, dan gaat het beslag over in een conservatoir beslag op het goed tot verhaal van zijn vordering of, als ter zake daarvan is voldaan aan de eisen van [artikel 704, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=3&titeldeel=4&afdeling=1&artikel=704&z=2015-07-01&g=2015-07-01), in een overeenkomstig executoriaal beslag.
 
@@ -4831,15 +4831,15 @@ Op de procedure in hoger beroep zijn de [artikelen 799 tot en met 803a](https://
 
 Tegen beschikkingen ingevolge:
 
-- a. de [artikelen 257](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=1&titeldeel=6&artikel=257&z=2015-07-01&g=2015-07-01) en [260](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=1&titeldeel=7&artikel=260&z=2015-07-01&g=2015-07-01), met uitzondering van beschikkingen ingevolge [artikel 263a, tweede lid, van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=263a);
+- a. de [artikelen 257](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=1&titeldeel=6&artikel=257&z=2015-07-01&g=2015-07-01) en [260](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=1&titeldeel=7&artikel=260&z=2015-07-01&g=2015-07-01), met uitzondering van beschikkingen ingevolge [artikel 263a, tweede lid, van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=263a);
 
-- b. [artikel 278, tweede lid, van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=278);
+- b. [artikel 278, tweede lid, van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=278);
 
-- c. [artikel 253s of 336a van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=253s);
+- c. [artikel 253s](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=253s) of [336a van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=336a);
 
-- d. [artikel 435, tweede lid, van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=435);
+- d. [artikel 435, tweede lid, van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=435);
 
-- e. [artikel 452, tweede lid, van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=452);
+- e. [artikel 452, tweede lid, van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=452);
 
 staat geen andere voorziening open dan cassatie in het belang der wet.
 
@@ -4861,7 +4861,7 @@ staat geen andere voorziening open dan cassatie in het belang der wet.
 
 3. De voogdijraad ontvangt daartoe onverwijld een afschrift van het verzoekschrift en wordt tijdig van het tijdstip van de terechtzitting op de hoogte gesteld.
 
-4. Indien de zaak evenwel de ondertoezichtstelling van een minderjarige betreft, de toepassing of overeenkomstige toepassing van de [artikelen 260](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=260), [261](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=261), [262](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=262) en [263, eerste tot en met vierde lid, onderdeel a, van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=263) daaronder niet begrepen, dan wel de ontheffing of ontzetting van het ouderlijk gezag of van de voogdij, beslist de rechter niet dan na verhoor of behoorlijke oproeping daartoe van de voogdijraad.
+4. Indien de zaak evenwel de ondertoezichtstelling van een minderjarige betreft, de toepassing of overeenkomstige toepassing van de [artikelen 260](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=260), [261](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=261), [262](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=262) en [263, eerste tot en met vierde lid, onderdeel a, van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=263) daaronder niet begrepen, dan wel de ontheffing of ontzetting van het ouderlijk gezag of van de voogdij, beslist de rechter niet dan na verhoor of behoorlijke oproeping daartoe van de voogdijraad.
 
 ##### Artikel 811
 
@@ -4881,23 +4881,23 @@ staat geen andere voorziening open dan cassatie in het belang der wet.
 
 ##### Artikel 812
 
-Iedere beschikking betreffende de gezagsuitoefening over minderjarigen, de beschikkingen ingevolge de [artikelen 253s](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=253s), [262](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=262), [263](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=263), [326](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=326) en [336a van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=336a) daaronder begrepen, geeft degene aan wie deze minderjarigen ingevolge de beschikking tijdelijk of blijvend worden toevertrouwd, van rechtswege het recht tot het aan hem doen afgeven van deze minderjarigen, zo nodig met behulp van de sterke arm.
+Iedere beschikking betreffende de gezagsuitoefening over minderjarigen, de beschikkingen ingevolge de [artikelen 253s](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=253s), [262](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=262), [263](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=263), [326](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=326) en [336a van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=336a) daaronder begrepen, geeft degene aan wie deze minderjarigen ingevolge de beschikking tijdelijk of blijvend worden toevertrouwd, van rechtswege het recht tot het aan hem doen afgeven van deze minderjarigen, zo nodig met behulp van de sterke arm.
 
 ##### Artikel 813
 
 1. Het openbaar ministerie verleent, zo nodig, zijn medewerking tot:
 
-- a. de voorgeleiding van een minderjarige voor de rechter ingevolge [artikel 261 van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=261) en [artikel 809](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=3&titeldeel=6&afdeling=1&artikel=809&z=2015-07-01&g=2015-07-01) van dit wetboek;
+- a. de voorgeleiding van een minderjarige voor de rechter ingevolge [artikel 261 van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=261) en [artikel 809](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=3&titeldeel=6&afdeling=1&artikel=809&z=2015-07-01&g=2015-07-01) van dit wetboek;
 
-- b. de overbrenging van een minderjarige naar een inrichting of naar een andere plaats ingevolge de [artikelen 262](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=262), [263](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=263) en [326 van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=326);
+- b. de overbrenging van een minderjarige naar een inrichting of naar een andere plaats ingevolge de [artikelen 262](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=262), [263](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=263) en [326 van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=326);
 
 - c. de afgifte van minderjarigen, bedoeld in [artikel 812](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=3&titeldeel=6&afdeling=1&artikel=812&z=2015-07-01&g=2015-07-01);
 
-- d. de tenuitvoerlegging van de beschikkingen, bedoeld in [artikel 278, tweede lid, van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=278);
+- d. de tenuitvoerlegging van de beschikkingen, bedoeld in [artikel 278, tweede lid, van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=278);
 
-- e. de tenuitvoerlegging van de beschikkingen, bedoeld in [artikel 387 van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=387).
+- e. de tenuitvoerlegging van de beschikkingen, bedoeld in [artikel 387 van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=387).
 
-2. De dienaar der openbare macht die door het openbaar ministerie is aangewezen om de medewerking te verlenen, dan wel medewerking te verlenen aan de tenuitvoerlegging van de bevelen, gegeven door de officier van justitie ingevolge de [artikelen 241](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=241), [272](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=272) en [332 van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=332), heeft toegang tot elke plaats, voor zover dat redelijkerwijs voor de vervulling van zijn taak nodig is.
+2. De dienaar der openbare macht die door het openbaar ministerie is aangewezen om de medewerking te verlenen, dan wel medewerking te verlenen aan de tenuitvoerlegging van de bevelen, gegeven door de officier van justitie ingevolge de [artikelen 241](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=241), [272](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=272) en [332 van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=332), heeft toegang tot elke plaats, voor zover dat redelijkerwijs voor de vervulling van zijn taak nodig is.
 
 3. Wordt de toegang tot een woning hem door de bewoner geweigerd of door gesloten deuren belet, dan oefent hij deze bevoegdheid niet uit dan in tegenwoordigheid van de officier van justitie of van een zijner hulp-officieren van justitie.
 
@@ -5017,7 +5017,7 @@ Betreft het een gemeenschappelijk verzoek, dan kan de rechter de getroffen onder
 
 ##### Artikel 823
 
-De rechter is bevoegd op verzoek van een echtgenoot of van de voogdijraad een kind onder toezicht te stellen als bedoeld in [artikel 254 van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=254).
+De rechter is bevoegd op verzoek van een echtgenoot of van de voogdijraad een kind onder toezicht te stellen als bedoeld in [artikel 254 van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=254).
 
 ##### Artikel 824
 
@@ -5033,13 +5033,13 @@ Als belanghebbenden bij het recht op inzage en afschrift, bedoeld in [artikel 42
 
 ##### Artikel 826
 
-1. De voorlopige voorzieningen verliezen hun kracht zodra een beschikking waarbij de echtscheiding of de scheiding van tafel en bed is uitgesproken, wordt ingeschreven in de registers van de burgerlijke stand onderscheidenlijk het huwelijksgoederenregister, aangewezen in [artikel 116 van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=116), of de mogelijkheid daartoe vervalt, met dien verstande dat:
+1. De voorlopige voorzieningen verliezen hun kracht zodra een beschikking waarbij de echtscheiding of de scheiding van tafel en bed is uitgesproken, wordt ingeschreven in de registers van de burgerlijke stand onderscheidenlijk het huwelijksgoederenregister, aangewezen in [artikel 116 van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=116), of de mogelijkheid daartoe vervalt, met dien verstande dat:
 
 - a. de voorlopige voorzieningen, bedoeld in [artikel 822, eerste lid, onderdeel a](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=3&titeldeel=6&afdeling=2&paragraaf=2&artikel=822&z=2015-07-01&g=2015-07-01), hun kracht behouden totdat de beslissing op een verzoek tot bepaling wie de huur van de woning zal voortzetten, indien dit verzoek is gedaan, in kracht van gewijsde gaat;
 
-- b. de voorlopige voorzieningen die op de kinderen betrekking hebben, hun kracht behouden totdat het gezag overeenkomstig [artikel 253p van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=253p) is begonnen;
+- b. de voorlopige voorzieningen die op de kinderen betrekking hebben, hun kracht behouden totdat het gezag overeenkomstig [artikel 253p van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=253p) is begonnen;
 
-- c. de voorlopige voorzieningen, bedoeld in [artikel 822, eerste lid, onderdeel e](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=3&titeldeel=6&afdeling=2&paragraaf=2&artikel=822&z=2015-07-01&g=2015-07-01), hun kracht behouden totdat de beslissing op een verzoek als bedoeld in [artikel 157 van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=157), indien dit verzoek is gedaan, bij toewijzing voor tenuitvoerlegging vatbaar wordt, dan wel bij afwijzing in kracht van gewijsde gaat.
+- c. de voorlopige voorzieningen, bedoeld in [artikel 822, eerste lid, onderdeel e](https://wetten.overheid.nl/jci1.3:c:BWBR0028496&boek=3&titeldeel=6&afdeling=2&paragraaf=2&artikel=822&z=2015-07-01&g=2015-07-01), hun kracht behouden totdat de beslissing op een verzoek als bedoeld in [artikel 157 van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=157), indien dit verzoek is gedaan, bij toewijzing voor tenuitvoerlegging vatbaar wordt, dan wel bij afwijzing in kracht van gewijsde gaat.
 
 2. De voorlopige voorzieningen verliezen eveneens hun kracht, zodra een verzoek tot echtscheiding of tot scheiding van tafel en bed wordt ingetrokken, alsmede zodra een beschikking waarbij een verzoek tot echtscheiding of tot scheiding van tafel en bed wordt afgewezen, in kracht van gewijsde gaat.
 
@@ -5055,7 +5055,7 @@ Als belanghebbenden bij het recht op inzage en afschrift, bedoeld in [artikel 42
 
 - c. voorzieningen treffen betreffende het gezag over, de omgang met, de informatie en raadpleging over en een bijdrage in de kosten van verzorging en opvoeding van minderjarige kinderen van de echtgenoten;
 
-- d. indien de echtscheiding of de scheiding van tafel en bed wordt uitgesproken, [artikel 165, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=165), of [artikel 175, eerste lid, van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0002656&artikel=175) toepassen;
+- d. indien de echtscheiding of de scheiding van tafel en bed wordt uitgesproken, [artikel 165, eerste lid](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=165), of [artikel 175, eerste lid, van Boek 1 van het Burgerlijk Wetboek](https://wetten.overheid.nl/jci1.3:c:BWBR0028743&artikel=175) toepassen;
 
 - e. een andere voorziening dan bedoeld in de onderdelen a tot en met d treffen, mits deze voldoende samenhang vertoont met het verzoek tot echtscheiding, scheiding van tafel en bed of ontbinding van het huwelijk na scheiding van tafel en bed, en niet te verwachten is dat de behandeling daarvan tot onnodige vertraging van het geding zal leiden.
 

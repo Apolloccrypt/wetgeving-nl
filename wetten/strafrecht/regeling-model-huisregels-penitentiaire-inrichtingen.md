@@ -5,11 +5,11 @@ identifier: "BWBR0009805"
 categorie: "Strafrecht"
 soort: "ministeriele-regeling"
 publicatiedatum: 1999-01-01
-laatste_update: 2025-11-22
+laatste_update: 2026-12-09
 status: geldig
-toestand: 2025-11-22
+toestand: 2026-12-09
 bron: "https://wetten.overheid.nl/BWBR0009805"
-opgehaald: 2026-11-30
+opgehaald: 2026-12-16
 ---
 
 # Regeling houdende vaststelling van het model huisregels voor de penitentiaire inrichtingen, met uitzondering van de Extra Beveiligde inrichting te Vught

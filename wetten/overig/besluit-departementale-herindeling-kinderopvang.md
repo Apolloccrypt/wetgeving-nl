@@ -8,7 +8,7 @@ laatste_update: 2010-10-20
 status: geldig
 toestand: 2010-10-20
 bron: "https://wetten.overheid.nl/BWBR0028850"
-opgehaald: 2026-10-14
+opgehaald: 2026-12-16
 ---
 
 # Besluit departementale herindeling kinderopvang

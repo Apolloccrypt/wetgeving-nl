@@ -8,7 +8,7 @@ laatste_update: 2026-01-01
 status: geldig
 toestand: 2026-01-01
 bron: "https://wetten.overheid.nl/BWBR0028752"
-opgehaald: 2026-10-14
+opgehaald: 2026-12-16
 ---
 
 # Burgerlijk Wetboek BES Boek 7a

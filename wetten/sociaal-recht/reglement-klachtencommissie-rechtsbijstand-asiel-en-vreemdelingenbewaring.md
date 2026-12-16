@@ -5,10 +5,11 @@ categorie: "Sociaal recht"
 soort: "zbo"
 publicatiedatum: 2011-07-01
 laatste_update: 2011-07-01
-status: geldig
+status: vervallen
+vervallen_op: 2026-12-08
 toestand: 2011-07-01
 bron: "https://wetten.overheid.nl/BWBR0030197"
-opgehaald: 2026-10-15
+opgehaald: 2026-12-16
 ---
 
 # Reglement Klachtencommissie rechtsbijstand asiel en vreemdelingenbewaring

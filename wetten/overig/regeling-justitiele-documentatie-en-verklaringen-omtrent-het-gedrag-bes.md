@@ -8,7 +8,7 @@ laatste_update: 2019-04-01
 status: geldig
 toestand: 2019-04-01
 bron: "https://wetten.overheid.nl/BWBR0028691"
-opgehaald: 2026-10-14
+opgehaald: 2026-12-16
 ---
 
 # Regeling justitiële documentatie en verklaringen omtrent het gedrag BES

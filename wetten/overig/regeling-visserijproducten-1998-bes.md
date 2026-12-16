@@ -8,7 +8,7 @@ laatste_update: 2014-04-25
 status: geldig
 toestand: 2014-04-25
 bron: "https://wetten.overheid.nl/BWBR0028710"
-opgehaald: 2026-10-14
+opgehaald: 2026-12-16
 ---
 
 # Regeling visserijproducten 1998 BES

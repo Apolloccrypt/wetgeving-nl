@@ -8,7 +8,7 @@ laatste_update: 2011-10-09
 status: geldig
 toestand: 2011-10-09
 bron: "https://wetten.overheid.nl/BWBR0028521"
-opgehaald: 2026-10-13
+opgehaald: 2026-12-16
 ---
 
 # Bezoldigingsbesluit dienstplichtigen BES

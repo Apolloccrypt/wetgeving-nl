@@ -9,7 +9,7 @@ laatste_update: 2026-11-24
 status: geldig
 toestand: 2026-11-24
 bron: "https://wetten.overheid.nl/BWBR0053421"
-opgehaald: 2026-12-04
+opgehaald: 2026-12-16
 ---
 
 # Besluit van de directeur van het Strategisch Kenniscentrum Ondermijnende Criminaliteit van het Ministerie van Justitie en Veiligheid van 16 november 2026 (8194441/26/DP&O) houdende verlening van ondermandaat en het doorgeven van volmacht en machtiging aan het Hoofd Onderzoek en Analyse en het hoofd Bedrijfsvoering (Mandaatbesluit SKC-OC Ministerie van Justitie en Veiligheid 2026)
@@ -42,7 +42,7 @@ Als leidinggevende in de zin van paragraaf 1.3 van de CAO Rijk ten aanzien van d
 
 ##### Artikel 3
 
-Als bevoegd om te beschikken over bedragen voor het aangaan van verplichtingen en voor het verrichten van uitgaven, wordt aangewezen het Hoofd Onderzoek en Analyse. Deze bevoegdheid gaat enkel in op het moment dat de directeur SKC-OCdaartoe een volmacht verleent. De volmacht strekt zich niet tot:
+Als bevoegd om te beschikken over bedragen voor het aangaan van verplichtingen en voor het verrichten van uitgaven, wordt aangewezen het Hoofd Onderzoek en Analyse. Deze bevoegdheid gaat enkel in op het moment dat de directeur SKC-OC daartoe een volmacht verleent. De volmacht strekt zich niet tot:
 
 - a. de bevoegdheid tot inhuur van interim-management, organisatie- en formatieadvies, communicatieadvies en beleidsadvies;
 
@@ -56,7 +56,7 @@ Bij verhindering of afwezigheid wordt de directeur vervangen door het Hoofd Onde
 
 ##### Artikel 5
 
-Van het ingevolge [artikel 1 van het Mandaatbesluit hoofden taakorganisaties Ministerie van Justitie en Veiligheid](https://wetten.overheid.nl/jci1.3:c:BWBR0041699&artikel=1) aan de directeur van het SKC-OC verleende ondermandaat, wordt ten aanzien van de aangelegenheden, bedoeld in [artikel 5, tweede lid, onderdeel a, van het Organisatiebesluit](https://wetten.overheid.nl/jci1.3:c:BWBR0040293&artikel=5) ondermandaat verleend aan de directeur Wetgeving en Juridische Zaken.
+Van het ingevolge [artikel 1 van het Mandaatbesluit hoofden taakorganisaties Ministerie van Justitie en Veiligheid](https://wetten.overheid.nl/jci1.3:c:BWBR0041699&artikel=1) aan de directeur van het SKC-OC verleende ondermandaat, wordt ten aanzien van de aangelegenheden, bedoeld in[artikel 5, tweede lid, onderdeel a, van het Organisatiebesluit](https://wetten.overheid.nl/jci1.3:c:BWBR0040293&artikel=5) ondermandaat verleend aan de directeur Wetgeving en Juridische Zaken.
 
 ##### Artikel 6
 

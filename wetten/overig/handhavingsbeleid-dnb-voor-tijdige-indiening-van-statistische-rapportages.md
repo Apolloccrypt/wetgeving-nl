@@ -8,7 +8,7 @@ laatste_update: 2026-08-12
 status: geldig
 toestand: 2026-08-12
 bron: "https://wetten.overheid.nl/BWBR0052283"
-opgehaald: 2026-10-13
+opgehaald: 2026-12-16
 ---
 
 # Handhavingsbeleid DNB voor tijdige indiening van statistische rapportages

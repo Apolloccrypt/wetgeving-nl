@@ -5,11 +5,11 @@ identifier: "BWBR0051303"
 categorie: "Onderwijs"
 soort: "ministeriele-regeling"
 publicatiedatum: 2025-08-01
-laatste_update: 2025-08-01
+laatste_update: 2026-12-08
 status: geldig
-toestand: 2025-08-01
+toestand: 2026-12-08
 bron: "https://wetten.overheid.nl/BWBR0051303"
-opgehaald: 2026-11-07
+opgehaald: 2026-12-16
 ---
 
 # Regeling van de Staatssecretaris van Onderwijs, Cultuur en Wetenschap van 08 juli 2025, nr. OVO/52996928, houdende regels voor de subsidieverstrekking aan DAMU-scholen voor het vergoeden van reiskosten aan DAMU-leerlingen in het voortgezet onderwijs (Subsidieregeling tegemoetkoming reiskosten DAMU-leerlingen VO 2025)
@@ -47,15 +47,19 @@ De minister kan aan vestigingen van DAMU-scholen subsidie verstrekken met als do
 
 1. Voor subsidieverstrekking op grond van deze regeling is voor het schooljaar 2025–2026 een bedrag van € 186.022,– beschikbaar.
 
-2. Voor subsidieverstrekking op grond van deze regeling is voor de schooljaren 2026–2027, 2027–2028, 2028–2029 en 2029–2030 per schooljaar een bedrag van € 200.000,– beschikbaar.
+2. Voor subsidieverstrekking op grond van deze regeling is voor het schooljaar 2026–2027 een bedrag van € 200.000,- beschikbaar en voor de schooljaren 2027–2028, 2028–2029 en 2029–2030 een bedrag van € 250.000,- beschikbaar.
 
 ##### Artikel 5. Wijze van verdeling van beschikbare middelen
 
-1. Het subsidiebedrag voor een vestiging van een DAMU-school voor het schooljaar 2025–2026 bestaat uit een vast bedrag van € 3.525,– vermeerderd met het totale subsidiebedrag dat in schooljaar 2024–2025 op grond van de [Subsidieregeling reiskosten DAMU-leerlingen VO](https://wetten.overheid.nl/jci1.3:c:BWBR0041167) is verstrekt aan de ouders of wettelijk vertegenwoordigers van DAMU-leerlingen op de vestiging van de desbetreffende DAMU-school. De minister verdeelt het ingevolge het subsidieplafond beschikbare bedrag over de vestigingen van de DAMU-scholen voor het schooljaar 2025–2026 conform [bijlage 1](https://wetten.overheid.nl/jci1.3:c:BWBR0051303&bijlage=1&z=2025-08-01&g=2025-08-01) van deze regeling.
+1. Het subsidiebedrag voor een vestiging van een DAMU-school voor het schooljaar 2025–2026 bestaat uit een vast bedrag van € 3.525,– vermeerderd met het totale subsidiebedrag dat in schooljaar 2024–2025 op grond van de [Subsidieregeling reiskosten DAMU-leerlingen VO](https://wetten.overheid.nl/jci1.3:c:BWBR0041167) is verstrekt aan de ouders of wettelijk vertegenwoordigers van DAMU-leerlingen op de vestiging van de desbetreffende DAMU-school. De minister verdeelt het ingevolge het subsidieplafond beschikbare bedrag over de vestigingen van de DAMU-scholen voor het schooljaar 2025–2026 conform [bijlage 1](https://wetten.overheid.nl/jci1.3:c:BWBR0051303&bijlage=1&z=2026-12-08&g=2026-12-08) van deze regeling.
 
-2. Het subsidiebedrag voor een vestiging van een DAMU-school voor de schooljaren 2026–2027, 2027–2028, 2028–2029 en 2029–2030 wordt berekend door het aantal DAMU-leerlingen dat op de peildatum 1 oktober van het jaar voorafgaand aan het schooljaar waarvoor de subsidie wordt verstrekt stond ingeschreven op de desbetreffende vestiging te vermenigvuldigen met een bedrag van € 235,–.
+2. Het subsidiebedrag voor een vestiging van een DAMU-school voor het schooljaar 2026–2027 wordt berekend door het aantal DAMU-leerlingen dat op de peildatum 1 oktober van het jaar voorafgaand aan het schooljaar waarvoor de subsidie wordt verstrekt stond ingeschreven op de desbetreffende vestiging te vermenigvuldigen met een bedrag van € 235,–.
 
-3. Indien het subsidieplafond, bedoeld in [artikel 4, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051303&artikel=4&z=2025-08-01&g=2025-08-01), ontoereikend is, wordt het subsidiebedrag per DAMU-leerling, bedoeld in het tweede lid, verlaagd tot het hoogst mogelijke bedrag per DAMU-leerling waarvoor de subsidies aan de DAMU-scholen binnen de grenzen van het desbetreffende subsidieplafond kunnen worden verstrekt.
+3. Het subsidiebedrag voor een vestiging van een DAMU-school voor de schooljaren 2027–2028, 2028–2029 en 2029–2030 wordt berekend door het aantal DAMU-leerlingen dat op de peildatum 1 oktober van het jaar voorafgaand aan het schooljaar waarvoor de subsidie wordt verstrekt stond ingeschreven op de desbetreffende vestiging te vermenigvuldigen met een bedrag van € 300,–.
+
+4. Indien het subsidieplafond, bedoeld in [artikel 4, tweede lid](https://wetten.overheid.nl/jci1.3:c:BWBR0051303&artikel=4&z=2026-12-08&g=2026-12-08), ontoereikend is, wordt het subsidiebedrag per DAMU-leerling, bedoeld in het tweede en derde lid, verlaagd tot het hoogst mogelijke bedrag per DAMU-leerling waarvoor de subsidies aan de DAMU-scholen binnen de grenzen van het desbetreffende subsidieplafond kunnen worden verstrekt.
+
+5. Indien er na de verdeling, bedoeld in artikel 5, tweede en derde lid, nog middelen resteren, worden deze middelen verdeeld naar rato van het aantal DAMU-leerlingen dat op de peildatum 1 oktober van het jaar voorafgaand aan het schooljaar waarvoor de subsidie wordt verstrekt stond ingeschreven op de desbetreffende vestiging.
 
 ##### Artikel 6. Ambtshalve subsidieverstrekking en betaling
 
