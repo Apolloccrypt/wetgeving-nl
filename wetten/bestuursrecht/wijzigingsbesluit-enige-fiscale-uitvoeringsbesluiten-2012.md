@@ -9,7 +9,7 @@ laatste_update: 2013-01-01
 status: geldig
 toestand: 2013-01-01
 bron: "https://wetten.overheid.nl/BWBR0031017"
-opgehaald: 2026-10-16
+opgehaald: 2026-12-17
 ---
 
 # Besluit van 22 december 2011 tot wijziging van enige fiscale uitvoeringsbesluiten

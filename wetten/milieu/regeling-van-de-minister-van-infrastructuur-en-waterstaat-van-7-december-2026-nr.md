@@ -9,7 +9,7 @@ laatste_update: 2026-12-10
 status: geldig
 toestand: 2026-12-10
 bron: "https://wetten.overheid.nl/BWBR0053540"
-opgehaald: 2026-12-16
+opgehaald: 2026-12-17
 ---
 
 # Regeling van de Minister van Infrastructuur en Waterstaat, van 7 december 2026, nr. IENW/BSK-2026/226529, houdende vaststelling van tijdelijke regels voor het verlenen van subsidies voor de stimulering van modal shift van weg naar water of van weg naar spoor 2026–2029 (Subsidieregeling stimulering modal shift van weg naar water of van weg naar spoor 2026–2029) [Keten-ID WGK 29299]

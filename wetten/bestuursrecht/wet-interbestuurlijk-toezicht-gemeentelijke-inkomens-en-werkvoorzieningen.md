@@ -9,7 +9,7 @@ laatste_update: 2013-01-01
 status: geldig
 toestand: 2013-01-01
 bron: "https://wetten.overheid.nl/BWBR0030548"
-opgehaald: 2026-10-15
+opgehaald: 2026-12-17
 ---
 
 # Wet van 6 juli 2011 tot wijziging van de Wet werk en bijstand, de Wet structuur uitvoeringsorganisatie werk en inkomen en enige andere wetten in verband met het afschaffen van specifiek interbestuurlijk toezicht (Wet interbestuurlijk toezicht gemeentelijke inkomens- en werkvoorzieningen)

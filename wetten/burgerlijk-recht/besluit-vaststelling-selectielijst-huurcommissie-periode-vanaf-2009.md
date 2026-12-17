@@ -8,7 +8,7 @@ laatste_update: 2012-01-27
 status: geldig
 toestand: 2012-01-27
 bron: "https://wetten.overheid.nl/BWBR0031175"
-opgehaald: 2026-10-16
+opgehaald: 2026-12-17
 ---
 
 # Besluit vaststelling selectielijst Huurcommissie periode vanaf 2009

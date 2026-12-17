@@ -9,7 +9,7 @@ laatste_update: 2026-12-10
 status: geldig
 toestand: 2026-12-10
 bron: "https://wetten.overheid.nl/BWBR0053531"
-opgehaald: 2026-12-16
+opgehaald: 2026-12-17
 ---
 
 # Besluit van de Minister van Infrastructuur en Waterstaat van 7 december 2026, nr. IENW/BSK-2026/223581 houdende het aanwijzen van ambtenaren van de Dienst Wegverkeer inzake de verstrekking van justitiële gegevens voor overtredingen ten behoeve van het European Register of Transport Undertakings (Aanwijzingsbesluit ambtenaren RDW verstrekking justitiële gegevens overtredingen ERRU)

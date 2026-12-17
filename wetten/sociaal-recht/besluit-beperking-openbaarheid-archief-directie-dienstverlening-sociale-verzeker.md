@@ -8,7 +8,7 @@ laatste_update: 2026-12-09
 status: geldig
 toestand: 2026-12-09
 bron: "https://wetten.overheid.nl/BWBR0053537"
-opgehaald: 2026-12-16
+opgehaald: 2026-12-17
 ---
 
 # Besluit beperking openbaarheid archief directie Dienstverlening Sociale Verzekeringen

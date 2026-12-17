@@ -9,7 +9,7 @@ laatste_update: 2026-12-08
 status: geldig
 toestand: 2026-12-08
 bron: "https://wetten.overheid.nl/BWBR0051303"
-opgehaald: 2026-12-16
+opgehaald: 2026-12-17
 ---
 
 # Regeling van de Staatssecretaris van Onderwijs, Cultuur en Wetenschap van 08 juli 2025, nr. OVO/52996928, houdende regels voor de subsidieverstrekking aan DAMU-scholen voor het vergoeden van reiskosten aan DAMU-leerlingen in het voortgezet onderwijs (Subsidieregeling tegemoetkoming reiskosten DAMU-leerlingen VO 2025)

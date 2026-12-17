@@ -8,7 +8,7 @@ laatste_update: 2026-12-10
 status: geldig
 toestand: 2026-12-10
 bron: "https://wetten.overheid.nl/BWBR0053536"
-opgehaald: 2026-12-16
+opgehaald: 2026-12-17
 ---
 
 # Beleidsregel CGO-resistentie Phytophthora infestans aardappel 2027

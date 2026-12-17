@@ -8,7 +8,7 @@ laatste_update: 2026-12-08
 status: geldig
 toestand: 2026-12-08
 bron: "https://wetten.overheid.nl/BWBR0053547"
-opgehaald: 2026-12-16
+opgehaald: 2026-12-17
 ---
 
 # Besluit vaststelling Regulatorische accountingregels (RAR) warmtebedrijven met kleine collectieve warmtesystemen 2027

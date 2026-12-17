@@ -9,7 +9,7 @@ laatste_update: 2026-12-10
 status: geldig
 toestand: 2026-12-10
 bron: "https://wetten.overheid.nl/BWBR0035474"
-opgehaald: 2026-12-16
+opgehaald: 2026-12-17
 ---
 
 # Regeling van de Minister van Economische Zaken van 11 juli 2014, nr. WJZ / 13125043, houdende vaststelling van nationale subsidie-instrumenten op het terrein van Economische Zaken (Regeling nationale EZ-subsidies)

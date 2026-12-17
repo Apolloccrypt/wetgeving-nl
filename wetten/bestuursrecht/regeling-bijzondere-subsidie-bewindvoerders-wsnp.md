@@ -8,7 +8,7 @@ laatste_update: 2011-08-11
 status: geldig
 toestand: 2011-08-11
 bron: "https://wetten.overheid.nl/BWBR0030344"
-opgehaald: 2026-10-15
+opgehaald: 2026-12-17
 ---
 
 # Regeling bijzondere subsidie bewindvoerders WSNP

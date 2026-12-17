@@ -9,7 +9,7 @@ laatste_update: 2026-01-01
 status: geldig
 toestand: 2026-01-01
 bron: "https://wetten.overheid.nl/BWBR0002629"
-opgehaald: 2026-12-16
+opgehaald: 2026-12-17
 ---
 
 # Wet van 28 juni 1968, houdende vervanging van de bestaande omzetbelasting door een omzetbelasting volgens het stelsel van heffing over de toegevoegde waarde

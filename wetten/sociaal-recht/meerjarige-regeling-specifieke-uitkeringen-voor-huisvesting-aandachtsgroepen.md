@@ -9,7 +9,7 @@ laatste_update: 2026-12-09
 status: geldig
 toestand: 2026-12-09
 bron: "https://wetten.overheid.nl/BWBR0046932"
-opgehaald: 2026-12-16
+opgehaald: 2026-12-17
 ---
 
 # Regeling van de Minister voor Volkshuisvesting en Ruimtelijke Ordening houdende regels voor het verstrekken van specifieke uitkeringen aan gemeenten voor de realisatie van woonruimten voor aandachtsgroepen (Meerjarige regeling specifieke uitkeringen aandachtsgroepen)

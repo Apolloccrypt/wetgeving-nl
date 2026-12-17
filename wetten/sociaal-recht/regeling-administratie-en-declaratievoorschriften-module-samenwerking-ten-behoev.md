@@ -9,7 +9,7 @@ laatste_update: 2012-01-01
 status: geldig
 toestand: 2012-01-01
 bron: "https://wetten.overheid.nl/BWBR0030690"
-opgehaald: 2026-10-15
+opgehaald: 2026-12-17
 ---
 
 # Administratie- en declaratievoorschriften module samenwerking ten behoeve van geïntegreerde eerstelijnszorgproducten

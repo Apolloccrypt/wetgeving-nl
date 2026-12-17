@@ -9,7 +9,7 @@ laatste_update: 2026-12-08
 status: geldig
 toestand: 2026-12-08
 bron: "https://wetten.overheid.nl/BWBR0053525"
-opgehaald: 2026-12-16
+opgehaald: 2026-12-17
 ---
 
 # Besluit van de Minister van Buitenlandse Handel en Ontwikkelingssamenwerking van 30 november 2026, nr. BZ2634560, tot vaststelling van een subsidieplafond voor subsidiëring op grond van de Subsidieregeling Ministerie van Buitenlandse Zaken 2006 en tot wijziging van het Besluit van de Minister voor Buitenlandse Handel en Ontwikkelingssamenwerking van 23 maart 2022 Min-BuZa.2022.11591-18, tot vaststelling van beleidsregels en een subsidieplafond voor subsidiëring op grond van de Subsidieregeling Ministerie van Buitenlandse Zaken 2006 (Zesde openstelling en wijziging Subsidieprogramma Support International Business 2022–2026)

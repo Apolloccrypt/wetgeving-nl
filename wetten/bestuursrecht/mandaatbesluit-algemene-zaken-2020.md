@@ -9,7 +9,7 @@ laatste_update: 2026-12-10
 status: geldig
 toestand: 2026-12-10
 bron: "https://wetten.overheid.nl/BWBR0043000"
-opgehaald: 2026-12-16
+opgehaald: 2026-12-17
 ---
 
 # Besluit van de Minister-President, Minister van Algemene Zaken, van 1 januari 2020, nr. 4091295, houdende mandaat, volmacht en machtiging voor het Ministerie van Algemene Zaken

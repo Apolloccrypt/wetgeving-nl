@@ -9,7 +9,7 @@ status: vervallen
 vervallen_op: 2026-12-08
 toestand: 2011-07-01
 bron: "https://wetten.overheid.nl/BWBR0030197"
-opgehaald: 2026-12-16
+opgehaald: 2026-12-17
 ---
 
 # Reglement Klachtencommissie rechtsbijstand asiel en vreemdelingenbewaring

@@ -8,7 +8,7 @@ laatste_update: 2012-03-07
 status: geldig
 toestand: 2012-03-07
 bron: "https://wetten.overheid.nl/BWBR0031318"
-opgehaald: 2026-10-16
+opgehaald: 2026-12-17
 ---
 
 # Besluit vaststelling selectielijst Kwaliteits Controle Bureau (KCB) over de periode vanaf 1977

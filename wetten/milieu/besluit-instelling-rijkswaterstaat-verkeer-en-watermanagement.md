@@ -9,7 +9,7 @@ laatste_update: 2012-01-01
 status: geldig
 toestand: 2012-01-01
 bron: "https://wetten.overheid.nl/BWBR0030860"
-opgehaald: 2026-10-15
+opgehaald: 2026-12-17
 ---
 
 # Besluit van de Minister van Infrastructuur en Milieu, nr. RWS/SDG/HRM-2011/2364, houdende instelling van Rijkswaterstaat Verkeer- en Watermanagement

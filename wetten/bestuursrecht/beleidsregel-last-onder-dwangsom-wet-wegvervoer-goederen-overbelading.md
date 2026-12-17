@@ -9,7 +9,7 @@ laatste_update: 2011-12-22
 status: geldig
 toestand: 2011-12-22
 bron: "https://wetten.overheid.nl/BWBR0030878"
-opgehaald: 2026-10-15
+opgehaald: 2026-12-17
 ---
 
 # Beleidsregel van de Minister van Infrastructuur en Milieu (Beleidsregel last onder dwangsom Wet wegvervoer goederen overbelading)

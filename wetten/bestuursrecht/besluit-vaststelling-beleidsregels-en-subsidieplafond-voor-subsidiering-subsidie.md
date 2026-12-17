@@ -9,7 +9,7 @@ laatste_update: 2026-12-08
 status: geldig
 toestand: 2026-12-08
 bron: "https://wetten.overheid.nl/BWBR0046494"
-opgehaald: 2026-12-16
+opgehaald: 2026-12-17
 ---
 
 # Besluit van de Minister voor Buitenlandse Handel en Ontwikkelingssamenwerking van 23 maart 2022 Min-BuZa.2022.11591-18, tot vaststelling van beleidsregels en een subsidieplafond voor subsidiëring op grond van de Subsidieregeling Ministerie van Buitenlandse Zaken 2006 (Subsidieprogramma Support International Business 2022–2026)

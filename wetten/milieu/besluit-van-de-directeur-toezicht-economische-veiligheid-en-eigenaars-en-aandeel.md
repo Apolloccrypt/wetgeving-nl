@@ -9,7 +9,7 @@ laatste_update: 2026-12-08
 status: geldig
 toestand: 2026-12-08
 bron: "https://wetten.overheid.nl/BWBR0053518"
-opgehaald: 2026-12-16
+opgehaald: 2026-12-17
 ---
 
 # Besluit van de directeur Toezicht Economische Veiligheid en Eigenaars- en Aandeelhoudersadvisering van het Ministerie van Economische Zaken en Klimaat van 13 oktober 2026 , nr. 109216475, tot verlening van ondermandaat, volmacht en machtiging voor de directie Toezicht Economische Veiligheid en Eigenaars- en Aandeelhoudersadvisering van het Ministerie van Economische Zaken en Klimaat (Besluit ondermandaat, volmacht en machtiging voor de directie Toezicht Economische Veiligheid en Eigenaars- en Aandeelhoudersadvisering van het Ministerie van Economische Zaken en Klimaat 2026)

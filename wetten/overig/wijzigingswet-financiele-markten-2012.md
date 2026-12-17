@@ -9,7 +9,7 @@ laatste_update: 2013-01-01
 status: geldig
 toestand: 2013-01-01
 bron: "https://wetten.overheid.nl/BWBR0030840"
-opgehaald: 2026-10-15
+opgehaald: 2026-12-17
 ---
 
 # Wet van 1 december 2011 tot wijziging van de Wet op het financieel toezicht en enige andere wetten (Wijzigingswet financiële markten 2012)

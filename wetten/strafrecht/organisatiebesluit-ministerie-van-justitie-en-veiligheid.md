@@ -9,7 +9,7 @@ laatste_update: 2026-12-05
 status: geldig
 toestand: 2026-12-05
 bron: "https://wetten.overheid.nl/BWBR0040293"
-opgehaald: 2026-12-13
+opgehaald: 2026-12-17
 ---
 
 # Besluit van de Minister van Justitie en Veiligheid van 28 november 2017, kenmerk DP&O/17/2150354, houdende vaststelling van de organisatie van het Ministerie van Justitie en Veiligheid (Organisatiebesluit Ministerie van Justitie en Veiligheid)
@@ -1507,6 +1507,20 @@ De Immigratie- en Naturalisatiedienst (IND) is belast met de uitvoering van de v
 - a. de afdeling Bedrijfsvoering;
 
 - b. de afdeling Onderzoek en Analyse.
+
+##### Artikel 63h7
+
+1. Het Landelijk Informatie- en Expertisecentrum (LIEC) verbindt partners, kennis en expertise, versterkt integrale samenwerking en biedt een stevig fundament voor effectieve interventies. Het LIEC vormt daarbij samen met tien Regionale Informatie en Expertise Centra (RIEC’s) een landelijk werkend bestel dat vormgeeft aan een bestuurlijke en integrale aanpak van georganiseerde ondermijnende criminaliteit.
+
+2. Het LIEC komt beheersmatig in het sturingsmodel van Justitie en Veiligheid als interne zelfstandige dienst. Er is daarbij sprake van coördinerend opdrachtgeverschap, waarin de reeds betrokken partners in de aanpak van ondermijning een belangrijke rol in de strategische netwerksturing blijven vervullen.
+
+3. Het LIEC is belast met de volgende kerntaken:
+
+- a. Het uitvoeren van landelijke interventies en versterken van de effectiviteit en samenhang (pijler Interventies);
+
+- b. Het stimuleren van vakmanschap, kennisdeling en professionele groei (pijler Leren en ontwikkelen);
+
+- c. Het leveren van hoogwaardige, betrouwbare ondersteuning aan de RIEC-bureaus ten behoeve van het RIEC-LIEC netwerk (pijler Shared Service Taken).
 
 ### Hoofdstuk 9b. Secretariaat van het Schadefonds Geweldsmisdrijven
 

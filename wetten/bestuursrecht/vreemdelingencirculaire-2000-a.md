@@ -8,7 +8,7 @@ laatste_update: 2026-10-28
 status: geldig
 toestand: 2026-10-28
 bron: "https://wetten.overheid.nl/BWBR0012287"
-opgehaald: 2026-12-16
+opgehaald: 2026-12-17
 ---
 
 # Vreemdelingencirculaire 2000 (A)
